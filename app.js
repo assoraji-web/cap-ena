@@ -1492,7 +1492,7 @@ const CAT_DUP = {"fp1-secretaire-administratif":"fp-sa"};
 (function(){
 "use strict";
 const $ = (s)=>document.querySelector(s);
-const APP_VERSION = "v27 du 28/11/2026";
+const APP_VERSION = "v28 du 29/11/2026";
 function h(tag, attrs, ...kids){
   const el = document.createElement(tag);
   if (attrs) for (const k in attrs){
@@ -2971,16 +2971,32 @@ function assiduiteHebdo(){
   return ws.reduce((a,w)=>a + Math.min(1, w.fait / w.cible), 0) / ws.length;
 }
 // Séances suggérées (agenda du téléphone) : 4 soirs, samedi, dimanche, et le rappel quotidien de 10 minutes
-const PLANNING_HEBDO = [
-  {id:"h-rap", jour:-1, debut:"12:45", fin:"12:55", k:"rappel"},
-  {id:"h-lun", jour:1, debut:"20:30", fin:"21:15", k:"libre"},
-  {id:"h-mar", jour:2, debut:"20:30", fin:"21:15", k:"libre"},
-  {id:"h-mer", jour:3, debut:"20:30", fin:"21:15", k:"libre"},
-  {id:"h-jeu", jour:4, debut:"20:30", fin:"21:15", k:"libre"},
-  {id:"h-sam", jour:6, debut:"10:00", fin:"11:30", k:"libre"},
-  {id:"h-dim", jour:0, debut:"10:00", fin:"11:30", k:"libre"}
-];
-function planningHebdo(){ return PLANNING_HEBDO.flatMap(s=> s.jour === -1 ? [0,1,2,3,4,5,6].map(j=>Object.assign({}, s, {id:"h-rap"+j, jour:j})) : [Object.assign({}, s)]); }
+// Du lundi au vendredi uniquement (week-end libre), aux heures choisies dans le Profil.
+const JOURS_OUVRES = [1,2,3,4,5];
+const heureSeance = ()=> /^\d\d:\d\d$/.test(state.heureSeance||"") ? state.heureSeance : "20:30";
+const heureRappel = ()=> /^\d\d:\d\d$/.test(state.heureRappel||"") ? state.heureRappel : "12:45";
+const dureeSeance = ()=> [30,45,60,75,90].includes(+state.dureeSeance) ? +state.dureeSeance : 60;
+const plusMin = (hm, n)=>{ const t = Math.min(23*60+59, toMin(hm) + n); return pad(Math.floor(t/60)) + ":" + pad(t%60); };
+function planningHebdo(){
+  const r = heureRappel(), sc = heureSeance();
+  return JOURS_OUVRES.flatMap(j=>[
+    {id:"h-rap"+j, jour:j, debut:r, fin:plusMin(r, 10), k:"rappel"},
+    {id:"h-sea"+j, jour:j, debut:sc, fin:plusMin(sc, dureeSeance()), k:"libre"}]);
+}
+function appliquerHoraires(){ state.planning = buildPlanning(); state.agendaAJour = false; save(); render(); toast("Horaires enregistrés : mettez à jour l'agenda du téléphone."); }
+// Passage au programme sans week-end (une seule fois)
+let semaineNotice = false;
+function semaineOuvreeV1(){
+  if (state.semaineOuvree || !modeHebdo()) return;
+  state.semaineOuvree = today(); state.planning = buildPlanning(); state.agendaAJour = false; semaineNotice = true; save();
+}
+function semaineNoticeCard(){
+  if (!semaineNotice) return null;
+  return card("stack tight soft",
+    h("h2",null,"Week-end libre"),
+    h("p",{class:"small"},"Le programme se fait désormais du lundi au vendredi : un rappel de 10 minutes à " + heureRappel() + " et une séance d'un niveau à " + heureSeance() + " (" + dureeSeance() + " min). Choisissez vos heures dans Profil > Emploi du temps et rappels, puis mettez à jour l'agenda du téléphone."),
+    h("div",{class:"row"}, h("button",{class:"btn primary",type:"button",onclick:()=>{ semaineNotice = false; go("profil"); }},"Choisir mes heures"), h("button",{class:"btn ghost",type:"button",onclick:()=>{ semaineNotice = false; render(); }},"Garder ces heures")));
+}
 // Séance libre : la matière de l'étape la moins avancée (à égalité, l'ordre du programme)
 function matiereMoinsAvancee(){
   const ks = focusTracks().filter(k=>currentLevel(k));
@@ -3004,7 +3020,7 @@ function hebdoCard(){
       return h("p",{class:"small"}, essai ? "Semaine de démarrage, non comptée : l'objectif s'applique à partir du lundi " + frDate(addDays(lundiDe(dep), 7)) + ". Profitez-en pour prendre le rythme."
         : reste ? (reste + " niveau" + (reste>1?"x":"") + " à valider d'ici dimanche soir (" + jours + " jour" + (jours>1?"s":"") + "), quand vous voulez. Les horaires de l'agenda sont des suggestions.") : "Objectif atteint pour cette semaine. Vous pouvez avancer davantage ou réviser."); })(),
     pr.n ? h("p",{class:"muted small"}, pr.n + " niveau" + (pr.n>1?"x":"") + " restant" + (pr.n>1?"s":"") + " pour l'étape en cours. " + (pr.r != null ? "À votre rythme réel (" + (Math.round(pr.r*10)/10) + " par semaine)" : "À " + s.cible + " par semaine") + ", fin des leçons vers le " + frDate(pr.date) + ".") : h("p",{class:"muted small"},"Toutes les leçons de l'étape sont faites : place aux révisions générales."),
-    enRetard ? h("p",{class:"small bad"},"À ce rythme, les leçons finiraient après le 28 février : augmentez l'objectif dans Profil, ou ajoutez un niveau le week-end.") : null,
+    enRetard ? h("p",{class:"small bad"},"À ce rythme, les leçons finiraient après le 28 février : augmentez l'objectif ou la durée des séances dans Profil.") : null,
     h("div",{class:"row"},
       h("button",{class:"btn primary",type:"button",onclick:lancerLibre},"Faire un niveau maintenant"),
       h("button",{class:"btn",type:"button",onclick:lancerRappel},"Rappel du jour (10 min)")));
@@ -3140,7 +3156,7 @@ function startErreurs(lu){
 // ---------- Aujourd'hui ----------
 function vHome(){
   anticip = null; checkEtape(); activerRythmeV1(); retirerHorsEtape();
-  if (modeHebdo()){ annulerRattrapagesHebdo(); return vHomeHebdo(); }
+  if (modeHebdo()){ annulerRattrapagesHebdo(); semaineOuvreeV1(); return vHomeHebdo(); }
   const td = today(), slots = slotsOn(td), m = nowMin();
   const ind = indice(), due = dueMissed(), nv = grade(ind);
   const hr = new Date().getHours();
@@ -3216,7 +3232,8 @@ function geste(fait, titre, detail, btn){
 }
 function semaineBloc(){
   const s = semaineCourante(), pr = projectionFin();
-  const jours = Math.round((parseYmd(s.dimanche) - parseYmd(today()))/86400000) + 1;
+  const wd = new Date().getDay(), weekend = wd === 0 || wd === 6;
+  const jours = weekend ? 0 : 6 - wd;
   const reste = Math.max(0, s.cible - s.fait);
   const dep = state.rythmeDepuis || today();
   const essai = lundiDe(dep) !== dep && lundiDe(today()) === lundiDe(dep);
@@ -3226,14 +3243,15 @@ function semaineBloc(){
   const prep = lv && levelStatus(lv) === "prep";
   return card("feature stack tight",
     h("div",{class:"row spread"}, h("div",null, h("p",{class:"lbl"},"Cette semaine"), h("h2",null,"Objectif : " + s.cible + " niveaux")), h("b",{class:"big-n"}, s.fait + " / " + s.cible)),
-    bar(Math.min(100, s.fait / s.cible * 100), !essai && reste > 0 && jours <= 2),
+    bar(Math.min(100, s.fait / s.cible * 100), !essai && reste > 0 && jours <= 1),
     h("p",{class:"small"}, essai ? "Semaine de démarrage, non comptée. L'objectif s'applique à partir du lundi " + frDate(addDays(lundiDe(dep), 7)) + "."
-      : reste ? reste + " niveau" + (reste>1?"x":"") + " à valider d'ici dimanche soir (" + jours + " jour" + (jours>1?"s":"") + " restant" + (jours>1?"s":"") + "), aux moments qui vous arrangent."
+      : reste && weekend ? "Week-end libre. Il manque " + reste + " niveau" + (reste>1?"x":"") + " pour l'objectif : vous pouvez les faire d'ici dimanche soir si vous le souhaitez, sinon 30 XP sont retirés par niveau manquant."
+      : reste ? reste + " niveau" + (reste>1?"x":"") + " à valider d'ici vendredi soir (" + jours + " jour" + (jours>1?"s":"") + " de travail restant" + (jours>1?"s":"") + "), à l'heure qui vous arrange."
       : "Objectif atteint. Vous pouvez avancer davantage ou réviser."),
     lv ? h("button",{class:"btn primary",type:"button",onclick:lancerLibre}, prep ? "Réviser " + TRACKS[k].court + " (niveau suivant en préparation)" : "Faire un niveau : " + TRACKS[k].court + ", niveau " + (lv.idx+1))
        : h("p",{class:"small"},"Toutes les leçons de l'étape sont faites : place à la présélection blanche et aux révisions (onglet Entraînement)."),
     lv && !prep ? h("p",{class:"muted small"}, "« " + lv.t + " ». La matière la moins avancée de l'étape est proposée en premier ; les autres sont dans Parcours.") : null,
-    enRetard ? h("p",{class:"small bad"},"À ce rythme, les leçons finiraient après le 28 février : augmentez l'objectif dans Profil, ou ajoutez un niveau le week-end.") : null);
+    enRetard ? h("p",{class:"small bad"},"À ce rythme, les leçons finiraient après le 28 février : augmentez l'objectif ou la durée des séances dans Profil.") : null);
 }
 function gestesBloc(){
   const due = dueLevels(), rl = toRelearn(), rf = rappelFaitAujourdhui();
@@ -3285,7 +3303,7 @@ function vHomeHebdo(){
   return h("div",{class:"stack"},
     h("div",{class:"hello"}, h("button",{class:"avbtn",type:"button","aria-label":"Mon profil",onclick:()=>go("profil")}, avatar(52)), h("div",null, h("p",{class:"lbl"}, JOURS[new Date().getDay()] + " " + frDate(td) + " · " + ((CMAP[state.concoursPrin]||{}).court || (CMAP[state.concoursPrin]||{}).nom || "")), h("h1",null, (hr<18?"Bonjour ":"Bonsoir ") + (p.prenoms || "") ))),
     clockBack() ? card("stack warnc", h("h2",null,"Date du téléphone incorrecte"), h("p",{class:"small"},"La date du téléphone (" + frDate(today()) + ") est antérieure à votre dernière utilisation (" + frDate(state.maxDate) + "). Tant qu'elle n'est pas corrigée, aucun niveau n'est compté. Réglez la date et l'heure automatiques dans les paramètres du téléphone.")) : null,
-    rythmeNoticeCard(), annNoticeCard(), agendaBanner(), echBanner(),
+    rythmeNoticeCard(), semaineNoticeCard(), annNoticeCard(), agendaBanner(), echBanner(),
     redo.length ? card("stack warnc", h("h2",null, redo.length + " écrit(s) à refaire"), h("p",{class:"small"},"Un correcteur a jugé insuffisante une copie qui avait validé un niveau. Refaites l'écrit, puis faites-le corriger."), h("button",{class:"btn accent",type:"button",onclick:()=>go("copies")},"Voir")) : null,
     semaineBloc(),
     gestesBloc(),
@@ -3874,7 +3892,13 @@ function vProfil(){
       h("div",{class:"stack tight"},
         h("label",{class:"chk"}, h("input",{type:"radio",name:"rythme",checked:modeHebdo()||null,onchange:()=>{ choisirRythme(true); toast("Rythme hebdomadaire : mettez à jour l'agenda du téléphone."); render(); }}),
           h("span",null,"Objectif hebdomadaire (recommandé si vos horaires de travail varient)", h("span",{class:"muted small block"},"Un nombre de niveaux à valider chaque semaine, quand vous pouvez ; seul l'objectif manqué retire des points."))),
-        modeHebdo() ? h("label",{class:"field"}, h("span",{class:"lbl"},"Niveaux à valider par semaine"), h("input",{type:"number",min:"1",max:"20",value:String(cibleHebdo()),onchange:(ev)=>{ state.cibleHebdo = Math.max(1, Math.min(20, parseInt(ev.target.value,10)||7)); save(); render(); }})) : null,
+        modeHebdo() ? h("div",{class:"stack tight"},
+          h("label",{class:"field"}, h("span",{class:"lbl"},"Niveaux à valider par semaine (du lundi au vendredi)"), h("input",{type:"number",min:"1",max:"20",value:String(cibleHebdo()),onchange:(ev)=>{ state.cibleHebdo = Math.max(1, Math.min(20, parseInt(ev.target.value,10)||7)); save(); render(); }})),
+          h("div",{class:"grid2"},
+            h("label",{class:"field"}, h("span",{class:"lbl"},"Heure de la séance"), h("input",{type:"time",value:heureSeance(),onchange:(ev)=>{ if (ev.target.value){ state.heureSeance = ev.target.value; appliquerHoraires(); } }})),
+            h("label",{class:"field"}, h("span",{class:"lbl"},"Durée de la séance"), h("select",{onchange:(ev)=>{ state.dureeSeance = +ev.target.value; appliquerHoraires(); }}, [30,45,60,75,90].map(n=>h("option",{value:String(n),selected:n===dureeSeance()||null}, n + " min")))),
+            h("label",{class:"field"}, h("span",{class:"lbl"},"Heure du rappel (10 min)"), h("input",{type:"time",value:heureRappel(),onchange:(ev)=>{ if (ev.target.value){ state.heureRappel = ev.target.value; appliquerHoraires(); } }}))),
+          h("p",{class:"muted small"},"Samedi et dimanche restent libres. Pour une heure différente selon le jour, utilisez « Modifier mes horaires ».")) : null,
         h("label",{class:"chk"}, h("input",{type:"radio",name:"rythme",checked:!modeHebdo()||null,onchange:()=>{ choisirRythme(false); toast("Horaires fixes : mettez à jour l'agenda du téléphone."); render(); }}),
           h("span",null,"Horaires fixes", h("span",{class:"muted small block"},"Chaque séance prévue et non faite retire des points et se rattrape.")))),
       h("p",{class:"muted small"}, state.planning.length + " séances " + (modeHebdo() ? "suggérées" : "") + " par semaine, " + Math.round(state.planning.reduce((a,s)=>a+slotMin(s),0)/60*10)/10 + " h au total."),
@@ -3965,18 +3989,30 @@ function savePlanning(){
 // ---------- Rappels (notifications du téléphone avec sonnerie, via l'agenda) ----------
 const DAYCODE = ["SU","MO","TU","WE","TH","FR","SA"];
 function nextDate(jour){ const d = new Date(); for (let i=0;i<8;i++){ if (d.getDay()===jour) break; d.setDate(d.getDate()+1); } return d; }
+// Événements de l'agenda : les créneaux identiques (même type, même heure) sont regroupés en un seul
+// événement répété sur leurs jours (ex. du lundi au vendredi à 20 h 30).
 function agendaItems(){
-  const rap = state.planning.filter(s=>s.k==="rappel");
-  const autres = state.planning.filter(s=>s.k!=="rappel").map(s=>({s, daily:false}));
-  const memeHeure = rap.length === 7 && rap.every(x=>x.debut===rap[0].debut && x.fin===rap[0].fin);
-  const r = memeHeure ? [{s:Object.assign({}, rap[0], {id:"h-rap", jour:new Date().getDay()}), daily:true}] : rap.map(s=>({s, daily:false}));
-  return r.concat(autres).sort((a,b)=>(a.daily?-1:0)-(b.daily?-1:0) || ((a.s.jour+6)%7)-((b.s.jour+6)%7) || toMin(a.s.debut)-toMin(b.s.debut));
+  const g = {};
+  for (const sl of state.planning){ const key = sl.k + "|" + sl.debut + "|" + sl.fin + "|" + (sl.k==="libre"||sl.k==="rappel" ? "" : sl.id); (g[key] = g[key] || []).push(sl); }
+  return Object.values(g).map(l=>{
+    const jours = l.map(x=>x.jour).sort((a,b)=>((a+6)%7)-((b+6)%7));
+    const prem = jours.slice().sort((a,b)=>nextDate(a)-nextDate(b))[0];
+    const id = l.length > 1 ? "g-" + l[0].k + "-" + l[0].debut.replace(":","") : l[0].id;
+    return {s: Object.assign({}, l[0], {id, jour: prem}), jours};
+  }).sort((a,b)=>(a.s.k==="rappel"?-1:0)-(b.s.k==="rappel"?-1:0) || ((a.jours[0]+6)%7)-((b.jours[0]+6)%7) || toMin(a.s.debut)-toMin(b.s.debut));
 }
-function gcalLink(s, daily){
+function joursLbl(js){
+  const k = js.join(",");
+  if (js.length === 7) return "Chaque jour";
+  if (k === "1,2,3,4,5") return "Du lundi au vendredi";
+  return js.map(j=>JOURS[j]).join(", ");
+}
+const rrule = (js)=> "RRULE:FREQ=WEEKLY;BYDAY=" + js.map(j=>DAYCODE[j]).join(",") + ";UNTIL=" + finAgenda();
+function gcalLink(s, jours){
   const d = nextDate(s.jour); const ds = d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate());
   const st = ds+"T"+s.debut.replace(":","")+"00", en = ds+"T"+s.fin.replace(":","")+"00";
   const desc = (s.k === "rappel" ? "Rappels de mémorisation du jour (10 minutes)." : modeHebdo() ? "Séance suggérée : un niveau (leçon puis évaluation). Objectif : " + cibleHebdo() + " niveaux par semaine." : "Séance Cap ENA.") + " Ouvrez l'appli : " + location.origin + location.pathname;
-  return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Cap ENA - " + slotLabel(s)) + "&details=" + encodeURIComponent(desc) + "&dates=" + st + "/" + en + "&ctz=Africa/Abidjan&recur=" + encodeURIComponent((daily ? "RRULE:FREQ=DAILY" : "RRULE:FREQ=WEEKLY;BYDAY=" + DAYCODE[s.jour]) + ";UNTIL=" + finAgenda());
+  return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Cap ENA - " + slotLabel(s)) + "&details=" + encodeURIComponent(desc) + "&dates=" + st + "/" + en + "&ctz=Africa/Abidjan&recur=" + encodeURIComponent(rrule(jours));
 }
 function finAgenda(){
   const et = etapeCourante();
@@ -3990,13 +4026,13 @@ function icsText(){
   const esc = (t)=> String(t).replace(/[\\;,]/g, (c)=>"\\"+c);
   const L = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Cap ENA//FR","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:Cap ENA","X-WR-TIMEZONE:Africa/Abidjan"];
   const uids = [];
-  agendaItems().forEach(({s, daily})=>{
+  agendaItems().forEach(({s, jours})=>{
     const d = nextDate(s.jour); const ds = d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate());
     const uid = "capena-"+s.id+"@capena"; uids.push(uid);
     const rappel = s.k === "rappel";
     const desc = (rappel ? "Rappels de mémorisation du jour (10 minutes), même les jours chargés." : modeHebdo() ? "Séance suggérée : un niveau (leçon puis évaluation). Objectif : " + cibleHebdo() + " niveaux par semaine." : "Séance Cap ENA : " + slotDetail(s)) + " Ouvrir l'appli : " + app;
     L.push("BEGIN:VEVENT","UID:"+uid,"SEQUENCE:"+seq,"DTSTAMP:"+stamp,"DTSTART;TZID=Africa/Abidjan:"+ds+"T"+s.debut.replace(":","")+"00","DTEND;TZID=Africa/Abidjan:"+ds+"T"+s.fin.replace(":","")+"00",
-      (daily ? "RRULE:FREQ=DAILY" : "RRULE:FREQ=WEEKLY;BYDAY="+DAYCODE[s.jour])+";UNTIL="+finAgenda(),"SUMMARY:"+esc("Cap ENA - "+slotLabel(s)),"DESCRIPTION:"+esc(desc),"URL:"+app,"STATUS:CONFIRMED",
+      rrule(jours),"SUMMARY:"+esc("Cap ENA - "+slotLabel(s)),"DESCRIPTION:"+esc(desc),"URL:"+app,"STATUS:CONFIRMED",
       "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+esc("Cap ENA - "+slotLabel(s)),"TRIGGER:"+(rappel ? "PT0M" : "-PT10M"),"END:VALARM","END:VEVENT");
   });
   // séances retirées depuis le dernier export : annulées (même identifiant)
@@ -4028,7 +4064,7 @@ function remindersCard(){
       h("li",null,"Si des événements « Cap ENA » existent déjà dans l'agenda, supprimez-les d'abord (ouvrez-en un, Supprimer, « Cet événement et les suivants »)."),
       h("li",null,"Touchez chaque séance ci-dessous, puis Enregistrer dans Google Agenda."),
       h("li",null,"Touchez « C'est fait » en bas : l'appli saura que l'agenda est à jour.")),
-    h("div",{class:"list"}, agendaItems().map(({s, daily})=>h("a",{class:"item",href:gcalLink(s, daily),target:"_blank",rel:"noopener"}, h("span",{class:"grow"}, h("b",null, slotLabel(s)), h("span",{class:"muted small block"}, (daily ? "Chaque jour" : JOURS[s.jour]) + " · " + s.debut + " à " + s.fin)), h("span",{class:"meta"},"Ajouter")))),
+    h("div",{class:"list"}, agendaItems().map(({s, jours})=>h("a",{class:"item",href:gcalLink(s, jours),target:"_blank",rel:"noopener"}, h("span",{class:"grow"}, h("b",null, slotLabel(s)), h("span",{class:"muted small block"}, joursLbl(jours) + " · " + s.debut + " à " + s.fin)), h("span",{class:"meta"},"Ajouter")))),
     h("h3",null,"iPhone, agenda Samsung ou Outlook"),
     h("p",{class:"small"},"Téléchargez le fichier agenda et ouvrez-le : toutes les séances s'ajoutent d'un coup. Au changement suivant, le nouveau fichier remplace les séances et annule celles qui ont été retirées, dans les agendas qui gèrent ces mises à jour."),
     h("div",{class:"row"},
