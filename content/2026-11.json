@@ -53175,6 +53175,94 @@
       }
      ],
      "verif": "calcul"
+    },
+    {
+     "id": "L20261113lo10",
+     "niv": "lo10",
+     "m": "log",
+     "verif": "calcul",
+     "titre": "Suites numériques avancées",
+     "min": 60,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez démêler une suite croisée, reconnaître une suite de carrés ou de cubes même déguisée, et trouver le terme suivant grâce aux différences de second ordre.",
+      "= Vous saurez aussi reconnaître une suite « additive » (chaque terme est la somme des deux précédents), calculer directement un terme lointain et décider, avec le barème, s'il vaut mieux répondre ou s'abstenir.",
+      "## Ce que demande l'épreuve",
+      "Les suites figurent parmi les aptitudes numériques de la présélection, notées +2 / 0 / −2. Les suites simples (écart constant, multiplication constante) ont été vues plus tôt dans le parcours ; les sujets plus sélectifs cachent la règle : deux suites mêlées, des carrés auxquels on a ajouté un nombre fixe, des écarts qui augmentent eux-mêmes régulièrement, des termes obtenus en additionnant les deux précédents. Le piège consiste à trouver une règle qui marche sur les deux premiers termes seulement. Une erreur coûte deux points : il vaut mieux vérifier sa règle que gagner trente secondes.",
+      "## La méthode, pas à pas",
+      "- 1. Écrivez sous la suite les écarts entre termes consécutifs (premier ordre).",
+      "- 2. Si ces écarts ne sont pas constants, écrivez les écarts des écarts (second ordre) : s'ils sont constants ou forment une suite simple, prolongez-les puis remontez.",
+      "- 3. Si les écarts changent de signe ou sautent sans logique, séparez les termes de rang impair et de rang pair : c'est peut-être une suite croisée.",
+      "- 4. Si les termes sont proches de 1, 4, 9, 16, 25… ou de 1, 8, 27, 64…, comparez-les aux carrés ou aux cubes (n², n² + 1, n³ − 1…).",
+      "- 5. Si chaque écart ressemble à un terme déjà écrit, testez la somme des deux termes précédents.",
+      "- 6. Si les termes grandissent très vite, testez les rapports ou une alternance d'opérations (× 2 puis + 3).",
+      "- 7. Vérifiez la règle sur tous les termes donnés, puis calculez le terme demandé et contrôlez qu'il figure parmi les propositions.",
+      "> Pour retenir l'ordre des essais : « É-R-C-S-R » = Écarts, Rangs (croisée), Carrés et cubes, Somme des deux précédents, Rapports.",
+      "## Répondre ou s'abstenir",
+      "Avec le barème +2 / 0 / −2, répondre au hasard entre deux propositions rapporte en moyenne zéro point : une chance sur deux de gagner 2, une chance sur deux de perdre 2. Répondez donc quand votre règle est vérifiée sur tous les termes ; si aucune règle ne tient après les cinq essais, passez à la question suivante et revenez-y à la fin s'il reste du temps.",
+      "! Piège habituel : oublier de quel rang est le terme demandé dans une suite croisée (rang impair ou rang pair)."
+     ],
+     "fond": [
+      "## Notion 1 : les suites croisées",
+      "Définition : une suite croisée (ou alternée) mélange deux suites indépendantes. Les termes de rang impair (1er, 3e, 5e…) obéissent à une règle, ceux de rang pair (2e, 4e, 6e…) à une autre.",
+      "Pourquoi ce piège ? Les écarts consécutifs paraissent chaotiques, ce qui décourage le candidat qui ne pense qu'aux écarts. Séparer les deux fils rend chaque suite très simple.",
+      "~ Exemple résolu : 2, 10, 4, 20, 6, 30, … Écarts : +8, −6, +16, −14, +24 : aucune logique. Rangs impairs : 2, 4, 6 (+2). Rangs pairs : 10, 20, 30 (+10). Le terme demandé est le 7e, de rang impair : 6 + 2 = 8.",
+      "! Piège : comptez le rang du terme demandé. Ici, le 8e terme appartiendrait à l'autre suite et vaudrait 40.",
+      "? Trouvez les deux termes suivants : 1, 50, 3, 45, 5, 40, … || Rangs impairs : 1, 3, 5 (+2), donc le 7e terme vaut 7. Rangs pairs : 50, 45, 40 (−5), donc le 8e terme vaut 35. Les deux termes suivants sont 7 et 35.",
+      "~ Exemple résolu pas à pas : 5, 100, 8, 90, 11, 80, … Étape 1 : écarts +95, −92, +82, −79, +69 : ils changent de signe, signal d'une suite croisée. Étape 2 : rangs impairs 5, 8, 11 (+3) ; rangs pairs 100, 90, 80 (−10). Étape 3 : le 7e terme est de rang impair, il vaut 11 + 3 = 14.",
+      "> Pour retenir : « écarts en zigzag, deux fils à démêler » — dès que les écarts alternent entre positif et négatif, séparez rangs impairs et rangs pairs.",
+      "## Notion 2 : les carrés et les cubes, simples ou déguisés",
+      "Il faut connaître par cœur les carrés de 1 à 15 (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225) et les cubes de 1 à 6 (1, 8, 27, 64, 125, 216).",
+      "Pourquoi ? Les concepteurs de sujets déguisent ces suites en ajoutant ou en retirant un nombre fixe : n² + 1 donne 2, 5, 10, 17… ; n³ − 1 donne 0, 7, 26, 63…",
+      "~ Exemple résolu : 0, 3, 8, 15, 24, … Chaque terme est inférieur de 1 à un carré : 1 − 1, 4 − 1, 9 − 1, 16 − 1, 25 − 1. Le terme suivant est 36 − 1 = 35. Vérification par les écarts : 3, 5, 7, 9, puis 11 ; 24 + 11 = 35.",
+      "? Trouvez le terme suivant : 2, 9, 28, 65, … || Les termes valent un de plus que les cubes : 1 + 1, 8 + 1, 27 + 1, 64 + 1. Le terme suivant est 5³ + 1 = 125 + 1 = 126.",
+      "~ Exemple résolu : 3, 6, 11, 18, 27, … Comparez aux carrés 1, 4, 9, 16, 25 : chaque terme vaut le carré plus 2. Le terme suivant est 6² + 2 = 36 + 2 = 38. Vérification par les écarts : 3, 5, 7, 9, puis 11 ; 27 + 11 = 38.",
+      "? Quel est le 10e terme de la suite 4, 9, 16, 25, 36, … ? || Le 1er terme est 2², le 2e est 3², le 3e est 4² : le terme de rang n est (n + 1)². Le 10e terme vaut donc 11² = 121. Piège : répondre 10² = 100 en oubliant le décalage d'un rang.",
+      "> Pour retenir : des écarts impairs successifs (3, 5, 7, 9…) trahissent des carrés ; un écart constant ajouté à chaque carré ne change pas ces écarts.",
+      "## Notion 3 : les différences de second ordre",
+      "Règle : quand les écarts consécutifs ne sont pas constants, on calcule les écarts de ces écarts. Si ce second niveau est constant ou suit une règle simple, on le prolonge, puis on remonte jusqu'à la suite de départ.",
+      "Pourquoi ça marche ? Une suite dont les écarts augmentent régulièrement est une suite « qui accélère » : c'est ce que produisent les carrés (écarts 3, 5, 7…) et de nombreux problèmes concrets.",
+      "~ Exemple résolu : 4, 6, 11, 19, 30, … Premier ordre : +2, +5, +8, +11. Second ordre : +3, +3, +3. L'écart suivant est 11 + 3 = 14, donc le terme suivant est 30 + 14 = 44.",
+      "? Trouvez le terme suivant : 1, 3, 7, 13, 21, … || Écarts : 2, 4, 6, 8 ; ils augmentent de 2. L'écart suivant est 10, donc le terme suivant est 21 + 10 = 31.",
+      "? Trouvez le terme suivant : 1, 2, 6, 15, 31, … || Écarts : 1, 4, 9, 16, qui sont les carrés de 1, 2, 3, 4. L'écart suivant est 5² = 25, donc le terme suivant est 31 + 25 = 56.",
+      "? Trouvez le terme suivant : 2, 5, 11, 20, 32, … || Premier ordre : 3, 6, 9, 12 ; second ordre : 3, 3, 3. L'écart suivant est 12 + 3 = 15, donc le terme suivant est 32 + 15 = 47. Vérifiez en remontant : 2 + 3 = 5, 5 + 6 = 11, 11 + 9 = 20, 20 + 12 = 32.",
+      "## Notion 4 : les suites à opérations alternées ou croissantes",
+      "Certaines suites appliquent tour à tour deux opérations (× 2 puis + 3), ou multiplient par un nombre qui augmente (× 1, × 2, × 3…).",
+      "~ Exemple résolu : 3, 6, 9, 18, 21, 42, … On passe de 3 à 6 (× 2), de 6 à 9 (+ 3), de 9 à 18 (× 2), de 18 à 21 (+ 3), de 21 à 42 (× 2). L'opération suivante est + 3 : 42 + 3 = 45.",
+      "~ Exemple résolu : 2, 2, 4, 12, 48, … Rapports : × 1, × 2, × 3, × 4. Le suivant est × 5 : 48 × 5 = 240.",
+      "! Piège : une suite qui grandit très vite trahit souvent une multiplication. Ne perdez pas de temps sur les écarts.",
+      "? Trouvez le terme suivant : 4, 8, 5, 10, 7, 14, … || Les opérations alternent : × 2 (4 → 8), − 3 (8 → 5), × 2 (5 → 10), − 3 (10 → 7), × 2 (7 → 14). L'opération suivante est − 3 : 14 − 3 = 11.",
+      "## Notion 5 : les suites additives (type Fibonacci)",
+      "Règle : à partir du troisième, chaque terme est la somme des deux termes qui le précèdent. La suite la plus connue, dite de Fibonacci, commence par 1, 1, 2, 3, 5, 8…",
+      "Pourquoi ce piège ? Les écarts ne sont ni constants ni réguliers au second ordre, mais chaque écart reproduit un terme déjà écrit. C'est l'indice à guetter.",
+      "~ Exemple résolu : 3, 4, 7, 11, 18, … Écarts : 1, 3, 4, 7 : on reconnaît 3, 4, 7, déjà présents dans la suite. Test de la somme : 3 + 4 = 7, 4 + 7 = 11, 7 + 11 = 18. Le terme suivant est 11 + 18 = 29.",
+      "? Trouvez le terme suivant : 1, 4, 5, 9, 14, 23, … || Chaque terme est la somme des deux précédents : 1 + 4 = 5, 4 + 5 = 9, 5 + 9 = 14, 9 + 14 = 23. Le terme suivant est 14 + 23 = 37.",
+      "> Pour retenir : « l'écart copie un terme » → additionnez les deux précédents.",
+      "## Notion 6 : calculer directement un terme lointain",
+      "Dans une suite arithmétique de premier terme u₁ et d'écart r (la raison), le terme de rang n vaut u₁ + (n − 1) × r. On ne compte que (n − 1) écarts, car le premier terme n'en demande aucun.",
+      "~ Exemple résolu : quel est le 20e terme de 7, 12, 17, 22, … ? La raison vaut 5. 20e terme = 7 + 19 × 5 = 7 + 95 = 102.",
+      "! Erreur fréquente : multiplier par n au lieu de n − 1 ; on trouverait ici 107, un terme trop loin.",
+      "Dans une suite géométrique de premier terme u₁ et de rapport q (on multiplie toujours par q), le terme de rang n vaut u₁ × q^(n − 1), pour la même raison : on ne compte que (n − 1) multiplications.",
+      "~ Exemple résolu : quel est le 8e terme de 3, 6, 12, 24, … ? Le rapport vaut 2. 8e terme = 3 × 2⁷ = 3 × 128 = 384. Vérification rapide : 24, 48, 96, 192, 384 donne bien les 5e, 6e, 7e et 8e termes.",
+      "? Quel est le 15e terme de la suite 50, 46, 42, 38, … ? || La raison est négative : −4. 15e terme = 50 + 14 × (−4) = 50 − 56 = −6. Une suite décroissante peut devenir négative : ne rejetez pas une proposition négative par réflexe.",
+      "? Quel est le 5e terme de la suite 2, 6, 18, … ? || On multiplie par 3 à chaque rang. 5e terme = 2 × 3⁴ = 2 × 81 = 162. Contrôle : 2, 6, 18, 54, 162.",
+      "> Pour retenir : « n − 1 pas pour aller du 1er au n-ième » — en addition (× raison) comme en multiplication (puissance n − 1).",
+      "? Après une minute, vous hésitez encore entre deux propositions sur une suite. Faut-il répondre, avec un barème +2 / 0 / −2 ? || Au hasard entre deux propositions, l'espérance vaut 0,5 × 2 + 0,5 × (−2) = 0 point : répondre ne rapporte rien en moyenne et fait perdre du temps. Mieux vaut passer, avancer sur des questions sûres, et revenir si le temps le permet avec une règle vérifiée."
+     ],
+     "retenir": [
+      "Dans une suite croisée, les termes de rang impair et ceux de rang pair suivent deux règles indépendantes : séparez-les avant de calculer.",
+      "Avant de répondre sur une suite croisée, vérifiez si le terme demandé est de rang impair ou de rang pair.",
+      "Sachez par cœur les carrés de 1 à 15 et les cubes de 1 à 6 : beaucoup de suites en dérivent, plus ou moins un nombre fixe.",
+      "Des écarts impairs successifs (3, 5, 7, 9…) signalent une suite de carrés, éventuellement augmentée d'un nombre fixe.",
+      "Si les écarts ne sont pas constants, calculez les écarts des écarts (second ordre), prolongez-les, puis remontez jusqu'au terme demandé.",
+      "Quand chaque écart reproduit un terme déjà écrit, chaque terme est probablement la somme des deux précédents.",
+      "Terme de rang n : premier terme + (n − 1) × raison en arithmétique ; premier terme × rapport puissance (n − 1) en géométrique.",
+      "Au barème +2 / 0 / −2, répondre au hasard entre deux propositions rapporte zéro en moyenne : ne répondez qu'avec une règle vérifiée."
+     ],
+     "exo": {
+      "tag": "niv-lo10",
+      "n": 10
+     },
+     "rev": 2
     }
    ],
    "questions": [
@@ -54685,6 +54773,294 @@
      "src": {
       "t": "South African History Online, « Manuel Pinto da Costa becomes president »",
       "u": "https://www.sahistory.org.za/node/12238"
+     }
+    },
+    {
+     "id": "c20261129-da1-01",
+     "m": "da",
+     "tag": "da1",
+     "q": "Le conseil régional de l'Indénié-Djuablin veut annuler une délibération du conseil municipal d'Abengourou, commune située dans la région. Selon la Constitution de 2016, est-ce possible ?",
+     "o": [
+      "Oui, car la commune fait partie du territoire de la région",
+      "Oui, à condition que le préfet de région donne son accord",
+      "Non, car aucune collectivité territoriale ne peut exercer de tutelle sur une autre",
+      "Non, car seule l'Assemblée nationale peut annuler une délibération municipale"
+     ],
+     "a": 2,
+     "e": "L'article 172 de la Constitution de 2016 interdit à une collectivité territoriale d'exercer une tutelle sur une autre : la région et la commune sont autonomes, sans lien de subordination entre elles.",
+     "ed": [
+      "Se trouver sur le territoire de la région ne crée aucun pouvoir de la région sur la commune : la Constitution exclut toute tutelle entre collectivités.",
+      "Le préfet représente l'État et exerce le contrôle de l'État ; il ne peut pas transférer à la région une tutelle que la Constitution interdit.",
+      null,
+      "Le Parlement vote la loi ; il n'annule pas les délibérations municipales, dont le contrôle relève de l'État (préfet) et du juge."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016 (révisée en 2020), titre XIII, art. 170 à 172 – Constitute Project",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020"
+     }
+    },
+    {
+     "id": "c20261129-da1-02",
+     "m": "da",
+     "tag": "da1",
+     "q": "D'après la Constitution de 2016, comment peut être créée une nouvelle catégorie de collectivité territoriale, en plus de la région et de la commune ?",
+     "o": [
+      "Par un décret pris en Conseil des ministres",
+      "Par la loi",
+      "Par un arrêté du ministre chargé de l'Intérieur",
+      "Par une délibération concordante des conseils régionaux"
+     ],
+     "a": 1,
+     "e": "L'article 170 de la Constitution nomme la région et la commune ; l'article 171 précise que les autres collectivités territoriales sont créées et supprimées par la loi, donc par le Parlement.",
+     "ed": [
+      "Un décret est un acte du pouvoir exécutif : la Constitution réserve à la loi la création des autres collectivités territoriales.",
+      null,
+      "Un arrêté ministériel est encore plus bas dans la hiérarchie des normes ; il ne peut pas créer une catégorie de collectivité.",
+      "Les collectivités n'ont pas le pouvoir de créer d'autres collectivités : c'est une compétence de la loi (article 171)."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016 (révisée en 2020), titre XIII, art. 170 à 172 – Constitute Project",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020"
+     }
+    },
+    {
+     "id": "c20261129-da2-01",
+     "m": "da",
+     "tag": "da2",
+     "q": "Un arrêté pris le 30 décembre augmente le prix de l'électricité, y compris pour des consommations réalisées avant sa signature. Quel principe, consacré par l'arrêt Société du journal « L'Aurore » (Conseil d'État, 25 juin 1948), est méconnu ?",
+     "o": [
+      "Le principe de mutabilité du service public",
+      "Le privilège du préalable",
+      "Le principe d'égalité devant les charges publiques",
+      "Le principe de non-rétroactivité des actes administratifs"
+     ],
+     "a": 3,
+     "e": "Dans l'arrêt L'Aurore, le Conseil d'État annule un arrêté tarifaire qui frappait des consommations antérieures et affirme que les règlements ne disposent que pour l'avenir : c'est la non-rétroactivité.",
+     "ed": [
+      "La mutabilité permet d'adapter le service pour l'avenir ; elle n'autorise pas à revenir sur des consommations déjà effectuées.",
+      "Le privilège du préalable signifie que l'acte s'applique sans passer par le juge ; il ne concerne pas sa date d'effet.",
+      "L'égalité devant les charges publiques fonde une responsabilité sans faute ; ce n'est pas le principe appliqué dans L'Aurore.",
+      null
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 25 juin 1948, Société du journal « L'Aurore »",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-25-juin-1948-societe-du-journal-l-aurore"
+     }
+    },
+    {
+     "id": "c20261129-da2-02",
+     "m": "da",
+     "tag": "da2",
+     "q": "Une loi prévoit qu'une décision préfectorale « ne peut faire l'objet d'aucun recours administratif ou judiciaire ». Selon l'arrêt Dame Lamotte (Conseil d'État, 17 février 1950), le recours pour excès de pouvoir contre cette décision est-il fermé ?",
+     "o": [
+      "Oui, la loi exclut tout recours et le juge doit l'appliquer",
+      "Non : toute décision administrative peut faire l'objet, même sans texte, d'un recours pour excès de pouvoir, que cette formule n'a pas expressément exclu",
+      "Oui, sauf si le préfet accepte d'être attaqué",
+      "Non, mais le recours doit être porté devant le juge judiciaire"
+     ],
+     "a": 1,
+     "e": "L'arrêt Dame Lamotte pose le principe général du droit selon lequel toute décision administrative peut être attaquée, même sans texte, par le recours pour excès de pouvoir ; une formule générale ne suffit pas à l'écarter.",
+     "ed": [
+      "Le Conseil d'État a jugé que cette formule n'excluait pas expressément le recours pour excès de pouvoir, qui reste donc ouvert.",
+      null,
+      "L'ouverture du recours ne dépend jamais du consentement de l'autorité attaquée : c'est un principe général du droit.",
+      "Le recours pour excès de pouvoir est porté devant le juge administratif, pas devant le juge judiciaire."
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 17 février 1950, Ministre de l'agriculture c/ Dame Lamotte",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-17-fevrier-1950-ministre-de-l-agriculture-c-dame-lamotte"
+     }
+    },
+    {
+     "id": "c20261129-da3-01",
+     "m": "da",
+     "tag": "da3",
+     "q": "L'arrêt du Tribunal des conflits du 22 janvier 1921, dit « Bac d'Eloka », concerne un bac exploité par la colonie de Côte d'Ivoire sur les lagunes côtières. Quelle notion a-t-il fait naître ?",
+     "o": [
+      "Le service public industriel et commercial, géré comme une entreprise privée et soumis au droit privé",
+      "Le service public administratif, soumis au seul juge administratif",
+      "La police administrative spéciale de la navigation",
+      "La responsabilité sans faute pour rupture d'égalité"
+     ],
+     "a": 0,
+     "e": "Le Tribunal des conflits juge que la colonie exploitait le bac comme un industriel ordinaire : le litige relève du juge judiciaire. C'est l'acte de naissance du service public industriel et commercial (SPIC).",
+     "ed": [
+      null,
+      "C'est l'inverse : le Tribunal des conflits a écarté le juge administratif parce que le bac fonctionnait comme une entreprise privée.",
+      "L'arrêt ne porte pas sur un pouvoir de police mais sur la gestion d'un service de transport.",
+      "Cette responsabilité sans faute vient de l'arrêt Couitéas (1923), pas de l'arrêt Bac d'Eloka."
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : TC, 22 janvier 1921, Société commerciale de l'Ouest africain",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/tribunal-des-conflits-22-janvier-1921-societe-commerciale-de-l-ouest-africain"
+     }
+    },
+    {
+     "id": "c20261129-da3-02",
+     "m": "da",
+     "tag": "da3",
+     "q": "En 1933, le maire de Nevers interdit une conférence de M. Benjamin après des protestations. Le Conseil d'État annule l'interdiction. Quelle règle cet arrêt illustre-t-il ?",
+     "o": [
+      "Le maire ne dispose d'aucun pouvoir de police sur les réunions publiques",
+      "Toute réunion publique doit être autorisée par le préfet",
+      "Une mesure de police doit être justifiée et proportionnée : la liberté est la règle, la restriction l'exception",
+      "Seul le juge judiciaire peut contrôler une mesure de police"
+     ],
+     "a": 2,
+     "e": "Dans l'arrêt Benjamin (CE, 19 mai 1933), le juge vérifie que le risque de trouble était réel et que l'interdiction totale n'était pas excessive ; d'autres mesures suffisaient : c'est le contrôle de proportionnalité.",
+     "ed": [
+      "Le maire a bien un pouvoir de police ; le juge contrôle seulement la façon dont il l'exerce.",
+      "L'arrêt ne pose aucune exigence d'autorisation préfectorale ; il protège au contraire la liberté de réunion.",
+      null,
+      "C'est le Conseil d'État, juge administratif, qui a contrôlé et annulé la mesure."
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 19 mai 1933, Benjamin",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-19-mai-1933-benjamin"
+     }
+    },
+    {
+     "id": "c20261129-da3-03",
+     "m": "da",
+     "tag": "da3",
+     "q": "Un maire interdit dans sa commune un spectacle de « lancer de nains », alors qu'aucun trouble matériel n'est à craindre. Selon l'arrêt Commune de Morsang-sur-Orge (Conseil d'État, 27 octobre 1995), cette interdiction est :",
+     "o": [
+      "illégale, car seule la tranquillité publique justifie une mesure de police",
+      "illégale, faute de circonstances locales particulières",
+      "légale seulement si le préfet l'a approuvée",
+      "légale, car le respect de la dignité de la personne humaine est une composante de l'ordre public"
+     ],
+     "a": 3,
+     "e": "L'arrêt Morsang-sur-Orge fait de la dignité de la personne humaine une composante de l'ordre public : le maire peut interdire une attraction qui y porte atteinte, même sans circonstances locales particulières.",
+     "ed": [
+      "L'ordre public ne se limite pas à la tranquillité : il comprend aussi, depuis 1995, la dignité de la personne humaine.",
+      "Le Conseil d'État admet précisément l'interdiction même en l'absence de circonstances locales particulières.",
+      "Le maire agit avec son pouvoir de police générale ; aucune approbation préfectorale n'est exigée.",
+      null
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 27 octobre 1995, Commune de Morsang-sur-Orge et Ville d'Aix-en-Provence",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-27-octobre-1995-commune-de-morsang-sur-orge-et-ville-d-aix-en-provence"
+     }
+    },
+    {
+     "id": "c20261129-da3-04",
+     "m": "da",
+     "tag": "da3",
+     "q": "Lors de la fête communale, un stand de tir autorisé par le maire blesse une promeneuse sur l'autre rive. Le maire a commis une faute personnelle. Selon l'arrêt Époux Lemonnier (1918), la victime peut-elle aussi demander réparation à la commune ?",
+     "o": [
+      "Non, la faute personnelle n'engage que son auteur",
+      "Oui, car une faute personnelle commise dans le service n'empêche pas d'engager la responsabilité de la personne publique : c'est le cumul de responsabilités",
+      "Oui, mais seulement devant le juge pénal",
+      "Non, car la commune n'a commis aucune faute"
+     ],
+     "a": 1,
+     "e": "L'arrêt Époux Lemonnier (CE, 26 juillet 1918) admet le cumul de responsabilités : dès que la faute n'est pas dépourvue de tout lien avec le service, la victime peut attaquer la personne publique.",
+     "ed": [
+      "C'était la solution avant 1918 ; l'arrêt Lemonnier permet justement à la victime de se tourner aussi vers l'administration.",
+      null,
+      "La réparation par la commune est demandée au juge administratif, pas au juge pénal.",
+      "Le Conseil d'État retient au contraire la responsabilité de la commune, qui avait autorisé le tir sans s'assurer de la sécurité des lieux."
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 26 juillet 1918, Époux Lemonnier",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-26-juillet-1918-epoux-lemonnier"
+     }
+    },
+    {
+     "id": "c20261129-da3-05",
+     "m": "da",
+     "tag": "da3",
+     "q": "Le conducteur d'un véhicule militaire quitte son itinéraire pour rendre visite à sa famille et endommage une maison. Selon l'arrêt Demoiselle Mimeur (1949), l'administration :",
+     "o": [
+      "n'est pas responsable, car le conducteur agissait pour son intérêt personnel",
+      "n'est responsable que si le conducteur est insolvable",
+      "n'est responsable que si le conducteur avait reçu l'ordre de faire ce détour",
+      "est responsable, car la faute, bien que personnelle, n'est pas dépourvue de tout lien avec le service"
+     ],
+     "a": 3,
+     "e": "Dans l'arrêt Demoiselle Mimeur (CE, 18 novembre 1949), la faute commise avec le véhicule du service, confié pour le service, n'est pas dépourvue de tout lien avec lui : l'administration doit réparer.",
+     "ed": [
+      "L'intérêt personnel rend la faute personnelle, mais le lien avec le service (le véhicule) suffit à engager l'administration.",
+      "L'insolvabilité de l'agent n'est pas la condition retenue : c'est le lien avec le service.",
+      "Aucun ordre n'était nécessaire : le détour était personnel, et l'administration est quand même engagée.",
+      null
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 18 novembre 1949, Demoiselle Mimeur",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-18-novembre-1949-demoiselle-mimeur"
+     }
+    },
+    {
+     "id": "c20261129-da3-06",
+     "m": "da",
+     "tag": "da3",
+     "q": "En l'absence de loi réglementant la grève dans un service public, qui doit encadrer l'exercice de ce droit selon l'arrêt Dehaene (Conseil d'État, 7 juillet 1950) ?",
+     "o": [
+      "Les chefs de service, en conciliant le droit de grève avec la continuité du service public",
+      "Les syndicats, seuls compétents pour fixer le service minimum",
+      "Personne : la grève est interdite aux agents publics",
+      "Le juge judiciaire, au cas par cas"
+     ],
+     "a": 0,
+     "e": "L'arrêt Dehaene reconnaît le droit de grève des agents publics et, en l'absence de loi, charge les chefs de service de le réglementer pour le concilier avec la continuité du service public.",
+     "ed": [
+      null,
+      "Les syndicats n'ont pas le pouvoir de réglementer le service ; c'est la responsabilité de l'autorité administrative.",
+      "L'arrêt reconnaît au contraire le droit de grève des agents publics, tout en permettant de l'encadrer.",
+      "L'encadrement relève de l'autorité administrative, sous le contrôle du juge administratif."
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 7 juillet 1950, Dehaene",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-7-juillet-1950-dehaene"
+     }
+    },
+    {
+     "id": "c20261129-da3-07",
+     "m": "da",
+     "tag": "da3",
+     "q": "Pour éviter des troubles graves, le Gouvernement refuse légalement de prêter la force publique pour exécuter un jugement d'expulsion. Selon l'arrêt Couitéas (1923), le bénéficiaire du jugement :",
+     "o": [
+      "ne peut rien obtenir, puisque le refus est légal",
+      "peut être indemnisé sans faute, car il supporte une charge qui rompt l'égalité devant les charges publiques",
+      "peut faire annuler le refus pour excès de pouvoir",
+      "doit poursuivre personnellement le ministre devant le juge pénal"
+     ],
+     "a": 1,
+     "e": "L'arrêt Couitéas admet que le refus était légal, mais que le préjudice prolongé dépassait la charge normale : l'État doit indemniser sans faute, pour rupture de l'égalité devant les charges publiques.",
+     "ed": [
+      "La légalité du refus n'empêche pas l'indemnisation : c'est tout l'apport d'une responsabilité sans faute.",
+      null,
+      "Le refus était légal (motif de sécurité) : il ne pouvait pas être annulé ; seule l'indemnisation était possible.",
+      "Aucune faute pénale n'est en cause : la réparation est demandée à l'État devant le juge administratif."
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 30 novembre 1923, Couitéas",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-30-novembre-1923-couiteas"
+     }
+    },
+    {
+     "id": "c20261129-da3-08",
+     "m": "da",
+     "tag": "da3",
+     "q": "Laquelle de ces affirmations sur la responsabilité pour rupture de l'égalité devant les charges publiques est FAUSSE ?",
+     "o": [
+      "Elle peut être engagée sans faute de l'administration",
+      "Le préjudice indemnisé doit être anormal et spécial",
+      "Elle suppose que l'administration ait agi illégalement",
+      "L'arrêt Couitéas (1923) en est le point de départ"
+     ],
+     "a": 2,
+     "e": "Cette responsabilité est sans faute : elle répare le préjudice anormal et spécial causé par une mesure même légale, comme le refus de concours de la force publique dans l'arrêt Couitéas.",
+     "ed": [
+      "Cette affirmation est vraie : c'est précisément une responsabilité sans faute.",
+      "Cette affirmation est vraie : un préjudice ordinaire, partagé par tous, n'est pas indemnisé.",
+      null,
+      "Cette affirmation est vraie : le Conseil d'État présente Couitéas comme le point de départ de ce régime."
+     ],
+     "src": {
+      "t": "Conseil d'État – Les grandes décisions : CE, 30 novembre 1923, Couitéas",
+      "u": "https://conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-30-novembre-1923-couiteas"
      }
     }
    ],
