@@ -4120,7 +4120,78 @@
      }
     }
    ],
-   "sujets": []
+   "sujets": [],
+   "analyses": [
+    {
+     "id": "A20261202",
+     "theme": "Numérique et sécurité",
+     "titre": "Cybercriminalité en Côte d'Ivoire : protéger les usagers d'un numérique en pleine expansion",
+     "chapeau": "La Plateforme de lutte contre la cybercriminalité (PLCC) a reçu 12 100 plaintes en 2024, contre 6 579 en 2022, pour un préjudice financier d'environ 7 milliards de FCFA. Escroqueries en ligne, usurpation d'identité et atteintes à la dignité sur les réseaux sociaux posent une question de fond : comment sécuriser la transformation numérique sans freiner l'innovation ni restreindre les libertés ?",
+     "corps": [
+      "## Le constat",
+      "La cybercriminalité désigne l'ensemble des infractions commises au moyen d'un ordinateur, d'un téléphone ou d'un réseau informatique, ou dirigées contre eux. En Côte d'Ivoire, elle est connue du grand public sous le nom de « broutage », terme qui désigne surtout les arnaques en ligne visant à soutirer de l'argent à des victimes, souvent par de faux profils.",
+      "Les chiffres officiels montrent une progression rapide des signalements. Selon des données de l'Autorité nationale de la sécurité des systèmes d'information (ANSSI) présentées en février 2025 et rapportées par KOACI, la PLCC a enregistré 5 302 plaintes en 2021, 6 579 en 2022 et 8 132 en 2023. Le rapport 2024 de l'ANSSI, présenté en mai 2025 lors des premières Journées du droit numérique, fait état de 12 100 dossiers reçus et traités en 2024, soit une hausse de 84 % entre 2022 et 2024 selon CIO Mag.",
+      "Le préjudice financier, c'est-à-dire les sommes perdues par les victimes, ne suit pas exactement la même courbe : environ 6,3 milliards de FCFA en 2021 et en 2022, plus de 9,2 milliards en 2023, puis 6,96 milliards en 2024. Autrement dit, il y a davantage de plaintes, mais un montant total perdu en recul en 2024.",
+      "La nature des infractions est instructive. En 2024, les cinq premières catégories par nombre de plaintes étaient : l'atteinte à la dignité humaine (2 822 cas, par exemple la diffusion de vidéos ou d'images intimes sans consentement), l'escroquerie sur Internet (2 326), l'utilisation frauduleuse d'éléments d'identification, c'est-à-dire l'usurpation d'identité (1 638), l'atteinte à l'honneur et à l'image (1 577) et le piratage de comptes de messagerie ou Facebook (1 205). En valeur, l'escroquerie sur Internet arrive en tête avec environ 2,36 milliards de FCFA, devant l'usurpation d'identité (environ 1,9 milliard).",
+      "## Les causes",
+      "Plusieurs facteurs se combinent. D'abord, l'essor des usages numériques : paiements par mobile money, réseaux sociaux, commerce en ligne. Plus les échanges se dématérialisent, plus la surface d'attaque, c'est-à-dire l'ensemble des points par lesquels un fraudeur peut agir, s'élargit.",
+      "Ensuite, l'ingénierie sociale, qui consiste à manipuler la victime plutôt qu'à forcer un système technique. Les méthodes décrites par les autorités relèvent surtout de cette catégorie : faux achats, faux investissements, fausses offres d'emploi, fausses locations, faux prêts (conférence de l'ANSSI au CERCOM, février 2025) ; faux sites, applications frauduleuses et messages trompeurs destinés à obtenir des numéros de carte et des codes de sécurité (mise en garde de la PLCC sur la fraude bancaire, septembre 2025).",
+      "Enfin, des facteurs sociaux sont souvent évoqués. La presse décrit des auteurs fréquemment jeunes, parfois en situation de précarité, et une certaine valorisation de l'argent facile. Ces explications doivent être maniées avec prudence : elles ne sont pas chiffrées dans les sources consultées et ne doivent pas conduire à stigmatiser une génération.",
+      "## Les réponses publiques",
+      "- **Un cadre juridique** : la loi n° 2013-451 relative à la lutte contre la cybercriminalité réprime notamment l'usurpation d'identité (article 19) et la spoliation de compte (article 25), punies d'un à cinq ans d'emprisonnement et d'amendes de cinq à cent millions de FCFA selon la présentation faite par l'ANSSI.",
+      "- **Une architecture institutionnelle unifiée** : l'ANSSI, créée par décret en octobre 2024, regroupe des fonctions auparavant dispersées entre la Direction de l'informatique et des traces technologiques (DITT), l'équipe de réponse aux incidents informatiques (CI-CERT) et la cellule cybersécurité de l'Autorité de régulation des télécommunications (ARTCI). La PLCC y mène les enquêtes, avec l'appui d'un centre d'analyse criminalistique numérique (CFAD).",
+      "- **Des résultats d'enquête** : selon CIO Mag, la PLCC affiche un taux de résolution de 68 % en 2024 ; 338 personnes ont été interpellées en 2024 contre 465 en 2023 (Fraternité Matin).",
+      "- **La prévention** : près de 30 000 personnes ont été sensibilisées en 2024 selon l'ANSSI. Les autorités recommandent de ne jamais communiquer ses informations bancaires par téléphone, SMS ou réseaux sociaux, de vérifier l'authenticité des sites, d'activer les alertes SMS et de signaler toute opération suspecte à sa banque et à la PLCC.",
+      "~ Exemple cité par l'ANSSI : en mars 2024, un entrepreneur à qui l'on avait promis un investissement de 250 000 dollars a perdu 42 millions de FCFA ; l'affaire a été traitée par la PLCC et le CI-CERT.",
+      "## Les débats et les limites",
+      "Le premier débat porte sur la lecture des chiffres. La hausse des plaintes peut traduire une hausse réelle de la délinquance, mais aussi une meilleure connaissance des circuits de signalement et une confiance accrue dans les services. À l'inverse, beaucoup de victimes ne portent pas plainte, par honte ou par méconnaissance : les statistiques officielles ne mesurent donc qu'une partie du phénomène.",
+      "Le deuxième débat oppose deux priorités. Pour certains, la réponse doit être d'abord répressive : peines dissuasives, moyens d'enquête renforcés, coopération internationale. D'autres insistent sur la prévention et l'insertion économique des jeunes, estimant que la répression seule ne tarit pas le vivier. Les deux approches ne s'excluent pas, et la question est surtout celle de leur dosage.",
+      "Le troisième débat concerne l'équilibre entre sécurité et libertés. La catégorie la plus fréquente, l'atteinte à la dignité humaine, et l'atteinte à l'honneur touchent à la régulation de la parole en ligne. Une protection efficace des victimes de harcèlement ou de diffusion d'images intimes est largement attendue ; certains observateurs rappellent cependant que les infractions liées à l'expression doivent rester définies avec précision pour ne pas restreindre la liberté d'expression.",
+      "Enfin, l'enjeu est aussi économique : la confiance des usagers et des partenaires étrangers conditionne le développement du commerce en ligne et des services financiers numériques, sur lesquels reposent une partie de l'inclusion financière et de la modernisation de l'administration.",
+      "## Ce qu'en attend un jury",
+      "Un jury attend du candidat qu'il dépasse le fait divers. Il faut savoir définir la cybercriminalité et la distinguer de la cybersécurité (la protection des systèmes et des données), citer quelques ordres de grandeur sourcés (12 100 plaintes en 2024, environ 7 milliards de FCFA de préjudice), nommer les acteurs (ANSSI, PLCC, CI-CERT) et le cadre légal (loi de 2013). Il faut surtout montrer que la réponse est plurielle : juridique, technique, éducative, économique et internationale, car les auteurs et les victimes ne sont pas toujours dans le même pays. Un futur administrateur doit enfin penser à la sécurité des systèmes de l'État lui-même, dans un contexte de dématérialisation des procédures."
+     ],
+     "retenir": [
+      "La PLCC a reçu 12 100 plaintes en 2024, contre 8 132 en 2023 et 6 579 en 2022 (+84 % entre 2022 et 2024).",
+      "Le préjudice financier est passé de 9,2 milliards de FCFA en 2023 à environ 6,96 milliards en 2024.",
+      "Infractions les plus fréquentes : atteinte à la dignité humaine, escroquerie en ligne, usurpation d'identité.",
+      "L'ANSSI, créée en octobre 2024, regroupe les fonctions de la DITT, du CI-CERT et de la cellule cybersécurité de l'ARTCI ; la PLCC enquête.",
+      "La loi n° 2013-451 réprime notamment l'usurpation d'identité et la spoliation de compte.",
+      "Débats : lecture des statistiques, répression ou prévention, sécurité et liberté d'expression."
+     ],
+     "sujets": [
+      "La transformation numérique est-elle une chance ou une menace pour la sécurité des citoyens ivoiriens ?",
+      "Cybercriminalité et jeunesse : la répression suffit-elle ?",
+      "Comment l'État peut-il garantir la confiance numérique sans restreindre les libertés ?"
+     ],
+     "sources": [
+      {
+       "t": "Fraternité Matin, 22 mai 2025 : « Cybercriminalité en Côte d'Ivoire : 12 100 dossiers traités pour un préjudice de 7 milliards de FCfa »",
+       "u": "https://www.fratmat.info/article/2634113/societe/cybercriminalite-en-cote-divoire-12-100-dossiers-traites-pour-un-prejudice-de-7-milliards-de-fcfa"
+      },
+      {
+       "t": "KOACI, 27 mai 2025 : la PLCC a enregistré 12 100 affaires en 2024 pour un préjudice de près de 7 milliards FCFA",
+       "u": "https://www.koaci.com/article/2025/05/27/cote-divoire/societe/cote-divoire-cybercriminalite-la-plcc-a-enregistre-12100-affaires-en-2024-pour-un-prejudice-de-pres-de-7-milliards-fcfa_187200.html"
+      },
+      {
+       "t": "KOACI, 20 février 2025 : 8 131 plaintes enregistrées par la PLCC en 2023 pour un préjudice de plus de 9 milliards FCFA",
+       "u": "https://www.koaci.com/article/2025/02/20/cote-divoire/societe/cote-divoire-phenomene-de-la-cybercriminalite-8131-plaintes-enregistrees-par-la-plcc-en-2023-pour-un-prejudice-financier-de-plus-de-9-milliards-fcfa_184683.html"
+      },
+      {
+       "t": "CIO Mag, 4 juin 2025 : les points saillants du rapport 2024 de l'ANSSI",
+       "u": "https://cio-mag.com/cybercriminalite-en-cote-divoire-en-2024-les-points-saillants-du-rapport-de-lanssi-et-lanalyse-du-colonel-major-guelpetchin-ouattara/"
+      },
+      {
+       "t": "KOACI, 19 septembre 2025 : fraude bancaire en ligne, la PLCC attire l'attention sur la méthode des cybercriminels",
+       "u": "https://www.koaci.com/article/2025/09/19/cote-divoire/societe/cote-divoire-fraude-bancaire-en-ligne-la-plcc-attire-lattention-sur-la-methode-utilisee-par-les-cybercriminels_190327.html"
+      },
+      {
+       "t": "Connexion Ivoirienne, 30 juillet 2025 : le fléau du broutage persiste en Côte d'Ivoire malgré les efforts de l'État",
+       "u": "https://connectionivoirienne.net/2025/07/30/cybercriminalite-le-fleau-du-broutage-persiste-en-cote-divoire-malgre-les-efforts-de-letat/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
