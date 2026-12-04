@@ -7802,6 +7802,114 @@
        "u": "https://peda.net/p/Markus%20Lajunen/pmp3/internal-assessment/fofia/hrsirocwl2:file/download/00109652ad8078fc66e2ed29f4a97803f8cf5242/Bower1969.pdf"
       }
      ]
+    },
+    {
+     "id": "L20261123lo11",
+     "niv": "lo11",
+     "m": "log",
+     "verif": "calcul",
+     "titre": "Suites de lettres et alphanumériques",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez convertir n'importe quelle lettre en son rang alphabétique en quelques secondes, puis traiter une suite de lettres comme une suite de nombres.",
+      "= Vous saurez aussi gérer le retour de Z à A, les lettres « miroirs », les suites croisées et les suites qui mêlent lettres et chiffres.",
+      "= Vous saurez enfin coder et décoder un mot par décalage ou par lettres miroirs, et reconnaître le type de suite avant de calculer, quand les exercices sont mélangés comme le jour de l'épreuve.",
+      "## Ce que demande l'épreuve",
+      "Les suites de lettres figurent parmi les aptitudes de la présélection en logique, notées +2 / 0 / −2. La règle est presque toujours numérique, mais cachée derrière l'alphabet : écart constant, écarts croissants, deux suites mêlées, lettre associée à un nombre. Le piège n'est pas la règle elle-même, mais le comptage : une lettre de travers et la réponse est fausse. Comme une erreur coûte deux points, un comptage sûr vaut mieux qu'un comptage rapide.",
+      "## La méthode, pas à pas",
+      "- 1. Écrivez sous chaque lettre son rang (A = 1, B = 2… Z = 26) grâce aux repères E, J, O, T, Y (5, 10, 15, 20, 25).",
+      "- 2. Calculez les écarts entre rangs consécutifs, comme pour une suite de nombres.",
+      "- 3. Si les écarts sont irréguliers, séparez les rangs impairs et les rangs pairs : c'est peut-être une suite croisée.",
+      "- 4. Si un rang dépasse 26, retranchez 26 (après Z, on repart à A) ; s'il devient nul ou négatif, ajoutez 26.",
+      "- 5. Dans une suite alphanumérique, traitez séparément la lettre et le nombre, puis cherchez le lien entre les deux (souvent le rang).",
+      "- 6. Reconvertissez le rang trouvé en lettre et vérifiez la règle sur tous les termes donnés.",
+      "- 7. Barème : si aucune règle n'apparaît après une minute, passez à la question suivante (0) : deviner coûte −2 en cas d'erreur.",
+      "~ Exemple : « G, J, M, P, … ? » Rangs : 7, 10, 13, 16. Écart constant : +3. Rang suivant : 16 + 3 = 19. La 19e lettre est S (T = 20, donc S = 19). Réponse : S.",
+      "> Méthode de l'estompage (« backward fading ») : dans chaque notion, le premier exemple est entièrement résolu ; dans l'exercice suivant, seules les dernières étapes restent à faire ; puis vous résolvez seul. Renkl et Atkinson proposent ce retrait progressif des étapes pour passer de l'étude d'exemples à la résolution autonome. Si les exemples vous paraissent trop faciles, passez directement aux questions : chez qui maîtrise déjà la notion, résoudre seul profite davantage (effet de renversement lié à l'expertise)."
+     ],
+     "fond": [
+      "## Notion 1 : les rangs alphabétiques et les repères EJOTY",
+      "Règle : chaque lettre a un rang, de A = 1 à Z = 26. Plutôt que de réciter l'alphabet, on part du repère le plus proche : E = 5, J = 10, O = 15, T = 20, Y = 25. Le milieu de l'alphabet tombe entre M = 13 et N = 14.",
+      "Pourquoi ? Réciter l'alphabet depuis A prend du temps et multiplie les erreurs. Avec cinq repères, aucune lettre n'est à plus de deux pas d'un repère.",
+      "> Pour retenir : « EJOTY » se lit comme un mot ; ses lettres valent 5, 10, 15, 20, 25.",
+      "~ Exemple résolu : rang de R. Repère le plus proche : T = 20. On recule : S = 19, R = 18. Rang de R : 18. Vérification par l'autre côté : O = 15, P = 16, Q = 17, R = 18.",
+      "? Estompage, il reste la dernière étape : rang de W. Repère : T = 20. On avance : U = 21, V = 22. Concluez. || Il reste un pas : W = 23. Contrôle avec Y = 25 : X = 24, W = 23.",
+      "## Notion 2 : l'écart constant et le retour de Z à A",
+      "Règle : une suite de lettres à écart constant est une suite arithmétique sur les rangs. Quand le rang dépasse 26, on retranche 26, car l'alphabet est considéré comme circulaire : après Z vient A.",
+      "Pourquoi ? Les concepteurs de sujets aiment faire « passer » la suite par Z pour piéger le candidat qui s'arrête à 26.",
+      "~ Exemple résolu : « P, T, X, … ? » Étape 1 : rangs 16, 20, 24. Étape 2 : écart +4. Étape 3 : 24 + 4 = 28. Étape 4 : 28 dépasse 26, donc 28 − 26 = 2. Étape 5 : le rang 2 est B. Réponse : B.",
+      "! Piège : oublier de retrancher 26 et chercher une « 28e lettre » qui n'existe pas, ou retrancher 25 au lieu de 26.",
+      "? Estompage, il reste les deux dernières étapes : « U, Z, … ? » Rangs : 21 et 26 ; écart : +5. Calculez le rang suivant, puis convertissez-le. || 26 + 5 = 31, qui dépasse 26 : 31 − 26 = 5. Le rang 5 est E. Réponse : E (contrôle : V, W, X, Y, Z, puis A, B, C, D, E, soit cinq pas après Z).",
+      "## Notion 3 : écarts croissants et suites croisées",
+      "Règle : si les écarts ne sont pas constants, écrivez-les. Ils forment souvent eux-mêmes une suite simple (+1, +2, +3…). Si les écarts changent de signe, séparez les lettres de rang impair et celles de rang pair : deux suites simples sont mêlées.",
+      "Pourquoi ? C'est la même logique que pour les suites numériques avancées : la règle est cachée au second niveau.",
+      "~ Exemple résolu : « C, D, F, I, M, … ? » Rangs : 3, 4, 6, 9, 13. Écarts : +1, +2, +3, +4. Écart suivant : +5. Rang : 13 + 5 = 18, donc R.",
+      "~ Exemple résolu (suite croisée) : « B, Y, D, W, F, U, … ? » Rangs impairs (1er, 3e, 5e termes) : B, D, F, soit 2, 4, 6 (+2). Rangs pairs : Y, W, U, soit 25, 23, 21 (−2). Le 7e terme est de rang impair : 6 + 2 = 8, donc H.",
+      "? Résolvez seul : « A, C, G, M, … ? » || Rangs : 1, 3, 7, 13. Écarts : +2, +4, +6, donc l'écart suivant est +8. Rang : 13 + 8 = 21, soit U.",
+      "## Notion 4 : les lettres miroirs",
+      "Règle : la lettre « miroir » est celle qui occupe la même place en partant de la fin : A et Z, B et Y, C et X… La somme des rangs d'une lettre et de son miroir vaut toujours 27.",
+      "Pourquoi ? Si une lettre est la n-ième depuis le début, son miroir est la n-ième depuis la fin, c'est-à-dire de rang 26 − n + 1 = 27 − n. D'où la somme constante n + (27 − n) = 27.",
+      "> Pour retenir : « miroir = 27 moins le rang ».",
+      "~ Exemple résolu : miroir de K. Rang de K : 11 (J = 10). Miroir : 27 − 11 = 16, soit P. Contrôle : 11 + 16 = 27.",
+      "? Résolvez seul : groupe suivant de « BY, DW, FU, … ? » || Première lettre : B, D, F (+2), donc H. Seconde lettre : Y, W, U (−2), donc S. Chaque paire est formée d'une lettre et de son miroir : 8 + 19 = 27. Réponse : HS.",
+      "## Notion 5 : les suites alphanumériques",
+      "Règle : un terme comme « C9 » associe une lettre et un nombre. On étudie séparément la suite des lettres et celle des nombres, puis on cherche le lien entre les deux : le nombre vaut souvent le rang, son double ou son carré.",
+      "Pourquoi ? Le nombre sert souvent d'indice : il « traduit » la lettre en chiffre, ce qui confirme la règle.",
+      "~ Exemple résolu : « B6, D12, F18, … ? » Lettres : B, D, F (+2), donc H. Nombres : 6, 12, 18, soit 3 fois le rang (2 × 3, 4 × 3, 6 × 3). H a le rang 8 : 8 × 3 = 24. Réponse : H24.",
+      "! Piège : ne prolonger que la partie numérique (« 24 ») ou que la lettre (« H »), alors que la réponse attend le terme complet.",
+      "? Résolvez seul : « Y2, W4, U6, … ? » || Lettres : Y, W, U (−2), donc S. Nombres : 2, 4, 6 (+2), donc 8. Réponse : S8. Contrôle de la lettre : S = 19, juste avant T = 20.",
+      "## Notion 6 : les codages de mots",
+      "Règle : dans un codage par décalage, chaque lettre du mot est remplacée par la lettre située le même nombre de rangs plus loin (ou plus tôt). Pour décoder, on fait le décalage inverse. Dans un codage « miroir », chaque lettre est remplacée par sa lettre miroir (rang = 27 − rang).",
+      "Pourquoi ? Un codage n'est rien d'autre qu'un écart constant appliqué à chaque lettre en parallèle. On réutilise donc les notions 1, 2 et 4 : rangs, retour après Z, somme 27.",
+      "> Pour retenir : « même mot, même décalage ». Trouvez le décalage sur la première lettre, puis vérifiez-le sur une deuxième avant de coder tout le mot.",
+      "~ Exemple résolu : « Si MAN se code NBO, comment se code SAN ? » Étape 1 : M (13) devient N (14), soit +1. Étape 2 : contrôle sur A (1) qui devient B (2) : +1 confirmé. Étape 3 : on code SAN : S (19) → T (20), A (1) → B (2), N (14) → O (15). Réponse : TBO.",
+      "~ Exemple résolu avec retour après Z : coder VAVOUA avec un décalage de +5. V (22) : 22 + 5 = 27, qui dépasse 26, donc 27 − 26 = 1, soit A. A (1) → F (6). V → A comme plus haut. O (15) → T (20). U (21) → Z (26). A → F. Réponse : AFATZF.",
+      "! Piège : décaler correctement la première lettre puis appliquer de mémoire un autre décalage aux suivantes. Contrôlez au moins deux lettres du mot donné en exemple.",
+      "? Estompage, il reste à coder : PORT se code SRUW. Le décalage est +3 (P = 16 devient S = 19). Codez BOUAKE. || Avec +3 : B (2) → E (5), O (15) → R (18), U (21) → X (24), A (1) → D (4), K (11) → N (14), E (5) → H (8). Réponse : ERXDNH. Contrôle sur le modèle : R (18) → U (21), T (20) → W (23), le décalage +3 est bien constant.",
+      "? Résolvez seul : codez DALOA en lettres miroirs. || Miroir = 27 − rang. D (4) → 23 = W ; A (1) → 26 = Z ; L (12) → 15 = O ; O (15) → 12 = L ; A → Z. Réponse : WZOLZ. Contrôle : L et O sont miroirs l'un de l'autre (12 + 15 = 27).",
+      "## Notion 7 : l'entraînement mélangé, comme le jour de l'épreuve",
+      "Règle : à la présélection, les suites ne sont pas rangées par type. Avant tout calcul, identifiez le type : écart constant, écarts croissants, suite croisée, miroir, alphanumérique ou codage. Le choix de la méthode est la première moitié du travail.",
+      "Pourquoi ? La pratique alternée, qui mélange différents types de problèmes dans une même séance, est classée d'utilité « modérée » dans la synthèse de Dunlosky et al. (2013) ; elle aide à distinguer les notions entre elles, ce qu'un entraînement rangé par chapitres n'exerce pas.",
+      "> Pour retenir : « D'abord nommer, ensuite calculer. » Écrivez le type de suite en un mot dans la marge avant de chercher le terme suivant.",
+      "~ Exemple résolu : « D, H, L, P, … ? » Type : écart constant. Rangs 4, 8, 12, 16 : +4 à chaque fois. 16 + 4 = 20, soit T (repère EJOTY). Réponse : T.",
+      "? Identifiez le type puis résolvez : « Z, X, U, Q, … ? » || Type : écarts croissants (en descendant). Rangs 26, 24, 21, 17 ; écarts −2, −3, −4, donc −5. 17 − 5 = 12, soit L. Réponse : L.",
+      "? Identifiez le type puis résolvez : « A26, B25, C24, … ? » || Type : alphanumérique, avec lien miroir. Lettres A, B, C (+1), donc D. Nombres 26, 25, 24 : chaque nombre vaut 27 moins le rang de la lettre (1 + 26 = 27). D a le rang 4 : 27 − 4 = 23. Réponse : D23.",
+      "? Identifiez le type puis résolvez : « K, M, J, N, I, … ? » || Type : suite croisée (les écarts changent de signe : +2, −3, +4, −5). Termes de rang impair : K, J, I (11, 10, 9), soit −1. Termes de rang pair : M, N (13, 14), soit +1. Le 6e terme est de rang pair : 14 + 1 = 15, soit O. Réponse : O.",
+      "! Barème : sur une série mélangée, traitez d'abord les suites dont vous reconnaissez le type en moins de dix secondes ; revenez ensuite aux autres. Une suite non identifiée après une minute se laisse en blanc (0 plutôt que −2)."
+     ],
+     "retenir": [
+      "Repères EJOTY : E = 5, J = 10, O = 15, T = 20, Y = 25 ; M = 13 et N = 14 encadrent le milieu.",
+      "Une suite de lettres se résout sur les rangs : convertir, calculer les écarts, prolonger, puis reconvertir en lettre.",
+      "Après Z, on repart à A : si le rang dépasse 26, on retranche 26 (rang 28 = B).",
+      "Une lettre et sa lettre miroir (A–Z, B–Y, M–N) ont des rangs dont la somme vaut toujours 27.",
+      "Écarts qui changent de signe : séparer rangs impairs et rangs pairs, c'est sans doute une suite croisée.",
+      "Suite alphanumérique : traiter lettre et nombre séparément puis chercher le lien ; codage : même décalage pour chaque lettre, décalage inverse pour décoder.",
+      "Barème +2 / 0 / −2 : sans règle trouvée après une minute, on s'abstient ; deviner peut coûter deux points.",
+      "Série mélangée : nommer d'abord le type de suite, puis calculer ; sans type trouvé en une minute, s'abstenir."
+     ],
+     "exo": {
+      "tag": "niv-lo11",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "A. Renkl, R. K. Atkinson, « Structuring the Transition From Example Study to Problem Solving in Cognitive Skill Acquisition: A Cognitive Load Perspective », Educational Psychologist, 2003 (notice ASU)",
+       "u": "https://asu.elsevierpure.com/en/publications/structuring-the-transition-from-example-study-to-problem-solving--2"
+      },
+      {
+       "t": "J. Reisslein, R. K. Atkinson, P. Seeling, M. Reisslein, « Encountering the expertise reversal effect with a computer-based environment on electrical circuit analysis », Learning and Instruction 16, 2006",
+       "u": "https://faculty.engineering.asu.edu/mre/wp-content/uploads/sites/31/2020/02/Exp_Rev_LI06.pdf"
+      },
+      {
+       "t": "Structural Learning, « Worked examples: how to design and fade support »",
+       "u": "https://www.structural-learning.com/post/worked-examples"
+      },
+      {
+       "t": "Université du Nouveau-Brunswick (CETL) – Effective learning techniques, synthèse de Dunlosky et al. (2013)",
+       "u": "https://www.unb.ca/fredericton/cetl/services/teaching-tips/instructional-methods/effective-learning-techniques.html"
+      }
+     ],
+     "rev": 2
     }
    ],
    "questions": [
@@ -9268,6 +9376,566 @@
       "t": "ONU, communiqué GA/11920 du 2 juin 2017 : élection de cinq membres non permanents du Conseil de sécurité",
       "u": "https://press.un.org/en/2017/ga11920.doc.htm"
      }
+    },
+    {
+     "id": "c20261204-cm04-13",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "L'Organisation de l'unité africaine (OUA), ancêtre de l'Union africaine, a été créée à Addis-Abeba le :",
+     "o": [
+      "25 mai 1963",
+      "9 septembre 1999",
+      "26 mai 2001",
+      "10 janvier 1994"
+     ],
+     "a": 0,
+     "e": "L'OUA est créée le 25 mai 1963 à Addis-Abeba, au temps des indépendances. C'est l'acte fondateur du panafricanisme institutionnel, presque quarante ans avant l'UA.",
+     "ed": [
+      null,
+      "Le 9 septembre 1999 est la date de la Déclaration de Syrte, qui lance le projet d'Union africaine, non la création de l'OUA.",
+      "Le 26 mai 2001 est l'entrée en vigueur de l'Acte constitutif de l'Union africaine.",
+      "Le 10 janvier 1994 est la date de création de l'UEMOA, à Dakar."
+     ],
+     "src": {
+      "t": "Encyclopaedia Britannica – African Union",
+      "u": "https://www.britannica.com/topic/African-Union"
+     }
+    },
+    {
+     "id": "c20261204-cm04-14",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "Dans quelle ville l'Union africaine a-t-elle été officiellement créée en juillet 2002 ?",
+     "o": [
+      "Addis-Abeba (Éthiopie)",
+      "Lomé (Togo)",
+      "Durban (Afrique du Sud)",
+      "Syrte (Libye)"
+     ],
+     "a": 2,
+     "e": "L'Union africaine a été officiellement créée en juillet 2002 à Durban, en Afrique du Sud. Retenez la chaîne : Syrte (déclaration, 1999), Lomé (Acte constitutif, 2000), Durban (lancement, 2002).",
+     "ed": [
+      "Addis-Abeba est le siège de l'UA et la ville de création de l'OUA en 1963, pas celle du lancement de l'UA.",
+      "Lomé est la ville où l'Acte constitutif a été adopté en 2000, deux ans avant le lancement.",
+      null,
+      "Syrte est la ville de la déclaration de 1999 qui a lancé le projet, pas celle de la création officielle."
+     ],
+     "src": {
+      "t": "Union africaine – Aperçu (au.int)",
+      "u": "https://au.int/fr/appercu"
+     }
+    },
+    {
+     "id": "c20261204-cm04-15",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "Combien d'États membres compte l'Union africaine ?",
+     "o": [
+      "54",
+      "53",
+      "55",
+      "56"
+     ],
+     "a": 2,
+     "e": "L'Union africaine compte 55 États membres, selon sa présentation officielle ; son siège est à Addis-Abeba.",
+     "ed": [
+      "Faux : le chiffre officiel est de 55 États membres, pas 54.",
+      "Faux : l'UA compte 55 États membres, pas 53.",
+      null,
+      "Faux : 56 dépasse le nombre officiel de 55 États membres."
+     ],
+     "src": {
+      "t": "Union africaine – Aperçu (au.int)",
+      "u": "https://au.int/fr/appercu"
+     }
+    },
+    {
+     "id": "c20261204-cm04-16",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "Le 21 mars 2018 à Kigali, combien d'États membres de l'Union africaine ont signé l'accord portant création de la ZLECAf ?",
+     "o": [
+      "22",
+      "44",
+      "52",
+      "55"
+     ],
+     "a": 1,
+     "e": "Quarante-quatre États ont signé l'accord à Kigali le 21 mars 2018 ; d'autres signatures ont suivi (49 à Nouakchott en juillet 2018, 52 en mars 2019).",
+     "ed": [
+      "22 est le nombre de ratifications exigé pour l'entrée en vigueur, pas le nombre de signataires de Kigali.",
+      null,
+      "52 est le nombre de signataires atteint en mars 2019, un an après Kigali.",
+      "55 est le nombre total d'États membres de l'UA ; tous n'ont pas signé à Kigali."
+     ],
+     "src": {
+      "t": "Union africaine – Article sur l'Accord portant création de la ZLECAf (31 mai 2019)",
+      "u": "https://au.int/fr/node/36753"
+     }
+    },
+    {
+     "id": "c20261204-cm04-17",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "Selon ses dispositions finales, quand l'accord sur la ZLECAf entre-t-il en vigueur ?",
+     "o": [
+      "Dès sa signature par 44 États",
+      "Trente jours après le dépôt du vingt-deuxième instrument de ratification",
+      "Lorsque les 55 États membres de l'UA l'ont ratifié",
+      "Au premier jour des échanges commerciaux"
+     ],
+     "a": 1,
+     "e": "L'accord entre en vigueur trente jours après la réception du vingt-deuxième instrument de ratification. Signer engage politiquement ; ratifier lie juridiquement : seule la ratification compte pour le seuil.",
+     "ed": [
+      "La signature ne suffit pas : il faut des ratifications, et le seuil est de 22.",
+      null,
+      "L'unanimité n'est pas exigée : 22 ratifications suffisent.",
+      "Les échanges ont commencé bien après l'entrée en vigueur ; ce sont deux étapes différentes."
+     ],
+     "src": {
+      "t": "Union africaine – Article sur l'Accord portant création de la ZLECAf (31 mai 2019)",
+      "u": "https://au.int/fr/node/36753"
+     }
+    },
+    {
+     "id": "c20261204-cm04-18",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "Le Maroc a été réadmis au sein de l'Union africaine en janvier 2017. En quelle année avait-il quitté l'OUA ?",
+     "o": [
+      "1963",
+      "1984",
+      "2002",
+      "2000"
+     ],
+     "a": 1,
+     "e": "Le Maroc a quitté l'OUA en 1984 et a été réadmis dans l'UA lors du sommet d'Addis-Abeba de janvier 2017, après 33 ans d'absence (2017 − 1984 = 33).",
+     "ed": [
+      "1963 est l'année de création de l'OUA, dont le Maroc a été membre fondateur.",
+      null,
+      "2002 est l'année du lancement de l'UA : le Maroc était alors déjà absent depuis 1984.",
+      "2000 est l'année de l'Acte constitutif de Lomé ; le départ du Maroc est bien antérieur."
+     ],
+     "src": {
+      "t": "The National – Morocco rejoins the African Union (31 janvier 2017)",
+      "u": "https://www.thenationalnews.com/world/morocco-rejoins-the-african-union-after-32-years-1.84495"
+     }
+    },
+    {
+     "id": "c20261204-cm04-19",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "Un candidat place le siège de l'UEMOA à Dakar. Où se trouve-t-il en réalité ?",
+     "o": [
+      "Abidjan",
+      "Lomé",
+      "Ouagadougou",
+      "Bamako"
+     ],
+     "a": 2,
+     "e": "Le siège de l'UEMOA, créée le 10 janvier 1994, est à Ouagadougou (Burkina Faso). Dakar est le siège de la BCEAO, la banque centrale commune : c'est la confusion à éviter.",
+     "ed": [
+      "Abidjan n'est pas le siège de l'UEMOA, qui est à Ouagadougou.",
+      "Lomé n'est pas le siège de l'UEMOA.",
+      null,
+      "Bamako n'est pas le siège de l'UEMOA."
+     ],
+     "src": {
+      "t": "FMI – Directory of Economic, Commodity and Development Organizations : UEMOA",
+      "u": "https://www.imf.org/external/np/sec/decdo/uemoa.htm"
+     }
+    },
+    {
+     "id": "c20261204-cm04-20",
+     "m": "cmc",
+     "tag": "niv-cm04",
+     "q": "De l'OUA à l'Union africaine : laquelle de ces affirmations est FAUSSE ?",
+     "o": [
+      "L'Acte constitutif de l'UA est entré en vigueur le 26 mai 2001.",
+      "Le Parlement panafricain a été inauguré en 2004.",
+      "L'Union africaine a remplacé l'OUA dès 1963.",
+      "L'OUA a été créée le 25 mai 1963."
+     ],
+     "a": 2,
+     "e": "L'UA n'a remplacé l'OUA qu'en juillet 2002 ; en 1963, c'est l'OUA elle-même qui naît. Les trois autres affirmations sont exactes.",
+     "ed": [
+      "Exact : l'Acte constitutif est entré en vigueur le 26 mai 2001.",
+      "Exact : le Parlement panafricain a été inauguré en 2004.",
+      null,
+      "Exact : l'OUA date du 25 mai 1963."
+     ],
+     "src": {
+      "t": "Encyclopaedia Britannica – African Union",
+      "u": "https://www.britannica.com/topic/African-Union"
+     }
+    },
+    {
+     "id": "c20261204-in01-09",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Sous Windows, quel raccourci sélectionne tout le texte d'un document en une fois ?",
+     "o": [
+      "Ctrl + S",
+      "Ctrl + A",
+      "Ctrl + X",
+      "Ctrl + P"
+     ],
+     "a": 1,
+     "e": "Ctrl + A sélectionne tout le texte du champ ou de la page. Moyen mnémotechnique : A comme « All », tout en anglais.",
+     "ed": [
+      "Ctrl + S enregistre le document.",
+      null,
+      "Ctrl + X coupe la sélection.",
+      "Ctrl + P lance l'impression."
+     ],
+     "src": {
+      "t": "Blog du Modérateur – Windows : la liste des raccourcis clavier à connaître",
+      "u": "https://www.blogdumoderateur.com/raccourcis-clavier-windows/"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-in01-10",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Vous avez annulé une modification par erreur avec Ctrl + Z. Quel raccourci la rétablit ?",
+     "o": [
+      "Ctrl + Y",
+      "Ctrl + C",
+      "Ctrl + V",
+      "Ctrl + A"
+     ],
+     "a": 0,
+     "e": "Ctrl + Y rétablit l'action qui vient d'être annulée par Ctrl + Z. Les deux raccourcis vont ensemble : Z défait, Y refait.",
+     "ed": [
+      null,
+      "Ctrl + C copie la sélection ; il ne rétablit rien.",
+      "Ctrl + V colle le contenu copié ou coupé.",
+      "Ctrl + A sélectionne tout."
+     ],
+     "src": {
+      "t": "Blog du Modérateur – Windows : la liste des raccourcis clavier à connaître",
+      "u": "https://www.blogdumoderateur.com/raccourcis-clavier-windows/"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-in01-11",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Pour déplacer un paragraphe (le retirer d'un endroit et le placer ailleurs), quelle suite de raccourcis utilise-t-on ?",
+     "o": [
+      "Ctrl + C puis Ctrl + V",
+      "Ctrl + Z puis Ctrl + V",
+      "Ctrl + A puis Ctrl + S",
+      "Ctrl + X puis Ctrl + V"
+     ],
+     "a": 3,
+     "e": "Ctrl + X coupe la sélection, qui disparaît de son emplacement, puis Ctrl + V la colle au nouvel endroit. Copier (Ctrl + C) laisserait le paragraphe en double.",
+     "ed": [
+      "Ctrl + C copie sans retirer le texte : le paragraphe se retrouverait en double.",
+      "Ctrl + Z annule la dernière action ; il ne prend pas le texte.",
+      "Ctrl + A sélectionne tout et Ctrl + S enregistre : rien n'est déplacé.",
+      null
+     ],
+     "src": {
+      "t": "Blog du Modérateur – Windows : la liste des raccourcis clavier à connaître",
+      "u": "https://www.blogdumoderateur.com/raccourcis-clavier-windows/"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-in01-12",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Quel raccourci ouvre l'Explorateur de fichiers sous Windows ?",
+     "o": [
+      "Touche Windows + E",
+      "Alt + Tab",
+      "Ctrl + P",
+      "Ctrl + Y"
+     ],
+     "a": 0,
+     "e": "Touche Windows + E ouvre l'Explorateur de fichiers, l'outil qui affiche les dossiers et les fichiers. Repère : E comme Explorateur.",
+     "ed": [
+      null,
+      "Alt + Tab bascule d'une fenêtre ouverte à l'autre.",
+      "Ctrl + P lance l'impression.",
+      "Ctrl + Y rétablit une action annulée."
+     ],
+     "src": {
+      "t": "Microsoft Support – Conseils et astuces sur le clavier Windows",
+      "u": "https://support.microsoft.com/fr-fr/windows/windows-conseils-et-astuces-clavier-588e0b72-0fff-6d3f-aeee-6e5116097942"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-in01-13",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Un agent travaille à la fois sur un tableur et sur un courrier. Quel raccourci lui permet de passer rapidement d'une fenêtre ouverte à l'autre ?",
+     "o": [
+      "Ctrl + X",
+      "Alt + Tab",
+      "Ctrl + S",
+      "Touche Windows + E"
+     ],
+     "a": 1,
+     "e": "Alt + Tab fait basculer d'une fenêtre ouverte à l'autre ; on relâche les touches sur la fenêtre voulue.",
+     "ed": [
+      "Ctrl + X coupe la sélection.",
+      null,
+      "Ctrl + S enregistre le document en cours.",
+      "Touche Windows + E ouvre l'Explorateur de fichiers, sans basculer entre les fenêtres déjà ouvertes."
+     ],
+     "src": {
+      "t": "Microsoft Support – Conseils et astuces sur le clavier Windows",
+      "u": "https://support.microsoft.com/fr-fr/windows/windows-conseils-et-astuces-clavier-588e0b72-0fff-6d3f-aeee-6e5116097942"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-in01-14",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Un greffier doit s'absenter quelques minutes en laissant ses dossiers ouverts. Quel raccourci verrouille l'ordinateur sans fermer ses documents ?",
+     "o": [
+      "Ctrl + Z",
+      "Ctrl + A",
+      "Touche Windows + L",
+      "Alt + Tab"
+     ],
+     "a": 2,
+     "e": "Touche Windows + L verrouille l'ordinateur : les documents restent ouverts, mais il faut le mot de passe pour reprendre la session. C'est un réflexe de sécurité au bureau (L comme « Lock », verrouiller).",
+     "ed": [
+      "Ctrl + Z annule la dernière action.",
+      "Ctrl + A sélectionne tout le texte.",
+      null,
+      "Alt + Tab change de fenêtre sans rien protéger."
+     ],
+     "src": {
+      "t": "Blog du Modérateur – Windows : la liste des raccourcis clavier à connaître",
+      "u": "https://www.blogdumoderateur.com/raccourcis-clavier-windows/"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-in01-15",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Parmi ces supports, lequel conserve les données sans alimentation électrique et ne comporte aucune pièce mobile ?",
+     "o": [
+      "La mémoire vive (RAM)",
+      "Le disque SSD",
+      "Le disque dur à plateaux",
+      "Le presse-papiers"
+     ],
+     "a": 1,
+     "e": "Le SSD utilise une mémoire flash non volatile : il garde les données sans courant, et il ne comporte aucune pièce mobile, contrairement au disque dur à plateaux.",
+     "ed": [
+      "La RAM est volatile : elle perd ses données en cas de coupure de courant.",
+      null,
+      "Le disque dur conserve les données, mais il comporte des pièces mobiles (plateaux qui tournent, tête de lecture).",
+      "Le presse-papiers est une zone temporaire en mémoire vive, perdue à l'extinction."
+     ],
+     "src": {
+      "t": "Malwarebytes – Que sont les disques SSD ?",
+      "u": "https://www.malwarebytes.com/fr/computer/what-is-ssd"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-in01-16",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Une coupure de courant survient. Le document A avait été enregistré cinq minutes plus tôt ; le document B n'avait jamais été enregistré. Que reste-t-il au redémarrage ?",
+     "o": [
+      "Les deux documents complets",
+      "Aucun des deux",
+      "Le document B seulement",
+      "Le document A dans sa version enregistrée ; le document B est perdu"
+     ],
+     "a": 3,
+     "e": "La mémoire vive perd ses informations lors d'une coupure d'alimentation. Seul ce qui a été enregistré sur le stockage subsiste : A dans sa version d'il y a cinq minutes ; B, resté en mémoire vive, est perdu.",
+     "ed": [
+      "Les modifications non enregistrées étaient en mémoire vive, effacée par la coupure : rien ne peut être « complet ».",
+      "Le document A a été enregistré sur le stockage durable : il subsiste.",
+      "C'est l'inverse : B n'existait qu'en mémoire vive.",
+      null
+     ],
+     "src": {
+      "t": "OQLF, Grand dictionnaire terminologique – mémoire volatile",
+      "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26539322/memoire-volatile"
+     },
+     "verif": "regle"
+    },
+    {
+     "id": "c20261204-oj01-09",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "Dans un cas pratique d'organisation judiciaire, quelle est la première étape ?",
+     "o": [
+      "Énoncer directement la solution",
+      "Résumer les faits utiles (qui, quoi, quand) sans les déformer",
+      "Citer tous les articles de la Constitution",
+      "Annoncer un plan en deux parties"
+     ],
+     "a": 1,
+     "e": "La méthode du cas pratique commence par les faits utiles : sans faits bien posés, la question de droit et la solution risquent d'être fausses.",
+     "ed": [
+      "Donner la solution d'emblée, sans raisonnement, ne montre rien au correcteur.",
+      null,
+      "Accumuler les articles sans lien avec les faits n'est pas une méthode et multiplie les risques d'erreur.",
+      "Le plan en deux parties est celui de la dissertation, pas du cas pratique."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261204-oj01-10",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "Dans quel ordre se déroule le raisonnement d'un cas pratique ?",
+     "o": [
+      "Solution, faits, règle, question de droit",
+      "Règle, solution, faits, question de droit",
+      "Faits, question de droit, règle applicable, application aux faits, solution",
+      "Question de droit, solution, faits, règle"
+     ],
+     "a": 2,
+     "e": "Le cas pratique suit un ordre fixe : faits, question de droit, règle, application élément par élément, puis solution. C'est un syllogisme : la règle (majeure), les faits (mineure), la conclusion.",
+     "ed": [
+      "Commencer par la solution renverse le raisonnement : la conclusion doit découler de la règle appliquée aux faits.",
+      "La solution ne peut pas précéder l'examen des faits.",
+      null,
+      "La solution vient en dernier, après l'application de la règle aux faits."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261204-oj01-11",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "Pour le sujet « La justice est-elle accessible à tous ? », quel couple d'intitulés est le meilleur ?",
+     "o": [
+      "I. Les principes ; II. Les limites",
+      "I. Généralités ; II. Particularités",
+      "I. Un accès garanti par les textes ; II. Un accès encore limité en pratique",
+      "I. Première partie ; II. Seconde partie"
+     ],
+     "a": 2,
+     "e": "De bons intitulés répondent déjà à la question posée : ils montrent la thèse de la copie. « Garanti par les textes / limité en pratique » donne la réponse nuancée.",
+     "ed": [
+      "Ces intitulés sont des tiroirs vides : ils ne disent rien de la réponse au sujet.",
+      "« Généralités / particularités » est un plan passe-partout, sans lien avec la question.",
+      null,
+      "Des numéros ne sont pas des intitulés : le correcteur ne voit aucune idée."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261204-oj01-12",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "Dans l'introduction d'une dissertation juridique, quel élément vient en dernier ?",
+     "o": [
+      "L'accroche",
+      "Les définitions des termes",
+      "La problématique",
+      "L'annonce du plan"
+     ],
+     "a": 3,
+     "e": "L'introduction suit l'ordre : accroche, définitions, intérêt du sujet, problématique, annonce du plan. L'annonce du plan termine l'introduction et conduit au développement.",
+     "ed": [
+      "L'accroche ouvre l'introduction, elle ne la termine pas.",
+      "Les définitions viennent juste après l'accroche.",
+      "La problématique précède l'annonce du plan, qui y répond.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261204-oj01-13",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "À quoi sert une transition entre la première et la seconde partie d'une copie ?",
+     "o": [
+      "À résumer toute l'introduction",
+      "À relier les deux parties en montrant le passage logique de l'une à l'autre",
+      "À ajouter un nouvel argument oublié",
+      "À conclure définitivement le sujet"
+     ],
+     "a": 1,
+     "e": "La transition fait le bilan de la partie qui s'achève et annonce la suivante : elle rend le raisonnement continu et visible pour le correcteur.",
+     "ed": [
+      "L'introduction n'a pas à être résumée au milieu de la copie.",
+      null,
+      "Un argument oublié n'a pas sa place dans une transition : il doit figurer dans une sous-partie.",
+      "La conclusion vient à la fin de la copie, pas entre les parties."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261204-oj01-14",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "Vous hésitez entre deux numéros d'article pour une disposition de la Constitution. Que faire ?",
+     "o": [
+      "Choisir le numéro le plus probable",
+      "Citer les deux numéros",
+      "Citer la Constitution sans numéro d'article",
+      "Ne pas mentionner la disposition"
+     ],
+     "a": 2,
+     "e": "Une référence fausse discrédite toute la copie : en cas de doute, on cite le texte (« la Constitution garantit… ») sans numéro d'article. L'argument est conservé, sans risque d'erreur.",
+     "ed": [
+      "Deviner expose à une erreur qui fait douter le correcteur de toute la copie.",
+      "Donner deux numéros montre l'incertitude et contient forcément une erreur.",
+      null,
+      "Supprimer l'argument prive la copie d'un appui utile : il suffit de retirer le numéro."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261204-oj01-15",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "Sujet : « Le double degré de juridiction ». Laquelle de ces problématiques convient le mieux ?",
+     "o": [
+      "Qu'est-ce qu'une cour d'appel ?",
+      "Le droit de faire réexaminer son affaire par une juridiction supérieure protège-t-il réellement le justiciable, malgré la longueur des procédures ?",
+      "Combien de cours d'appel existe-t-il ?",
+      "Le double degré de juridiction existe-t-il ?"
+     ],
+     "a": 1,
+     "e": "Une problématique contient une tension et appelle une réponse nuancée : ici, la garantie offerte au justiciable face à ses limites (durée, exceptions).",
+     "ed": [
+      "C'est une simple question de définition : elle ne pose aucun problème juridique.",
+      null,
+      "Une question de chiffre appelle une réponse factuelle, pas une discussion.",
+      "Elle se répond par oui ou non sans réflexion : ce n'est pas une problématique."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261204-oj01-16",
+     "m": "oj",
+     "tag": "niv-oj01",
+     "q": "Un candidat construit sa fiche de révision : en colonnes les ordres de juridictions, en lignes les degrés. Quelle information doit-il noter pour chaque juridiction ?",
+     "o": [
+      "Sa composition, sa compétence et les voies de recours contre ses décisions",
+      "Seulement l'adresse de son siège",
+      "Le nom de ses magistrats actuels",
+      "Le nombre d'affaires jugées l'an dernier"
+     ],
+     "a": 0,
+     "e": "Pour chaque juridiction, la leçon recommande de retenir trois éléments : composition, compétence et voies de recours. Ce sont eux que le correcteur attend.",
+     "ed": [
+      null,
+      "L'adresse ne suffit pas : le correcteur attend la composition, la compétence et les recours.",
+      "Les titulaires changent : ce n'est pas une connaissance juridique durable.",
+      "Une statistique annuelle n'est pas une connaissance attendue et change chaque année."
+     ],
+     "verif": "methode"
     }
    ],
    "sujets": [],
