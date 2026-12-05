@@ -10329,6 +10329,82 @@
        "u": "https://ui.adsabs.harvard.edu/abs/2016Sci...354.1046S"
       }
      ]
+    },
+    {
+     "id": "L20261013fr04",
+     "rev": 3,
+     "niv": "fr04",
+     "m": "fr",
+     "titre": "Nature et fonction des mots",
+     "min": 50,
+     "verif": "regle",
+     "tech": [
+      "= À la fin de cette leçon, vous saurez reconnaître la nature d'un mot (sa classe grammaticale) et sa fonction (son rôle dans la phrase), puis vous en servir pour réussir les accords.",
+      "= Vous saurez aussi démasquer les mots à double emploi (que, leur, tout, même, si, en) que les QCM d'aptitude verbale choisissent pour piéger.",
+      "## Ce que demande le concours",
+      "Les QCM d'aptitude verbale demandent parfois directement la nature ou la fonction d'un mot. Plus souvent, la question porte sur un accord : or tous les accords dépendent de la fonction. Le verbe s'accorde avec son sujet, le participe passé avec avoir s'accorde avec le COD placé avant, l'adjectif s'accorde avec le nom qu'il qualifie. Le piège habituel : un sujet placé après le verbe, un « leur » devant un verbe, un complément de durée pris pour un COD.",
+      "## La méthode, pas à pas, le jour de l'épreuve",
+      "- 1. Repérez le verbe conjugué : c'est le pivot de la phrase.",
+      "- 2. Posez « qui est-ce qui ? » devant le verbe : la réponse est le sujet, même s'il est placé après le verbe.",
+      "- 3. Posez « quoi ? » ou « qui ? » juste après le verbe : COD. « À qui ? », « de quoi ? » : COI. « Où ? quand ? comment ? combien de temps ? » : complément circonstanciel.",
+      "- 4. Vérifiez par un test : remplacez le groupe par un pronom (le, la, les pour un COD ; lui, leur, en, y pour un COI), ou essayez de le supprimer et de le déplacer (un complément circonstanciel le supporte).",
+      "- 5. Seulement alors, faites l'accord.",
+      "> Pour retenir : NATURE = qui je suis ; FONCTION = ce que je fais. Un même acteur, le mot, joue des rôles différents selon la scène, la phrase.",
+      "! Barème +1 / 0 / −1 : si, après vos tests, il reste deux réponses possibles sans aucun indice, répondre au hasard rapporte en moyenne 0 point (une chance sur deux de gagner 1, une sur deux de perdre 1). Avec trois options restantes, le pari coûte en moyenne des points : abstenez-vous."
+     ],
+     "fond": [
+      "## Notion 1 : la nature, carte d'identité du mot",
+      "Règle : la nature d'un mot est sa classe grammaticale. Elle figure dans le dictionnaire et ne change pas d'une phrase à l'autre, sauf pour quelques mots à plusieurs emplois (notion 2).",
+      "- Mots variables : le nom, le déterminant (le, un, ce, mon, chaque, quelques), l'adjectif qualificatif, le pronom (il, que, dont, celui-ci), le verbe.",
+      "- Mots invariables : l'adverbe (vite, très, hier, rarement), la préposition (à, de, dans, pour, sans, en), la conjonction de coordination (mais, ou, et, donc, or, ni, car), la conjonction de subordination (que, quand, si, lorsque, puisque), l'interjection.",
+      "Pourquoi distinguer variable et invariable ? Parce qu'un mot invariable ne s'accorde jamais : dès que vous avez reconnu un adverbe ou une préposition, la question de l'accord disparaît.",
+      "> Pour retenir : les sept conjonctions de coordination tiennent dans la phrase « Mais où est donc Ornicar ? » : mais, ou, et, donc, or, ni, car.",
+      "~ Analyse pas à pas : « Hier, les agents du Trésor ont vérifié très soigneusement chaque bordereau. » Hier : adverbe (temps). Les : déterminant. Agents : nom. Du : préposition « de » contractée avec l'article « le ». Trésor : nom. Ont vérifié : verbe. Très, soigneusement : adverbes. Chaque : déterminant. Bordereau : nom. Seuls les mots variables (déterminants, noms, verbe) posent une question d'accord.",
+      "? Donnez la nature de chaque mot de « Le préfet de Bouaké parle rarement aux journalistes ». || Le : déterminant ; préfet : nom ; de : préposition ; Bouaké : nom propre ; parle : verbe ; rarement : adverbe, donc invariable ; aux : préposition « à » contractée avec l'article « les » ; journalistes : nom. Méthode : repérez d'abord le verbe, puis classez les mots autour de lui.",
+      "## Notion 2 : les mots à double emploi, cibles favorites des QCM",
+      "Règle : certains mots changent de nature selon leur emploi. Pour trancher, on utilise un test de remplacement.",
+      "~ « Que » : conjonction de subordination dans « Je pense que tu as raison » (il relie deux propositions sans rien remplacer) ; pronom relatif dans « le dossier que j'ai lu » (il remplace « le dossier », son antécédent).",
+      "~ « Leur » : pronom personnel devant un verbe, toujours invariable (« Je leur écris ») ; déterminant possessif devant un nom, il s'accorde (« leurs dossiers »).",
+      "> Pour retenir : si l'on peut remplacer « leur » par « lui » (« Je lui écris »), c'est le pronom, et il ne prend jamais de « s ».",
+      "~ « Même » : adverbe invariable quand il signifie « aussi, jusqu'à » (« Même les candidats libres ont composé ») ; adjectif variable quand il signifie « identique » ou qu'il est joint à un pronom (« les mêmes épreuves », « elles-mêmes »).",
+      "~ « Si » : conjonction de subordination quand il exprime une condition (« Si le dossier est complet, il sera instruit ») ; adverbe d'intensité quand on peut le remplacer par « tellement » (« Ce dossier est si complet que… »). « En » : préposition devant un nom (« en Côte d'Ivoire ») ; pronom devant un verbe, quand il remplace « de cela » (« J'en parle au directeur »).",
+      "? Dans « Les contrôleurs eux-mêmes ont relevé les mêmes erreurs », justifiez l'accord des deux « même ». || Les deux sont adjectifs, donc variables. Le premier est joint par un trait d'union au pronom « eux » : il s'accorde avec lui (pluriel). Le second signifie « identiques » et s'accorde avec « erreurs » (pluriel).",
+      "? « Le délai était si court que plusieurs dossiers ont été rejetés. » Quelle est la nature de « si » ? || Adverbe d'intensité, invariable : on peut le remplacer par « tellement » (« le délai était tellement court »). Ce n'est pas une conjonction, car il n'introduit aucune condition.",
+      "## Notion 3 : les fonctions autour du verbe",
+      "- Sujet : il fait ou subit l'action et commande l'accord du verbe. Question : « qui est-ce qui ? ».",
+      "- COD (complément d'objet direct) : construit sans préposition, remplaçable par le, la, les. « Il signe la note » → « il la signe ».",
+      "- COI (complément d'objet indirect) : introduit par une préposition imposée par le verbe, remplaçable par lui, leur, en, y. « Il obéit à son supérieur » → « il lui obéit ».",
+      "- Attribut du sujet : relié au sujet par un verbe d'état (être, paraître, sembler, devenir, rester, demeurer). Attribut du COD : il qualifie le COD avec des verbes comme nommer, élire, juger, rendre.",
+      "Pourquoi ces fonctions comptent-elles ? Parce qu'elles commandent les accords : le verbe suit son sujet, et l'attribut s'accorde avec le mot qu'il qualifie.",
+      "! Le sujet inversé. Dans « Dans la salle entrent les membres du jury », qui est-ce qui entre ? les membres du jury : le sujet est placé après le verbe, et le verbe est au pluriel.",
+      "~ Attribut ou COD ? « Elle devient magistrate » : « devenir » est un verbe d'état, et « magistrate » désigne la même personne que le sujet : attribut du sujet. « Elle rencontre une magistrate » : deux personnes différentes, « une magistrate » est le COD (« elle la rencontre »).",
+      "? Trouvez le sujet de « Que décident les membres de la commission ? » et justifiez l'accord du verbe. || Qui est-ce qui décide ? les membres de la commission : c'est le sujet, inversé dans la question. Le noyau du groupe est « membres », au pluriel : « décident » prend donc la marque du pluriel.",
+      "## Notion 4 : COD ou complément circonstanciel ? Le piège des compléments de mesure",
+      "Règle : avec des verbes comme durer, courir, coûter, peser, vivre ou marcher, le complément qui répond à « combien ? » ou « combien de temps ? » est un complément circonstanciel de mesure, pas un COD.",
+      "Pourquoi est-ce important ? Parce que le participe passé conjugué avec avoir ne s'accorde qu'avec un COD placé avant lui. Un complément de mesure placé avant le participe ne provoque donc aucun accord.",
+      "~ « Les trois heures que la réunion a duré » : la réunion a duré combien de temps ? trois heures. « Que » reprend un complément de durée, pas un COD : « duré » reste invariable. À l'inverse, « les efforts que ce projet m'a coûtés » : ici « coûter » signifie « causer » et « que » est un vrai COD, d'où l'accord.",
+      "? Accordez si nécessaire : « Les vingt minutes qu'il a (couru) l'ont épuisé. » || « Couru » reste invariable : il a couru combien de temps ? vingt minutes. « Que » reprend un complément circonstanciel de durée, pas un COD, donc pas d'accord.",
+      "## Notion 5 : les fonctions autour du nom",
+      "- Épithète : adjectif placé directement à côté du nom, sans verbe (« le rapport annuel »).",
+      "- Épithète détachée ou apposition : groupe séparé par des virgules (« Le directeur, inquiet, relit le rapport »).",
+      "- Complément du nom : il précise un nom, souvent avec « de » (« la réforme du code »).",
+      "> Pour retenir : l'épithète est collée au nom ; l'attribut passe par un verbe d'état.",
+      "? « La séance publique semble longue. » Quelle est la fonction de « publique », puis de « longue » ? || « Publique » est épithète de « séance » : il est collé au nom, sans verbe. « Longue » est attribut du sujet : il est relié à « la séance » par le verbe d'état « sembler ». Les deux s'accordent avec « séance » (féminin singulier)."
+     ],
+     "retenir": [
+      "Nature = ce qu'est le mot ; fonction = ce qu'il fait dans la phrase.",
+      "Un mot invariable (adverbe, préposition, conjonction) ne s'accorde jamais.",
+      "Conjonctions de coordination : mais, ou, et, donc, or, ni, car (« Mais où est donc Ornicar ? »).",
+      "« Leur » remplaçable par « lui » est un pronom invariable ; devant un nom, c'est un déterminant qui s'accorde.",
+      "« Si » remplaçable par « tellement » est un adverbe d'intensité ; « si » de condition est une conjonction.",
+      "Questions au verbe : qui est-ce qui ? (sujet), quoi ? (COD), à qui ? de quoi ? (COI).",
+      "Avec durer, courir, coûter, peser, le complément de mesure n'est pas un COD : pas d'accord du participe.",
+      "L'épithète est collée au nom ; l'attribut lui est relié par un verbe d'état."
+     ],
+     "exo": {
+      "tag": "niv-fr04",
+      "n": 10
+     }
     }
    ],
    "questions": [
@@ -11887,6 +11963,510 @@
       "t": "FMI, Directory of Economic, Commodity and Development Organizations : BOAD",
       "u": "https://www.imf.org/external/np/sec/decdo/boad.htm"
      }
+    },
+    {
+     "id": "c20261205-de01-01",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Dans un cas pratique de droits de l'enfant, quelle étape vient juste après le résumé des faits utiles ?",
+     "o": [
+      "Énoncer la solution",
+      "Poser la question de droit",
+      "Citer tous les textes connus sur l'enfance",
+      "Rédiger la conclusion générale"
+     ],
+     "a": 1,
+     "e": "La méthode du cas pratique suit cinq étapes : faits, question de droit, règle, application, solution. La question de droit transforme les faits en problème juridique à résoudre.",
+     "ed": [
+      "La solution vient en dernier : on ne peut conclure avant d'avoir posé la question et appliqué la règle.",
+      null,
+      "Réciter tous les textes sans question précise donne une copie hors sujet ; on ne cite que la règle utile, après la question de droit.",
+      "La conclusion arrive à la fin, après l'application de la règle aux faits."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-de01-02",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Cas pratique : un garçon de 15 ans a été frappé par un adulte du quartier. Comment qualifier d'abord sa situation ?",
+     "o": [
+      "Enfant en conflit avec la loi",
+      "Enfant émancipé",
+      "Enfant victime",
+      "Enfant sans aucune protection juridique"
+     ],
+     "a": 2,
+     "e": "Il a subi une infraction commise par un adulte : il est enfant victime. La qualification (en danger, victime, en conflit avec la loi) commande la réponse juridique, ici protection et assistance.",
+     "ed": [
+      "Il n'est pas l'auteur présumé d'une infraction : il ne peut être qualifié d'enfant en conflit avec la loi.",
+      "Rien dans les faits ne parle d'émancipation : ce n'est pas la question posée par le cas.",
+      null,
+      "Tout enfant bénéficie de la protection du droit ; la qualification sert justement à trouver laquelle s'applique."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-de01-03",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Une fillette de 9 ans, non scolarisée, est laissée seule plusieurs jours sans nourriture par ses parents. Quelle qualification retenir en premier ?",
+     "o": [
+      "Enfant en danger",
+      "Enfant en conflit avec la loi",
+      "Enfant auteur d'une faute civile",
+      "Situation sans portée juridique"
+     ],
+     "a": 0,
+     "e": "Sa santé, sa sécurité et son éducation sont menacées : c'est la définition de l'enfant en danger, qui appelle des mesures de protection guidées par l'intérêt supérieur de l'enfant.",
+     "ed": [
+      null,
+      "Elle n'a commis aucune infraction : la qualification de conflit avec la loi est exclue.",
+      "Les faits ne décrivent aucune faute de l'enfant ; ce sont les adultes qui manquent à leurs devoirs.",
+      "L'abandon d'un enfant sans soins est précisément ce que le droit de la protection de l'enfance veut empêcher."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-de01-04",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Pourquoi faut-il qualifier la situation de l'enfant avant de chercher la règle applicable ?",
+     "o": [
+      "Pour allonger l'introduction",
+      "Parce que le correcteur n'en lit que la première ligne",
+      "Parce que cela dispense de citer des textes",
+      "Parce que la réponse juridique en dépend : protection pour l'enfant en danger ou victime, justice adaptée pour l'enfant en conflit avec la loi"
+     ],
+     "a": 3,
+     "e": "La qualification oriente toute la suite : on ne mobilise pas les mêmes règles ni les mêmes mesures pour un enfant en danger, un enfant victime ou un enfant en conflit avec la loi.",
+     "ed": [
+      "La qualification n'est pas un remplissage : elle conditionne le choix de la règle.",
+      "Le correcteur lit toute la copie ; la qualification compte parce qu'elle oriente le raisonnement.",
+      "Après la qualification, il faut encore énoncer la règle exacte : elle ne dispense jamais de citer les textes.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-de01-05",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Sujet : « La protection de l'enfant contre l'exploitation économique est-elle effective ? » Quel intitulé de première partie est le mieux construit ?",
+     "o": [
+      "I. Les textes",
+      "I. Une protection solidement affirmée par les textes",
+      "I. Généralités sur l'enfant",
+      "I. Première partie"
+     ],
+     "a": 1,
+     "e": "Un bon intitulé répond déjà à la question posée : « une protection solidement affirmée par les textes » annonce la thèse, que la deuxième partie nuancera (une effectivité encore limitée).",
+     "ed": [
+      "« Les textes » est un simple thème : il ne dit rien de la réponse au sujet.",
+      null,
+      "« Généralités » annonce un exposé descriptif hors problématique, que le correcteur sanctionne.",
+      "Un intitulé purement numéroté ne transmet aucune idée au correcteur."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-de01-06",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Dans l'introduction d'une dissertation de droits de l'enfant, quel élément précède immédiatement l'annonce du plan ?",
+     "o": [
+      "L'accroche",
+      "La définition des termes",
+      "La problématique",
+      "La conclusion partielle"
+     ],
+     "a": 2,
+     "e": "Ordre de l'introduction : accroche, définitions, intérêt du sujet, problématique, annonce du plan. Le plan s'annonce juste après la problématique, puisqu'il y répond.",
+     "ed": [
+      "L'accroche ouvre l'introduction : elle est au début, pas juste avant le plan.",
+      "Les définitions viennent tôt, après l'accroche, pour délimiter le sujet.",
+      null,
+      "Il n'y a pas de conclusion partielle dans l'introduction ; les conclusions viennent à la fin des développements."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-de01-07",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Comment doit se terminer la résolution d'un cas pratique de droits de l'enfant ?",
+     "o": [
+      "Par une solution claire qui répond à la question de droit posée",
+      "Par une citation littéraire",
+      "Par une liste de questions laissées ouvertes",
+      "Par le rappel de tous les faits"
+     ],
+     "a": 0,
+     "e": "La dernière étape du cas pratique est la solution : une réponse nette à la question de droit, tirée de l'application de la règle aux faits (par exemple une mesure de protection).",
+     "ed": [
+      null,
+      "Une citation littéraire n'apporte aucune solution juridique ; elle convient à l'accroche d'une dissertation, pas à la fin d'un cas pratique.",
+      "Laisser la question ouverte, c'est ne pas répondre : le correcteur attend une solution.",
+      "Les faits se résument au début ; les répéter à la fin n'ajoute rien au raisonnement."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-de01-08",
+     "m": "denf",
+     "tag": "niv-de01",
+     "q": "Cas pratique : un garçon de 14 ans est surpris en train de voler, sur ordre d'un adulte qui le loge et l'exploite. Quelle démarche est la plus complète ?",
+     "o": [
+      "Le qualifier uniquement d'enfant en conflit avec la loi et s'arrêter là",
+      "Ignorer le vol, puisqu'il est mineur",
+      "Examiner à la fois le conflit avec la loi et sa situation de danger et de victime, l'intérêt supérieur de l'enfant guidant la réponse",
+      "Traiter seulement la responsabilité de l'adulte"
+     ],
+     "a": 2,
+     "e": "Une même situation peut cumuler plusieurs qualifications : auteur présumé d'un vol, l'enfant est aussi exploité, donc victime et en danger. L'intérêt supérieur de l'enfant commande de traiter les deux aspects.",
+     "ed": [
+      "S'arrêter au vol oublie l'exploitation : c'est le piège classique du cas pratique, une qualification incomplète.",
+      "Être mineur ne fait pas disparaître le vol ; la réponse doit seulement être adaptée à son âge.",
+      null,
+      "La responsabilité de l'adulte compte, mais le cas porte d'abord sur la situation juridique de l'enfant."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-01",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Sujet : « Le recrutement des fonctionnaires ». Dans quelle famille de règles du statut puiser l'essentiel du plan ?",
+     "o": [
+      "La discipline",
+      "La carrière",
+      "Les droits et obligations",
+      "L'accès à la fonction publique"
+     ],
+     "a": 3,
+     "e": "Le recrutement (concours, conditions, stage, titularisation) relève de l'accès. Classer le sujet dans l'une des quatre familles (accès, carrière, droits et obligations, discipline) donne la matière du plan.",
+     "ed": [
+      "La discipline concerne les fautes et les sanctions d'un agent déjà en fonction, pas son recrutement.",
+      "La carrière commence après l'entrée : grades, avancement, positions.",
+      "Les droits et obligations s'appliquent à l'agent en fonction ; le recrutement les précède.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-02",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Le passage d'un fonctionnaire à un grade supérieur relève de quelle famille de règles ?",
+     "o": [
+      "La carrière",
+      "L'accès",
+      "La discipline",
+      "Les obligations"
+     ],
+     "a": 0,
+     "e": "Les grades et l'avancement font partie du déroulement de la carrière, avec les catégories, les emplois et les positions.",
+     "ed": [
+      null,
+      "L'accès règle l'entrée dans la fonction publique, pas la progression d'un agent déjà titulaire.",
+      "La discipline traite des fautes et des sanctions, non de la promotion.",
+      "Les obligations sont des devoirs de l'agent ; l'avancement est un élément de carrière."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-03",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Avant qu'une sanction soit prononcée, l'agent bénéficie de garanties de procédure. Dans quelle partie d'une copie les traiter ?",
+     "o": [
+      "Dans l'accès",
+      "Dans la carrière",
+      "Dans la discipline",
+      "Dans la rémunération"
+     ],
+     "a": 2,
+     "e": "Les garanties de procédure accompagnent le pouvoir disciplinaire : la famille « discipline » réunit fautes, sanctions et garanties.",
+     "ed": [
+      "L'accès concerne le recrutement ; aucune sanction n'y est en cause.",
+      "La carrière regroupe grades, avancement et positions, pas les procédures de sanction.",
+      null,
+      "La rémunération est un droit de l'agent, sans lien avec les garanties disciplinaires."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-04",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Un agent d'état civil refuse de servir un usager à cause des opinions politiques qu'il lui prête. Quelle obligation est d'abord en cause ?",
+     "o": [
+      "L'obéissance hiérarchique",
+      "La neutralité et l'égalité de traitement des usagers",
+      "La discrétion professionnelle",
+      "L'assiduité"
+     ],
+     "a": 1,
+     "e": "Le service public doit traiter tous les usagers de la même manière, quelles que soient leurs opinions : refuser un usager pour ce motif viole la neutralité et l'égalité de traitement.",
+     "ed": [
+      "Aucun ordre d'un supérieur n'est en cause dans les faits.",
+      null,
+      "La discrétion porte sur les informations du service ; ici, c'est le refus de servir qui pose problème.",
+      "L'agent est présent à son poste : ce n'est pas une question d'assiduité."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-05",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Une agente raconte à un ami le contenu d'un dossier confidentiel traité par son service. Quelle obligation a-t-elle méconnue ?",
+     "o": [
+      "La réserve",
+      "La neutralité",
+      "L'obéissance hiérarchique",
+      "La discrétion professionnelle"
+     ],
+     "a": 3,
+     "e": "La discrétion professionnelle interdit de divulguer les faits et documents dont l'agent a connaissance dans l'exercice de ses fonctions. À ne pas confondre avec la réserve, qui concerne la manière d'exprimer ses opinions.",
+     "ed": [
+      "La réserve vise l'expression mesurée des opinions ; ici, ce sont des informations du service qui sont révélées.",
+      "La neutralité concerne l'égalité de traitement des usagers, pas la divulgation d'informations.",
+      "Aucun ordre hiérarchique n'a été désobéi dans les faits.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-06",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Sujet : « Les droits du fonctionnaire sont-ils sans limites ? » Quel plan répond le mieux à la question ?",
+     "o": [
+      "I. Des droits réels garantis à l'agent ; II. Des droits encadrés par les obligations du service",
+      "I. La loi ; II. Le décret",
+      "I. Historique ; II. Droit comparé",
+      "I. Les droits ; II. Conclusion"
+     ],
+     "a": 0,
+     "e": "Les intitulés doivent répondre à la question : des droits réels (thèse), mais limités par les obligations et l'intérêt du service (nuance). Le plan articule ainsi deux idées.",
+     "ed": [
+      null,
+      "Un plan par textes est descriptif : il ne répond pas à la question des limites.",
+      "Un plan historique et comparatif sort du sujet, centré sur le droit ivoirien en vigueur.",
+      "Une conclusion n'est pas une partie : le plan doit compter deux parties de fond."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-07",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Le frère d'un agent soumissionne à un marché que le service de cet agent instruit. Quelle conduite est conforme à la déontologie ?",
+     "o": [
+      "Instruire le dossier sans rien dire, puisqu'il sera impartial",
+      "Informer sa hiérarchie et ne pas participer à l'instruction de ce dossier",
+      "Favoriser son frère s'il est le moins cher",
+      "Demander à son frère de retirer son offre sans prévenir personne"
+     ],
+     "a": 1,
+     "e": "C'est une situation de conflit d'intérêts : la prévention exige de le signaler à la hiérarchie et de s'écarter du dossier, pour que l'impartialité du service ne puisse être mise en doute.",
+     "ed": [
+      "L'impartialité doit aussi être apparente : se taire expose l'agent et le service à la suspicion.",
+      null,
+      "Favoriser un proche viole la probité, même si l'offre paraît avantageuse.",
+      "Agir en secret ne règle pas le conflit d'intérêts ; la transparence envers la hiérarchie est la règle."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-sf01-08",
+     "m": "sfp",
+     "tag": "niv-sf01",
+     "q": "Dans un cas pratique de déontologie, à quoi sert l'étape « application de la règle aux faits » ?",
+     "o": [
+      "À recopier l'énoncé",
+      "À montrer, élément par élément, que les faits remplissent ou non les conditions de la règle",
+      "À donner son opinion personnelle sur l'agent",
+      "À citer le plus grand nombre d'articles possible"
+     ],
+     "a": 1,
+     "e": "Appliquer, c'est confronter chaque fait utile à la règle énoncée (probité, réserve, discrétion…) pour justifier la solution. C'est l'étape qui rapporte le plus de points.",
+     "ed": [
+      "Recopier l'énoncé n'est pas raisonner : les faits se résument au début, sans les déformer.",
+      null,
+      "L'opinion personnelle n'a pas sa place : la solution se déduit de la règle.",
+      "Accumuler des articles sans les relier aux faits ne démontre rien."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-01",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Épreuve d'OPAJ de 3 heures : combien de temps la méthode conseille-t-elle de consacrer à l'analyse et au plan détaillé ?",
+     "o": [
+      "5 minutes",
+      "2 heures",
+      "45 minutes",
+      "Aucun, il faut rédiger tout de suite"
+     ],
+     "a": 2,
+     "e": "Répartition conseillée en 3 heures : 45 minutes d'analyse et de plan détaillé, 2 heures de rédaction, 15 minutes de relecture. Un plan solide évite les hors-sujets.",
+     "ed": [
+      "5 minutes ne suffisent pas pour définir les termes, problématiser et construire un plan détaillé.",
+      "2 heures, c'est le temps de la rédaction, pas celui du plan.",
+      null,
+      "Rédiger sans plan conduit à une copie désordonnée, que le correcteur sanctionne."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-02",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Le sous-préfet relève de quelle forme d'administration ?",
+     "o": [
+      "L'administration décentralisée",
+      "L'administration déconcentrée de l'État",
+      "Le pouvoir judiciaire",
+      "Le Parlement"
+     ],
+     "a": 1,
+     "e": "Le sous-préfet, comme le préfet, représente l'État sur le territoire : c'est l'administration déconcentrée, qui rapproche l'État des usagers sans créer de collectivité autonome.",
+     "ed": [
+      "La décentralisation confie des compétences à des collectivités dotées d'organes élus (régions, communes) ; le sous-préfet est un agent de l'État.",
+      null,
+      "Le sous-préfet n'est pas un juge : il appartient à l'administration.",
+      "Le Parlement vote la loi ; le sous-préfet est un représentant de l'exécutif."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-03",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Un conseil régional élu adopte le budget de sa région. Quel mode d'organisation administrative illustre ce cas ?",
+     "o": [
+      "La décentralisation",
+      "La déconcentration",
+      "La centralisation pure",
+      "La séparation des pouvoirs"
+     ],
+     "a": 0,
+     "e": "Une région dotée d'organes élus qui gèrent ses propres affaires illustre la décentralisation, autonomie encadrée par le contrôle de l'État.",
+     "ed": [
+      null,
+      "La déconcentration concerne les agents de l'État (préfets, sous-préfets), non des élus locaux.",
+      "En centralisation pure, tout serait décidé par l'administration centrale, pas par un conseil élu.",
+      "La séparation des pouvoirs répartit les fonctions entre exécutif, législatif et judiciaire ; elle ne décrit pas l'autonomie locale."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-04",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Dans la grille « qui décide, qui exécute, qui contrôle et juge », quel volet de l'OPAJ correspond à « qui exécute » ?",
+     "o": [
+      "Le volet politique",
+      "Le volet judiciaire",
+      "Aucun volet",
+      "Le volet administratif"
+     ],
+     "a": 3,
+     "e": "L'administration (centrale, déconcentrée, décentralisée) met en œuvre les décisions : c'est le volet « qui exécute ». Le politique décide, la justice contrôle et juge.",
+     "ed": [
+      "Le volet politique correspond à « qui décide ».",
+      "Le volet judiciaire correspond à « qui contrôle et juge ».",
+      "Les trois volets couvrent toute la grille : l'exécution relève bien de l'un d'eux.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-05",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Dans une copie d'OPAJ, dans quel volet présenter le Sénat ?",
+     "o": [
+      "Le volet administratif",
+      "Le volet judiciaire",
+      "Le volet politique, au sein du Parlement",
+      "Il n'entre dans aucun volet"
+     ],
+     "a": 2,
+     "e": "Le Sénat forme le Parlement avec l'Assemblée nationale : il relève du volet politique, celui des institutions qui décident.",
+     "ed": [
+      "Le Sénat n'est pas un service administratif : c'est une chambre du Parlement.",
+      "Le Sénat ne juge pas les litiges : il n'appartient pas au volet judiciaire.",
+      null,
+      "Le Sénat est une institution de la Constitution de 2016 : il a toute sa place dans l'OPAJ."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-06",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Lequel de ces éléments est l'intrus parmi les échelons de l'administration déconcentrée ?",
+     "o": [
+      "La préfecture",
+      "La sous-préfecture",
+      "Le représentant de l'État dans le département",
+      "La commune"
+     ],
+     "a": 3,
+     "e": "La commune est une collectivité décentralisée, dotée d'organes élus ; les trois autres sont des échelons par lesquels l'État lui-même se rapproche du territoire.",
+     "ed": [
+      "La préfecture est un échelon déconcentré de l'État.",
+      "La sous-préfecture est aussi un échelon déconcentré.",
+      "Le représentant de l'État dans le département est un agent déconcentré.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-07",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Épreuve d'OPAJ d'une heure : quelle longueur viser pour la conclusion ?",
+     "o": [
+      "Deux ou trois phrases qui répondent à la problématique",
+      "Une page entière",
+      "Aucune conclusion, faute de temps",
+      "Un nouveau développement en deux parties"
+     ],
+     "a": 0,
+     "e": "En une heure, la conclusion reste brève : deux ou trois phrases qui répondent à la problématique, en gardant les 5 dernières minutes pour la relecture.",
+     "ed": [
+      null,
+      "Une page de conclusion déséquilibre la copie et prend le temps de la relecture.",
+      "Une copie sans conclusion paraît inachevée : quelques phrases suffisent.",
+      "La conclusion ne relance pas un développement : elle répond à la problématique."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261205-op01-08",
+     "m": "opaj",
+     "tag": "niv-op01",
+     "q": "Un litige oppose une commune à une entreprise sur un marché public. Quelle analyse relie correctement les trois volets de l'OPAJ ?",
+     "o": [
+      "Seul le volet politique est concerné",
+      "Décision de la commune (administration décentralisée), contrôle de l'État (tutelle), litige porté devant le juge administratif",
+      "Le litige relève uniquement du préfet, qui le tranche",
+      "La commune juge elle-même le litige"
+     ],
+     "a": 1,
+     "e": "Relier les volets, c'est montrer qui décide (la commune), qui contrôle (l'État, par la tutelle) et qui juge (le juge administratif). C'est l'analyse transversale attendue en OPAJ.",
+     "ed": [
+      "Le cas met en jeu l'administration et la justice, pas seulement le pouvoir politique.",
+      null,
+      "Le préfet exerce un contrôle, mais il ne tranche pas les litiges : c'est le rôle du juge.",
+      "Une partie au litige ne peut pas en être le juge : c'est un principe d'impartialité."
+     ],
+     "verif": "methode"
     }
    ],
    "sujets": []
