@@ -14061,6 +14061,582 @@
       "t": "PIIE, « What is the Washington Consensus? »",
       "u": "https://www.piie.com/blogs/realtime-economic-issues-watch/what-washington-consensus"
      }
+    },
+    {
+     "id": "c20261206-oj02-13",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Selon l'article 1er de la loi n° 2025-219, quelles juridictions exercent le contrôle des finances publiques ?",
+     "o": [
+      "Le Conseil d'État et les tribunaux administratifs",
+      "Les cours d'appel et les tribunaux de première instance",
+      "La Cour des comptes et les chambres régionales des comptes",
+      "Le tribunal des conflits"
+     ],
+     "a": 2,
+     "e": "L'article 1er distingue quatre ensembles : judiciaire, administratif, contrôle des finances publiques (Cour des comptes et chambres régionales des comptes) et tribunal des conflits.",
+     "ed": [
+      "Ils rendent la justice en matière administrative, non le contrôle des finances publiques.",
+      "Ils rendent la justice en matière civile, commerciale et pénale.",
+      null,
+      "Il tranche les conflits de compétence entre l'ordre judiciaire et l'ordre administratif."
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-oj02-14",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Laquelle de ces juridictions N'EST PAS une juridiction suprême au sens de l'article 11 de la loi n° 2025-219 ?",
+     "o": [
+      "La Cour de cassation",
+      "La cour d'appel d'Abidjan",
+      "Le tribunal des conflits",
+      "La Cour des comptes"
+     ],
+     "a": 1,
+     "e": "L'article 11 énumère quatre juridictions suprêmes, compétentes sur tout le territoire : Cour de cassation, Conseil d'État, Cour des comptes et tribunal des conflits. Une cour d'appel est une juridiction du second degré (article 12).",
+     "ed": [
+      "Elle figure parmi les juridictions suprêmes de l'article 11.",
+      null,
+      "Il figure parmi les juridictions suprêmes de l'article 11, malgré son nom de « tribunal ».",
+      "Elle figure parmi les juridictions suprêmes de l'article 11."
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-oj02-15",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Par quel acte les vacances judiciaires sont-elles fixées selon la loi n° 2025-219 ?",
+     "o": [
+      "Par une loi votée chaque année",
+      "Par l'assemblée générale de la Cour de cassation",
+      "Par décret du Président de la République",
+      "Par arrêté du ministre de la Justice"
+     ],
+     "a": 3,
+     "e": "L'article 4 confie au ministre de la Justice la fixation des vacances judiciaires par arrêté ; des audiences de vacation se tiennent au moins une fois par quinzaine pour les affaires pénales et urgentes.",
+     "ed": [
+      "La loi ne renvoie pas à une loi annuelle : elle désigne le ministre de la Justice.",
+      "L'assemblée générale règle le service des audiences, pas les vacances judiciaires.",
+      "L'acte prévu est un arrêté ministériel, non un décret.",
+      null
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-oj02-16",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Selon l'article 9 de la loi n° 2025-219, quel organe exerce la surveillance de la Cour de cassation, du Conseil d'État et de la Cour des comptes ?",
+     "o": [
+      "Le Conseil supérieur de la magistrature",
+      "L'Inspection générale des services judiciaires et pénitentiaires",
+      "Le ministre de la Justice seul",
+      "Le tribunal des conflits"
+     ],
+     "a": 0,
+     "e": "L'article 9 partage la surveillance : l'Inspection générale des services judiciaires et pénitentiaires pour les cours d'appel, les tribunaux et leurs parquets ; le Conseil supérieur de la magistrature pour les trois juridictions suprêmes.",
+     "ed": [
+      null,
+      "Elle surveille les cours d'appel, les tribunaux de première instance et les parquets, pas les juridictions suprêmes.",
+      "La loi confie cette surveillance au Conseil supérieur de la magistrature, non au ministre.",
+      "Le tribunal des conflits juge les conflits de compétence ; il ne surveille aucune juridiction."
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-oj02-17",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Qui compose le ministère public près une cour d'appel selon l'article 13 de la loi n° 2025-219 ?",
+     "o": [
+      "Le premier président et les conseillers",
+      "Le procureur de la République et ses substituts",
+      "Le procureur général, les avocats généraux et les substituts du procureur général",
+      "Les juges d'instruction et les juges des enfants"
+     ],
+     "a": 2,
+     "e": "Près la cour d'appel, le ministère public comprend le procureur général, les avocats généraux et les substituts du procureur général (article 13 de la loi n° 2025-219).",
+     "ed": [
+      "Ce sont des magistrats du siège de la cour, non du ministère public.",
+      "Ce ne sont pas les magistrats que l'article 13 énumère pour le parquet général de la cour d'appel.",
+      null,
+      "Ce sont des magistrats du siège, non des membres du ministère public."
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-oj02-18",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Un tribunal de première instance tient une audience solennelle avec deux magistrats du siège et sans représentant du parquet. Que dit la loi n° 2025-219 ?",
+     "o": [
+      "L'audience est régulière, car l'audience solennelle n'a pas de composition imposée",
+      "L'audience est irrégulière : il faut au moins trois magistrats et la présence du ministère public est obligatoire",
+      "L'audience est régulière si le président la préside",
+      "Seule l'absence du parquet pose problème, deux magistrats suffisent"
+     ],
+     "a": 1,
+     "e": "L'article 33 exige pour l'audience solennelle au moins trois magistrats et précise que « la présence du ministère public est obligatoire ». Les deux conditions manquent ici.",
+     "ed": [
+      "La loi impose précisément une composition : trois magistrats au moins et le ministère public.",
+      null,
+      "La présidence ne remplace ni le troisième magistrat ni le parquet.",
+      "Deux magistrats ne suffisent pas : l'article 33 en exige trois au moins."
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-oj02-19",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Quel quorum la loi n° 2025-219 exige-t-elle pour que l'assemblée générale d'un tribunal délibère valablement ?",
+     "o": [
+      "La moitié des membres",
+      "La totalité des membres",
+      "Le président et le procureur seulement",
+      "Les deux tiers des membres"
+     ],
+     "a": 3,
+     "e": "L'article 34 fixe le quorum de l'assemblée générale aux deux tiers de ses membres ; le parquet participe aux délibérations sur l'organisation et la discipline.",
+     "ed": [
+      "La moitié est insuffisante : la loi exige les deux tiers.",
+      "La loi n'exige pas l'unanimité de présence.",
+      "Deux personnes ne constituent pas une assemblée générale ; le quorum est des deux tiers.",
+      null
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-oj02-20",
+     "m": "oj",
+     "tag": "niv-oj02",
+     "q": "Devant le tribunal de première instance, dans quelle matière la présence du ministère public à l'audience ordinaire est-elle obligatoire selon l'article 35 de la loi n° 2025-219 ?",
+     "o": [
+      "En matière pénale",
+      "En matière commerciale",
+      "En toutes matières, sans exception",
+      "En matière de divorce uniquement"
+     ],
+     "a": 0,
+     "e": "L'article 35, qui pose la collégialité (au moins trois juges) et ses exceptions, prévoit aussi que la présence du ministère public est obligatoire en matière pénale devant le tribunal de première instance : le parquet y exerce l'action publique.",
+     "ed": [
+      null,
+      "La loi vise la matière pénale, où le parquet poursuit, et non la matière commerciale.",
+      "L'obligation porte sur la matière pénale ; la loi ne l'étend pas à toutes les matières.",
+      "Le divorce relève de la matière civile ; l'obligation de l'article 35 vise la matière pénale."
+     ],
+     "src": {
+      "t": "Laws.Africa (CIVLII) – Loi n° 2025-219 portant organisation des juridictions",
+      "u": "https://civlii.laws.africa/en/akn/ci/act/2025/219/fra@2025-06-11/source"
+     }
+    },
+    {
+     "id": "c20261206-de02-13",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "Un candidat écrit : « La CDE, adoptée en 1989, est entrée en vigueur la même année. » Quelle correction faut-il apporter ?",
+     "o": [
+      "Aucune : elle est entrée en vigueur le 20 novembre 1989",
+      "Elle est entrée en vigueur le 2 septembre 1990",
+      "Elle est entrée en vigueur en 2000",
+      "Elle n'est jamais entrée en vigueur"
+     ],
+     "a": 1,
+     "e": "Adoptée le 20 novembre 1989, la CDE est entrée en vigueur le 2 septembre 1990, conformément à son article 49. Ne confondez pas adoption et entrée en vigueur.",
+     "ed": [
+      "Le 20 novembre 1989 est la date d'adoption, non celle de l'entrée en vigueur.",
+      null,
+      "Cette date ne correspond pas à l'entrée en vigueur de la CDE, fixée au 2 septembre 1990.",
+      "La CDE est en vigueur depuis le 2 septembre 1990 (article 49)."
+     ],
+     "src": {
+      "t": "UNICEF – Texte de la Convention relative aux droits de l'enfant",
+      "u": "https://www.unicef.org/fr/convention-droits-enfant/texte-convention"
+     }
+    },
+    {
+     "id": "c20261206-de02-14",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "Selon l'article 21 de la Charte africaine des droits et du bien-être de l'enfant, quel est l'âge minimal du mariage que les lois doivent fixer ?",
+     "o": [
+      "15 ans",
+      "16 ans avec l'accord des parents",
+      "18 ans",
+      "21 ans"
+     ],
+     "a": 2,
+     "e": "L'article 21, alinéa 2, de la Charte interdit le mariage des enfants et la promesse de jeunes filles et garçons en mariage, et impose de spécifier par la loi un âge minimal de 18 ans.",
+     "ed": [
+      "15 ans ferait de nombreux enfants des époux ; la Charte exige 18 ans.",
+      "La Charte ne prévoit pas d'exception par accord parental : l'âge minimal est 18 ans.",
+      null,
+      "La Charte fixe 18 ans, âge qui coïncide avec sa définition de l'enfant (article 2)."
+     ],
+     "src": {
+      "t": "Union africaine – Charte africaine des droits et du bien-être de l'enfant",
+      "u": "https://au.int/sites/default/files/documents/30918-doc-acrwc-fr_0.pdf"
+     }
+    },
+    {
+     "id": "c20261206-de02-15",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "De combien de membres le Comité africain d'experts sur les droits et le bien-être de l'enfant est-il composé selon la Charte africaine ?",
+     "o": [
+      "Onze",
+      "Dix-huit",
+      "Quinze",
+      "Sept"
+     ],
+     "a": 0,
+     "e": "L'article 33 de la Charte dispose que le Comité est composé de onze membres ayant les plus hautes qualités de moralité. Il ne faut pas confondre avec le Comité des droits de l'enfant de l'ONU.",
+     "ed": [
+      null,
+      "Dix-huit ne correspond pas à l'article 33 de la Charte, qui fixe onze membres.",
+      "Quinze ne correspond pas à l'article 33 de la Charte, qui fixe onze membres.",
+      "Sept ne correspond pas à l'article 33 de la Charte, qui fixe onze membres."
+     ],
+     "src": {
+      "t": "Union africaine – Charte africaine des droits et du bien-être de l'enfant",
+      "u": "https://au.int/sites/default/files/documents/30918-doc-acrwc-fr_0.pdf"
+     }
+    },
+    {
+     "id": "c20261206-de02-16",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "D'après l'article 12 de la CDE, à quel enfant les États garantissent-ils le droit d'exprimer librement son opinion sur toute question l'intéressant ?",
+     "o": [
+      "À l'enfant âgé d'au moins 16 ans",
+      "À l'enfant émancipé uniquement",
+      "À tout enfant, quel que soit son âge, son opinion liant le juge",
+      "À l'enfant capable de discernement, son opinion étant prise en considération selon son âge et sa maturité"
+     ],
+     "a": 3,
+     "e": "L'article 12 vise l'enfant « capable de discernement » : il a le droit d'exprimer librement son opinion, et celle-ci est dûment prise en considération eu égard à son âge et à son degré de maturité, sans lier le décideur.",
+     "ed": [
+      "L'article 12 ne fixe aucun âge minimal : il retient le discernement.",
+      "Le droit d'être entendu ne dépend pas de l'émancipation.",
+      "L'opinion de l'enfant est prise en considération, elle ne lie pas le juge ; et le critère est le discernement.",
+      null
+     ],
+     "src": {
+      "t": "UNICEF – Texte de la Convention relative aux droits de l'enfant",
+      "u": "https://www.unicef.org/fr/convention-droits-enfant/texte-convention"
+     }
+    },
+    {
+     "id": "c20261206-de02-17",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "Une coutume locale permet de promettre en mariage une fillette de 12 ans. Quelle disposition de la Charte africaine s'y oppose le plus directement ?",
+     "o": [
+      "L'article 2, qui définit l'enfant",
+      "L'article 21, qui interdit le mariage des enfants et la promesse de jeunes filles et garçons en mariage",
+      "L'article 33, qui crée le Comité",
+      "Aucune : la Charte respecte les coutumes"
+     ],
+     "a": 1,
+     "e": "L'article 21 impose d'abolir les coutumes et pratiques négatives et interdit expressément le mariage des enfants et la promesse de jeunes filles et garçons en mariage.",
+     "ed": [
+      "L'article 2 dit qui est un enfant, mais c'est l'article 21 qui interdit la promesse en mariage.",
+      null,
+      "L'article 33 porte sur la composition du Comité, non sur le mariage.",
+      "La Charte demande au contraire d'abolir les coutumes contraires aux droits de l'enfant (article 21)."
+     ],
+     "src": {
+      "t": "Union africaine – Charte africaine des droits et du bien-être de l'enfant",
+      "u": "https://au.int/sites/default/files/documents/30918-doc-acrwc-fr_0.pdf"
+     }
+    },
+    {
+     "id": "c20261206-de02-18",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "Laquelle de ces affirmations sur l'article 6 de la CDE est exacte ?",
+     "o": [
+      "Il reconnaît à tout enfant un droit inhérent à la vie",
+      "Il fixe l'âge de la majorité à 18 ans",
+      "Il organise l'adoption internationale",
+      "Il crée le Comité des droits de l'enfant"
+     ],
+     "a": 0,
+     "e": "L'article 6 dispose que les États parties reconnaissent que tout enfant a un droit inhérent à la vie et assurent sa survie et son développement ; c'est l'un des quatre principes généraux.",
+     "ed": [
+      null,
+      "La définition de l'enfant figure à l'article 1, et la CDE ne fixe pas la majorité.",
+      "L'adoption relève de l'article 21.",
+      "L'article 6 porte sur le droit à la vie, à la survie et au développement, non sur le Comité."
+     ],
+     "src": {
+      "t": "UNICEF – Texte de la Convention relative aux droits de l'enfant",
+      "u": "https://www.unicef.org/fr/convention-droits-enfant/texte-convention"
+     }
+    },
+    {
+     "id": "c20261206-de02-19",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "Une école publique refuse d'inscrire un enfant étranger au seul motif de sa nationalité. Quel principe général de la CDE est d'abord en cause ?",
+     "o": [
+      "Le droit à l'opinion (article 12)",
+      "Le droit à la vie (article 6)",
+      "La non-discrimination (article 2)",
+      "L'adoption (article 21)"
+     ],
+     "a": 2,
+     "e": "L'article 2 oblige les États à garantir les droits de la Convention à tout enfant relevant de leur juridiction, « sans distinction aucune » : un refus fondé sur la nationalité est une discrimination.",
+     "ed": [
+      "Le cas ne porte pas sur l'audition de l'enfant mais sur une différence de traitement.",
+      "Le droit à la vie n'est pas directement en cause dans un refus d'inscription.",
+      null,
+      "Le cas ne concerne pas l'adoption."
+     ],
+     "src": {
+      "t": "UNICEF – Texte de la Convention relative aux droits de l'enfant",
+      "u": "https://www.unicef.org/fr/convention-droits-enfant/texte-convention"
+     }
+    },
+    {
+     "id": "c20261206-de02-20",
+     "m": "denf",
+     "tag": "niv-de02",
+     "q": "Moussa, 17 ans, se présente comme « adulte » parce qu'il a été émancipé. Au sens de l'article 2 de la Charte africaine, est-il un enfant ?",
+     "o": [
+      "Non, l'émancipation lui donne la majorité",
+      "Oui, car la Charte définit l'enfant par le seul critère d'âge : tout être humain de moins de 18 ans",
+      "Non, la Charte s'efface devant le droit national",
+      "Oui, mais seulement jusqu'à 16 ans"
+     ],
+     "a": 1,
+     "e": "L'article 2 de la Charte définit l'enfant comme tout être humain âgé de moins de 18 ans, sans réserve de majorité anticipée : l'émancipation ne change pas l'âge.",
+     "ed": [
+      "L'émancipation libère de l'autorité parentale, elle ne fait pas atteindre 18 ans.",
+      null,
+      "La Charte ne prévoit pas de réserve de majorité anticipée, contrairement à l'article 1 de la CDE.",
+      "La Charte retient 18 ans, pas 16 ans."
+     ],
+     "src": {
+      "t": "Union africaine – Charte africaine des droits et du bien-être de l'enfant",
+      "u": "https://au.int/sites/default/files/documents/30918-doc-acrwc-fr_0.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-13",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Un projet de loi électorale prévoit que les électeurs voteront à main levée dans chaque quartier. Quel caractère du suffrage, fixé par l'article 52 de la Constitution, est violé ?",
+     "o": [
+      "Le caractère secret",
+      "Le caractère indirect",
+      "Le caractère censitaire",
+      "Le caractère obligatoire"
+     ],
+     "a": 0,
+     "e": "L'article 52 dispose que le suffrage est universel, libre, égal et secret. Voter à main levée rend le choix public : le secret du vote, qui protège l'électeur des pressions, est violé.",
+     "ed": [
+      null,
+      "L'article 52 ne qualifie pas le suffrage d'indirect ; le vote à main levée touche au secret.",
+      "Le suffrage censitaire (fondé sur la fortune) est contraire au caractère universel, non en cause ici.",
+      "L'article 52 ne mentionne pas un caractère obligatoire ; il qualifie le suffrage de libre."
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-14",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Un mouvement armé proclame qu'il exerce désormais la souveraineté au nom de « la vraie nation ». Quelle règle de l'article 50 de la Constitution le condamne ?",
+     "o": [
+      "Aucune : la souveraineté appartient à qui la conquiert",
+      "La souveraineté appartient au Président de la République",
+      "Aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice",
+      "Seul le Parlement peut exercer la souveraineté"
+     ],
+     "a": 2,
+     "e": "L'article 50 pose que la souveraineté appartient au peuple et qu'aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice ; le peuple l'exerce par référendum et par ses représentants élus (article 51).",
+     "ed": [
+      "La Constitution exclut toute appropriation de la souveraineté par la force.",
+      "La souveraineté appartient au peuple, non au Président.",
+      null,
+      "Le peuple l'exerce aussi directement par référendum (article 51) ; le Parlement n'en est pas titulaire."
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-15",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Quelle est la devise de la République de Côte d'Ivoire selon l'article 48 de la Constitution ?",
+     "o": [
+      "Unité, Travail, Progrès",
+      "Union, Discipline, Travail",
+      "Paix, Union, Travail",
+      "Liberté, Égalité, Fraternité"
+     ],
+     "a": 1,
+     "e": "L'article 48 fixe la devise « Union, Discipline, Travail », à côté du drapeau orange, blanc, vert, de l'hymne l'Abidjanaise et du français, langue officielle.",
+     "ed": [
+      "Cette devise n'est pas celle de la Côte d'Ivoire.",
+      null,
+      "« Paix » ne figure pas dans la devise fixée par l'article 48.",
+      "C'est la devise de la République française."
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-16",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Comment l'article 48 de la Constitution décrit-il le drapeau national ?",
+     "o": [
+      "Vert, blanc, orange en bandes horizontales",
+      "Orange, blanc, vert en bandes horizontales",
+      "Orange, blanc, vert en bandes verticales et d'égales dimensions",
+      "Orange et vert avec une étoile blanche"
+     ],
+     "a": 2,
+     "e": "L'emblème national est le drapeau tricolore orange, blanc, vert, en bandes verticales et d'égales dimensions (article 48). Piège fréquent : l'ordre des couleurs et l'orientation des bandes.",
+     "ed": [
+      "L'ordre des couleurs et l'orientation sont inversés.",
+      "Les bandes sont verticales, non horizontales.",
+      null,
+      "Le drapeau ne comporte pas d'étoile : ce sont trois bandes verticales."
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-17",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Selon l'article 53 de la Constitution, l'Exécutif est composé :",
+     "o": [
+      "du Président de la République et du Parlement",
+      "du Président de la République, du Vice-Président de la République et du Gouvernement",
+      "du Gouvernement seul, dirigé par le Premier ministre",
+      "du Président de la République et du Conseil constitutionnel"
+     ],
+     "a": 1,
+     "e": "L'article 53 dispose que l'Exécutif comprend le Président de la République, le Vice-Président de la République et le Gouvernement ; le Président est toutefois seul détenteur du pouvoir exécutif (article 63).",
+     "ed": [
+      "Le Parlement exerce le pouvoir législatif, non l'Exécutif.",
+      null,
+      "Le Gouvernement n'est qu'une composante de l'Exécutif, à côté du Président et du Vice-Président.",
+      "Le Conseil constitutionnel est une juridiction, extérieure à l'Exécutif."
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-18",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Que prévoit l'article 55 de la Constitution sur le mandat du Président de la République ?",
+     "o": [
+      "Il est élu pour sept ans, sans limite de mandats",
+      "Il est élu pour cinq ans et rééligible deux fois",
+      "Il est élu pour quatre ans, renouvelable une fois",
+      "Il est élu pour cinq ans au suffrage universel direct et n'est rééligible qu'une fois"
+     ],
+     "a": 3,
+     "e": "L'article 55 fixe un mandat de cinq ans au suffrage universel direct et précise que le Président n'est rééligible qu'une fois ; le candidat doit avoir au moins trente-cinq ans.",
+     "ed": [
+      "Le mandat est de cinq ans, et la réélection est limitée.",
+      "La réélection n'est permise qu'une fois.",
+      "Le mandat est de cinq ans, non de quatre.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-19",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Selon l'article 56 de la Constitution, quand se tient le second tour de l'élection présidentielle ?",
+     "o": [
+      "Le dernier samedi de novembre de la cinquième année du mandat en cours",
+      "Quinze jours après le premier tour",
+      "Le premier dimanche de décembre",
+      "Le dernier samedi d'octobre de la cinquième année"
+     ],
+     "a": 0,
+     "e": "L'article 56 fixe le premier tour au dernier samedi d'octobre et le second tour au dernier samedi de novembre de la cinquième année du mandat ; seuls les deux candidats arrivés en tête au premier tour y participent.",
+     "ed": [
+      null,
+      "La Constitution fixe une date calendaire, pas un délai de quinze jours.",
+      "Le second tour a lieu un samedi de novembre, non un dimanche de décembre.",
+      "C'est la date du premier tour."
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
+    },
+    {
+     "id": "c20261206-op02-20",
+     "m": "opaj",
+     "tag": "niv-op02",
+     "q": "Le Président de la République peut-il conserver un mandat de député pendant ses fonctions ?",
+     "o": [
+      "Oui, s'il renonce à son indemnité",
+      "Oui, pendant la première année seulement",
+      "Non : l'article 61 rend ses fonctions incompatibles avec tout mandat parlementaire, tout emploi public et toute activité professionnelle",
+      "Non, sauf autorisation de l'Assemblée nationale"
+     ],
+     "a": 2,
+     "e": "L'article 61 pose l'incompatibilité des fonctions de Président de la République avec l'exercice de tout mandat parlementaire, de tout emploi public et de toute activité professionnelle. Elle découle de la séparation des pouvoirs.",
+     "ed": [
+      "L'incompatibilité est absolue ; elle ne dépend pas de l'indemnité.",
+      "La Constitution ne prévoit aucune période transitoire.",
+      null,
+      "Aucune autorisation ne peut lever l'incompatibilité constitutionnelle."
+     ],
+     "src": {
+      "t": "Constitute Project – Constitution de la Côte d'Ivoire (2016, révisée en 2020)",
+      "u": "https://www.constituteproject.org/constitution/Cote_DIvoire_2020.pdf"
+     }
     }
    ],
    "lessons": [
@@ -14508,6 +15084,125 @@
        "u": "https://pubmed.ncbi.nlm.nih.gov/19076480/"
       }
      ]
+    },
+    {
+     "id": "L20261124lo12",
+     "niv": "lo12",
+     "m": "log",
+     "verif": "methode",
+     "titre": "Logique propositionnelle et syllogismes",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez nier correctement une phrase (avec « et », « ou », « tous », « certains »), reconnaître quand une implication « si… alors » est fausse et distinguer contraposée et réciproque.",
+      "= Vous saurez aussi juger en moins d'une minute si la conclusion d'un syllogisme découle vraiment de ses prémisses, sans vous laisser piéger par le bon sens.",
+      "## Ce que demande l'épreuve",
+      "En logique de présélection, le barème est +2 / 0 / −2 : une bonne réponse rapporte deux points, une erreur en retire deux. Les questions de logique verbale prennent trois formes : « quelle est la négation de… ? », « laquelle de ces phrases est équivalente à… ? », « que peut-on conclure ? ». Le piège constant est de répondre avec le bon sens ou avec le contenu des phrases, au lieu de leur forme. Une conclusion vraie dans la réalité peut être logiquement non démontrée.",
+      "! Piège habituel : croire que la négation de « tous les agents sont présents » est « aucun agent n'est présent ». C'est « au moins un agent est absent ».",
+      "## La méthode, pas à pas",
+      "- 1. Remplacez le contenu par des lettres : P = « il pleut », Q = « la route est glissante ». La forme apparaît mieux.",
+      "- 2. Repérez le connecteur principal : non, et, ou, si… alors, tous, certains.",
+      "- 3. Appliquez la règle de la forme (tableau de la leçon), sans regarder si la phrase est réaliste.",
+      "- 4. Pour un syllogisme, cherchez un contre-exemple : une situation où les prémisses sont vraies et la conclusion fausse. Si vous en trouvez un, la conclusion ne découle pas.",
+      "- 5. Barème : avec +2 / −2, répondez dès qu'il vous reste une seule option compatible avec la règle ; abstenez-vous si deux options restent et que vous ne pouvez pas trancher par la forme.",
+      "~ Exemple : « Si un dossier est complet, il est examiné. Le dossier de Kouassi n'est pas examiné. Que conclure ? » Étape 1 : P = complet, Q = examiné ; on sait « si P alors Q » et « non Q ». Étape 2 : la contraposée de « si P alors Q » est « si non Q alors non P ». Réponse : le dossier de Kouassi n'est pas complet.",
+      "> Piège de la préparation : enchaîner dix exercices du même type donne une « illusion de maîtrise ». Rohrer et Hartwig rapportent que la pratique espacée et entrelacée réduit cet excès de confiance : si vous réussissez tout en série, testez-vous sur une série mélangée avant de passer à autre chose.",
+      "- 6. Gestion du temps : une question de logique verbale bien lue se règle en moins d'une minute. Si, après traduction en lettres, deux options restent possibles, passez et revenez-y à la fin : une abstention vaut 0, une erreur coûte 2 points.",
+      "> Méthode du jour, la pratique entrelacée : au lieu d'enchaîner dix exercices du même type, mélangez les types. Rohrer et Hartwig expliquent qu'en bloc, on devine la méthode avant même de lire l'énoncé ; mélangé, on doit d'abord reconnaître de quel type est la question, exactement comme le jour du QCM. Dans une expérience en classe de 5e, le groupe entraîné en mélange a obtenu 72 % contre 38 % à un test surprise passé deux semaines plus tard (Rohrer, Dedrick et Burgess, 2014). Faites d'abord quelques exercices groupés pour découvrir la notion, puis passez à la série mélangée de la fin de leçon."
+     ],
+     "fond": [
+      "## Notion 1 : la négation de « et » et de « ou »",
+      "Règle : nier une proposition, c'est dire exactement le contraire, ce qui est vrai quand elle est fausse. Pour « et » et « ou », on inverse le connecteur (lois de De Morgan) :",
+      "- non (P et Q) = (non P) ou (non Q) ;",
+      "- non (P ou Q) = (non P) et (non Q).",
+      "Pourquoi ? « P et Q » exige que les deux soient vrais : il suffit qu'un seul soit faux pour que ce soit faux. « P ou Q » est vrai dès qu'un des deux est vrai : pour qu'il soit faux, il faut que les deux soient faux.",
+      "~ Exemple résolu : niez « Le candidat a son diplôme et son extrait de naissance. » Étape 1 : forme P et Q. Étape 2 : non P ou non Q. Réponse : le candidat n'a pas son diplôme ou n'a pas son extrait de naissance (il lui manque au moins une pièce).",
+      "! Piège : « il n'a ni son diplôme ni son extrait » est trop fort : c'est la négation de « ou », pas de « et ».",
+      "> Pour retenir : « La négation fait la bascule : et devient ou, ou devient et. »",
+      "? Niez : « Le marché est ouvert le lundi ou le jeudi. » || Forme P ou Q ; négation : non P et non Q. Réponse : le marché n'est ouvert ni le lundi ni le jeudi (il est fermé le lundi et fermé le jeudi).",
+      "## Notion 2 : l'implication « si P alors Q »",
+      "Règle : « si P alors Q » n'est fausse que dans un seul cas : P vrai et Q faux. Dans tous les autres cas, elle est vraie. Sa négation est donc « P et non Q ».",
+      "Pourquoi ? Une promesse « si tu réussis, je te paie le voyage » n'est trahie que si tu réussis et que le voyage n'est pas payé. Si tu échoues, la promesse ne dit rien : elle n'est pas trahie.",
+      "~ Exemple résolu : niez « Si le bus arrive en retard, l'agent perd son tour. » Étape 1 : forme si P alors Q. Étape 2 : négation P et non Q. Réponse : le bus est arrivé en retard et l'agent n'a pas perdu son tour.",
+      "! Piège : la négation de « si P alors Q » n'est jamais « si P alors non Q », ni « si non P alors non Q » : une négation d'implication ne contient pas de « si ».",
+      "> Pour retenir : « Une implication ne ment que dans un cas : P vrai, Q faux. »",
+      "## Notion 3 : contraposée, réciproque, condition nécessaire et suffisante",
+      "Règle : à partir de « si P alors Q », on peut former :",
+      "- la contraposée « si non Q alors non P » : elle est toujours équivalente à l'implication de départ ;",
+      "- la réciproque « si Q alors P » : elle n'est pas équivalente, elle peut être fausse quand l'implication est vraie.",
+      "Vocabulaire : dans « si P alors Q », P est une condition suffisante de Q, et Q est une condition nécessaire de P. « P seulement si Q » veut dire « si P alors Q ».",
+      "Pourquoi ? « Si une ville est la capitale politique de la Côte d'Ivoire, elle est en Côte d'Ivoire » est vraie. La contraposée, « si une ville n'est pas en Côte d'Ivoire, elle n'en est pas la capitale politique », est vraie aussi. La réciproque, « si une ville est en Côte d'Ivoire, elle est la capitale politique », est fausse : Bouaké est en Côte d'Ivoire sans être la capitale.",
+      "~ Exemple résolu : « Pour voter, il faut être inscrit sur la liste électorale. » Étape 1 : traduire : si on vote, alors on est inscrit (V ⇒ I). Étape 2 : l'inscription est une condition nécessaire. Étape 3 : contraposée : si on n'est pas inscrit, on ne vote pas. Étape 4 : la réciproque, « si on est inscrit, on vote », n'est pas garantie : un inscrit peut s'abstenir.",
+      "! Piège de l'« affirmation du conséquent » : de « si P alors Q » et « Q », on ne peut rien conclure sur P. « S'il pleut, le sol est mouillé ; le sol est mouillé » ne prouve pas qu'il a plu (on a pu arroser).",
+      "> Pour retenir : « La contraposée inverse ET nie : elle dit pareil. La réciproque inverse seulement : elle dit autre chose. »",
+      "? Laquelle est équivalente à « Si un fonctionnaire est muté, il change de résidence » ? a) S'il change de résidence, il est muté. b) S'il ne change pas de résidence, il n'est pas muté. c) S'il n'est pas muté, il ne change pas de résidence. || Réponse b), la contraposée : on inverse et on nie les deux parties. a) est la réciproque et c) est la contraire (« si non P alors non Q ») : aucune des deux n'est équivalente, car on peut changer de résidence sans mutation.",
+      "## Notion 4 : nier « tous », « aucun », « certains »",
+      "Règle :",
+      "- non (tous les A sont B) = certains A ne sont pas B (au moins un) ;",
+      "- non (certains A sont B) = aucun A n'est B ;",
+      "- non (aucun A n'est B) = certains A sont B.",
+      "Pourquoi ? Pour démentir « tous les élèves ont réussi », un seul contre-exemple suffit : un élève qui a échoué. Pour démentir « certains élèves ont réussi », il faut montrer que personne n'a réussi.",
+      "~ Exemple résolu : niez « Tous les bureaux de vote ont ouvert à l'heure. » Étape 1 : forme « tous les A sont B ». Étape 2 : négation « au moins un A n'est pas B ». Réponse : au moins un bureau de vote n'a pas ouvert à l'heure.",
+      "! Piège : en logique, « certains » signifie « au moins un » ; « certains sont B » n'interdit pas que tous le soient.",
+      "## Notion 5 : les syllogismes",
+      "Règle : un syllogisme part de deux prémisses pour tirer une conclusion. Il est valide si la conclusion est forcée par la forme, quelle que soit la vérité réelle des phrases. Forme valide type : « Tous les A sont B ; tous les B sont C ; donc tous les A sont C. »",
+      "Pourquoi ? On peut le dessiner : le cercle A est dans le cercle B, lui-même dans le cercle C ; A est donc forcément dans C. Le schéma (double codage) rend la forme visible.",
+      "~ Exemple résolu : « Tous les magistrats sont juristes. Certains juristes sont enseignants. Donc certains magistrats sont enseignants. » Étape 1 : forme : tous les M sont J ; certains J sont E. Étape 2 : contre-exemple : les juristes enseignants peuvent être tous des avocats, hors du cercle des magistrats. Étape 3 : prémisses vraies, conclusion fausse possible. Réponse : la conclusion ne découle pas.",
+      "! Piège : une conclusion qui « semble vraie » dans la vie n'est pas pour autant démontrée. Jugez la forme, pas le contenu.",
+      "> Pour retenir : « Valide = impossible de trouver un contre-exemple. Un seul contre-exemple suffit à casser la conclusion. »",
+      "? Série entrelacée (types mélangés, comme au concours). a) Niez « Certains dossiers sont incomplets. » b) « Si P alors Q » ; on sait non Q. Que conclure ? c) « Tous les A sont B ; aucun B n'est C. » Que conclure sur A et C ? || a) Aucun dossier n'est incomplet (tous sont complets). b) Non P, par contraposée. c) Aucun A n'est C : A est dans B, et B ne touche pas C. Repérez d'abord le type de question (négation, implication, syllogisme) avant d'appliquer la règle : c'est le réflexe que la pratique entrelacée entraîne.",
+      "## Notion 6 : les connecteurs déguisés",
+      "Règle : au concours, les connecteurs sont rarement écrits « et », « ou », « si… alors ». Il faut les reconnaître sous d'autres mots, puis appliquer les règles des notions 1 à 4. Voici les traductions les plus utiles :",
+      "- « ni P ni Q » = non P et non Q ;",
+      "- « P seulement si Q » = si P alors Q (Q est nécessaire) ;",
+      "- « P sauf si Q » = si non Q alors P ;",
+      "- « P, mais Q » = P et Q (le « mais » marque une opposition de sens, pas de logique) ;",
+      "- « P si et seulement si Q » = si P alors Q, et si Q alors P (les deux sens sont vrais).",
+      "Pourquoi ? Le français offre plusieurs façons de dire la même structure. L'épreuve vérifie que vous voyez la forme sous les mots. Une fois traduite, la question redevient une question de cours.",
+      "~ Exemple résolu : « Le marché de Treichville n'ouvre ni le dimanche ni les jours fériés. » Étape 1 : traduction : non D et non F. Étape 2 : on cherche la négation : non (non D et non F) = D ou F (De Morgan). Réponse : le marché ouvre le dimanche ou un jour férié (au moins l'un des deux).",
+      "~ Exemple résolu : « Un étudiant est admis en master seulement s'il a sa licence. » Étape 1 : traduction : admis ⇒ licence. Étape 2 : la licence est une condition nécessaire, pas suffisante. Étape 3 : Aya a sa licence ; est-elle admise ? On ne peut pas conclure (affirmation du conséquent). Koffi n'a pas sa licence ; est-il admis ? Non, par contraposée.",
+      "! Piège : « seulement si » ne se lit pas comme « si ». « Je sors si je finis mon travail » et « je sors seulement si je finis mon travail » n'ont pas le même sens : dans le second cas, finir est obligatoire pour sortir, mais ne garantit pas la sortie.",
+      "> Pour retenir : « Seulement si = flèche vers la droite : ce qui suit “seulement si” est le nécessaire. »",
+      "? Traduisez puis niez : « Le guichet ferme à 15 h sauf si la file d'attente est longue. » || Traduction : si la file n'est pas longue (non L), alors le guichet ferme à 15 h (F) : non L ⇒ F. Négation d'une implication : P et non Q, soit « la file n'est pas longue et le guichet ne ferme pas à 15 h ». Aucun « si » dans la négation.",
+      "? Quelle est la contraposée de « Un dossier est recevable seulement s'il est signé » ? || D'abord traduire : recevable ⇒ signé. Contraposée : non signé ⇒ non recevable, soit « un dossier non signé n'est pas recevable ». Erreur fréquente : répondre « un dossier signé est recevable », qui est la réciproque.",
+      "## Atelier : la table de vérité, outil de vérification",
+      "Quand vous hésitez entre deux réponses, construisez une petite table : on écrit toutes les combinaisons possibles de vrai (V) et faux (F) pour P et Q, soit quatre lignes, puis on calcule chaque expression. Deux phrases sont équivalentes si elles ont la même valeur sur les quatre lignes.",
+      "~ Exemple résolu : « si P alors Q » et « non P ou Q » sont-elles équivalentes ? Ligne 1 : P=V, Q=V : implication V ; non P ou Q = F ou V = V. Ligne 2 : P=V, Q=F : implication F ; F ou F = F. Ligne 3 : P=F, Q=V : implication V ; V ou V = V. Ligne 4 : P=F, Q=F : implication V ; V ou F = V. Mêmes valeurs sur les quatre lignes : elles sont équivalentes.",
+      "> Pour retenir : « Si P alors Q » se réécrit « non P ou Q » : c'est le chemin le plus court pour retrouver sa négation, « P et non Q », par De Morgan.",
+      "? Série mélangée de révision. a) Niez « Aucun candidat n'a triché. » b) « S'il y a grève, les cours sont suspendus. Les cours ne sont pas suspendus. » Que conclure ? c) « Tous les inspecteurs sont des fonctionnaires ; certains fonctionnaires sont syndiqués. » Peut-on conclure que certains inspecteurs sont syndiqués ? || a) Au moins un candidat a triché (non aucun = certains). b) Il n'y a pas grève (contraposée : non Q donc non P). c) Non : les fonctionnaires syndiqués peuvent tous être hors du groupe des inspecteurs ; ce contre-exemple suffit. Identifiez le type de question avant d'appliquer la règle."
+     ],
+     "retenir": [
+      "Non (P et Q) équivaut à (non P) ou (non Q) ; non (P ou Q) équivaut à (non P) et (non Q).",
+      "« Si P alors Q » n'est fausse que dans un cas : P vrai et Q faux.",
+      "La négation de « si P alors Q » est « P et non Q » : elle ne contient aucun « si ».",
+      "« Si P alors Q » équivaut à sa contraposée « si non Q alors non P », mais pas à sa réciproque « si Q alors P ».",
+      "« P seulement si Q » signifie « si P alors Q » : P est condition suffisante de Q, Q condition nécessaire de P.",
+      "La négation de « tous les A sont B » est « au moins un A n'est pas B », jamais « aucun A n'est B ».",
+      "La négation de « certains A sont B » est « aucun A n'est B ».",
+      "Un syllogisme est valide s'il n'existe aucun contre-exemple où les prémisses sont vraies et la conclusion fausse."
+     ],
+     "exo": {
+      "tag": "niv-lo12",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "D. Rohrer, M. K. Hartwig, « Spaced and interleaved mathematics practice », in In Their Own Words (APA / UNH Teaching & Learning Resource Hub), 2023",
+       "u": "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-spaced-and-interleaved-mathematics-practice-rohrer-hartwig.pdf"
+      },
+      {
+       "t": "D. Rohrer, R. F. Dedrick, K. Burgess, « The benefit of interleaved mathematics practice is not limited to superficially similar kinds of problems », Psychonomic Bulletin & Review, 2014",
+       "u": "https://link.springer.com/article/10.3758/s13423-014-0588-3"
+      },
+      {
+       "t": "Wikipédia – Lois de De Morgan",
+       "u": "https://fr.wikipedia.org/wiki/Lois_de_De_Morgan"
+      },
+      {
+       "t": "Wikipédia – Contraposition",
+       "u": "https://fr.wikipedia.org/wiki/Contraposition"
+      }
+     ],
+     "rev": 2
     }
    ],
    "analyses": [
