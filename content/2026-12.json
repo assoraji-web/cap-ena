@@ -23478,6 +23478,1904 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "questions": [
+    {
+     "id": "n20261210-cg29-01",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Combien de sièges compte l'Assemblée nationale issue des législatives ivoiriennes du 27 décembre 2025 ?",
+     "o": [
+      "205",
+      "265",
+      "225",
+      "255"
+     ],
+     "a": 3,
+     "e": "L'Assemblée nationale compte 255 sièges ; les 205 chiffres de l'énoncé correspondent au nombre de circonscriptions. Repère : « 255 = 197 + 32 + 23 + 3 ».",
+     "ed": [
+      "205 est le nombre de circonscriptions, pas de sièges.",
+      "265 dépasse le nombre de sièges de l'Assemblée.",
+      "225 ne correspond ni aux sièges ni aux circonscriptions.",
+      null
+     ],
+     "src": {
+      "t": "KOACI, 29 décembre 2025 : législatives 2025, le RHDP remporte 197 sièges sur 255",
+      "u": "https://www.koaci.com/article/2025/12/29/cote-divoire/politique/cote-divoire-legislatives-2025-le-rhdp-verrouille-le-parlement-avec-197-sieges-rafles-sur-les-255-le-taux-de-participation-est-de-3504_193254.html"
+     }
+    },
+    {
+     "id": "n20261210-cg29-02",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Combien de sièges le RHDP a-t-il obtenus aux législatives du 27 décembre 2025, selon les résultats provisoires de la CEI ?",
+     "o": [
+      "167",
+      "155",
+      "197",
+      "207"
+     ],
+     "a": 2,
+     "e": "La CEI a attribué 197 des 255 sièges au RHDP, gagnés dans 155 circonscriptions : soit environ 77 % des sièges.",
+     "ed": [
+      "167 n'est pas le score annoncé par la CEI.",
+      "155 est le nombre de circonscriptions gagnées par le RHDP, pas son nombre de sièges.",
+      null,
+      "207 est impossible avec 58 sièges pour les autres listes (255 − 197)."
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin), 30 décembre 2025 : Législatives 2025, le RHDP remporte 197 sièges",
+      "u": "https://fr.allafrica.com/stories/202512300091.html"
+     }
+    },
+    {
+     "id": "n20261210-cg29-03",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Aux législatives de décembre 2025, quelle formation arrive en deuxième position en nombre de sièges ?",
+     "o": [
+      "Le PDCI-RDA, avec 32 sièges",
+      "Les indépendants, avec 32 sièges",
+      "Le FPI, avec 23 sièges",
+      "Le PDCI-RDA, avec 23 sièges"
+     ],
+     "a": 0,
+     "e": "Le PDCI-RDA obtient 32 sièges, devant les candidats indépendants (23). Le FPI n'a qu'un siège.",
+     "ed": [
+      null,
+      "Les indépendants ont 23 sièges, pas 32 : ils sont troisièmes.",
+      "Le FPI n'obtient qu'un seul siège.",
+      "23 est le total des indépendants ; le PDCI-RDA en a 32."
+     ],
+     "src": {
+      "t": "KOACI, 29 décembre 2025 : législatives 2025, le RHDP remporte 197 sièges sur 255",
+      "u": "https://www.koaci.com/article/2025/12/29/cote-divoire/politique/cote-divoire-legislatives-2025-le-rhdp-verrouille-le-parlement-avec-197-sieges-rafles-sur-les-255-le-taux-de-participation-est-de-3504_193254.html"
+     }
+    },
+    {
+     "id": "n20261210-cg29-04",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Quel taux de participation la CEI a-t-elle annoncé pour les législatives du 27 décembre 2025 ?",
+     "o": [
+      "53,04 %",
+      "25,04 %",
+      "45,40 %",
+      "35,04 %"
+     ],
+     "a": 3,
+     "e": "La participation est de 35,04 % : 3 012 094 votants sur 8 597 092 inscrits, soit environ un électeur sur trois.",
+     "ed": [
+      "53,04 % inverse les chiffres du taux réel.",
+      "25,04 % sous-estime le taux d'environ dix points.",
+      "45,40 % ne correspond pas au chiffre de la CEI.",
+      null
+     ],
+     "src": {
+      "t": "KOACI, 29 décembre 2025 : législatives 2025, le RHDP remporte 197 sièges sur 255",
+      "u": "https://www.koaci.com/article/2025/12/29/cote-divoire/politique/cote-divoire-legislatives-2025-le-rhdp-verrouille-le-parlement-avec-197-sieges-rafles-sur-les-255-le-taux-de-participation-est-de-3504_193254.html"
+     }
+    },
+    {
+     "id": "n20261210-cg29-05",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Quel organe a proclamé, le 29 décembre 2025, les résultats provisoires des législatives ivoiriennes ?",
+     "o": [
+      "La Commission électorale indépendante (CEI)",
+      "Le Conseil constitutionnel",
+      "Le ministère de l'Intérieur",
+      "La Cour suprême"
+     ],
+     "a": 0,
+     "e": "La CEI proclame les résultats provisoires ; le contentieux et la validation définitive viennent ensuite. Repère : « provisoire, puis définitif ».",
+     "ed": [
+      null,
+      "Le Conseil constitutionnel intervient après, sur les recours ; il ne proclame pas les résultats provisoires.",
+      "Le ministère de l'Intérieur n'est pas l'organe de proclamation des résultats.",
+      "La Cour suprême ne proclame pas les résultats des législatives."
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin), 30 décembre 2025 : Législatives 2025, le RHDP remporte 197 sièges",
+      "u": "https://fr.allafrica.com/stories/202512300091.html"
+     }
+    },
+    {
+     "id": "n20261210-cg29-06",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Combien de sièges les candidats indépendants ont-ils remportés aux législatives de décembre 2025 ?",
+     "o": [
+      "13",
+      "32",
+      "23",
+      "3"
+     ],
+     "a": 2,
+     "e": "Les candidats sans étiquette remportent 23 sièges dans 22 circonscriptions, troisième force de l'Assemblée après le RHDP et le PDCI-RDA.",
+     "ed": [
+      "13 est inférieur au score annoncé.",
+      "32 est le score du PDCI-RDA.",
+      null,
+      "3 est le total des trois petites formations (FPI, UNPR, Le Buffle), un siège chacune."
+     ],
+     "src": {
+      "t": "KOACI, 29 décembre 2025 : législatives 2025, le RHDP remporte 197 sièges sur 255",
+      "u": "https://www.koaci.com/article/2025/12/29/cote-divoire/politique/cote-divoire-legislatives-2025-le-rhdp-verrouille-le-parlement-avec-197-sieges-rafles-sur-les-255-le-taux-de-participation-est-de-3504_193254.html"
+     }
+    },
+    {
+     "id": "n20261210-cg29-07",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Le 14 avril 2026, comment l'Assemblée nationale a-t-elle adopté le PND 2026-2030 ?",
+     "o": [
+      "À l'unanimité des 203 votants",
+      "Par 197 voix contre 32",
+      "À la majorité des deux tiers, après une navette",
+      "Par ordonnance, sans vote"
+     ],
+     "a": 0,
+     "e": "Réunie en séance plénière le 14 avril 2026, l'Assemblée nationale a adopté le PND à l'unanimité : 203 députés sur 255 ont voté pour.",
+     "ed": [
+      null,
+      "197 contre 32 reprend la répartition des sièges, pas le vote sur le PND.",
+      "Le vote a été unanime ; aucune majorité qualifiée n'était en jeu.",
+      "Le PND a bien été voté en séance plénière."
+     ],
+     "src": {
+      "t": "KOACI, 14 avril 2026 : le PND 2026-2030 adopté à l'unanimité par le Parlement",
+      "u": "https://www.koaci.com/article/2026/04/14/cote-divoire/politique/cote-divoire-le-pnd-2026-2030dun-cout-de-114000-milliards-fcfa-adopte-a-lunanimite-par-le-parlement-cap-sur-une-transformation-acceleree_195834.html"
+     }
+    },
+    {
+     "id": "n20261210-cg29-08",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Quel montant d'intentions de financement le groupe consultatif du PND 2026-2030, réuni à Abidjan les 8 et 9 juillet 2026, a-t-il recueilli ?",
+     "o": [
+      "11 138,2 milliards de FCFA",
+      "114 838,5 milliards de FCFA",
+      "18 466,1 milliards de FCFA",
+      "47 820 milliards de FCFA"
+     ],
+     "a": 3,
+     "e": "Les partenaires ont annoncé 47 820 milliards de FCFA d'intentions, soit plus de quatre fois l'objectif initial de 11 138,2 milliards.",
+     "ed": [
+      "11 138,2 milliards était l'objectif initial, pas le résultat.",
+      "114 838,5 milliards est le coût total du PND.",
+      "18 466,1 milliards est le projet de budget 2027.",
+      null
+     ],
+     "src": {
+      "t": "Financial Afrik, 9 juillet 2026 : groupe consultatif du PND 2026-2030, 47 820 milliards de FCFA d'intentions",
+      "u": "https://www.financialafrik.com/2026/07/09/cote-divoire-plebiscite-historique-des-bailleurs-pour-le-pnd-2026-2030-47-820-milliards-de-fcfa-mobilises/"
+     }
+    },
+    {
+     "id": "n20261210-cg29-09",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Pourquoi est-il inexact d'écrire que 47 820 milliards de FCFA ont été « versés » à la Côte d'Ivoire lors du groupe consultatif de juillet 2026 ?",
+     "o": [
+      "Parce que la somme a été annulée en octobre 2026",
+      "Parce que le groupe consultatif s'est tenu à Paris",
+      "Parce que la somme concerne le budget 2027",
+      "Parce qu'il s'agit d'intentions de financement annoncées, pas de décaissements"
+     ],
+     "a": 3,
+     "e": "Le texte parle d'« intentions de financement annoncées » : l'argent n'est acquis qu'après signature puis décaissement. Repère : « promis, signé, versé ».",
+     "ed": [
+      "Aucune source n'évoque une annulation.",
+      "Le groupe consultatif s'est tenu à Abidjan.",
+      "Le groupe consultatif porte sur le PND 2026-2030, pas sur la seule loi de finances 2027.",
+      null
+     ],
+     "src": {
+      "t": "Financial Afrik, 9 juillet 2026 : groupe consultatif du PND 2026-2030, 47 820 milliards de FCFA d'intentions",
+      "u": "https://www.financialafrik.com/2026/07/09/cote-divoire-plebiscite-historique-des-bailleurs-pour-le-pnd-2026-2030-47-820-milliards-de-fcfa-mobilises/"
+     }
+    },
+    {
+     "id": "n20261210-cg29-10",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Le projet de budget 2027 s'élève à 18 466,1 milliards de FCFA, contre 17 350,2 milliards en 2026. De combien augmente-t-il ?",
+     "o": [
+      "1 115,9 milliards",
+      "1 015,9 milliards",
+      "1 151,9 milliards",
+      "1 125,9 milliards"
+     ],
+     "a": 0,
+     "e": "18 466,1 − 17 350,2 = 1 115,9 milliards de FCFA, soit environ 6,4 % de hausse (1 115,9 ÷ 17 350,2).",
+     "ed": [
+      null,
+      "Erreur de retenue sur les centaines.",
+      "Les chiffres 1 et 5 sont inversés.",
+      "Erreur d'une dizaine dans la soustraction."
+     ],
+     "verif": "calcul",
+     "calc": "18466.1-17350.2"
+    },
+    {
+     "id": "n20261210-cg29-11",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Au 14 octobre 2026, à quelle étape se trouve le budget 2027 de 18 466,1 milliards de FCFA ?",
+     "o": [
+      "Loi de finances promulguée",
+      "Ordonnance budgétaire publiée",
+      "Projet de loi de finances adopté en Conseil des ministres",
+      "Loi votée par le Sénat"
+     ],
+     "a": 2,
+     "e": "Le 14 octobre 2026, le Conseil des ministres adopte le projet de loi de finances 2027 ; le Parlement doit encore le voter. Repère : « annoncé, adopté, voté, promulgué ».",
+     "ed": [
+      "La promulgation suit le vote du Parlement, qui n'avait pas encore eu lieu.",
+      "Aucune ordonnance budgétaire n'est en cause à cette date.",
+      null,
+      "Le Conseil des ministres n'est pas le Sénat : le texte n'est qu'un projet."
+     ],
+     "src": {
+      "t": "Fraternité Matin, communiqué du Conseil des ministres du 14 octobre 2026",
+      "u": "https://www.fratmat.info/article/2645204/politique/communique-du-conseil-des-ministres-14-octobre-2026"
+     }
+    },
+    {
+     "id": "n20261210-cg29-12",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Selon le projet de loi de finances 2027, de quel montant le Fonds souverain de Côte d'Ivoire sera-t-il doté au départ ?",
+     "o": [
+      "70 milliards de FCFA",
+      "100 milliards de FCFA",
+      "369,1 milliards de FCFA",
+      "1 000 milliards de FCFA"
+     ],
+     "a": 1,
+     "e": "Le projet de loi de finances 2027 crée le Fonds souverain de Côte d'Ivoire avec une dotation de départ de 100 milliards de FCFA.",
+     "ed": [
+      "70 milliards sont prévus pour les études de projets du PND.",
+      null,
+      "369,1 milliards est l'excédent de trésorerie du budget 2025.",
+      "1 000 milliards ne figure pas dans le communiqué."
+     ],
+     "src": {
+      "t": "Fraternité Matin, communiqué du Conseil des ministres du 14 octobre 2026",
+      "u": "https://www.fratmat.info/article/2645204/politique/communique-du-conseil-des-ministres-14-octobre-2026"
+     }
+    },
+    {
+     "id": "n20261210-cg29-13",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Le projet de loi adopté en Conseil des ministres le 14 octobre 2026 crée un pôle de juridictions pénales économiques et financières. Quelle est sa juridiction d'appel ?",
+     "o": [
+      "La Cour de cassation",
+      "La Cour des comptes",
+      "La Cour d'appel pénale économique et financière",
+      "La Haute Cour de justice"
+     ],
+     "a": 2,
+     "e": "Le pôle comprend deux degrés : le Pôle pénal économique et financier en premier ressort, la Cour d'appel pénale économique et financière en appel.",
+     "ed": [
+      "La Cour de cassation juge en droit ; elle n'est pas la juridiction d'appel créée.",
+      "La Cour des comptes juge les comptes publics, pas les infractions.",
+      null,
+      "La Haute Cour de justice juge les gouvernants, pas la délinquance économique ordinaire."
+     ],
+     "src": {
+      "t": "Fraternité Matin, communiqué du Conseil des ministres du 14 octobre 2026",
+      "u": "https://www.fratmat.info/article/2645204/politique/communique-du-conseil-des-ministres-14-octobre-2026"
+     }
+    },
+    {
+     "id": "n20261210-cg29-14",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Quel chef d'État assure la présidence tournante de l'Union africaine pour 2026 ?",
+     "o": [
+      "João Lourenço (Angola)",
+      "John Dramani Mahama (Ghana)",
+      "Évariste Ndayishimiye (Burundi)",
+      "Samia Suluhu Hassan (Tanzanie)"
+     ],
+     "a": 2,
+     "e": "Le 39e sommet (14-15 février 2026) a élu le président burundais Évariste Ndayishimiye. Mot-clé : « Bu-rundi, bu de l'eau ».",
+     "ed": [
+      "João Lourenço est le président sortant, pour 2025.",
+      "John Dramani Mahama est premier vice-président du bureau.",
+      null,
+      "Samia Suluhu Hassan est deuxième vice-présidente du bureau."
+     ],
+     "src": {
+      "t": "ISS Africa, Rapport sur le CPS : « Sommet de l'UA 2026 : entre réformes, justice et réalités sécuritaires »",
+      "u": "https://issafrica.org/pscreport/psc-insights/sommet-de-l-ua-2026-entre-reformes-justice-et-realites-securitaires"
+     }
+    },
+    {
+     "id": "n20261210-cg29-15",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "À qui Évariste Ndayishimiye a-t-il succédé à la présidence de l'Union africaine en février 2026 ?",
+     "o": [
+      "À l'Angolais João Lourenço",
+      "À la Tanzanienne Samia Suluhu Hassan",
+      "À Mahmoud Ali Youssouf",
+      "Au Ghanéen John Dramani Mahama"
+     ],
+     "a": 0,
+     "e": "La passation s'est faite entre l'Angolais João Lourenço, président pour 2025, et le Burundais Ndayishimiye : de l'Afrique australe à l'Afrique centrale.",
+     "ed": [
+      null,
+      "Samia Suluhu Hassan est deuxième vice-présidente du bureau 2026, pas la présidente sortante.",
+      "Mahmoud Ali Youssouf est président de la Commission de l'UA, poste distinct de la présidence tournante.",
+      "John Dramani Mahama est vice-président du bureau 2026, pas le président sortant."
+     ],
+     "src": {
+      "t": "ISS Africa, Rapport sur le CPS : « Sommet de l'UA 2026 : entre réformes, justice et réalités sécuritaires »",
+      "u": "https://issafrica.org/pscreport/psc-insights/sommet-de-l-ua-2026-entre-reformes-justice-et-realites-securitaires"
+     }
+    },
+    {
+     "id": "n20261210-cg29-16",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Quel était le thème du 39e sommet de l'Union africaine, en février 2026 ?",
+     "o": [
+      "L'eau et l'assainissement au service de l'Agenda 2063",
+      "La justice pour les Africains par les réparations",
+      "L'éducation et la jeunesse",
+      "La zone de libre-échange continentale"
+     ],
+     "a": 0,
+     "e": "Le thème du sommet était la disponibilité durable de l'eau et de systèmes d'assainissement sûrs pour atteindre les objectifs de l'Agenda 2063.",
+     "ed": [
+      null,
+      "Les réparations ont fait l'objet de décisions, mais ce n'était pas le thème du sommet de 2026.",
+      "L'éducation n'est pas le thème retenu en 2026.",
+      "La ZLECAf n'est pas le thème du sommet de 2026."
+     ],
+     "src": {
+      "t": "ISS Africa, Rapport sur le CPS : « Sommet de l'UA 2026 : entre réformes, justice et réalités sécuritaires »",
+      "u": "https://issafrica.org/pscreport/psc-insights/sommet-de-l-ua-2026-entre-reformes-justice-et-realites-securitaires"
+     }
+    },
+    {
+     "id": "n20261210-cg29-17",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Qui a été élu, le 2 juin 2026, président de la 81e session de l'Assemblée générale des Nations unies ?",
+     "o": [
+      "Andreas Kakouris (Chypre)",
+      "Rebeca Grynspan (Costa Rica)",
+      "António Guterres",
+      "Khalilur Rahman (Bangladesh)"
+     ],
+     "a": 3,
+     "e": "Khalilur Rahman, ministre des Affaires étrangères du Bangladesh, l'a emporté par 99 voix contre 91 au Chypriote Andreas Kakouris.",
+     "ed": [
+      "Andreas Kakouris est le candidat battu, avec 91 voix.",
+      "Rebeca Grynspan est candidate au poste de Secrétaire général, pas à la présidence de l'Assemblée.",
+      "António Guterres est le Secrétaire général sortant.",
+      null
+     ],
+     "src": {
+      "t": "ONU Info, 2 juin 2026 : élection du Président de la 81e session de l'Assemblée générale",
+      "u": "https://news.un.org/fr/story/2026/06/1158926"
+     }
+    },
+    {
+     "id": "n20261210-cg29-18",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Quand la 81e session de l'Assemblée générale de l'ONU s'est-elle ouverte ?",
+     "o": [
+      "Le 8 septembre 2026",
+      "Le 2 juin 2026",
+      "Le 22 septembre 2026",
+      "Le 1er janvier 2027"
+     ],
+     "a": 0,
+     "e": "ONU Info annonçait l'ouverture de la 81e session le 8 septembre 2026 ; le 2 juin est la date de l'élection de son président.",
+     "ed": [
+      null,
+      "Le 2 juin 2026 est la date de l'élection du président de la session.",
+      "Le 22 septembre ouvre la semaine de haut niveau, pas la session.",
+      "Le 1er janvier 2027 est la date d'entrée en fonction du prochain Secrétaire général."
+     ],
+     "src": {
+      "t": "ONU Info, 2 juin 2026 : élection du Président de la 81e session de l'Assemblée générale",
+      "u": "https://news.un.org/fr/story/2026/06/1158926"
+     }
+    },
+    {
+     "id": "n20261210-cg29-19",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Selon l'ONU, quand le successeur d'António Guterres doit-il entrer en fonction ?",
+     "o": [
+      "Le 8 septembre 2026",
+      "Le 31 décembre 2026",
+      "Le 1er janvier 2027",
+      "Le 1er juillet 2027"
+     ],
+     "a": 2,
+     "e": "Le second mandat d'António Guterres s'achève le 31 décembre 2026 ; son successeur doit entrer en fonction le 1er janvier 2027.",
+     "ed": [
+      "Le 8 septembre 2026 est l'ouverture de la 81e session de l'Assemblée générale.",
+      "Le 31 décembre 2026 est le dernier jour du mandat de Guterres.",
+      null,
+      "Aucune source ne mentionne le 1er juillet 2027."
+     ],
+     "src": {
+      "t": "ONU Info : sélection du prochain Secrétaire général (actualisé le 3 novembre 2026)",
+      "u": "https://news.un.org/fr/story/2026/04/1158697"
+     }
+    },
+    {
+     "id": "n20261210-cg29-20",
+     "m": "cg",
+     "tag": "niv-cg29",
+     "q": "Comment le Secrétaire général de l'ONU est-il désigné ?",
+     "o": [
+      "Il est élu par le Conseil de sécurité seul, à la majorité simple",
+      "Il est élu par l'Assemblée générale sans intervention du Conseil",
+      "Il est désigné à tour de rôle par les cinq membres permanents",
+      "Il est nommé par l'Assemblée générale sur recommandation du Conseil de sécurité"
+     ],
+     "a": 3,
+     "e": "Le Conseil de sécurité recommande un nom (9 voix au moins et aucun veto d'un membre permanent), puis l'Assemblée générale le nomme. Ses sondages préalables ne sont pas contraignants.",
+     "ed": [
+      "Le Conseil recommande seulement ; la nomination revient à l'Assemblée générale.",
+      "L'Assemblée ne peut nommer qu'après la recommandation du Conseil de sécurité.",
+      "Aucune rotation entre membres permanents n'existe ; ils disposent seulement d'un veto sur la recommandation.",
+      null
+     ],
+     "src": {
+      "t": "Le Matin (AFP), 20 août 2026 : nouveau vote au Conseil de sécurité pour désigner le prochain chef de l'ONU",
+      "u": "https://lematin.ma/monde/nouveau-vote-au-conseil-de-securite-pour-designer-le-prochain-chef-de-lonu/361640/amp"
+     }
+    },
+    {
+     "id": "n20261210-dc07-01",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Selon l'article 85 de la Constitution ivoirienne, de quelles chambres le Parlement est-il composé ?",
+     "o": [
+      "De l'Assemblée nationale et du Sénat",
+      "De l'Assemblée nationale et du Conseil économique, social, environnemental et culturel",
+      "De l'Assemblée nationale seule",
+      "Du Sénat et de la Chambre des rois et chefs traditionnels"
+     ],
+     "a": 0,
+     "e": "L'article 85 confie le pouvoir législatif au Parlement, composé de l'Assemblée nationale et du Sénat : c'est un Parlement bicaméral.",
+     "ed": [
+      null,
+      "Le CESEC est une institution consultative, pas une chambre du Parlement.",
+      "Depuis 2016, le Parlement comprend aussi un Sénat.",
+      "La Chambre des rois et chefs traditionnels n'est pas une chambre législative."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-02",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Comment et pour combien de temps les députés ivoiriens sont-ils élus ?",
+     "o": [
+      "Au suffrage universel direct, pour cinq ans",
+      "Au suffrage universel indirect, pour cinq ans",
+      "Au suffrage universel direct, pour sept ans",
+      "Par les conseils régionaux, pour quatre ans"
+     ],
+     "a": 0,
+     "e": "L'article 86 prévoit l'élection des députés au suffrage universel direct pour cinq ans. Repère : « Assemblée : direct, 5 ans ».",
+     "ed": [
+      null,
+      "Le suffrage indirect concerne les deux tiers des sénateurs, pas les députés.",
+      "Le mandat des députés est de cinq ans, pas sept.",
+      "Les députés ne sont pas élus par les conseils régionaux."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-03",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Quelle part des sénateurs est désignée par le Président de la République ?",
+     "o": [
+      "La moitié",
+      "Le quart",
+      "Les deux tiers",
+      "Le tiers"
+     ],
+     "a": 3,
+     "e": "Selon l'article 87, un tiers des sénateurs est désigné par le Président de la République ; les deux tiers sont élus au suffrage universel indirect.",
+     "ed": [
+      "La moitié ne correspond pas à l'article 87.",
+      "Le quart ne correspond pas à l'article 87.",
+      "Les deux tiers sont élus, non désignés.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-04",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Que représente le Sénat, selon l'article 87 de la Constitution ?",
+     "o": [
+      "Les partis politiques et les syndicats",
+      "Les collectivités territoriales et les Ivoiriens établis hors de Côte d'Ivoire",
+      "Les chefs traditionnels et les autorités religieuses",
+      "Les régions administratives et les ministères"
+     ],
+     "a": 1,
+     "e": "Le Sénat assure la représentation des collectivités territoriales et des Ivoiriens établis hors de Côte d'Ivoire ; c'est pourquoi les textes sur les collectivités lui sont soumis en premier.",
+     "ed": [
+      "Les partis et syndicats ne sont pas représentés en tant que tels au Sénat.",
+      null,
+      "Les chefs traditionnels relèvent d'une autre institution, la Chambre des rois et chefs traditionnels.",
+      "Les ministères ne sont pas représentés au Sénat."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-05",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Pour combien de temps le président de l'Assemblée nationale est-il élu ?",
+     "o": [
+      "Pour un an, renouvelable",
+      "Pour deux ans et demi",
+      "Pour la durée de la législature",
+      "Pour sept ans"
+     ],
+     "a": 2,
+     "e": "L'article 89 prévoit que le président de chaque chambre est élu pour la durée de la législature, soit cinq ans.",
+     "ed": [
+      "Aucune élection annuelle du président de chambre n'est prévue.",
+      "La Constitution ne prévoit pas de mi-mandat pour le président de chambre.",
+      null,
+      "La législature dure cinq ans, pas sept."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-06",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "En séance, un député qualifie un projet de barrage de « gaspillage ». L'entreprise concernée veut le poursuivre pour diffamation. Que dit la Constitution ?",
+     "o": [
+      "La poursuite est possible avec l'autorisation de l'Assemblée",
+      "La poursuite est possible après la fin de la session",
+      "Aucune poursuite n'est possible : les opinions émises dans l'exercice des fonctions sont couvertes",
+      "La poursuite est possible si le bureau l'autorise"
+     ],
+     "a": 2,
+     "e": "C'est l'irresponsabilité de l'article 91 : aucun parlementaire ne peut être poursuivi pour les opinions ou votes émis dans l'exercice de ses fonctions, ni pendant ni après la session.",
+     "ed": [
+      "L'autorisation concerne l'inviolabilité (article 92), pas les opinions.",
+      "L'irresponsabilité ne cesse pas avec la session.",
+      null,
+      "L'autorisation du bureau concerne les poursuites hors session pour d'autres faits."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-07",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "En juin, pendant la session, un sénateur est soupçonné d'escroquerie, sans flagrant délit. Que faut-il pour le poursuivre ?",
+     "o": [
+      "L'autorisation du Sénat",
+      "L'autorisation du Président de la République",
+      "L'avis du Conseil constitutionnel",
+      "Rien : l'immunité ne couvre que les crimes"
+     ],
+     "a": 0,
+     "e": "Pendant la session, une poursuite en matière criminelle ou correctionnelle exige l'autorisation de la chambre dont le parlementaire est membre, sauf flagrant délit (article 92).",
+     "ed": [
+      null,
+      "Le Président de la République n'autorise pas les poursuites contre un parlementaire.",
+      "Le Conseil constitutionnel n'intervient pas dans la levée de l'immunité.",
+      "L'inviolabilité couvre aussi la matière correctionnelle, dont l'escroquerie."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-08",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Hors session, qui doit autoriser l'arrestation d'un député, hors flagrant délit, poursuites déjà autorisées ou condamnation définitive ?",
+     "o": [
+      "Le bureau de l'Assemblée nationale",
+      "L'Assemblée nationale réunie en séance plénière",
+      "Le procureur général",
+      "Le Congrès"
+     ],
+     "a": 0,
+     "e": "Hors session, l'article 92 confie l'autorisation au bureau de la chambre ; pendant la session, c'est la chambre elle-même qui autorise.",
+     "ed": [
+      null,
+      "La séance plénière autorise pendant la session ; hors session, c'est le bureau.",
+      "Le procureur engage les poursuites ; il ne lève pas l'immunité.",
+      "Le Congrès n'a aucun rôle dans la levée de l'immunité."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-09",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Quelles sont les dates de la session ordinaire de l'Assemblée nationale ?",
+     "o": [
+      "Du premier jour ouvrable de janvier au dernier jour ouvrable de juin",
+      "Du premier jour ouvrable d'octobre au dernier jour ouvrable de juin",
+      "Du premier jour ouvrable d'avril au dernier jour ouvrable de décembre",
+      "Deux sessions : avril-juin et octobre-décembre"
+     ],
+     "a": 2,
+     "e": "L'article 94 prévoit une session ordinaire unique, du premier jour ouvrable d'avril au dernier jour ouvrable de décembre. Repère : « avril-décembre ».",
+     "ed": [
+      "Janvier-juin ne correspond pas à l'article 94.",
+      "Octobre-juin ne correspond pas à l'article 94 : la session commence en avril.",
+      null,
+      "La Constitution prévoit une seule session ordinaire par an."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-10",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Par rapport à l'Assemblée nationale, quand s'ouvre et se clôt la session ordinaire du Sénat ?",
+     "o": [
+      "Elle s'ouvre sept jours ouvrables après et se clôt sept jours ouvrables avant",
+      "Elle s'ouvre et se clôt les mêmes jours",
+      "Elle s'ouvre un mois avant et se clôt un mois après",
+      "Elle s'ouvre quinze jours après et se clôt quinze jours avant"
+     ],
+     "a": 0,
+     "e": "Selon l'article 94, la session du Sénat s'ouvre sept jours ouvrables après celle de l'Assemblée et se clôt sept jours ouvrables avant.",
+     "ed": [
+      null,
+      "Les dates diffèrent de sept jours ouvrables à chaque bout.",
+      "Le Sénat siège moins longtemps que l'Assemblée, pas plus.",
+      "Le décalage est de sept jours ouvrables, pas de quinze."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-11",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "À la demande de qui une session extraordinaire de l'Assemblée nationale peut-elle être convoquée ?",
+     "o": [
+      "Du Premier ministre ou du tiers des députés",
+      "Du président du Sénat",
+      "Du Conseil constitutionnel",
+      "Du Président de la République ou de la majorité absolue des députés"
+     ],
+     "a": 3,
+     "e": "L'article 95 : session convoquée par le président de la chambre, sur un ordre du jour déterminé, à la demande du Président de la République ou de la majorité absolue des membres.",
+     "ed": [
+      "Le Premier ministre et le tiers des membres ne sont pas visés par l'article 95.",
+      "Le président du Sénat ne convoque pas l'Assemblée nationale.",
+      "Le Conseil constitutionnel ne convoque pas les chambres.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-12",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Un député malade veut confier son vote. Combien de délégations de vote un parlementaire peut-il recevoir au maximum ?",
+     "o": [
+      "Une seule",
+      "Deux",
+      "Trois",
+      "Autant que de membres de son groupe"
+     ],
+     "a": 0,
+     "e": "L'article 96 : le vote est personnel ; la délégation n'est permise que pour un motif prévu, et nul ne peut recevoir délégation de plus d'un mandat.",
+     "ed": [
+      null,
+      "Deux délégations dépassent la limite de l'article 96.",
+      "Trois délégations dépassent la limite de l'article 96.",
+      "Le vote est personnel ; aucune délégation collective n'existe."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-13",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Qui peut demander qu'une chambre du Parlement siège en comité secret ?",
+     "o": [
+      "Le Président de la République ou le tiers des membres de la chambre",
+      "Le président de la chambre seul",
+      "La majorité absolue des membres seulement",
+      "Le Conseil constitutionnel"
+     ],
+     "a": 0,
+     "e": "Les séances sont publiques, mais l'article 97 permet le comité secret à la demande du Président de la République ou du tiers des membres de la chambre.",
+     "ed": [
+      null,
+      "Le président de la chambre ne décide pas seul du comité secret.",
+      "Le tiers des membres suffit ; la majorité absolue n'est pas exigée.",
+      "Le Conseil constitutionnel ne demande pas de comité secret."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-14",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Lorsque les parlementaires se réunissent en Congrès, qui préside ?",
+     "o": [
+      "Le président du Sénat",
+      "Le Président de la République",
+      "Le doyen d'âge",
+      "Le président de l'Assemblée nationale"
+     ],
+     "a": 3,
+     "e": "Selon l'article 98, le Congrès est présidé par le président de l'Assemblée nationale, assisté du président du Sénat, et le bureau de séance est celui de l'Assemblée.",
+     "ed": [
+      "Le président du Sénat assiste le président de l'Assemblée ; il ne préside pas.",
+      "Le Président de la République demande la réunion, mais ne la préside pas.",
+      "Le doyen d'âge ne préside pas le Congrès.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-15",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "L'Assemblée nationale compte 255 députés en fonction. Combien de voix faut-il au minimum pour atteindre la majorité absolue de ses membres, exigée pour une loi organique ?",
+     "o": [
+      "127",
+      "128",
+      "129",
+      "170"
+     ],
+     "a": 1,
+     "e": "La majorité absolue est la moitié plus un : 255 ÷ 2 = 127,5, donc 128 voix (article 102). 127 voix resteraient sous la moitié.",
+     "ed": [
+      "127 est inférieur à 127,5 : ce n'est pas plus de la moitié.",
+      null,
+      "129 dépasse le minimum nécessaire.",
+      "170 correspond aux deux tiers, exigés seulement en dernière lecture en cas de désaccord."
+     ],
+     "verif": "calcul",
+     "calc": "(255+1)/2"
+    },
+    {
+     "id": "n20261210-dc07-16",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "En cas de désaccord entre les chambres sur une loi organique, l'Assemblée nationale (255 membres) peut statuer en dernière lecture aux deux tiers de ses membres. Combien de voix faut-il ?",
+     "o": [
+      "128",
+      "160",
+      "170",
+      "191"
+     ],
+     "a": 2,
+     "e": "Deux tiers de 255 : 255 × 2 ÷ 3 = 170 voix (article 102). C'est la majorité renforcée qui protège la loi organique.",
+     "ed": [
+      "128 est la majorité absolue, pas les deux tiers.",
+      "160 est inférieur aux deux tiers de 255.",
+      null,
+      "191 correspond aux trois quarts environ, pas aux deux tiers."
+     ],
+     "verif": "calcul",
+     "calc": "255*2/3"
+    },
+    {
+     "id": "n20261210-dc07-17",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Pour saisir le Conseil constitutionnel d'une loi avant promulgation, il faut au moins un dixième des députés. Avec 255 députés, combien en faut-il au minimum ?",
+     "o": [
+      "26",
+      "25",
+      "51",
+      "85"
+     ],
+     "a": 0,
+     "e": "255 ÷ 10 = 25,5 ; 25 députés n'atteignent pas le dixième, il en faut donc 26 (article 113). On prend l'entier supérieur.",
+     "ed": [
+      null,
+      "25 est inférieur à 25,5 : le dixième n'est pas atteint.",
+      "51 correspond au cinquième.",
+      "85 correspond au tiers."
+     ],
+     "verif": "calcul",
+     "calc": "(255+5)/10"
+    },
+    {
+     "id": "n20261210-dc07-18",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Un projet de loi relatif aux collectivités territoriales est soumis en premier lieu :",
+     "o": [
+      "À l'Assemblée nationale",
+      "Au Conseil constitutionnel",
+      "Au Congrès",
+      "Au Sénat"
+     ],
+     "a": 3,
+     "e": "L'article 110 prévoit que les textes relatifs aux collectivités territoriales sont soumis d'abord au Sénat, chambre qui les représente. Repère : « Territoires : Sénat d'abord ».",
+     "ed": [
+      "C'est le projet de loi de finances qui va d'abord à l'Assemblée nationale.",
+      "Le Conseil constitutionnel contrôle la loi votée ; il ne l'examine pas en premier.",
+      "Le Congrès ne vote pas les lois ordinaires.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-19",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "Un député propose d'exonérer de taxe foncière tous les propriétaires de plus de 60 ans, sans prévoir aucune recette compensatrice. Ce texte est :",
+     "o": [
+      "Recevable, car l'initiative des lois appartient aux parlementaires",
+      "Irrecevable, car il réduit les ressources publiques sans compensation",
+      "Recevable, à condition que le Sénat l'adopte en premier",
+      "Irrecevable, car la fiscalité relève du règlement"
+     ],
+     "a": 1,
+     "e": "L'article 107 rend irrecevables les propositions qui réduisent les ressources publiques ou créent une charge publique, sauf recette compensatrice ou économie équivalente.",
+     "ed": [
+      "L'initiative existe, mais l'irrecevabilité financière la limite.",
+      null,
+      "L'ordre d'examen des chambres ne lève pas l'irrecevabilité.",
+      "Les impôts relèvent du domaine de la loi (article 101) ; c'est l'absence de compensation qui pose problème."
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-dc07-20",
+     "m": "dc",
+     "tag": "niv-dc07",
+     "q": "L'état de siège, décrété en Conseil des ministres, doit être prolongé au-delà de quinze jours. Que faut-il ?",
+     "o": [
+      "Un nouveau décret en Conseil des ministres",
+      "L'avis conforme du Conseil constitutionnel",
+      "Un référendum",
+      "L'autorisation du Parlement, à la majorité simple des membres de chaque chambre"
+     ],
+     "a": 3,
+     "e": "Selon l'article 105, la prorogation de l'état de siège au-delà de quinze jours exige l'autorisation du Parlement ; en cas de désaccord entre les chambres, l'Assemblée nationale décide.",
+     "ed": [
+      "Le décret suffit pour les quinze premiers jours seulement.",
+      "Le Conseil constitutionnel n'autorise pas la prorogation.",
+      "Aucun référendum n'est prévu pour l'état de siège.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "n20261210-ct07-01",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Un résumé est demandé en 180 mots, à plus ou moins 10 %. Quel est le nombre maximal de mots autorisé ?",
+     "o": [
+      "198",
+      "190",
+      "200",
+      "216"
+     ],
+     "a": 0,
+     "e": "180 × 1,1 = 198 mots ; la fourchette va de 162 (180 × 0,9) à 198 mots.",
+     "ed": [
+      null,
+      "190 ajoute 10 mots au lieu de 10 %.",
+      "200 dépasse la tolérance de 10 %.",
+      "216 correspond à 20 % de plus."
+     ],
+     "verif": "calcul",
+     "calc": "180*1.1"
+    },
+    {
+     "id": "n20261210-ct07-02",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Sur une épreuve de 180 minutes, un candidat prévoit 40 min de lecture, 20 de plan, 60 de rédaction, 25 de compte et d'ajustement et 20 de recopie. Combien de minutes lui restent pour relire ?",
+     "o": [
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "a": 2,
+     "e": "180 − 40 − 20 − 60 − 25 − 20 = 15 minutes de relecture, au-dessus du minimum de dix minutes conseillé.",
+     "ed": [
+      "5 minutes résulterait d'une erreur d'addition.",
+      "10 minutes oublie une partie du calcul.",
+      null,
+      "20 minutes dépasse le temps restant."
+     ],
+     "verif": "calcul",
+     "calc": "180-40-20-60-25-20"
+    },
+    {
+     "id": "n20261210-ct07-03",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Un texte de 1 500 mots doit être résumé en 200 mots. Sa deuxième partie compte 450 mots. Combien de mots lui attribuer au prorata ?",
+     "o": [
+      "45",
+      "50",
+      "60",
+      "75"
+     ],
+     "a": 2,
+     "e": "Prorata : 450 × 200 ÷ 1 500 = 60 mots. La partie représente 30 % du texte, donc 30 % du résumé.",
+     "ed": [
+      "45 applique 10 % au lieu du prorata.",
+      "50 répartit les mots en quatre parts égales, sans tenir compte de la longueur.",
+      null,
+      "75 surestime la part de cette partie."
+     ],
+     "verif": "calcul",
+     "calc": "450*200/1500"
+    },
+    {
+     "id": "n20261210-ct07-04",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "À la recopie, votre copie porte 4 doubles barres (une tous les 50 mots) et 37 mots après la dernière. Quel est le total ?",
+     "o": [
+      "237",
+      "217",
+      "241",
+      "187"
+     ],
+     "a": 0,
+     "e": "Total = barres × 50 + reste = 4 × 50 + 37 = 237 mots. Le comptage par blocs limite l'erreur à un seul bloc.",
+     "ed": [
+      null,
+      "217 retire 20 mots par erreur.",
+      "241 ajoute un mot par barre.",
+      "187 ne compte que trois barres."
+     ],
+     "verif": "calcul",
+     "calc": "4*50+37"
+    },
+    {
+     "id": "n20261210-ct07-05",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Selon la méthode de la leçon, que faire si, au point de contrôle de fin de plan, vous êtes très en retard ?",
+     "o": [
+      "Relire le texte une troisième fois pour être sûr de la thèse",
+      "Noter l'idée principale de chaque paragraphe et rédiger directement au propre",
+      "Abandonner la conclusion du texte",
+      "Rendre un plan détaillé à la place du résumé"
+     ],
+     "a": 1,
+     "e": "C'est le plan de secours : si le temps manque, on note seulement les idées principales de chaque paragraphe (conseil de L'Etudiant) et l'on rédige directement, l'essentiel d'abord.",
+     "ed": [
+      "Relire encore aggrave le retard.",
+      null,
+      "Supprimer la conclusion trahit le mouvement du texte.",
+      "Un plan n'est pas un résumé : la copie serait hors sujet."
+     ],
+     "src": {
+      "t": "L'Etudiant, « Réussir l'épreuve de résumé de texte en français » (2022)",
+      "u": "https://www.letudiant.fr/etudes/reussir-l-epreuve-de-resume-de-texte-en-francais.html"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-06",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Pourquoi une copie complète vaut-elle mieux qu'un brouillon parfait inachevé ?",
+     "o": [
+      "Parce que le correcteur ne lit que la conclusion",
+      "Parce que le nombre de mots n'est pas vérifié",
+      "Parce que le brouillon est toujours noté",
+      "Parce qu'une copie inachevée est pénalisée et ne restitue pas tout le mouvement du texte"
+     ],
+     "a": 3,
+     "e": "Rendre une copie achevée est jugé indispensable (Mister Prépa) : un résumé tronqué perd la fin du raisonnement et sort souvent de la fourchette.",
+     "ed": [
+      "Le correcteur lit tout le résumé, pas seulement la fin.",
+      "Le nombre de mots est vérifié : on l'indique à la fin.",
+      "Le brouillon n'est pas noté.",
+      null
+     ],
+     "src": {
+      "t": "Mister Prépa, « Comment gérer son temps pendant une épreuve ? » (2023)",
+      "u": "https://misterprepa.net/comment-gerer-temps-epreuve/"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-07",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Où et comment indique-t-on le nombre de mots du résumé ?",
+     "o": [
+      "À la fin du résumé, par exemple « Total : 238 mots »",
+      "En tête de copie, avant le titre",
+      "On ne l'indique pas : le correcteur compte lui-même",
+      "Dans la marge de chaque ligne"
+     ],
+     "a": 0,
+     "e": "On écrit le total à la fin, sous la forme « Total : … mots », après avoir marqué une double barre tous les 50 mots dans la marge.",
+     "ed": [
+      null,
+      "Le total s'écrit à la fin, pas en tête.",
+      "Le candidat doit indiquer son total.",
+      "La marge reçoit une double barre tous les 50 mots, pas un compte par ligne."
+     ],
+     "src": {
+      "t": "L'Etudiant, « Réussir l'épreuve de résumé de texte en français » (2022)",
+      "u": "https://www.letudiant.fr/etudes/reussir-l-epreuve-de-resume-de-texte-en-francais.html"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-08",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Selon L'Etudiant, quel peut être le coût d'un dépassement de dix mots au-delà de la fourchette ?",
+     "o": [
+      "Aucun, la tolérance est indicative",
+      "Un point",
+      "La note éliminatoire",
+      "Un demi-point par mot"
+     ],
+     "a": 1,
+     "e": "L'Etudiant indique que dix mots de trop peuvent faire perdre un point : la fourchette est un critère noté, pas une indication.",
+     "ed": [
+      "La fourchette est contrôlée et sanctionnée.",
+      null,
+      "L'article parle de la perte d'un point, pas d'élimination.",
+      "Le barème cité n'est pas d'un demi-point par mot."
+     ],
+     "src": {
+      "t": "L'Etudiant, « Réussir l'épreuve de résumé de texte en français » (2022)",
+      "u": "https://www.letudiant.fr/etudes/reussir-l-epreuve-de-resume-de-texte-en-francais.html"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-09",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Que prédit le principe du « traitement approprié au transfert » (Morris, Bransford et Franks, 1977) ?",
+     "o": [
+      "On retient mieux ce qu'on a relu plusieurs fois",
+      "La forme de l'entraînement n'a aucun effet",
+      "On retient mieux en apprenant la nuit",
+      "On retrouve mieux une connaissance quand l'apprentissage ressemble à la façon dont elle sera testée"
+     ],
+     "a": 3,
+     "e": "La performance dépend de la ressemblance entre le traitement à l'apprentissage et celui exigé au test : d'où l'entraînement dans les conditions réelles de l'épreuve.",
+     "ed": [
+      "La relecture n'est pas l'objet de ce principe.",
+      "Le principe dit précisément le contraire.",
+      "Le moment de la journée n'est pas l'objet de ce principe.",
+      null
+     ],
+     "src": {
+      "t": "Taylor & Francis Knowledge Centers : Transfer-appropriate processing (Morris, Bransford et Franks, 1977)",
+      "u": "https://taylorandfrancis.com/knowledge/Medicine_and_healthcare/Psychiatry/Transfer-appropriate_processing"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-10",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Dans l'étude de Kang, McDermott et Roediger (2007), avec correction immédiate, quel entraînement a donné les meilleurs résultats au test final ?",
+     "o": [
+      "La simple relecture des énoncés",
+      "Le QCM sans correction",
+      "La réponse courte de mémoire, suivie de la correction",
+      "Aucun entraînement"
+     ],
+     "a": 2,
+     "e": "Avec correction, s'entraîner à répondre de mémoire (réponse courte) a donné les meilleurs résultats, que le test final soit un QCM ou à réponse courte.",
+     "ed": [
+      "La relecture fait moins bien que le test avec correction.",
+      "Le QCM n'était pas le meilleur entraînement quand la correction était donnée.",
+      null,
+      "Le groupe sans entraînement fait moins bien."
+     ],
+     "src": {
+      "t": "Kang, McDermott et Roediger, « Test format and corrective feedback modify the effect of testing on long-term retention », European Journal of Cognitive Psychology, 2007",
+      "u": "https://www.gwern.net/docs/spaced-repetition/2007-kang.pdf"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-11",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Quelle est la toute première chose à faire en découvrant le sujet de résumé ?",
+     "o": [
+      "Compter les mots du texte",
+      "Lire la consigne : nombre de mots et tolérance",
+      "Écrire le titre du résumé",
+      "Commencer à rédiger le premier paragraphe"
+     ],
+     "a": 1,
+     "e": "On lit d'abord la consigne, car elle fixe le nombre de mots et la tolérance : tout le plan de temps et la répartition en dépendent.",
+     "ed": [
+      "Compter les mots du texte vient après la lecture, pour le prorata.",
+      null,
+      "Le titre, s'il est demandé, se fixe à la fin.",
+      "Rédiger avant de lire produit un résumé infidèle."
+     ],
+     "src": {
+      "t": "L'Etudiant, « Réussir l'épreuve de résumé de texte en français » (2022)",
+      "u": "https://www.letudiant.fr/etudes/reussir-l-epreuve-de-resume-de-texte-en-francais.html"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-12",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Pourquoi rédiger d'abord l'idée essentielle de chaque partie, puis ses nuances ?",
+     "o": [
+      "Pour pouvoir couper la fin d'une partie sans perdre l'idée principale",
+      "Pour écrire plus de mots",
+      "Parce que l'ordre des idées est libre",
+      "Pour éviter de compter"
+     ],
+     "a": 0,
+     "e": "En écrivant l'essentiel en premier, on peut réduire la fin d'une partie si le temps ou les mots manquent, sans perdre ce qui compte (conseil de Mister Prépa).",
+     "ed": [
+      null,
+      "Le but est de tenir la fourchette, pas d'allonger.",
+      "L'ordre des idées du texte doit être respecté.",
+      "Le comptage reste obligatoire."
+     ],
+     "src": {
+      "t": "Mister Prépa, « Comment gérer son temps pendant une épreuve ? » (2023)",
+      "u": "https://misterprepa.net/comment-gerer-temps-epreuve/"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-13",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "À la relecture, votre résumé compte 238 mots ; la consigne est de 200 mots à plus ou moins 10 %. Combien de mots devez-vous supprimer au minimum ?",
+     "o": [
+      "18",
+      "38",
+      "8",
+      "20"
+     ],
+     "a": 0,
+     "e": "Le maximum est 200 × 1,1 = 220 mots ; 238 − 220 = 18 mots à supprimer au minimum.",
+     "ed": [
+      null,
+      "38 ramène à 200, ce qui n'est pas obligatoire.",
+      "8 laisse 230 mots, encore hors fourchette.",
+      "20 supprime deux mots de plus que nécessaire."
+     ],
+     "verif": "calcul",
+     "calc": "238-200*1.1"
+    },
+    {
+     "id": "n20261210-ct07-14",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Pour gagner des mots sans trahir le texte, que faut-il supprimer en premier ?",
+     "o": [
+      "La concession « certes… mais »",
+      "La conclusion de l'auteur",
+      "Les exemples et les répétitions",
+      "Les connecteurs logiques"
+     ],
+     "a": 2,
+     "e": "Les exemples, les anecdotes et les répétitions illustrent sans porter l'argument : ce sont eux qu'on supprime d'abord. La concession, la conclusion et les connecteurs portent le raisonnement.",
+     "ed": [
+      "La concession fait partie du raisonnement.",
+      "Supprimer la conclusion trahit le mouvement du texte.",
+      null,
+      "Les connecteurs montrent la logique : les retirer rend le résumé décousu."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-15",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Vous recopiez à une vitesse de 16 mots par minute. Combien de minutes faut-il pour recopier un résumé de 240 mots ?",
+     "o": [
+      "15",
+      "12",
+      "16",
+      "20"
+     ],
+     "a": 0,
+     "e": "240 ÷ 16 = 15 minutes. Mesurez votre vitesse à l'entraînement pour fixer la durée de recopie de votre plan de temps.",
+     "ed": [
+      null,
+      "12 minutes supposerait 20 mots par minute.",
+      "16 confond la vitesse et la durée.",
+      "20 minutes supposerait 12 mots par minute."
+     ],
+     "verif": "calcul",
+     "calc": "240/16"
+    },
+    {
+     "id": "n20261210-ct07-16",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Pourquoi s'entraîner au résumé à la main, chronomètre lancé, plutôt qu'à l'ordinateur avec un compteur de mots ?",
+     "o": [
+      "Parce que l'écriture manuscrite est plus belle",
+      "Parce qu'on retrouve mieux un savoir-faire dans les conditions où on l'a exercé",
+      "Parce que l'ordinateur fausse le nombre de mots",
+      "Parce que le correcteur exige un brouillon tapé"
+     ],
+     "a": 1,
+     "e": "C'est le traitement approprié au transfert : l'épreuve est manuscrite et chronométrée, sans compteur ; l'entraînement doit l'être aussi.",
+     "ed": [
+      "L'esthétique n'est pas la raison de cet entraînement.",
+      null,
+      "Le compteur est exact ; le problème est qu'il n'existera pas le jour de l'épreuve.",
+      "Aucun brouillon tapé n'est exigé."
+     ],
+     "src": {
+      "t": "Taylor & Francis Knowledge Centers : Transfer-appropriate processing (Morris, Bransford et Franks, 1977)",
+      "u": "https://taylorandfrancis.com/knowledge/Medicine_and_healthcare/Psychiatry/Transfer-appropriate_processing"
+     },
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-17",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Un texte de 900 mots doit être résumé en 150 mots. Sa conclusion compte 180 mots. Combien de mots lui attribuer au prorata ?",
+     "o": [
+      "18",
+      "25",
+      "30",
+      "36"
+     ],
+     "a": 2,
+     "e": "180 × 150 ÷ 900 = 30 mots. La conclusion représente 20 % du texte, donc 20 % du résumé.",
+     "ed": [
+      "18 applique 10 % aux mots de la partie.",
+      "25 ne correspond pas au prorata.",
+      null,
+      "36 double presque la part due."
+     ],
+     "verif": "calcul",
+     "calc": "180*150/900"
+    },
+    {
+     "id": "n20261210-ct07-18",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Dans le texte d'entraînement sur les déchets, quelle phrase signale la réfutation de l'idée reçue ?",
+     "o": [
+      "« Le déchet peut d'ailleurs devenir une ressource. »",
+      "« Chacun désigne un coupable. »",
+      "« Certes, la sanction a sa place. »",
+      "« Ces équipements sont nécessaires, mais ils ne suffisent pas. »"
+     ],
+     "a": 3,
+     "e": "Le « mais » corrige l'idée reçue selon laquelle le problème serait d'abord technique ; le paragraphe suivant expose la thèse (organisation et confiance).",
+     "ed": [
+      "Cette phrase ouvre une piste nouvelle, pas la réfutation.",
+      "Cette phrase décrit le constat de départ.",
+      "« Certes » introduit une concession, pas la réfutation de l'idée reçue.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-19",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Dans ce même texte, que faire de l'exemple des « bacs neufs qui débordaient comme les anciens » ?",
+     "o": [
+      "Le supprimer et garder l'idée qu'il prouve : le matériel ne suffit pas",
+      "Le recopier tel quel",
+      "Le placer en conclusion",
+      "Le remplacer par un exemple personnel"
+     ],
+     "a": 0,
+     "e": "L'exemple illustre l'idée que les équipements ne suffisent pas : on garde l'idée, on supprime le récit.",
+     "ed": [
+      null,
+      "Recopier un exemple coûte des mots sans prouver qu'on a compris.",
+      "Déplacer l'exemple trahit l'ordre du texte.",
+      "Un exemple personnel ajoute une idée étrangère au texte."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261210-ct07-20",
+     "m": "ct",
+     "tag": "niv-ct07",
+     "q": "Un candidat rend 176 mots pour un résumé de 200 mots à plus ou moins 10 %. De combien de mots est-il sous le minimum ?",
+     "o": [
+      "4",
+      "24",
+      "14",
+      "6"
+     ],
+     "a": 0,
+     "e": "Le minimum est 200 × 0,9 = 180 mots ; 180 − 176 = 4 mots manquants : la copie est hors fourchette.",
+     "ed": [
+      null,
+      "24 compare à 200, pas au minimum de la fourchette.",
+      "14 ne correspond à aucun calcul juste.",
+      "6 résulte d'une erreur de soustraction."
+     ],
+     "verif": "calcul",
+     "calc": "200*0.9-176"
+    },
+    {
+     "id": "n20261210-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon le Conseil des ministres ivoirien du 23 septembre 2026, quelle filière est désormais régulée par le Conseil du Coton et de l'Anacarde ?",
+     "o": [
+      "La filière hévéa",
+      "La filière mangue",
+      "La filière palmier à huile",
+      "La filière banane"
+     ],
+     "a": 1,
+     "e": "Une ordonnance étend à la filière mangue les règles de commercialisation du coton et de l'anacarde : le Conseil du Coton et de l'Anacarde la régule désormais.",
+     "ed": [
+      "L'hévéa n'est pas concerné par cette ordonnance.",
+      null,
+      "Le palmier à huile n'est pas concerné par cette ordonnance.",
+      "La banane n'est pas concernée par cette ordonnance."
+     ],
+     "src": {
+      "t": "Fraternité Matin, communiqué du Conseil des ministres du 23 septembre 2026",
+      "u": "https://www.fratmat.info/article/2644731/politique/communique-du-conseil-des-ministres-du-mercredi-23-septembre-2026"
+     }
+    },
+    {
+     "id": "n20261210-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Le 9 septembre 2026, le Gouvernement ivoirien a autorisé la création de Petroci CI-26. Quel champ pétrolier cette filiale doit-elle exploiter ?",
+     "o": [
+      "Le champ Baleine",
+      "Le champ Lion",
+      "Le champ Calao",
+      "Le champ Espoir (bloc CI-26)"
+     ],
+     "a": 3,
+     "e": "Petroci CI-26, société anonyme détenue à 100 % par Petroci Holding, reprend l'exploitation du bloc CI-26, c'est-à-dire du champ Espoir.",
+     "ed": [
+      "Baleine n'est pas le champ du bloc CI-26.",
+      "Lion n'est pas le champ confié à la filiale.",
+      "Calao n'est pas le champ confié à la filiale.",
+      null
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin), Conseil des ministres du 9 septembre 2026 : Cdc-CI, pétrole, environnement, santé",
+      "u": "https://fr.allafrica.com/stories/202609090606.html"
+     }
+    },
+    {
+     "id": "n20261210-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Lors de son sommet de février 2026, quels faits l'Union africaine a-t-elle reconnus comme crimes contre l'humanité, en s'appuyant sur la Déclaration d'Alger de 2025 ?",
+     "o": [
+      "L'esclavage, la déportation et la colonisation",
+      "Les coups d'État militaires",
+      "Le terrorisme et la piraterie maritime",
+      "La corruption et le blanchiment"
+     ],
+     "a": 0,
+     "e": "Selon l'ISS, les décisions du sommet reconnaissent l'esclavage, la déportation et la colonisation comme crimes contre l'humanité, dans le cadre de la justice historique et des réparations.",
+     "ed": [
+      null,
+      "Les coups d'État relèvent du principe de « tolérance zéro », pas de cette qualification.",
+      "Le terrorisme et la piraterie ne sont pas visés par cette décision.",
+      "La corruption n'est pas visée par cette décision."
+     ],
+     "src": {
+      "t": "ISS Africa, Rapport sur le CPS : « Sommet de l'UA 2026 : entre réformes, justice et réalités sécuritaires »",
+      "u": "https://issafrica.org/pscreport/psc-insights/sommet-de-l-ua-2026-entre-reformes-justice-et-realites-securitaires"
+     }
+    },
+    {
+     "id": "n20261210-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon l'ISS, la suspension de quels deux pays l'Union africaine a-t-elle levée lors de son sommet de février 2026 ?",
+     "o": [
+      "Le Mali et le Burkina Faso",
+      "Madagascar et la Guinée-Bissau",
+      "Le Gabon et la Guinée",
+      "Le Niger et le Soudan"
+     ],
+     "a": 2,
+     "e": "Les suspensions du Gabon et de la Guinée ont été levées ; Madagascar et la Guinée-Bissau les ont remplacés parmi les six États suspendus.",
+     "ed": [
+      "Le Mali et le Burkina Faso restent suspendus.",
+      "Madagascar et la Guinée-Bissau sont au contraire les nouveaux suspendus.",
+      null,
+      "Le Niger et le Soudan restent suspendus."
+     ],
+     "src": {
+      "t": "ISS Africa, Rapport sur le CPS : « Sommet de l'UA 2026 : entre réformes, justice et réalités sécuritaires »",
+      "u": "https://issafrica.org/pscreport/psc-insights/sommet-de-l-ua-2026-entre-reformes-justice-et-realites-securitaires"
+     }
+    },
+    {
+     "id": "n20261210-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Lors du premier sondage informel du Conseil de sécurité, le 30 juillet 2026, quelle candidate au poste de Secrétaire général de l'ONU a reçu le plus d'« encouragements » ?",
+     "o": [
+      "Michelle Bachelet (Chili)",
+      "Carolyn Rodrigues-Birkett (Guyana)",
+      "Maria Fernanda Espinosa (Équateur)",
+      "Rebeca Grynspan (Costa Rica)"
+     ],
+     "a": 3,
+     "e": "La Costaricienne Rebeca Grynspan a obtenu 10 encouragements, devant Carolyn Rodrigues-Birkett (9) et Rafael Grossi (7) ; ce sondage n'est pas contraignant.",
+     "ed": [
+      "Michelle Bachelet n'est pas arrivée en tête de ce sondage.",
+      "Carolyn Rodrigues-Birkett arrive deuxième, avec 9 encouragements.",
+      "Maria Fernanda Espinosa n'est pas arrivée en tête de ce sondage.",
+      null
+     ],
+     "src": {
+      "t": "AllAfrica, 30 juillet 2026 : premier sondage informel du Conseil de sécurité pour la succession d'António Guterres",
+      "u": "https://fr.allafrica.com/stories/202607300589.html"
+     }
+    },
+    {
+     "id": "n20261210-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon le Conseil des ministres du 9 septembre 2026, combien de centres de stockage et de distribution de produits médicaux par drones le partenariat public-privé signé avec ZIP LINE prévoit-il ?",
+     "o": [
+      "4",
+      "6",
+      "10",
+      "27"
+     ],
+     "a": 2,
+     "e": "Le partenariat prévoit 10 centres desservis par drones ; la phase 1, de 27 mois, comprend le centre pilote de Daloa, et la phase 2 ajoute six centres.",
+     "ed": [
+      "4 correspond aux sites de la phase 1 (Daloa, Biankouma, San Pedro, Kouto), pas au total.",
+      "6 est le nombre de centres ajoutés en phase 2.",
+      null,
+      "27 est la durée en mois de la phase 1."
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin), Conseil des ministres du 9 septembre 2026 : Cdc-CI, pétrole, environnement, santé",
+      "u": "https://fr.allafrica.com/stories/202609090606.html"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261210cg29",
+     "niv": "cg29",
+     "m": "cg",
+     "titre": "Actualité nationale et internationale",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez restituer, dates et chiffres à l'appui, les faits vérifiés de décembre 2025 à octobre 2026 : législatives ivoiriennes, PND 2026-2030 et budget 2027, 39e sommet de l'UA, 81e session de l'Assemblée générale de l'ONU, succession d'António Guterres.",
+      "= Vous saurez surtout situer chaque fait dans les étapes d'une décision (annonce, projet, vote, résultat provisoire ou définitif), source des pièges les plus fréquents en actualité.",
+      "## Ce que demande l'épreuve",
+      "Au QCM de culture générale (barème +1 / 0 / −1), l'actualité se présente sous la forme « qui, quand, combien, quelle étape ? » : le score d'un parti, le montant d'un budget, le pays qui préside une organisation, la date d'une prise de fonction. Le piège classique ne porte pas sur le fait lui-même, mais sur son étape : un projet de loi présenté comme une loi votée, des intentions de financement présentées comme de l'argent versé, un résultat provisoire présenté comme définitif, un candidat en tête d'un sondage présenté comme élu.",
+      "## La méthode de veille, pas à pas",
+      "- 1. Une fiche par fait, six cases : quoi, qui, quand, où, combien, source (le journal ou l'institution qui l'a publié).",
+      "- 2. Ajoutez une septième case, « étape » : annonce, projet adopté en Conseil des ministres, loi votée, résultat provisoire, résultat définitif, prise de fonction.",
+      "- 3. Classez vos fiches par échelle : Côte d'Ivoire, Afrique, monde ; puis par mois.",
+      "- 4. Au QCM, soulignez le mot d'étape de l'énoncé (« adopté », « proposé », « annoncé », « élu ») avant de lire les propositions.",
+      "- 5. Barème : si deux propositions restent possibles et qu'aucun repère (date, étape, chiffre) ne les départage, abstenez-vous ; une erreur retire un point.",
+      "> Méthode du jour, le traitement approprié au transfert : on retrouve le mieux une information quand on la travaille sous la forme où elle sera demandée. Morris, Bransford et Franks (1977) ont montré que la mémoire dépend de la ressemblance entre l'apprentissage et le test. Kang, McDermott et Roediger (2007) ajoutent qu'avec correction immédiate, s'entraîner à répondre de mémoire (question ouverte) a donné le meilleur résultat au test final, qu'il soit à choix multiples ou à réponse courte. Application : pour chaque fiche, cachez les propositions et répondez d'abord de mémoire, puis faites le QCM chronométré, avec le barème +1 / 0 / −1, et corrigez aussitôt."
+     ],
+     "fond": [
+      "## Notion 1 : les étapes d'une décision publique",
+      "Règle : en Côte d'Ivoire, un texte de loi passe par plusieurs étapes. Le Gouvernement adopte un projet de loi en Conseil des ministres ; le Parlement le vote ; le Président de la République le promulgue. Pour une élection, la Commission électorale indépendante (CEI) proclame des résultats provisoires ; ils deviennent définitifs après l'examen des recours. Pour un financement, l'annonce d'un bailleur est une « intention » ; l'argent n'existe pour l'État qu'à la signature, puis au décaissement.",
+      "Pourquoi c'est décisif : un journal titre souvent sur l'étape la plus spectaculaire. Le correcteur, lui, attend l'étape exacte.",
+      "> Pour retenir : « annoncé, adopté, voté, promulgué » pour une loi ; « provisoire, puis définitif » pour une élection ; « promis, signé, versé » pour un financement.",
+      "~ Exemple résolu : « Le 14 octobre 2026, la Côte d'Ivoire a voté un budget 2027 de 18 466,1 milliards de FCFA. » Étape 1 : qui a agi le 14 octobre ? Le Conseil des ministres. Étape 2 : qu'a-t-il adopté ? Le projet de loi de finances 2027. Étape 3 : le Parlement doit encore le voter. Correction : « Le 14 octobre 2026, le Conseil des ministres a adopté le projet de loi de finances 2027, de 18 466,1 milliards de FCFA. »",
+      "! Piège : « adopté » ne veut pas dire « voté par le Parlement ». Cherchez toujours l'organe qui agit.",
+      "## Notion 2 : les législatives du 27 décembre 2025",
+      "Règle : le 29 décembre 2025, à Abidjan, la CEI a proclamé les résultats provisoires des législatives du 27 décembre. L'Assemblée nationale compte 255 sièges, répartis entre 205 circonscriptions. Le RHDP (Rassemblement des houphouëtistes pour la démocratie et la paix) en obtient 197, le PDCI-RDA 32, les candidats indépendants 23 ; le FPI, l'UNPR et le mouvement « Le Buffle » ont chacun un siège. La participation est de 35,04 % : 3 012 094 votants sur 8 597 092 inscrits.",
+      "Pourquoi ces chiffres comptent : la majorité absolue est de 128 sièges ; avec 197, le RHDP l'a largement. La faible participation est, elle, un thème de dissertation sur la citoyenneté.",
+      "> Pour retenir : « 255 = 197 + 32 + 23 + 3 », et « un électeur sur trois a voté » (35,04 %).",
+      "~ Exemple résolu, calcul de la part du RHDP : 197 ÷ 255 = 0,7725, soit environ 77,3 % des sièges. Vérification rapide : les trois quarts de 255 font 191,25 ; 197 est un peu au-dessus, donc un peu plus de 75 %.",
+      "? Vérifiez l'addition des sièges et dites ce qu'elle prouve. || 197 + 32 + 23 + 1 + 1 + 1 = 255. La somme retombe exactement sur le nombre de sièges de l'Assemblée : aucun siège n'est oublié. Dans un QCM, une proposition qui donnerait au PDCI-RDA 42 sièges serait impossible, car le total dépasserait 255.",
+      "## Notion 3 : le PND 2026-2030 et le budget 2027",
+      "Règle : le Plan national de développement (PND) 2026-2030 coûte 114 838,5 milliards de FCFA. L'Assemblée nationale l'a adopté le 14 avril 2026 à l'unanimité des 203 votants ; il vise une croissance moyenne de 7,2 % par an. Les 8 et 9 juillet 2026, à Abidjan, le groupe consultatif des partenaires a recueilli 47 820 milliards de FCFA d'intentions de financement, pour un objectif initial de 11 138,2 milliards. Le 14 octobre 2026, le Conseil des ministres a adopté le projet de loi de finances 2027 : 18 466,1 milliards de FCFA, contre 17 350,2 milliards en 2026, avec une croissance attendue de 6,6 % et un déficit ramené à 3,5 % du PIB. Le texte crée un Fonds souverain de Côte d'Ivoire, doté au départ de 100 milliards. Le même jour est adopté le projet de loi créant le pôle pénal économique et financier, avec une Cour d'appel pénale économique et financière.",
+      "Pourquoi : le PND fixe le cap sur cinq ans ; chaque loi de finances en finance une tranche annuelle.",
+      "~ Exemple résolu, calcul de la hausse du budget : 18 466,1 − 17 350,2 = 1 115,9 milliards. En pourcentage : 1 115,9 ÷ 17 350,2 ≈ 0,064, soit environ 6,4 %, le chiffre annoncé par le Gouvernement.",
+      "! Piège : les 47 820 milliards sont des intentions annoncées, pas des sommes versées ; écrire « 47 820 milliards décaissés » est faux.",
+      "? Combien de fois l'objectif initial du groupe consultatif a-t-il été dépassé ? Arrondissez. || 47 820 ÷ 11 138,2 ≈ 4,3. Les intentions représentent un peu plus de quatre fois l'objectif. Raccourci mental : 11 000 × 4 = 44 000, il reste environ 3 800, soit un tiers de plus de 11 000.",
+      "## Notion 4 : l'Afrique, le 39e sommet de l'Union africaine",
+      "Règle : le 39e sommet ordinaire de l'UA s'est tenu les 14 et 15 février 2026 à Addis-Abeba. Le président burundais Évariste Ndayishimiye y a pris la présidence tournante de l'Union pour 2026, succédant à l'Angolais João Lourenço : la présidence passe de l'Afrique australe à l'Afrique centrale. Thème du sommet : la disponibilité durable de l'eau et de systèmes d'assainissement sûrs, pour atteindre les objectifs de l'Agenda 2063.",
+      "Pourquoi : la présidence de l'Union change chaque année et passe d'une région à l'autre (ici, de l'Afrique australe à l'Afrique centrale) ; ne la confondez pas avec la présidence de la Commission de l'UA, exercée par Mahmoud Ali Youssouf, poste distinct.",
+      "> Pour retenir, mot-clé : « Bu-rundi, bu de l'eau » : le Burundais préside l'année de l'eau.",
+      "? Un candidat écrit : « En février 2026, le Burundi a succédé au Ghana à la tête de l'UA. » Corrigez. || Le prédécesseur d'Évariste Ndayishimiye est l'Angolais João Lourenço. Le Ghanéen John Dramani Mahama a été élu premier vice-président du bureau. Démarche : distinguez le président sortant (Angola) et les membres du nouveau bureau.",
+      "## Notion 5 : le monde, l'ONU en 2026",
+      "Règle : le 2 juin 2026, l'Assemblée générale a élu Khalilur Rahman, ministre des Affaires étrangères du Bangladesh, président de sa 81e session, par 99 voix contre 91 au Chypriote Andreas Kakouris. La session s'est ouverte le 8 septembre 2026 ; son débat de haut niveau avait pour thème « Rétablir la confiance, gérer la transformation : une organisation des Nations Unies au service de tous ». Le second mandat du Secrétaire général António Guterres s'achève le 31 décembre 2026 ; son successeur doit entrer en fonction le 1er janvier 2027. Le Conseil de sécurité procède à des sondages informels et non contraignants (le premier le 30 juillet 2026), puis recommande un nom que l'Assemblée générale nomme.",
+      "Pourquoi : un sondage n'est pas une élection. Au 3 novembre 2026, l'ONU indiquait encore huit candidatures en lice : tant qu'aucune nomination n'est officielle, aucun nom n'est la bonne réponse à « Qui a été nommé ? ».",
+      "! Piège : ne confondez pas le président de l'Assemblée générale, élu pour un an, et le Secrétaire général, nommé pour cinq ans.",
+      "## Notion 6 : un débat réutilisable",
+      "> Faible participation aux législatives : pour certains, 35,04 % fragilise la représentativité de l'Assemblée ; pour d'autres, la légitimité tient à la régularité du scrutin, non au taux de votants. Piste : éducation civique, inscription des jeunes, proximité des élus."
+     ],
+     "retenir": [
+      "Législatives du 27 décembre 2025 : 255 sièges, dont 197 pour le RHDP, 32 pour le PDCI-RDA et 23 pour les indépendants.",
+      "Participation aux législatives de décembre 2025 : 35,04 % ; résultats provisoires proclamés par la CEI le 29 décembre 2025.",
+      "Le PND 2026-2030 (114 838,5 milliards de FCFA) a été adopté par l'Assemblée nationale le 14 avril 2026.",
+      "Groupe consultatif du PND, 8 et 9 juillet 2026 à Abidjan : 47 820 milliards de FCFA d'intentions de financement.",
+      "Projet de loi de finances 2027, adopté en Conseil des ministres le 14 octobre 2026 : 18 466,1 milliards de FCFA, soit +6,4 %.",
+      "Février 2026 : le Burundais Évariste Ndayishimiye succède à l'Angolais João Lourenço à la présidence de l'Union africaine.",
+      "Khalilur Rahman (Bangladesh) préside la 81e session de l'Assemblée générale de l'ONU, ouverte le 8 septembre 2026.",
+      "Le mandat d'António Guterres finit le 31 décembre 2026 ; le Secrétaire général est nommé par l'Assemblée générale sur recommandation du Conseil de sécurité."
+     ],
+     "exo": {
+      "tag": "niv-cg29",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "KOACI, 29 décembre 2025 : législatives 2025, le RHDP remporte 197 sièges sur 255",
+       "u": "https://www.koaci.com/article/2025/12/29/cote-divoire/politique/cote-divoire-legislatives-2025-le-rhdp-verrouille-le-parlement-avec-197-sieges-rafles-sur-les-255-le-taux-de-participation-est-de-3504_193254.html"
+      },
+      {
+       "t": "AllAfrica (Fraternité Matin), 30 décembre 2025 : Législatives 2025, le RHDP remporte 197 sièges",
+       "u": "https://fr.allafrica.com/stories/202512300091.html"
+      },
+      {
+       "t": "KOACI, 14 avril 2026 : le PND 2026-2030 adopté à l'unanimité par le Parlement",
+       "u": "https://www.koaci.com/article/2026/04/14/cote-divoire/politique/cote-divoire-le-pnd-2026-2030dun-cout-de-114000-milliards-fcfa-adopte-a-lunanimite-par-le-parlement-cap-sur-une-transformation-acceleree_195834.html"
+      },
+      {
+       "t": "Financial Afrik, 9 juillet 2026 : groupe consultatif du PND 2026-2030, 47 820 milliards de FCFA d'intentions",
+       "u": "https://www.financialafrik.com/2026/07/09/cote-divoire-plebiscite-historique-des-bailleurs-pour-le-pnd-2026-2030-47-820-milliards-de-fcfa-mobilises/"
+      },
+      {
+       "t": "Fraternité Matin, communiqué du Conseil des ministres du 14 octobre 2026",
+       "u": "https://www.fratmat.info/article/2645204/politique/communique-du-conseil-des-ministres-14-octobre-2026"
+      },
+      {
+       "t": "ISS Africa, Rapport sur le CPS : « Sommet de l'UA 2026 : entre réformes, justice et réalités sécuritaires »",
+       "u": "https://issafrica.org/pscreport/psc-insights/sommet-de-l-ua-2026-entre-reformes-justice-et-realites-securitaires"
+      },
+      {
+       "t": "AIP, 15 février 2026 : le président burundais prend les rênes de l'UA",
+       "u": "https://www.aip.ci/cote-divoire-aip-inter-le-president-burundais-prend-les-renes-de-lua/"
+      },
+      {
+       "t": "ONU Info, 2 juin 2026 : élection du Président de la 81e session de l'Assemblée générale",
+       "u": "https://news.un.org/fr/story/2026/06/1158926"
+      },
+      {
+       "t": "Al Jazeera, 3 juin 2026 : Bangladesh's Rahman elected UN General Assembly president in tight race",
+       "u": "https://www.aljazeera.com/amp/news/2026/6/3/bangladeshs-rahman-elected-un-general-assembly-president-in-tight-race"
+      },
+      {
+       "t": "ONU Info : sélection du prochain Secrétaire général (actualisé le 3 novembre 2026)",
+       "u": "https://news.un.org/fr/story/2026/04/1158697"
+      },
+      {
+       "t": "AllAfrica, 30 juillet 2026 : premier sondage informel du Conseil de sécurité pour la succession d'António Guterres",
+       "u": "https://fr.allafrica.com/stories/202607300589.html"
+      },
+      {
+       "t": "Le Matin (AFP), 20 août 2026 : nouveau vote au Conseil de sécurité pour désigner le prochain chef de l'ONU",
+       "u": "https://lematin.ma/monde/nouveau-vote-au-conseil-de-securite-pour-designer-le-prochain-chef-de-lonu/361640/amp"
+      },
+      {
+       "t": "Taylor & Francis Knowledge Centers : Transfer-appropriate processing (Morris, Bransford et Franks, 1977)",
+       "u": "https://taylorandfrancis.com/knowledge/Medicine_and_healthcare/Psychiatry/Transfer-appropriate_processing"
+      },
+      {
+       "t": "Kang, McDermott et Roediger, « Test format and corrective feedback modify the effect of testing on long-term retention », European Journal of Cognitive Psychology, 2007",
+       "u": "https://www.gwern.net/docs/spaced-repetition/2007-kang.pdf"
+      },
+      {
+       "t": "PMC : article sur l'attente du test et les stratégies d'encodage (définition du traitement approprié au transfert)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3433232"
+      },
+      {
+       "t": "AllAfrica (Fraternité Matin), 17 février 2026 : 39e sommet de l'UA à Addis-Abeba",
+       "u": "https://fr.allafrica.com/stories/202602170411.html"
+      },
+      {
+       "t": "AllAfrica (Fraternité Matin), Conseil des ministres du 9 septembre 2026 : Cdc-CI, pétrole, environnement, santé",
+       "u": "https://fr.allafrica.com/stories/202609090606.html"
+      },
+      {
+       "t": "Fraternité Matin, communiqué du Conseil des ministres du 23 septembre 2026",
+       "u": "https://www.fratmat.info/article/2644731/politique/communique-du-conseil-des-ministres-du-mercredi-23-septembre-2026"
+      }
+     ]
+    },
+    {
+     "id": "L20261210dc07",
+     "niv": "dc07",
+     "m": "dc",
+     "titre": "Le Parlement et la procédure législative",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez décrire le Parlement ivoirien (Assemblée nationale et Sénat), le statut de ses membres et ses sessions, en citant les articles 85 à 100 de la Constitution du 8 novembre 2016, révisée en 2020.",
+      "= Vous saurez aussi suivre un texte du dépôt à la promulgation : domaine de la loi, irrecevabilités, navette, lois organiques, saisine du Conseil constitutionnel (articles 101 à 113), et calculer les majorités exigées.",
+      "## Ce que demande l'épreuve",
+      "En présélection, les questions visent un chiffre ou un organe : durée du mandat des députés, part des sénateurs désignés, dates de la session, autorité qui lève l'immunité, chambre saisie en premier. À l'écrit, le Parlement est au cœur des sujets sur les rapports entre pouvoirs et sur le bicamérisme ; le correcteur attend des articles exacts et un raisonnement sur l'équilibre entre les deux chambres.",
+      "> Déjà tombé : écrit de droit constitutionnel du cycle moyen supérieur, juillet 2025 : « Quels sont les rapports entre les pouvoirs législatif et exécutif ? ».",
+      "! Piège habituel : croire que le Sénat est élu comme l'Assemblée nationale. Les députés sont élus au suffrage universel direct ; les deux tiers des sénateurs au suffrage universel indirect, et un tiers est désigné par le Président de la République.",
+      "## La méthode, pas à pas",
+      "- 1. Repérez la chambre en cause : Assemblée nationale, Sénat, ou Parlement réuni en Congrès.",
+      "- 2. Repérez le moment : en session ou hors session, première lecture ou dernier mot.",
+      "- 3. Repérez la majorité : simple (des suffrages), absolue des membres en fonction, ou des deux tiers.",
+      "- 4. Calculez sur l'effectif réel : pour 255 députés, la majorité absolue est de 128, les deux tiers de 170, le dixième de 26 (on arrondit au nombre entier supérieur).",
+      "- 5. Barème : un numéro d'article faux coûte un point ; sans certitude sur un chiffre, abstenez-vous.",
+      "> Méthode du jour, le traitement approprié au transfert : entraînez-vous dans la forme de l'épreuve. Morris, Bransford et Franks (1977) ont montré qu'on retrouve mieux ce qu'on a travaillé de la même façon qu'au test. Ici, cachez la leçon et répondez de mémoire à « qui ? quand ? quelle majorité ? », comme au QCM, puis corrigez aussitôt."
+     ],
+     "fond": [
+      "## Notion 1 : un Parlement à deux chambres",
+      "Règle : « Le pouvoir législatif est exercé par le Parlement », composé de l'Assemblée nationale et du Sénat (article 85). Les députés sont élus au suffrage universel direct pour cinq ans (article 86). Le Sénat représente les collectivités territoriales et les Ivoiriens établis hors de Côte d'Ivoire ; deux tiers des sénateurs sont élus au suffrage universel indirect, un tiers est désigné par le Président de la République parmi des personnalités de compétence avérée ; leur mandat dure aussi cinq ans (article 87). Chaque législature dure cinq ans, le mandat est renouvelable, et chaque président de chambre est élu pour la durée de la législature (article 89). Une loi organique fixe le nombre de membres, les conditions d'éligibilité et les incompatibilités (article 90).",
+      "Pourquoi deux chambres ? L'Assemblée représente la population ; le Sénat, les territoires et la diaspora. La seconde chambre apporte une deuxième lecture des textes et une expertise grâce aux personnalités désignées.",
+      "> Pour retenir : « Assemblée : direct, 5 ans. Sénat : 2/3 élus en indirect, 1/3 désigné, 5 ans. »",
+      "~ Exemple résolu : « Un sénateur de la région de l'Indénié-Djuablin a-t-il été élu par tous les électeurs inscrits ? » Étape 1 : la chambre est le Sénat. Étape 2 : deux voies d'accès existent, l'élection au suffrage indirect ou la désignation présidentielle. Étape 3 : dans aucun cas, il n'est élu au suffrage direct. Réponse : non ; il est élu au suffrage universel indirect, ou désigné par le Président.",
+      "! Piège : l'âge minimal de 35 ans que l'on croit parfois lire pour les parlementaires vise le Président et le Vice-Président ; pour les députés et sénateurs, l'éligibilité relève de la loi organique.",
+      "## Notion 2 : le statut du parlementaire",
+      "Règle : chaque parlementaire représente la Nation entière ; « tout mandat impératif est nul ». Le vote est personnel ; une délégation n'est permise que pour un motif prévu (maladie, mission, obligations militaires…), et nul ne peut recevoir plus d'une délégation (article 96). Deux protections existent. L'irresponsabilité : aucun membre ne peut être poursuivi pour les opinions ou votes émis dans l'exercice de ses fonctions (article 91). L'inviolabilité : pendant la session, une poursuite ou une arrestation en matière criminelle ou correctionnelle exige l'autorisation de la chambre, sauf flagrant délit ; hors session, l'autorisation du bureau de la chambre, sauf flagrant délit, poursuites déjà autorisées ou condamnation définitive (article 92). Les parlementaires sont soumis à l'obligation de régularité fiscale (article 88).",
+      "Pourquoi ? L'irresponsabilité protège la liberté de parole ; l'inviolabilité empêche qu'une poursuite opportune écarte un élu d'un vote. Ce sont des protections de la fonction, pas des privilèges de la personne.",
+      "> Pour retenir : « Ce que je dis en séance : jamais poursuivi. Ce que je fais : poursuivi, mais avec autorisation, sauf flagrant délit. »",
+      "~ Exemple résolu : en octobre, pendant la session, un député est soupçonné d'avoir détourné les fonds d'une coopérative. Étape 1 : il ne s'agit ni d'une opinion ni d'un vote : l'article 91 ne joue pas. Étape 2 : la session est ouverte : l'article 92 exige l'autorisation de l'Assemblée nationale. Étape 3 : il n'est pas pris en flagrant délit. Conclusion : poursuite possible, après autorisation de l'Assemblée.",
+      "? Pendant un débat en séance, une sénatrice accuse un ministre d'incompétence. Le ministre veut porter plainte pour diffamation. Est-ce possible ? || Non. Les propos sont une opinion émise dans l'exercice de ses fonctions : l'irresponsabilité de l'article 91 interdit toute poursuite, même après la fin de son mandat. On distingue d'abord la nature de l'acte (opinion ou délit ordinaire) avant de chercher une autorisation.",
+      "## Notion 3 : les sessions et les séances",
+      "Règle : le Parlement se réunit de plein droit en une session ordinaire par an (article 94). Pour l'Assemblée nationale, elle va du premier jour ouvrable d'avril au dernier jour ouvrable de décembre ; le Sénat ouvre sept jours ouvrables après et clôt sept jours ouvrables avant. Une session extraordinaire est convoquée par le président de la chambre, sur un ordre du jour déterminé, à la demande du Président de la République ou de la majorité absolue des membres ; elle est close dès l'ordre du jour épuisé (article 95). Les séances sont publiques ; la chambre peut siéger en comité secret à la demande du Président de la République ou du tiers de ses membres (article 97). Réunis en Congrès à la demande du Président de la République, les parlementaires siègent sous la présidence du président de l'Assemblée nationale, assisté du président du Sénat (article 98). Chaque règlement intérieur est soumis au Conseil constitutionnel, qui statue en quinze jours (article 99), et l'opposition parlementaire dispose de droits garantis (article 100).",
+      "Pourquoi une seule longue session ? Elle donne au Parlement neuf mois de travail continu, avec le budget en fin d'année.",
+      "> Pour retenir : « Avril-décembre pour l'Assemblée ; le Sénat entre 7 jours après et sort 7 jours avant. »",
+      "? Le 15 février, 140 députés veulent examiner une crise sanitaire. Peuvent-ils obtenir une session ? || Oui. Février est hors session ordinaire (avril-décembre). L'article 95 permet une session extraordinaire à la demande de la majorité absolue des membres : 140 dépasse 128 (majorité absolue de 255). Le président de l'Assemblée la convoque sur un ordre du jour déterminé ; elle est close dès cet ordre du jour épuisé.",
+      "## Notion 4 : le domaine de la loi et les irrecevabilités",
+      "Règle : l'article 101 énumère les matières où la loi fixe les règles (nationalité, état des personnes, infractions et peines, organisation des juridictions, statut de la fonction publique, impôts, régime électoral…) et celles où elle fixe les principes fondamentaux (enseignement, droit du travail, environnement, partis politiques…). Le reste relève du règlement (article 103). Deux barrières protègent ce partage. Irrecevabilité financière : une proposition ou un amendement qui réduit les ressources publiques ou crée ou aggrave une charge publique est irrecevable, sauf recette compensatrice ou économie équivalente (article 107). Irrecevabilité réglementaire : ce qui n'est pas du domaine de la loi est déclaré irrecevable par le président de la chambre ; en cas de contestation, le Conseil constitutionnel, saisi par le Président de la République ou un dixième au moins des parlementaires, statue en huit jours (article 108).",
+      "Pourquoi ? Sans l'article 107, chaque élu pourrait voter des dépenses sans dire qui paie ; le budget deviendrait incontrôlable.",
+      "~ Exemple résolu : un amendement crée une prime de 20 000 FCFA par mois pour tous les enseignants contractuels, sans rien d'autre. Étape 1 : il crée une charge publique. Étape 2 : il ne prévoit ni recette nouvelle ni économie équivalente. Conclusion : irrecevable (article 107). Pour le sauver, il faudrait gager la dépense, par exemple en supprimant une dépense de même montant.",
+      "## Notion 5 : la navette et les lois organiques",
+      "Règle : tout projet ou proposition de loi est examiné successivement par les deux chambres « en vue de l'adoption d'un texte identique ». Le projet de loi de finances est soumis d'abord à l'Assemblée nationale ; les textes relatifs aux collectivités territoriales, d'abord au Sénat. Après deux lectures par chaque chambre, ou une seule si le Président de la République a déclaré l'urgence, le Président peut réunir une commission mixte paritaire ; en cas d'échec, il peut demander à l'Assemblée nationale de statuer définitivement (article 110). Les lois organiques sont plus protégées : la première chambre saisie ne peut voter moins de quinze jours après le dépôt, adoption à la majorité absolue des membres de chaque chambre, et, en cas de désaccord, dernière lecture de l'Assemblée nationale aux deux tiers de ses membres ; le Conseil constitutionnel doit les déclarer conformes avant promulgation (article 102). Toute loi peut lui être déférée avant promulgation par le Président de la République, les présidents des chambres, un dixième des députés ou des sénateurs, ou les groupes parlementaires ; il statue en quinze jours (article 113).",
+      "Pourquoi des règles plus lourdes pour la loi organique ? Elle complète la Constitution : on la protège contre une majorité de circonstance.",
+      "> Pour retenir : « Finances : Assemblée d'abord. Territoires : Sénat d'abord. Organique : 15 jours, majorité absolue, deux tiers au dernier mot, Conseil constitutionnel obligatoire. »",
+      "~ Exemple résolu, calcul de majorités : une loi organique sur le statut des magistrats. Étape 1 : à l'Assemblée, la majorité absolue des 255 membres est la moitié plus un, soit 255 ÷ 2 = 127,5, arrondi à 128. Étape 2 : si le Sénat rejette le texte, l'Assemblée peut statuer en dernière lecture aux deux tiers : 255 × 2 ÷ 3 = 170 voix. Étape 3 : avant promulgation, le Conseil constitutionnel contrôle obligatoirement le texte.",
+      "? Un projet de loi sur les compétences des régions est déposé. Quelle chambre l'examine en premier ? Et si l'urgence est déclarée, au bout de combien de lectures la commission mixte paritaire peut-elle être réunie ? || Le Sénat d'abord, car le texte concerne les collectivités territoriales (article 110). Avec l'urgence, une seule lecture par chambre suffit avant que le Président réunisse la commission mixte paritaire, au lieu de deux.",
+      "? Combien de députés faut-il au minimum pour saisir le Conseil constitutionnel d'une loi votée ? || Un dixième des 255 députés : 255 ÷ 10 = 25,5. Un groupe de 25 députés n'atteint pas le dixième ; il en faut donc 26. Règle de calcul : quand une fraction d'effectif tombe sur une décimale, on prend l'entier supérieur.",
+      "## Notion 6 : la guerre et l'état de siège",
+      "Règle : la déclaration de guerre est autorisée par le Parlement ; en cas de désaccord entre les chambres, l'Assemblée nationale décide (article 104). L'état de siège est décrété en Conseil des ministres ; le Parlement se réunit de plein droit s'il n'est pas en session, et la prorogation au-delà de quinze jours exige son autorisation, à la majorité simple des membres de chaque chambre (article 105).",
+      "> Débat réutilisable sur le bicamérisme. Pour : seconde lecture, représentation des territoires et de la diaspora, expertise des personnalités désignées. Contre : coût, désignation d'un tiers par l'Exécutif, dernier mot de l'Assemblée qui relativise le Sénat. Nuance : pour les collectivités territoriales, le Sénat a la priorité d'examen."
+     ],
+     "retenir": [
+      "Le Parlement ivoirien comprend l'Assemblée nationale et le Sénat (article 85).",
+      "Les députés sont élus au suffrage universel direct pour cinq ans (article 86).",
+      "Deux tiers des sénateurs sont élus au suffrage universel indirect, un tiers est désigné par le Président de la République ; mandat de cinq ans (article 87).",
+      "Irresponsabilité : aucune poursuite pour les opinions ou votes émis dans l'exercice des fonctions (article 91).",
+      "Inviolabilité : en session, autorisation de la chambre ; hors session, autorisation du bureau ; jamais nécessaire en cas de flagrant délit (article 92).",
+      "Session ordinaire de l'Assemblée nationale : du premier jour ouvrable d'avril au dernier jour ouvrable de décembre (article 94).",
+      "Loi de finances : d'abord à l'Assemblée nationale ; textes sur les collectivités territoriales : d'abord au Sénat (article 110).",
+      "Loi organique : majorité absolue des membres de chaque chambre, deux tiers à l'Assemblée en dernière lecture, contrôle obligatoire du Conseil constitutionnel (article 102)."
+     ],
+     "exo": {
+      "tag": "niv-dc07",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Constitute Project : Constitution de la Côte d'Ivoire de 2016, révisée en 2020 (traduction anglaise)",
+       "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+      },
+      {
+       "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info)",
+       "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+      },
+      {
+       "t": "KOACI, 29 décembre 2025 : législatives 2025, le RHDP remporte 197 sièges sur 255",
+       "u": "https://www.koaci.com/article/2025/12/29/cote-divoire/politique/cote-divoire-legislatives-2025-le-rhdp-verrouille-le-parlement-avec-197-sieges-rafles-sur-les-255-le-taux-de-participation-est-de-3504_193254.html"
+      },
+      {
+       "t": "Taylor & Francis Knowledge Centers : Transfer-appropriate processing (Morris, Bransford et Franks, 1977)",
+       "u": "https://taylorandfrancis.com/knowledge/Medicine_and_healthcare/Psychiatry/Transfer-appropriate_processing"
+      }
+     ]
+    },
+    {
+     "id": "L20261210ct07",
+     "niv": "ct07",
+     "m": "ct",
+     "titre": "Résumé chronométré : l'épreuve en conditions",
+     "min": 70,
+     "verif": "methode",
+     "tech": [
+      "= À la fin de cette leçon, vous saurez découper les trois heures de l'épreuve de résumé en étapes minutées, avec deux points de contrôle, et appliquer un plan de secours si vous prenez du retard.",
+      "= Vous saurez aussi répartir les mots entre les parties au prorata du texte, compter vite et sans erreur, et rendre une copie complète, dans la fourchette, relue.",
+      "## Ce que demande l'épreuve",
+      "Le résumé de l'ENA se compose en temps limité, sur un texte long, avec un nombre de mots imposé et une tolérance de 10 % (200 mots en 2019, 250 mots en juillet 2025 au cycle moyen supérieur). Le temps ne sert pas qu'à écrire : il faut lire deux fois, construire le plan, rédiger, compter, recopier et relire. Le candidat qui perd vingt minutes sur la lecture n'a plus le temps de compter, et une copie hors fourchette ou inachevée est lourdement pénalisée : selon L'Etudiant, dix mots de trop peuvent coûter un point.",
+      "## La méthode, pas à pas (exemple pour 3 heures)",
+      "- 1. 0 h 00 - 0 h 10 : lire la consigne (nombre de mots, tolérance), puis le texte d'une traite.",
+      "- 2. 0 h 10 - 0 h 45 : deuxième lecture crayon en main ; une phrase-étiquette par paragraphe ; rayer les exemples.",
+      "- 3. 0 h 45 - 1 h 05 : écrire la thèse, regrouper les paragraphes en parties, répartir les mots au prorata. Point de contrôle n° 1 : le plan est fini à 1 h 05.",
+      "- 4. 1 h 05 - 2 h 05 : rédiger au brouillon. Point de contrôle n° 2 : le brouillon est fini à 2 h 05.",
+      "- 5. 2 h 05 - 2 h 25 : compter, ajuster dans la fourchette.",
+      "- 6. 2 h 25 - 2 h 50 : recopier en marquant une double barre tous les 50 mots ; écrire le total à la fin.",
+      "- 7. 2 h 50 - 3 h 00 : relire (orthographe, accords, total). Mister Prépa conseille de garder au moins dix minutes de relecture.",
+      "> Méthode du jour, le traitement approprié au transfert : la mémoire et l'habileté se retrouvent le mieux dans les conditions où on les a exercées (Morris, Bransford et Franks, 1977). Un résumé fait sans montre, à l'ordinateur, avec un compteur de mots automatique, n'entraîne pas à l'épreuve réelle. Entraînez-vous donc à la main, chronomètre lancé, en comptant vous-même, puis corrigez aussitôt : Kang, McDermott et Roediger (2007) ont observé que la production de mémoire suivie d'une correction donnait les meilleurs résultats au test final."
+     ],
+     "fond": [
+      "## Notion 1 : un plan de temps avec deux points de contrôle",
+      "Règle : avant de lire le texte, écrivez en haut du brouillon l'heure de fin de chaque étape. Deux heures comptent plus que les autres : la fin du plan (1 h 05 dans l'exemple) et la fin du brouillon (2 h 05). Si vous êtes en retard à l'un de ces points, vous changez de stratégie tout de suite, sans attendre.",
+      "Pourquoi ? Le retard ne se voit pas pendant qu'on lit ; il éclate à la fin, quand il ne reste plus le temps de compter ni de recopier. Les points de contrôle transforment une impression vague (« j'ai le temps ») en une décision.",
+      "> Pour retenir : « L.P.R.C.R. » : Lire, Plan, Rédiger, Compter, Relire ; et deux alarmes : fin du plan, fin du brouillon.",
+      "~ Exemple résolu : l'épreuve commence à 8 h 00. Étape 1 : ajoutez les durées de l'exemple : fin du plan à 9 h 05, fin du brouillon à 10 h 05, début de la recopie à 10 h 25, relecture à 10 h 50, fin à 11 h 00. Étape 2 : à 9 h 05, votre plan n'est pas fini ; il vous manque deux paragraphes. Étape 3 : appliquez le plan de secours (notion 4) au lieu de continuer à lire.",
+      "? L'épreuve commence à 14 h 30. À quelle heure devez-vous avoir fini votre plan, puis votre brouillon, si vous suivez le découpage de la leçon ? || Plan fini à 14 h 30 + 1 h 05 = 15 h 35. Brouillon fini à 14 h 30 + 2 h 05 = 16 h 35. Fin de l'épreuve à 17 h 30. Écrivez ces trois heures en haut du brouillon avant même de lire le texte.",
+      "## Notion 2 : répartir les mots au prorata",
+      "Règle : chaque partie du résumé reçoit un nombre de mots proportionnel à sa place dans le texte : mots de la partie × mots du résumé ÷ mots du texte. On arrondit, puis on vérifie que le total retombe sur l'objectif.",
+      "Pourquoi ? Le résumé doit être fidèle aux proportions : une partie qui occupe la moitié du texte ne peut pas tenir en une ligne. Ce calcul évite aussi de « tout dépenser » dans la première partie.",
+      "~ Exemple résolu : texte de 1 200 mots, résumé de 240 mots. Partie I : 300 mots du texte, donc 300 × 240 ÷ 1 200 = 60 mots. Partie II : 540 mots, donc 108 mots. Partie III : 360 mots, donc 72 mots. Vérification : 60 + 108 + 72 = 240.",
+      "! Piège : si l'auteur répète la même idée sur un long paragraphe, réduisez-la davantage ; le prorata est un repère, pas une loi.",
+      "## Notion 3 : compter vite et juste",
+      "Règle : comptez au brouillon phrase par phrase, puis, à la recopie, marquez une double barre dans la marge tous les 50 mots, comme le conseille L'Etudiant. Le total s'obtient en multipliant les barres par 50 et en ajoutant le reste. Écrivez à la fin : « Total : … mots ».",
+      "Pourquoi ? Recompter un texte entier à la fin prend du temps et produit des erreurs ; compter par blocs de 50 limite l'erreur à un seul bloc.",
+      "? Votre copie porte 4 doubles barres et 23 mots après la dernière. Le résumé demandé est de 250 mots, à plus ou moins 10 %. Êtes-vous dans la fourchette ? || 4 × 50 + 23 = 223 mots. La fourchette va de 250 × 0,9 = 225 à 250 × 1,1 = 275 mots. 223 est sous le minimum de 2 mots : il faut ajouter au moins deux mots utiles, par exemple rétablir un connecteur logique supprimé.",
+      "## Notion 4 : le plan de secours",
+      "Règle : si le temps manque, ne rédigez pas tout au brouillon. Notez seulement l'idée principale de chaque paragraphe, comme le recommande L'Etudiant, puis rédigez directement au propre, en écrivant d'abord l'idée essentielle de chaque partie : vous pourrez couper la fin d'une partie sans perdre l'idée.",
+      "Pourquoi ? Une copie achevée vaut mieux qu'un brouillon parfait : Mister Prépa juge indispensable de rendre une copie complète. Un résumé sans conclusion trahit le mouvement du texte.",
+      "~ Exemple résolu : à 2 h 20, votre brouillon couvre quatre paragraphes sur six. Étape 1 : notez en deux lignes l'idée des paragraphes 5 et 6. Étape 2 : recopiez le début, puis rédigez directement la fin au propre. Étape 3 : comptez par doubles barres et gardez cinq minutes de relecture.",
+      "## Notion 5 : simulation chronométrée",
+      "> Texte d'entraînement original (305 mots). Consigne : résumez-le en 100 mots, plus ou moins 10 % (de 90 à 110 mots). Temps : 40 minutes (lecture 8, plan 8, rédaction 14, compte 5, recopie et relecture 5).",
+      "> § 1. Dans nos villes, le déchet est devenu l'affaire de tous et la responsabilité de personne. Le ménage pense avoir fait son devoir en sortant son sac ; la mairie accuse les habitants de jeter n'importe où ; l'entreprise de collecte se plaint de n'être payée qu'en retard. Chacun désigne un coupable, et les dépôts sauvages grandissent au bord des caniveaux.",
+      "> § 2. On croit volontiers que le problème est d'abord technique : il manquerait des camions, des bennes, une décharge moderne. Ces équipements sont nécessaires, mais ils ne suffisent pas. Plusieurs quartiers ont reçu des bacs neufs qui, quelques mois plus tard, débordaient comme les anciens.",
+      "> § 3. Car le déchet est d'abord une question d'organisation et de confiance. Le ménage ne trie pas s'il voit le camion mélanger ensuite tous les sacs. Il ne paie pas la redevance s'il ne voit pas de service régulier. Le collecteur ne passe pas s'il n'est pas sûr d'être payé. Chacun attend que l'autre commence, et rien ne commence.",
+      "> § 4. Certes, la sanction a sa place : l'amende rappelle que la rue n'est pas une poubelle. Mais une ville ne peut verbaliser des milliers d'habitants chaque jour. La règle ne tient durablement que si elle paraît juste, c'est-à-dire si le service rendu est visible.",
+      "> § 5. Le déchet peut d'ailleurs devenir une ressource. Les récupérateurs, souvent jeunes et invisibles, revendent déjà le plastique, le métal, le carton. Reconnaître leur travail, les organiser en coopératives, leur garantir des prix, ce serait créer des emplois tout en allégeant les décharges.",
+      "> § 6. La propreté d'une ville ne se décrète donc pas ; elle se construit. Elle suppose un service régulier, des règles comprises, des acteurs payés et reconnus. C'est moins une affaire de matériel que de contrat entre la ville et ses habitants.",
+      "? Étape 1 (8 minutes) : quelle est la thèse, et où se trouve l'idée reçue ? || Idée reçue (§ 2) : le problème des déchets serait d'abord technique. Thèse (§ 3 et § 6) : c'est une question d'organisation et de confiance ; la propreté se construit par un contrat entre la ville et ses habitants. Le signal est « mais ils ne suffisent pas », puis « Car le déchet est d'abord… ».",
+      "? Étape 2 (8 minutes) : donnez une phrase-étiquette par paragraphe et répartissez les 100 mots. || § 1 constat : chacun rejette la faute, les dépôts grandissent. § 2 idée reçue réfutée : le matériel ne suffit pas. § 3 thèse : organisation et confiance, chacun attend l'autre. § 4 concession : la sanction est utile, mais seulement si la règle paraît juste. § 5 piste : le déchet ressource, les récupérateurs. § 6 conclusion : un contrat ville-habitants. Les paragraphes sont de longueur voisine : environ 15 à 20 mots chacun, un peu plus pour la thèse.",
+      "? Étape 3 (14 + 10 minutes) : rédigez, comptez, recopiez, puis comparez au corrigé. || Corrigé (102 mots, apostrophe comptée comme séparation) : « En ville, chacun rejette sur l'autre la responsabilité des déchets, et les dépôts sauvages s'étendent. Le problème n'est pas seulement technique : les équipements, nécessaires, restent insuffisants. Il relève surtout de l'organisation et de la confiance : sans service régulier ni paiement assuré, ménages et collecteurs attendent chacun que l'autre agisse. La sanction est utile, mais ne vaut que si la règle paraît juste et le service visible. Les déchets peuvent en outre devenir une ressource, si l'on organise et reconnaît les récupérateurs. La propreté urbaine se construit donc par un contrat entre la ville et ses habitants. » Commentaire : les six temps sont dans l'ordre ; la concession « Certes… Mais » est gardée (« utile, mais ne vaut que si ») ; l'exemple des bacs neufs est supprimé ; l'énumération des récupérateurs (plastique, métal, carton) est généralisée ; aucun « l'auteur pense que »."
+     ],
+     "retenir": [
+      "Avant de lire le texte, écrivez en haut du brouillon l'heure de fin de chaque étape.",
+      "Deux points de contrôle : la fin du plan et la fin du brouillon ; en retard, on passe au plan de secours.",
+      "Prorata : mots de la partie × mots du résumé ÷ mots du texte, puis vérifier le total.",
+      "Comptage : une double barre tous les 50 mots ; total = barres × 50 + reste ; « Total : … mots » à la fin.",
+      "Plan de secours : noter l'idée de chaque paragraphe et rédiger directement au propre, l'essentiel d'abord.",
+      "Une copie complète, dans la fourchette et relue vaut mieux qu'un brouillon parfait.",
+      "Gardez au moins dix minutes de relecture : orthographe, accords, total de mots.",
+      "Entraînez-vous dans les conditions de l'épreuve : à la main, chronomètre lancé, comptage manuel, correction aussitôt."
+     ],
+     "exo": {
+      "tag": "niv-ct07",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "L'Etudiant, « Réussir l'épreuve de résumé de texte en français » (2022)",
+       "u": "https://www.letudiant.fr/etudes/reussir-l-epreuve-de-resume-de-texte-en-francais.html"
+      },
+      {
+       "t": "Mister Prépa, « Comment gérer son temps pendant une épreuve ? » (2023)",
+       "u": "https://misterprepa.net/comment-gerer-temps-epreuve/"
+      },
+      {
+       "t": "Taylor & Francis Knowledge Centers : Transfer-appropriate processing (Morris, Bransford et Franks, 1977)",
+       "u": "https://taylorandfrancis.com/knowledge/Medicine_and_healthcare/Psychiatry/Transfer-appropriate_processing"
+      },
+      {
+       "t": "Kang, McDermott et Roediger, « Test format and corrective feedback modify the effect of testing on long-term retention », European Journal of Cognitive Psychology, 2007",
+       "u": "https://www.gwern.net/docs/spaced-repetition/2007-kang.pdf"
+      },
+      {
+       "t": "PMC : article sur l'attente du test et les stratégies d'encodage (définition du traitement approprié au transfert)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3433232"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "dc",
+     "src": "original",
+     "ref": "Entraînement · 10 déc. 2026",
+     "t": "« Le Sénat ivoirien n'est qu'une chambre d'appoint : le dernier mot appartient toujours à l'Assemblée nationale. » Discutez cette affirmation.",
+     "plan": [
+      "Introduction : création du Sénat par la Constitution du 8 novembre 2016 ; composition (2/3 élus au suffrage indirect, 1/3 désignés, article 87) ; problématique : chambre de second rang ou véritable contrepoids ?",
+      "I. Une chambre effectivement seconde : élection indirecte et désignation d'un tiers par l'Exécutif ; dernier mot de l'Assemblée sur demande du Président après échec de la commission mixte paritaire (article 110), en matière de guerre et d'état de siège (articles 104 et 105) et pour les lois organiques aux deux tiers (article 102).",
+      "II. Mais une chambre qui pèse : vote de toutes les lois par navette jusqu'au texte identique ; priorité d'examen des textes sur les collectivités territoriales (article 110) ; représentation des territoires et de la diaspora ; saisine du Conseil constitutionnel par son président ou un dixième des sénateurs (article 113).",
+      "Conclusion : un bicamérisme inégalitaire mais utile ; ouverture sur l'usage réel de ces prérogatives."
+     ]
+    }
+   ]
   }
  ]
 }
