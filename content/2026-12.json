@@ -25041,6 +25041,174 @@
       "t": "AllAfrica (Fraternité Matin), Conseil des ministres du 9 septembre 2026 : Cdc-CI, pétrole, environnement, santé",
       "u": "https://fr.allafrica.com/stories/202609090606.html"
      }
+    },
+    {
+     "id": "c20261210-or01-09",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Pendant votre exposé, un membre du jury vous interrompt pour poser une question. Quelle est la meilleure attitude ?",
+     "o": [
+      "Lui demander d'attendre la fin de votre exposé",
+      "Écouter la question jusqu'au bout, y répondre brièvement, puis reprendre votre plan là où vous l'aviez laissé",
+      "Ignorer la question et poursuivre votre texte",
+      "Abandonner votre plan et improviser une autre réponse"
+     ],
+     "a": 1,
+     "e": "Le jury mesure la réactivité et la maîtrise de soi : on écoute jusqu'au bout, on répond court et précis, puis on revient au plan annoncé pour garder la rigueur de l'exposé.",
+     "ed": [
+      "Faire attendre le jury est discourtois et donne l'image d'un candidat rigide, incapable de s'adapter.",
+      null,
+      "Ignorer une question du jury est une faute d'attitude grave : c'est lui qui conduit l'entretien.",
+      "Abandonner le plan sacrifie la structure ; il suffit de répondre puis de reprendre le fil."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261210-or01-10",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Le jury vous pose une question dont vous ignorez totalement la réponse. Que faire ?",
+     "o": [
+      "Inventer une réponse avec assurance pour ne pas perdre de points",
+      "Rester silencieux jusqu'à la question suivante",
+      "Reconnaître simplement que vous ne savez pas, puis proposer ce que vous savez de proche ou la démarche pour trouver la réponse",
+      "Contester la pertinence de la question"
+     ],
+     "a": 2,
+     "e": "L'humilité fait partie de la personnalité appréciée à l'oral. Avouer une lacune avec calme, puis montrer un raisonnement ou une connaissance voisine, vaut mieux qu'une invention que le jury repère aussitôt.",
+     "ed": [
+      "Une réponse inventée est vite démasquée par un jury de spécialistes et ruine la crédibilité de tout l'entretien.",
+      "Le silence prolongé montre un blocage ; mieux vaut le dire en une phrase et rebondir.",
+      null,
+      "Contester la question traduit un manque de maîtrise de soi et d'humilité."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261210-or01-11",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Une question vous paraît ambiguë (« Que pensez-vous de la réforme ? » sans autre précision). Quelle réaction est la plus adaptée ?",
+     "o": [
+      "Demander poliment une précision ou reformuler la question pour vérifier que vous l'avez bien comprise",
+      "Répondre au hasard sur la première réforme qui vous vient à l'esprit",
+      "Répondre que la question est mal posée",
+      "Parler de toutes les réformes possibles pendant dix minutes"
+     ],
+     "a": 0,
+     "e": "Reformuler ou demander une précision est une technique d'écoute active : elle évite le hors-sujet et montre au jury que vous réfléchissez avant de parler.",
+     "ed": [
+      null,
+      "Répondre au hasard expose au hors-sujet, alors qu'une simple reformulation aurait suffi.",
+      "Juger la question « mal posée » est maladroit et peut paraître arrogant.",
+      "Une réponse fleuve noie le jury ; la réactivité suppose une réponse ciblée et concise."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261210-or01-12",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Quelle est la meilleure façon de préparer sa présentation de deux à trois minutes ?",
+     "o": [
+      "L'apprendre mot à mot et la réciter",
+      "La préparer en quelques mots-clés suivant les quatre temps (qui je suis, mes réalisations, pourquoi l'ENA, mon projet) et la répéter à voix haute plusieurs fois",
+      "Ne rien préparer pour paraître naturel",
+      "L'écrire sur une feuille et la lire devant le jury"
+     ],
+     "a": 1,
+     "e": "Des mots-clés structurés en quatre temps, répétés à voix haute, donnent une présentation fluide mais naturelle. Le texte appris par cœur sonne récité et se bloque au premier trou de mémoire.",
+     "ed": [
+      "La récitation mot à mot sonne artificielle et, en cas d'oubli d'un mot, tout le texte s'effondre.",
+      null,
+      "Sans préparation, la présentation devient décousue et dépasse souvent le temps.",
+      "Lire empêche de regarder le jury et donne une impression d'insécurité."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261210-or01-13",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Un membre du jury vous pose une question volontairement provocante sur votre parcours. Quel est le but le plus probable de cette question ?",
+     "o": [
+      "Vous humilier personnellement",
+      "Vérifier les faits de votre dossier uniquement",
+      "Vous faire changer d'avis à tout prix",
+      "Observer votre maîtrise de soi et votre capacité à argumenter calmement"
+     ],
+     "a": 3,
+     "e": "La question déstabilisante teste la maîtrise de soi et la réactivité. La bonne réponse reste courtoise, calme et argumentée, sans agressivité ni soumission.",
+     "ed": [
+      "Le jury ne cherche pas à humilier : il observe le comportement sous pression, qui compte dans le métier de cadre.",
+      "La vérification des faits n'exige pas un ton provocant ; le but est d'observer votre réaction.",
+      "Le jury n'attend pas forcément que vous changiez d'avis ; il évalue la qualité de votre argumentation.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261210-or01-14",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Le jury est composé de trois membres et l'un d'eux vous a posé la question. Où porter votre regard en répondant ?",
+     "o": [
+      "Uniquement sur celui qui a posé la question, du début à la fin",
+      "Sur vos notes",
+      "Principalement sur celui qui a posé la question, en associant régulièrement les deux autres membres",
+      "Vers le plafond, pour mieux vous concentrer"
+     ],
+     "a": 2,
+     "e": "On s'adresse d'abord à l'auteur de la question, mais on balaie aussi du regard les autres membres : tous évaluent. C'est la règle « regardez chaque membre du jury » de la leçon.",
+     "ed": [
+      "Exclure deux membres du jury les met à l'écart alors qu'ils notent aussi votre prestation.",
+      "Regarder ses notes coupe le contact et donne une impression d'insécurité.",
+      null,
+      "Fuir le regard du jury traduit un manque d'assurance."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261210-or01-15",
+     "m": "oral",
+     "tag": "oral",
+     "q": "À la question « Pourquoi l'ENA ? », laquelle de ces réponses est la mieux construite ?",
+     "o": [
+      "« Parce que le salaire et la sécurité de l'emploi sont meilleurs que dans le privé. »",
+      "« Mon expérience d'instruction de projets m'a montré l'importance de cadres publics bien formés ; je veux mettre cette rigueur au service de l'État, dans le corps que je vise. »",
+      "« Parce que mes parents me l'ont conseillé. »",
+      "« Parce que j'ai échoué aux autres concours. »"
+     ],
+     "a": 1,
+     "e": "Une réponse de motivation relie une expérience concrète, une valeur du service public et un projet précis. Elle montre au jury ce que le candidat apportera à l'administration.",
+     "ed": [
+      "Mettre en avant le seul intérêt matériel donne une image peu compatible avec le sens du service public.",
+      null,
+      "Une motivation empruntée à d'autres ne prouve aucun engagement personnel.",
+      "Présenter l'ENA comme un choix par défaut affaiblit la candidature."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261210-or01-16",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Il vous reste peu de temps pour conclure votre exposé. Que privilégier ?",
+     "o": [
+      "Une conclusion brève qui répond à la problématique et propose une ouverture",
+      "Ajouter rapidement de nouveaux arguments non annoncés",
+      "Vous arrêter net au milieu de votre seconde partie",
+      "Demander au jury du temps supplémentaire"
+     ],
+     "a": 0,
+     "e": "Même pressé, on ferme l'exposé : une ou deux phrases qui répondent à la problématique, puis une ouverture. Le jury retient d'abord l'introduction et la conclusion.",
+     "ed": [
+      null,
+      "Des arguments nouveaux en fin d'exposé brouillent le plan annoncé.",
+      "S'arrêter net laisse la problématique sans réponse et donne une impression de désordre.",
+      "Le temps fait partie de l'épreuve : le gérer est attendu du candidat."
+     ],
+     "verif": "methode"
     }
    ],
    "lessons": [
@@ -25360,6 +25528,132 @@
        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3433232"
       }
      ]
+    },
+    {
+     "id": "L20261126an11",
+     "niv": "an11",
+     "m": "ang",
+     "verif": "regle",
+     "titre": "Comparatifs, superlatifs, so/such, too/enough",
+     "min": 45,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez former le comparatif et le superlatif de n'importe quel adjectif anglais (taller, more careful, the best) et éviter les doubles marques fautives comme « more taller ».",
+      "= Vous saurez aussi choisir sans hésiter entre so et such, et placer correctement too et enough dans la phrase.",
+      "## Ce que demande l'épreuve",
+      "En présélection d'anglais (barème +1 / 0 / −1), ces points arrivent dans des phrases à trous : « This road is ___ than the old one », « It was ___ a long meeting that… », « He is not old ___ to vote ». Les mauvaises options sont fabriquées sur trois erreurs : la double marque (more bigger), la confusion entre so et such, et l'ordre de enough calqué sur le français (« enough old », comme « assez vieux »).",
+      "## La méthode, pas à pas",
+      "- 1. Repérez le mot-indice : than annonce un comparatif ; the … in / of annonce un superlatif ; a / an + nom appelle such ; un adjectif seul appelle so ; to + verbe appelle souvent too ou enough.",
+      "- 2. Comptez les syllabes de l'adjectif : une syllabe → -er / -est ; deux syllabes terminées par consonne + y → -ier / -iest ; deux syllabes ou plus (sauf -y) → more / most.",
+      "- 3. Vérifiez qu'il n'y a qu'une seule marque : -er OU more, jamais les deux.",
+      "- 4. Pour so / such, regardez le mot qui suit : un adjectif seul → so ; un nom, avec ou sans adjectif → such.",
+      "- 5. Pour enough, regardez sa place : après l'adjectif (old enough), avant le nom (enough money).",
+      "- 6. Pour less ou fewer, regardez le nom : un nom au pluriel (cars, mistakes) appelle fewer ; un nom indénombrable (money, time) appelle less.",
+      "- 7. Barème : si une règle sûre élimine deux options, répondez ; s'il reste deux options sans indice, laissez la case vide.",
+      "> Calcul du barème : sur 4 options, répondre au hasard donne en moyenne (1 × 1 + 3 × (−1)) ÷ 4 = −0,5 point. Si vous avez éliminé deux options sûres, il reste deux choix : (1 − 1) ÷ 2 = 0 en moyenne. Si vous en avez éliminé trois, la réponse est certaine : répondez.",
+      "~ Exemple : « This is ___ room in the building. » (big) Étape 1 : the … in the building signale un superlatif. Étape 2 : big a une syllabe et finit par voyelle + consonne : on double le g. Étape 3 : the biggest. Réponse : This is the biggest room in the building (« C'est la plus grande salle du bâtiment »).",
+      "> Méthode du jour, le prétest : avant de lire le cours, essayez de répondre seul aux trois questions ci-dessous, même au hasard. Richland, Kornell et Kao (2009) ont interrogé des étudiants sur un texte avant qu'ils le lisent : même quand ils se trompaient, ils retenaient ensuite mieux ce texte que des étudiants qui avaient passé le même temps à l'étudier (environ 10 % de mieux selon le compte rendu de Scientific American). Condition indispensable : lire la bonne réponse juste après votre essai.",
+      "> Prétest (sans regarder le cours) : 1. bigger ou more big ? 2. « It was ___ a good idea » : so ou such ? 3. « old enough » ou « enough old » ? Les réponses sont dans les notions 1, 3 et 4."
+     ],
+     "fond": [
+      "## Notion 1 : former le comparatif de supériorité",
+      "Règle : le comparatif sert à dire qu'une chose a une qualité à un degré plus élevé qu'une autre. Il est suivi de than (« que »). Sa forme dépend de la longueur de l'adjectif.",
+      "- Une syllabe : on ajoute -er (old → older, long → longer).",
+      "- Une syllabe terminée par -e : on ajoute seulement -r (nice → nicer, large → larger).",
+      "- Une syllabe terminée par une voyelle + une consonne : on double la consonne (big → bigger, hot → hotter).",
+      "- Deux syllabes terminées par consonne + y : y devient i, puis -er (happy → happier, easy → easier).",
+      "- Deux syllabes ou plus (sauf -y) : on met more devant (careful → more careful, interesting → more interesting).",
+      "Pourquoi ? Un mot court supporte facilement un suffixe. Un mot long deviendrait lourd à prononcer : on ajoute donc un mot devant lui au lieu de l'allonger.",
+      "~ Exemple résolu : complétez « Traffic in Cocody is ___ today than yesterday. » (heavy) Étape 1 : than impose un comparatif. Étape 2 : heavy a deux syllabes et finit par consonne + y. Étape 3 : y devient i, on ajoute -er. Réponse : Traffic in Cocody is heavier today than yesterday (« La circulation à Cocody est plus dense aujourd'hui qu'hier »).",
+      "! Piège : la double marque. « More bigger », « more easier » sont toujours fautifs : -er et more font le même travail. Autre piège : écrire that au lieu de than après un comparatif.",
+      "> Pour retenir : « Court → -er ; long → more ; jamais les deux. »",
+      "? Complétez : « This report is ___ (clear) than the previous one, but it is ___ (expensive) to print. » || Clear a une seule syllabe : on ajoute -er, clearer. Expensive a trois syllabes : on met more devant, more expensive. Réponse : This report is clearer than the previous one, but it is more expensive to print.",
+      "## Notion 2 : le superlatif et les formes irrégulières",
+      "Règle : le superlatif désigne l'élément qui a la qualité au plus haut degré dans un groupe. Il se construit avec the + adjectif en -est (the oldest, the biggest, the happiest) ou the most + adjectif long (the most careful). Trois adjectifs très fréquents sont irréguliers : good → better → the best ; bad → worse → the worst ; far → farther / further → the farthest / the furthest.",
+      "Pourquoi the ? L'élément au plus haut degré est unique dans son groupe : on sait duquel on parle. C'est la règle de the vue dans la leçon sur les articles.",
+      "~ Exemple résolu : complétez « Of all the candidates, Aya gave ___ answer. » (good) Étape 1 : of all the candidates désigne un groupe, donc superlatif. Étape 2 : good est irrégulier : good, better, best. Étape 3 : the best. Réponse : Of all the candidates, Aya gave the best answer.",
+      "! Piège : « the most good », « badder », « worst than ». Le comparatif de bad est worse (worse than) ; worst est le superlatif (the worst).",
+      "> Pour retenir : « Good-better-best, bad-worse-worst : je les récite en trio, comme une comptine. »",
+      "? Corrigez : « This is the more important decision of the year, and the situation is more worse than last year. » || Important a quatre syllabes et l'on compare la décision à toutes celles de l'année : superlatif, the most important. Worse est déjà le comparatif de bad : more est en trop. Réponse : This is the most important decision of the year, and the situation is worse than last year.",
+      "## Notion 3 : so ou such ?",
+      "Règle : so (« si, tellement ») renforce un adjectif ou un adverbe seul : so hot, so slowly. Such (« un tel, de tels ») renforce un nom, accompagné ou non d'un adjectif : such a hot day, such lovely trousers (pluriel, sans article). Devant many, much, few, little + nom, on emploie so : so many people, so little time. Les deux se combinent avec that pour annoncer une conséquence : so cold that…, such a good teacher that….",
+      "Pourquoi ? So porte sur une qualité, such porte sur une chose. L'astuce de vérification : traduisez. Si « tellement » + adjectif sonne juste, c'est so ; si « un(e) tel(le) » + nom sonne juste, c'est such.",
+      "~ Exemple résolu : complétez « The rain was ___ heavy that the match was cancelled » puis « It was ___ heavy rain that the match was cancelled. » Étape 1 : dans la première phrase, heavy est un adjectif seul : so. Étape 2 : dans la seconde, heavy rain est un adjectif + nom : such. Étape 3 : rain est indénombrable, donc pas de a. Réponses : so heavy… ; such heavy rain….",
+      "! Piège : « so a good teacher » et « a such good teacher » sont fautifs : on écrit such a good teacher (such avant l'article). « Such many people » est fautif : so many people.",
+      "> Pour retenir : « So + adjectif seul ; such + nom ; so many, so much devant un nom de quantité. »",
+      "? Complétez : « There were ___ many applicants, and it was ___ difficult test that only ten were selected. » || Devant many, on emploie so : so many applicants. Difficult test est un adjectif + nom singulier dénombrable : such a. Réponse : There were so many applicants, and it was such a difficult test that only ten were selected.",
+      "## Notion 4 : too et enough",
+      "Règle : too (« trop ») se place avant l'adjectif ou l'adverbe et marque un excès : too young, too late. Devant un nom, on dit too much + indénombrable (too much traffic) et too many + pluriel (too many mistakes). Enough (« assez ») se place après l'adjectif ou l'adverbe (tall enough, quickly enough), mais avant le nom (enough money). Les deux se construisent avec to + verbe : too tired to work, old enough to vote.",
+      "Pourquoi ? Too et enough décrivent la même réalité vue de deux côtés : « too young » signifie « not old enough ». C'est pourquoi on peut passer de l'un à l'autre en prenant l'adjectif contraire.",
+      "~ Exemple résolu : réécrivez « The candidate is too young to sit the exam » avec enough. Étape 1 : too young = pas assez âgé. Étape 2 : l'adjectif contraire de young est old. Étape 3 : enough se place après lui, et la phrase devient négative. Réponse : The candidate is not old enough to sit the exam.",
+      "! Piège : « too much tired » est fautif (too tired) : too much ne précède jamais un adjectif. « Enough old » est fautif (old enough). Attention aussi à l'ordre avec un nom : « big enough rooms » (des salles assez grandes) n'a pas le même sens que « enough big rooms » (assez de grandes salles).",
+      "> Pour retenir : « Too avant l'adjectif, enough après ; mais enough avant le nom. »",
+      "? Complétez : « The hall is not ___ (large) to hold all the delegates: there are ___ people for only 200 seats. » || Enough suit l'adjectif : large enough. People est un pluriel dénombrable et il y a excès : too many. Réponse : The hall is not large enough to hold all the delegates: there are too many people for only 200 seats.",
+      "? Question type QCM : « She speaks ___ to be understood by everyone. » a) enough clearly b) clearly enough c) so clearly d) too clearly. || Enough suit l'adverbe : clearly enough (b). « Enough clearly » viole l'ordre ; so se construit avec that, pas avec to + verbe ; « too clearly to be understood » voudrait dire qu'elle parle trop clairement pour être comprise, ce qui est absurde.",
+      "## Notion 5 : égalité, progression et proportion",
+      "Règle : l'égalité se dit as + adjectif + as (as clear as) ; à la forme négative, not as … as ou not so … as. La progression se dit avec deux comparatifs reliés par and : bigger and bigger, more and more expensive. La proportion se dit the + comparatif…, the + comparatif : The faster you drive, the more dangerous it is.",
+      "Pourquoi ? Dans les trois cas, l'anglais répète la marque de comparaison pour la rendre visible, là où le français dit « de plus en plus » ou « plus…, plus… ».",
+      "~ Exemple résolu : traduisez « Plus vous révisez, plus vous retenez. » Étape 1 : la structure plus…, plus… est une proportion : the + comparatif, the + comparatif. Étape 2 : « plus » avec un verbe se dit more. Réponse : The more you revise, the more you remember.",
+      "! Piège : « The more you revise, more you remember » est fautif : le second the est obligatoire. « Most and most expensive » est fautif : more and more expensive.",
+      "> Pour retenir : « As… as pour l'égalité ; X-er and X-er pour la progression ; the…, the… pour la proportion. »",
+      "? Transformez avec as… as : « My brother is taller than me. » (en gardant le même sens, à la forme négative) || On inverse le point de vue : si le frère est plus grand, je ne suis pas aussi grand que lui. La négation de l'égalité se forme avec not as… as. Réponse : I am not as tall as my brother.",
+      "## Notion 6 : le comparatif d'infériorité, less ou fewer",
+      "Règle : pour dire « moins… que », l'anglais emploie less + adjectif + than (less expensive than, « moins cher que ») ; le superlatif correspondant est the least (the least expensive, « le moins cher »). Devant un nom, il faut choisir : fewer + nom pluriel dénombrable (fewer cars, « moins de voitures ») ; less + nom indénombrable (less money, « moins d'argent »).",
+      "Pourquoi deux mots ? C'est la même logique que many et much : many et fewer comptent des unités (on peut dire one car, two cars) ; much et less mesurent une masse qu'on ne compte pas (money, water, time).",
+      "~ Exemple résolu : complétez « This year, the cooperative sold ___ bags of cocoa but earned ___ money than last year. » Étape 1 : bags est un pluriel dénombrable (one bag, two bags) : fewer. Étape 2 : money est indénombrable (on ne dit pas « two moneys ») : less. Réponse : This year, the cooperative sold fewer bags of cocoa but earned less money than last year (« Cette année, la coopérative a vendu moins de sacs de cacao et a gagné moins d'argent que l'an dernier »).",
+      "! Piège : « less people », « less mistakes » sont des fautes fréquentes dans les QCM : people et mistakes sont des pluriels, donc fewer people, fewer mistakes. Autre piège : avec un adjectif court, l'anglais préfère souvent le contraste positif : « Bouaké is smaller than Abidjan » sonne plus naturel que « less big than ».",
+      "> Pour retenir : « Fewer se compte, less se pèse. »",
+      "? Corrigez : « There were less candidates this year, so the selection was the less difficult of the last five sessions. » || Candidates est un pluriel dénombrable : fewer candidates. On compare la sélection à cinq sessions : c'est un superlatif d'infériorité, the least difficult. Réponse : There were fewer candidates this year, so the selection was the least difficult of the last five sessions.",
+      "## Notion 7 : nuancer un comparatif et choisir le bon pronom",
+      "Règle : pour renforcer un comparatif, on place devant lui much, far ou a lot (much bigger, far more efficient, « bien plus ») ; pour l'atténuer, a little ou a bit (a bit cheaper, « un peu moins cher »). On n'emploie jamais very devant un comparatif : very sert pour l'adjectif simple (very big), pas pour bigger.",
+      "Après than ou as, deux constructions sont correctes : un pronom complément en anglais courant (taller than me), ou un pronom sujet suivi d'un auxiliaire, plus soutenu (taller than I am). La forme « taller than I » seule est perçue comme très formelle.",
+      "Pourquoi ? Very qualifie une qualité absolue ; un comparatif exprime déjà une différence, qu'on mesure avec much, far ou a bit, comme on dirait « de beaucoup » ou « d'un peu » en français.",
+      "~ Exemple résolu : complétez « The new bridge is ___ longer than the old one. » a) very b) much c) more d) most. Étape 1 : longer est déjà un comparatif (une seule marque suffit), ce qui élimine more et most. Étape 2 : very ne se place pas devant un comparatif. Réponse : b) much longer (« bien plus long »).",
+      "! Piège : « very taller », « more much expensive » sont fautifs. L'ordre correct est much more expensive : l'intensifieur vient d'abord, puis le comparatif.",
+      "> Pour retenir : « Very + adjectif ; much, far, a bit + comparatif. »",
+      "? QCM : « She works ___ than her colleagues. » a) very harder b) much harder c) more harder d) much more hard. || Hard a une seule syllabe : harder, sans more (ce qui élimine c et d). Very ne précède pas un comparatif (ce qui élimine a). Réponse : b) much harder (« elle travaille beaucoup plus dur que ses collègues »).",
+      "? Complétez de deux façons correctes : « Kouassi runs faster than ___. » (moi) || Anglais courant : Kouassi runs faster than me (pronom complément). Anglais soutenu : Kouassi runs faster than I do (pronom sujet + auxiliaire, do reprenant le verbe runs)."
+     ],
+     "retenir": [
+      "Une syllabe : -er / -est (older, the oldest) ; consonne + y : -ier / -iest (happier) ; deux syllabes ou plus : more / most.",
+      "Une seule marque de comparaison : jamais « more bigger » ni « the most biggest ».",
+      "Irréguliers : good, better, the best ; bad, worse, the worst ; far, farther / further, the farthest / furthest.",
+      "So + adjectif ou adverbe seul (so hot) ; such + (a / an) + adjectif + nom (such a hot day) ; so many, so much + nom.",
+      "Too se place avant l'adjectif (too young) ; enough après l'adjectif (old enough) mais avant le nom (enough money).",
+      "Fewer + pluriel dénombrable (fewer cars) ; less + indénombrable (less money) ; the least = le moins.",
+      "Much, far, a bit se placent devant un comparatif (much bigger) ; very ne s'emploie jamais devant un comparatif.",
+      "Proportion : the + comparatif, the + comparatif (The more you revise, the more you remember)."
+     ],
+     "exo": {
+      "tag": "niv-an11",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "British Council LearnEnglish — Comparative and superlative adjectives",
+       "u": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives"
+      },
+      {
+       "t": "British Council LearnEnglish — Intensifiers: so and such",
+       "u": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/intensifiers-so-such"
+      },
+      {
+       "t": "British Council LearnEnglish — Using enough",
+       "u": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/using-enough"
+      },
+      {
+       "t": "Test-English — Too, too much, too many, enough",
+       "u": "https://test-english.com/explanation/a2/too-too-much-too-many-enough/"
+      },
+      {
+       "t": "University of Chicago Learning Lab — The Pre-Testing Effect",
+       "u": "https://learninglab.uchicago.edu/Pre-Testing.html"
+      },
+      {
+       "t": "Scientific American — The Pluses of Getting It Wrong",
+       "u": "https://www.scientificamerican.com/article/the-pluses-of-getting-it-wrong/"
+      }
+     ],
+     "rev": 2
     }
    ],
    "sujets": [
