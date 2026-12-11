@@ -25755,6 +25755,1149 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "questions": [
+    {
+     "id": "n20261211-pe07-01",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Selon la définition de l'INSEE, la balance des paiements retrace les flux entre :",
+     "o": [
+      "les régions d'un même pays",
+      "l'État et les entreprises publiques",
+      "les résidents d'une économie et les non-résidents",
+      "les banques commerciales et la banque centrale"
+     ],
+     "a": 2,
+     "e": "La balance des paiements retrace, sous forme comptable, l'ensemble des flux réels, financiers et monétaires entre les résidents d'une économie et les non-résidents, sur une période donnée.",
+     "ed": [
+      "Les échanges entre régions d'un même pays sont des flux internes, absents de la balance des paiements.",
+      "Les relations entre l'État et ses entreprises publiques sont internes à l'économie.",
+      null,
+      "Les relations entre banques et banque centrale d'un même pays relèvent des statistiques monétaires, pas de la balance des paiements."
+     ],
+     "src": {
+      "t": "INSEE – Définition : Balance des paiements (mise à jour du 06/08/2026)",
+      "u": "https://www.insee.fr/fr/metadonnees/definition/c1151"
+     }
+    },
+    {
+     "id": "n20261211-pe07-02",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Dans l'UEMOA, la balance des paiements est établie selon quel référentiel ?",
+     "o": [
+      "La 6e édition du Manuel de la balance des paiements du FMI (MBP6)",
+      "Le plan comptable OHADA",
+      "Le Système comptable ouest-africain des entreprises",
+      "Les normes IFRS des sociétés cotées"
+     ],
+     "a": 0,
+     "e": "La BCEAO indique que les comptes suivent la 6e édition du Manuel de la balance des paiements du FMI (MBP6), en vigueur dans l'UEMOA depuis 2012.",
+     "ed": [
+      null,
+      "Le plan comptable OHADA concerne la comptabilité des entreprises, non les statistiques extérieures d'un pays.",
+      "Le système comptable des entreprises ne sert pas à établir la balance des paiements d'un État.",
+      "Les normes IFRS régissent les comptes de certaines sociétés, pas la balance des paiements."
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-03",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Quelles lignes composent le compte des transactions courantes ?",
+     "o": [
+      "Investissements directs, portefeuille et réserves",
+      "Biens, services, revenu primaire et revenu secondaire",
+      "Remises de dette et dons d'équipement",
+      "Erreurs et omissions seulement"
+     ],
+     "a": 1,
+     "e": "Selon la BCEAO, le compte des transactions courantes retrace les flux de biens, de services, de revenu primaire et de revenu secondaire entre résidents et non-résidents.",
+     "ed": [
+      "Ces éléments forment le compte financier, pas le compte courant.",
+      null,
+      "Les remises de dette et dons d'équipement sont des transferts en capital : compte de capital.",
+      "Les erreurs et omissions sont une ligne d'ajustement, distincte des trois comptes."
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-04",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Une banque ivoirienne verse des dividendes à son actionnaire étranger. Où l'opération est-elle enregistrée ?",
+     "o": [
+      "Dans le compte de capital",
+      "Dans la ligne des services",
+      "Dans le revenu secondaire",
+      "Dans le revenu primaire du compte courant"
+     ],
+     "a": 3,
+     "e": "Les dividendes rémunèrent un capital investi dans la production : ils relèvent du revenu primaire, qui figure dans le compte des transactions courantes.",
+     "ed": [
+      "Le compte de capital enregistre des transferts en capital (remises de dette, dons d'équipement), pas des dividendes.",
+      "Un dividende n'est pas la vente d'un service : il rémunère un capital.",
+      "Le revenu secondaire regroupe surtout des transferts courants sans contrepartie, ce que n'est pas un dividende.",
+      null
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-05",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Un bailleur annule une partie de la dette extérieure de l'État. Dans quel compte l'opération figure-t-elle ?",
+     "o": [
+      "Le compte de capital",
+      "La ligne des biens",
+      "Le revenu primaire",
+      "Les avoirs de réserve"
+     ],
+     "a": 0,
+     "e": "La BCEAO range les remises de dette parmi les transferts en capital, qui forment le compte de capital.",
+     "ed": [
+      null,
+      "Aucune marchandise n'est échangée : ce n'est pas une opération sur biens.",
+      "Le revenu primaire rémunère la production (salaires, intérêts, dividendes), pas une annulation de dette.",
+      "Les avoirs de réserve appartiennent au compte financier et ne retracent pas une remise de dette."
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-06",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "À partir de quel seuil de détention du capital ou des droits de vote parle-t-on d'investissement direct ?",
+     "o": [
+      "1 %",
+      "5 %",
+      "10 %",
+      "51 %"
+     ],
+     "a": 2,
+     "e": "La BCEAO retient le seuil de 10 % au moins des actions ou des droits de vote ; en dessous, le placement est un investissement de portefeuille.",
+     "ed": [
+      "1 % est très inférieur au seuil retenu : un tel achat est un placement de portefeuille.",
+      "5 % reste sous le seuil de 10 % : c'est encore un investissement de portefeuille.",
+      null,
+      "51 % donne le contrôle majoritaire, mais l'investissement direct commence dès 10 %."
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-07",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "En 2024, la Côte d'Ivoire a exporté 12 609,1 milliards de FCFA de biens et en a importé 9 301,3 milliards. Quel est son solde commercial ?",
+     "o": [
+      "3 332,5 milliards",
+      "3 307,8 milliards",
+      "21 910,4 milliards",
+      "1 062,3 milliards"
+     ],
+     "a": 1,
+     "e": "Solde commercial = exportations − importations = 12 609,1 − 9 301,3 = 3 307,8 milliards de FCFA, chiffre publié par la BCEAO pour 2024.",
+     "ed": [
+      "3 332,5 milliards est, en valeur absolue, le déficit des services de 2024, pas le solde des biens.",
+      null,
+      "21 910,4 est la somme des exportations et des importations, pas leur différence.",
+      "1 062,3 milliards est le solde commercial de 2023, pas celui de 2024."
+     ],
+     "verif": "calcul",
+     "calc": "12609.1-9301.3"
+    },
+    {
+     "id": "n20261211-pe07-08",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Un pays exporte 450 milliards de biens et en importe 600 milliards. Quel est son taux de couverture ?",
+     "o": [
+      "133,3 %",
+      "25 %",
+      "75 %",
+      "150 %"
+     ],
+     "a": 2,
+     "e": "Taux de couverture = exportations ÷ importations × 100 = 450 ÷ 600 × 100 = 75 % : les exportations ne paient que les trois quarts des importations.",
+     "ed": [
+      "133,3 % correspond au calcul inversé (importations ÷ exportations).",
+      "25 % est la part des importations non couverte, pas le taux de couverture.",
+      null,
+      "150 % ne correspond à aucun rapport correct entre ces deux montants."
+     ],
+     "verif": "calcul",
+     "calc": "450/600*100"
+    },
+    {
+     "id": "n20261211-pe07-09",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Un pays a un solde des biens de +500, des services de −300, un revenu primaire de −250 et un revenu secondaire de +20 (milliards). Quel est son solde courant ?",
+     "o": [
+      "+500",
+      "-30",
+      "+470",
+      "-550"
+     ],
+     "a": 1,
+     "e": "Solde courant = biens + services + revenu primaire + revenu secondaire = 500 − 300 − 250 + 20 = −30 : malgré l'excédent des biens, le compte courant est déficitaire.",
+     "ed": [
+      "+500 n'est que le solde des biens : il manque les services et les revenus.",
+      null,
+      "+470 oublie de soustraire le déficit des services ou du revenu primaire.",
+      "−550 additionne seulement les soldes négatifs et oublie les soldes positifs."
+     ],
+     "verif": "calcul",
+     "calc": "500-300-250+20"
+    },
+    {
+     "id": "n20261211-pe07-10",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "En 2024, la Côte d'Ivoire a un excédent des biens mais un compte courant déficitaire. Quelles lignes expliquent ce déficit, selon la BCEAO ?",
+     "o": [
+      "Le compte de capital et les erreurs et omissions",
+      "Les exportations de cacao et d'or",
+      "Les seuls avoirs de réserve",
+      "Surtout le déficit des services (−3 332,5 milliards) et du revenu primaire (−2 269,9 milliards)"
+     ],
+     "a": 3,
+     "e": "En 2024, le solde des services (−3 332,5 milliards de FCFA) et le revenu primaire (−2 269,9 milliards) font plus qu'effacer l'excédent des biens (+3 307,8) : le compte courant atteint −2 360,1 milliards.",
+     "ed": [
+      "Ces éléments ne font pas partie du compte courant.",
+      "Le cacao et l'or sont des exportations : ils améliorent le solde, ils ne creusent pas le déficit.",
+      "Les avoirs de réserve relèvent du compte financier, pas du compte courant.",
+      null
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-11",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Quel produit était le premier poste des exportations ivoiriennes en 2024 selon la BCEAO ?",
+     "o": [
+      "L'or non monétaire",
+      "Les noix de cajou",
+      "Le cacao (fèves et produits transformés)",
+      "Le caoutchouc"
+     ],
+     "a": 2,
+     "e": "Le cacao représente 4 354,8 milliards de FCFA, soit 34,5 % des exportations de 2024, devant les produits pétroliers (16,1 %) et l'or (15,4 %).",
+     "ed": [
+      "L'or pèse 15,4 % des exportations, loin derrière le cacao.",
+      "Les noix de cajou ne pèsent que 3,9 % des exportations.",
+      null,
+      "Le caoutchouc pèse 12,0 %, nettement moins que le cacao."
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-12",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Dans la présentation de la BCEAO, que signifie un compte financier de −4 043,1 milliards de FCFA en 2024 ?",
+     "o": [
+      "Des entrées nettes de capitaux étrangers",
+      "Une fuite massive de capitaux ivoiriens",
+      "Une perte de réserves de change de ce montant",
+      "Un déficit des échanges de biens"
+     ],
+     "a": 0,
+     "e": "La BCEAO explique ce solde négatif par des entrées nettes de capitaux étrangers plus importantes qu'en 2023 : elles ont financé le déficit courant et dégagé un solde global positif.",
+     "ed": [
+      null,
+      "Dans cette présentation, le signe négatif traduit au contraire des entrées nettes de capitaux.",
+      "Le solde global de 2024 est positif (+1 787,5 milliards) : il n'y a pas eu de perte de réserves de ce montant.",
+      "Les échanges de biens relèvent du compte courant, et leur solde est excédentaire en 2024."
+     ],
+     "src": {
+      "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+      "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-13",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Combien d'États membres de l'Union africaine ont ratifié l'accord sur la ZLECAf au moment de son entrée en vigueur, le 30 mai 2019 ?",
+     "o": [
+      "22",
+      "44",
+      "54",
+      "24"
+     ],
+     "a": 3,
+     "e": "Selon le Secrétariat de la ZLECAf et l'ITC, l'accord est entré en vigueur le 30 mai 2019 pour les 24 États qui l'avaient ratifié, le minimum requis étant de 22 ratifications.",
+     "ed": [
+      "22 est le seuil minimal de ratifications requis, pas le nombre atteint à cette date.",
+      "44 est le nombre de signataires à Kigali en mars 2018, pas de ratifications.",
+      "54 est le nombre de signataires en novembre 2023.",
+      null
+     ],
+     "src": {
+      "t": "Secrétariat de la ZLECAf – Livret de fiches d'information (novembre 2023)",
+      "u": "https://au-afcfta.org/wp-content/uploads/2023/11/FRENCH-FACTSHEET-BOOKLET-.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-14",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Selon le calendrier de la ZLECAf, en combien d'années un pays qui n'est pas un PMA doit-il libéraliser ses produits non sensibles ?",
+     "o": [
+      "5 ans",
+      "10 ans",
+      "13 ans",
+      "3 ans"
+     ],
+     "a": 0,
+     "e": "Les produits non sensibles, au moins 90 % des lignes tarifaires, sont libéralisés en 5 ans pour les pays qui ne sont pas des PMA, et en 10 ans pour les PMA.",
+     "ed": [
+      null,
+      "10 ans est le délai des PMA pour les produits non sensibles, ou celui des autres pays pour les produits sensibles.",
+      "13 ans est le délai des PMA pour les produits sensibles.",
+      "3 % est la part maximale des produits exclus ; ce n'est pas un délai."
+     ],
+     "src": {
+      "t": "ITC (Centre du commerce international) – Découvrir la ZLECAf, foire aux questions (16 décembre 2022)",
+      "u": "https://www.macmap.org/offlinedocument/AfCFTA/Discover_AfCFTA_ITC_16122022_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-15",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Quelle part maximale des lignes tarifaires un État peut-il exclure de la libéralisation dans la ZLECAf ?",
+     "o": [
+      "7 %",
+      "10 %",
+      "3 %",
+      "90 %"
+     ],
+     "a": 2,
+     "e": "La règle « 90-7-3 » : au moins 90 % de produits non sensibles, 7 % de produits sensibles et 3 % au plus de produits exclus, qui ne doivent pas dépasser 10 % des importations venant des autres États parties.",
+     "ed": [
+      "7 % est la part des produits sensibles, libéralisés plus lentement mais non exclus.",
+      "10 % est le plafond, en valeur des importations, des produits exclus, pas la part des lignes.",
+      null,
+      "90 % est la part minimale des produits non sensibles."
+     ],
+     "src": {
+      "t": "ITC (Centre du commerce international) – Découvrir la ZLECAf, foire aux questions (16 décembre 2022)",
+      "u": "https://www.macmap.org/offlinedocument/AfCFTA/Discover_AfCFTA_ITC_16122022_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-16",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Dans un pays non PMA, un produit non sensible est taxé à 15 %. Si la baisse est linéaire sur la durée prévue par la ZLECAf, de combien de points baisse-t-il chaque année ?",
+     "o": [
+      "1,5 point",
+      "3 points",
+      "5 points",
+      "7,5 points"
+     ],
+     "a": 1,
+     "e": "Produit non sensible d'un pays non PMA : libéralisation en 5 ans. Baisse annuelle = 15 ÷ 5 = 3 points (12 %, 9 %, 6 %, 3 %, puis 0 %).",
+     "ed": [
+      "1,5 point par an correspond à une durée de 10 ans, celle des PMA.",
+      null,
+      "5 points par an supprimeraient le droit en 3 ans seulement.",
+      "7,5 points par an supprimeraient le droit en 2 ans."
+     ],
+     "verif": "calcul",
+     "calc": "15/5"
+    },
+    {
+     "id": "n20261211-pe07-17",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Quel instrument de la ZLECAf permet de régler en monnaies africaines les paiements entre pays du continent ?",
+     "o": [
+      "Le mécanisme de signalement des obstacles non tarifaires",
+      "Les règles d'origine",
+      "L'Initiative du commerce guidé",
+      "Le Système panafricain de paiement et de règlement (PAPSS)"
+     ],
+     "a": 3,
+     "e": "Le PAPSS, lancé avec Afreximbank, est le système panafricain de paiement et de règlement de la ZLECAf ; il facilite les paiements transfrontaliers entre pays africains.",
+     "ed": [
+      "Ce mécanisme sert à signaler et lever les obstacles non tarifaires, pas à régler des paiements.",
+      "Les règles d'origine déterminent si un produit peut bénéficier du tarif préférentiel.",
+      "L'Initiative du commerce guidé, lancée en octobre 2022, sert à tester des échanges réels sous le régime de la ZLECAf.",
+      null
+     ],
+     "src": {
+      "t": "Secrétariat de la ZLECAf – Livret de fiches d'information (novembre 2023)",
+      "u": "https://au-afcfta.org/wp-content/uploads/2023/11/FRENCH-FACTSHEET-BOOKLET-.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-18",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Pourquoi une zone de libre-échange comme la ZLECAf a-t-elle besoin de règles d'origine ?",
+     "o": [
+      "Parce que ses membres gardent chacun leur propre tarif face au reste du monde",
+      "Parce qu'elle a déjà un tarif extérieur commun",
+      "Parce qu'elle impose une monnaie unique",
+      "Parce qu'elle interdit les importations hors d'Afrique"
+     ],
+     "a": 0,
+     "e": "Sans tarif extérieur commun, un produit importé d'Asie pourrait entrer par le pays le moins taxé puis circuler librement : les règles d'origine réservent le tarif préférentiel aux produits réellement africains.",
+     "ed": [
+      null,
+      "La ZLECAf n'a pas de tarif extérieur commun : l'union douanière continentale reste un objectif futur.",
+      "La ZLECAf n'impose pas de monnaie unique.",
+      "La ZLECAf n'interdit pas les importations venant d'autres continents."
+     ],
+     "src": {
+      "t": "Secrétariat de la ZLECAf – Livret de fiches d'information (novembre 2023)",
+      "u": "https://au-afcfta.org/wp-content/uploads/2023/11/FRENCH-FACTSHEET-BOOKLET-.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-19",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Selon l'ITC, quelle part des exportations africaines était destinée à d'autres pays africains en 2017 ?",
+     "o": [
+      "Environ la moitié",
+      "16,6 %",
+      "34,5 %",
+      "90 %"
+     ],
+     "a": 1,
+     "e": "L'ITC cite la CNUCED (2019) : les exportations intra-africaines représentaient 16,6 % des exportations du continent en 2017. Cette faiblesse justifie la ZLECAf.",
+     "ed": [
+      "Le commerce intra-africain est loin d'atteindre la moitié des exportations.",
+      null,
+      "34,5 % est la part du cacao dans les exportations ivoiriennes de 2024.",
+      "90 % est la part minimale des lignes tarifaires à libéraliser dans la ZLECAf."
+     ],
+     "src": {
+      "t": "ITC (Centre du commerce international) – Découvrir la ZLECAf, foire aux questions (16 décembre 2022)",
+      "u": "https://www.macmap.org/offlinedocument/AfCFTA/Discover_AfCFTA_ITC_16122022_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261211-pe07-20",
+     "m": "pes",
+     "tag": "niv-pe07",
+     "q": "Laquelle de ces affirmations sur la ZLECAf est FAUSSE ?",
+     "o": [
+      "Elle vise à poser les bases d'une future union douanière continentale",
+      "Ses différends sont tranchés par des groupes spéciaux et un organe d'appel",
+      "Elle a créé dès 2018 un tarif extérieur commun africain",
+      "Elle a été signée à Kigali le 21 mars 2018"
+     ],
+     "a": 2,
+     "e": "La ZLECAf est une zone de libre-échange : elle n'a pas créé de tarif extérieur commun. Le Secrétariat présente l'union douanière continentale comme un objectif à préparer.",
+     "ed": [
+      "C'est exact : préparer une future union douanière figure parmi ses objectifs.",
+      "C'est exact : l'ITC décrit des groupes spéciaux et un organe d'appel.",
+      null,
+      "C'est exact : 44 États l'ont signée à Kigali le 21 mars 2018."
+     ],
+     "src": {
+      "t": "Secrétariat de la ZLECAf – Livret de fiches d'information (novembre 2023)",
+      "u": "https://au-afcfta.org/wp-content/uploads/2023/11/FRENCH-FACTSHEET-BOOKLET-.pdf"
+     }
+    },
+    {
+     "id": "n20261211-sf09-01",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Combien de causes de cessation définitive de fonctions l'article 105 de la loi n°2023-892 énumère-t-il ?",
+     "o": [
+      "Trois",
+      "Cinq",
+      "Quatre",
+      "Sept"
+     ],
+     "a": 1,
+     "e": "L'article 105 en énumère cinq : la démission, le licenciement, la révocation, l'admission à la retraite et le décès (moyen mnémotechnique D-L-R-R-D).",
+     "ed": [
+      "Trois correspond au nombre de motifs de licenciement de l'article 107, pas aux causes de cessation.",
+      null,
+      "Il en manque une : démission, licenciement, révocation, retraite et décès font cinq.",
+      "La loi n'en prévoit pas sept."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-02",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Laquelle de ces situations ne figure PAS parmi les causes de cessation définitive de l'article 105 ?",
+     "o": [
+      "Le décès",
+      "La révocation",
+      "La disponibilité",
+      "L'admission à la retraite"
+     ],
+     "a": 2,
+     "e": "La disponibilité est une position statutaire temporaire, non une cessation définitive ; l'article 105 cite la démission, le licenciement, la révocation, l'admission à la retraite et le décès.",
+     "ed": [
+      "Le décès figure bien dans la liste de l'article 105.",
+      "La révocation figure bien dans la liste de l'article 105.",
+      null,
+      "L'admission à la retraite figure bien dans la liste de l'article 105."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-03",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Comment l'article 106 définit-il la démission ?",
+     "o": [
+      "Une sanction prononcée après avis du Conseil de discipline",
+      "Une mesure non disciplinaire prise par arrêté",
+      "Une suspension temporaire de l'activité",
+      "L'acte par lequel le fonctionnaire manifeste une volonté non équivoque de quitter définitivement son emploi"
+     ],
+     "a": 3,
+     "e": "Selon l'article 106, la démission est l'acte par lequel le fonctionnaire manifeste sa volonté non équivoque de quitter définitivement son emploi : c'est un départ voulu par l'agent.",
+     "ed": [
+      "Une sanction disciplinaire n'est pas une démission : elle est imposée à l'agent.",
+      "C'est la définition du licenciement (article 107), décidé par l'administration.",
+      "La démission est définitive, non temporaire.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-04",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "À partir de quand une démission devient-elle irrévocable ?",
+     "o": [
+      "Dès l'envoi de la lettre par l'agent",
+      "Lorsqu'elle est régulièrement acceptée par le ministre chargé de la Fonction publique",
+      "Après un préavis de six mois",
+      "Après avis du Conseil de discipline"
+     ],
+     "a": 1,
+     "e": "L'article 106 précise que la démission, régulièrement acceptée par le ministre chargé de la Fonction publique, devient irrévocable : c'est l'acceptation qui fixe la rupture.",
+     "ed": [
+      "La loi fait dépendre l'irrévocabilité de l'acceptation du ministre, pas du simple envoi de la lettre.",
+      null,
+      "L'article 106 ne prévoit aucun préavis de six mois.",
+      "Le Conseil de discipline intervient en matière de sanctions, pas de démission."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-05",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "À quoi peut prétendre un fonctionnaire démissionnaire selon l'article 106 ?",
+     "o": [
+      "Au seul remboursement des cotisations versées pour la constitution du droit à pension",
+      "À une pension de retraite à taux plein",
+      "À une indemnité de licenciement",
+      "À une réintégration dans son emploi sur simple demande"
+     ],
+     "a": 0,
+     "e": "L'article 106 limite les droits du démissionnaire au remboursement des cotisations versées pour constituer le droit à pension : la démission n'ouvre ni pension ni indemnité.",
+     "ed": [
+      null,
+      "La démission n'est pas une admission à la retraite : elle n'ouvre pas de pension.",
+      "L'indemnité est prévue en cas de licenciement pour inaptitude ou insuffisance professionnelle, pas de démission.",
+      "La loi interdit au contraire de le recruter de nouveau pour l'emploi dont il a démissionné."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-06",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Un agent dont la démission a été acceptée en 2024 postule en 2026 au même emploi. Que prévoit la loi ?",
+     "o": [
+      "Il est prioritaire, car il connaît déjà le poste",
+      "Il peut être réintégré après un an d'attente",
+      "Il ne peut être recruté dans la Fonction publique pour occuper l'emploi dont il a démissionné",
+      "Il doit seulement rembourser ses cotisations"
+     ],
+     "a": 2,
+     "e": "L'article 106 interdit de recruter de nouveau le démissionnaire dans la Fonction publique pour occuper l'emploi dont il a démissionné.",
+     "ed": [
+      "La loi ne prévoit aucune priorité ; elle pose au contraire une interdiction.",
+      "Aucun délai d'attente ne lève cette interdiction dans l'article 106.",
+      null,
+      "C'est l'inverse : c'est le démissionnaire qui peut obtenir le remboursement de ses cotisations."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-07",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Comment l'article 107 qualifie-t-il le licenciement ?",
+     "o": [
+      "Une mesure administrative non disciplinaire",
+      "Une sanction du second degré",
+      "Une démission d'office",
+      "Une suspension conservatoire"
+     ],
+     "a": 0,
+     "e": "L'article 107 le définit comme une mesure administrative non disciplinaire, prononcée par arrêté du ministre chargé de la Fonction publique : l'agent n'a pas commis de faute.",
+     "ed": [
+      null,
+      "Le licenciement n'est pas une sanction : la loi le dit non disciplinaire.",
+      "La démission est voulue par l'agent ; le licenciement est décidé par l'administration.",
+      "La suspension est une mesure d'attente en cas de faute grave, pas un licenciement."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-08",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Qui prononce le licenciement d'un fonctionnaire ?",
+     "o": [
+      "Le chef de service par simple note",
+      "Le préfet de région",
+      "Le Conseil de santé et sécurité au travail",
+      "Le ministre chargé de la Fonction publique, par arrêté"
+     ],
+     "a": 3,
+     "e": "L'article 107 prévoit que le licenciement est prononcé par arrêté du ministre chargé de la Fonction publique ; les organes consultatifs donnent seulement un avis.",
+     "ed": [
+      "Une simple note du chef de service ne peut pas mettre fin à la qualité de fonctionnaire.",
+      "Le préfet n'est pas l'autorité désignée par l'article 107.",
+      "Ce conseil donne un avis en cas d'inaptitude ; il ne prononce pas le licenciement.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Quels sont les motifs d'un licenciement à la Fonction publique ? (art. 107 et 108 de la loi n°2023-892)",
+      "u": "https://loidici.biz/?p=49346"
+     }
+    },
+    {
+     "id": "n20261211-sf09-09",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Lequel de ces motifs n'est PAS un motif de licenciement prévu par l'article 107 ?",
+     "o": [
+      "L'inaptitude physique ou mentale",
+      "La perte de la nationalité",
+      "L'insuffisance professionnelle notoire",
+      "Le détournement de deniers publics"
+     ],
+     "a": 3,
+     "e": "Les trois motifs de l'article 107 sont l'inaptitude, l'insuffisance professionnelle notoire et la perte de la nationalité (« Santé, Savoir-faire, Sol ») ; un détournement est une faute qui relève du disciplinaire.",
+     "ed": [
+      "L'inaptitude physique ou mentale est le premier motif de l'article 107.",
+      "La perte de la nationalité est le troisième motif de l'article 107.",
+      "L'insuffisance professionnelle notoire est le deuxième motif de l'article 107.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Quels sont les motifs d'un licenciement à la Fonction publique ? (art. 107 et 108 de la loi n°2023-892)",
+      "u": "https://loidici.biz/?p=49346"
+     }
+    },
+    {
+     "id": "n20261211-sf09-10",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Avant un licenciement pour insuffisance professionnelle notoire, quel organe doit donner son avis ?",
+     "o": [
+      "La Commission administrative de recours",
+      "Le Conseil de santé et sécurité au travail de la Fonction publique",
+      "La Cour des comptes",
+      "Le Conseil constitutionnel"
+     ],
+     "a": 0,
+     "e": "L'article 107 exige l'avis de la Commission administrative de recours pour l'insuffisance professionnelle notoire, dans le cadre des règles sur l'évaluation.",
+     "ed": [
+      null,
+      "Ce conseil intervient pour l'inaptitude physique ou mentale, pas pour l'insuffisance professionnelle.",
+      "La Cour des comptes juge les comptes publics ; elle ne donne pas d'avis sur un licenciement.",
+      "Le Conseil constitutionnel ne joue aucun rôle dans la carrière d'un fonctionnaire."
+     ],
+     "src": {
+      "t": "Loidici – Quels sont les motifs d'un licenciement à la Fonction publique ? (art. 107 et 108 de la loi n°2023-892)",
+      "u": "https://loidici.biz/?p=49346"
+     }
+    },
+    {
+     "id": "n20261211-sf09-11",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Un agent est licencié pour inaptitude physique. Quel organe a dû être consulté ?",
+     "o": [
+      "La Commission administrative de recours",
+      "Le Conseil de discipline de la Fonction publique",
+      "Le Conseil de santé et sécurité au travail de la Fonction publique",
+      "Le Médiateur de la République"
+     ],
+     "a": 2,
+     "e": "L'article 107 subordonne le licenciement pour inaptitude physique ou mentale à l'avis du Conseil de santé et sécurité au travail de la Fonction publique.",
+     "ed": [
+      "Cette commission intervient pour l'insuffisance professionnelle notoire.",
+      "Le Conseil de discipline intervient pour les sanctions ; l'inaptitude n'est pas une faute.",
+      null,
+      "Le Médiateur n'est pas consulté par l'article 107."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-12",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Pour quel motif de licenciement l'article 107 ne prévoit-il PAS d'indemnité ?",
+     "o": [
+      "L'inaptitude physique",
+      "L'inaptitude mentale",
+      "L'insuffisance professionnelle notoire",
+      "La perte de la nationalité"
+     ],
+     "a": 3,
+     "e": "L'article 107 accorde une indemnité pour les deux premiers motifs, l'inaptitude et l'insuffisance professionnelle notoire ; il ne la prévoit pas pour la perte de la nationalité.",
+     "ed": [
+      "L'inaptitude physique ouvre droit à l'indemnité.",
+      "L'inaptitude mentale fait partie du premier motif, qui ouvre droit à l'indemnité.",
+      "L'insuffisance professionnelle notoire est le deuxième motif, qui ouvre droit à l'indemnité.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-13",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Un agent licencié pour inaptitude remplit les conditions d'ouverture d'un droit à pension. Que prévoit l'article 108 ?",
+     "o": [
+      "Il perd tout droit à pension",
+      "Il est admis à la retraite",
+      "Il doit démissionner",
+      "Il est révoqué sans pension"
+     ],
+     "a": 1,
+     "e": "Selon l'article 108, dans les cas de licenciement de l'article 107, le fonctionnaire est admis à la retraite s'il remplit les conditions d'ouverture d'un droit à pension.",
+     "ed": [
+      "La loi prévoit au contraire son admission à la retraite.",
+      null,
+      "La démission est un départ volontaire ; elle n'a pas lieu d'être ici.",
+      "La révocation sanctionne une faute ; l'inaptitude n'en est pas une."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-14",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "En dehors des cas de l'article 107, comment une cessation définitive peut-elle être imposée à des fonctionnaires ?",
+     "o": [
+      "Par une note de service du directeur",
+      "Par décision du chef de l'État sans texte",
+      "Par dispositions législatives spéciales de dégagement des cadres",
+      "Par simple suppression budgétaire du poste"
+     ],
+     "a": 2,
+     "e": "L'article 109 réserve ces départs à des dispositions législatives spéciales de dégagement des cadres, qui fixent les conditions de préavis et d'indemnisation.",
+     "ed": [
+      "Une note de service ne peut pas créer une cause de cessation définitive.",
+      "L'article 109 exige une loi spéciale.",
+      null,
+      "Une suppression budgétaire ne suffit pas : il faut une loi de dégagement des cadres."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-15",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Pour nécessité de service, un fonctionnaire peut être maintenu au-delà de la limite d'âge. Quelle est la durée maximale totale permise par l'article 110 ?",
+     "o": [
+      "4 ans",
+      "2 ans",
+      "6 ans",
+      "1 an"
+     ],
+     "a": 0,
+     "e": "Le maintien est accordé par décret pour deux ans au plus, renouvelable une seule fois : 2 + 2 = 4 ans au maximum.",
+     "ed": [
+      null,
+      "Deux ans est la durée d'une période ; elle peut être renouvelée une fois.",
+      "Six ans supposerait deux renouvellements, alors qu'un seul est permis.",
+      "Un an est inférieur au plafond d'une seule période de deux ans."
+     ],
+     "verif": "calcul",
+     "calc": "2+2"
+    },
+    {
+     "id": "n20261211-sf09-16",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Par quel acte un fonctionnaire est-il maintenu en activité au-delà de la limite d'âge de son emploi ?",
+     "o": [
+      "Par note du ministre technique",
+      "Par décret",
+      "Par arrêté préfectoral",
+      "Par simple accord du chef de service"
+     ],
+     "a": 1,
+     "e": "L'article 110 prévoit que le maintien en activité pour nécessité de service est accordé par décret, pour deux ans au plus, renouvelable une seule fois.",
+     "ed": [
+      "Une note ministérielle n'est pas l'acte prévu par l'article 110.",
+      null,
+      "Le préfet n'est pas compétent pour ce maintien.",
+      "L'accord du chef de service ne suffit pas : un décret est exigé."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-17",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Dans quels cas un fonctionnaire est-il admis d'office à la retraite (article 111) ?",
+     "o": [
+      "Sur sa seule demande",
+      "Après une démission acceptée",
+      "À la limite d'âge de sa catégorie, de son grade et de son emploi, ou en cas d'invalidité",
+      "Après une sanction du premier degré"
+     ],
+     "a": 2,
+     "e": "L'article 111 prévoit l'admission d'office à la retraite lorsque l'agent atteint la limite d'âge de sa catégorie, de son grade et de son emploi, ou en cas d'invalidité.",
+     "ed": [
+      "Le départ sur demande est la retraite anticipée de l'article 112, pas l'admission d'office.",
+      "La démission n'ouvre pas de pension : elle ne conduit pas à la retraite.",
+      null,
+      "Une sanction du premier degré n'entraîne pas la retraite."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-18",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Mme Diabaté, fonctionnaire, demande à partir à la retraite avant d'atteindre sa limite d'âge. De quoi s'agit-il ?",
+     "o": [
+      "D'une admission d'office à la retraite",
+      "D'une démission",
+      "D'un licenciement",
+      "D'une retraite anticipée (article 112)"
+     ],
+     "a": 3,
+     "e": "L'article 112 permet au fonctionnaire d'être admis, sur sa demande, à une retraite anticipée, dans les conditions des lois et règlements en vigueur : l'initiative vient de l'agent.",
+     "ed": [
+      "L'admission d'office s'impose à l'agent à la limite d'âge ou en cas d'invalidité.",
+      "La démission ne mène pas à la retraite ; elle rompt le lien avec la fonction publique.",
+      "Le licenciement est décidé par l'administration, pas demandé par l'agent.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    },
+    {
+     "id": "n20261211-sf09-19",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Un fonctionnaire dont la démission n'a pas encore été acceptée quitte son poste. Que recommande le guide pratique du fonctionnaire ivoirien ?",
+     "o": [
+      "De ne pas quitter son poste avant d'avoir reçu l'acte qui constate la fin des fonctions",
+      "De partir dès l'envoi de la lettre",
+      "D'attendre un délai légal de trente jours puis de partir",
+      "De réclamer une indemnité de départ"
+     ],
+     "a": 0,
+     "e": "Le guide rappelle qu'aucun délai légal fixe n'impose à l'administration de répondre et conseille de rester en poste jusqu'à l'acte qui met fin aux fonctions ; la démission ne devient irrévocable qu'une fois acceptée.",
+     "ed": [
+      null,
+      "Partir avant l'acceptation expose l'agent, puisque la démission n'est pas encore acceptée.",
+      "Le guide indique au contraire qu'il n'existe pas de délai légal fixe pour répondre.",
+      "La démission volontaire n'ouvre pas d'indemnité de départ ; seul le remboursement des cotisations est prévu."
+     ],
+     "src": {
+      "t": "Guide du fonctionnaire – Fonctionnaire qui démissionne en Côte d'Ivoire : droits, procédure et conséquences (2026)",
+      "u": "https://guidedufonctionnaire.com/fonctionnaire-qui-demissionne-en-cote-divoire/"
+     }
+    },
+    {
+     "id": "n20261211-sf09-20",
+     "m": "sfp",
+     "tag": "niv-sf09",
+     "q": "Un agent a commis une faute grave et un autre est devenu physiquement inapte. Quelle affirmation est exacte ?",
+     "o": [
+      "Les deux peuvent être licenciés pour le même motif",
+      "Le premier relève du disciplinaire, le second d'un licenciement non disciplinaire après avis du Conseil de santé et sécurité au travail",
+      "Les deux relèvent du Conseil de discipline",
+      "Le second doit démissionner pour toucher une indemnité"
+     ],
+     "a": 1,
+     "e": "La faute relève du régime disciplinaire ; l'inaptitude, sans faute, relève du licenciement non disciplinaire de l'article 107, après avis du Conseil de santé et sécurité au travail. Question-test : « y a-t-il une faute ? »",
+     "ed": [
+      "La faute grave n'est pas un motif de licenciement de l'article 107 ; elle relève du disciplinaire.",
+      null,
+      "L'inaptitude n'est pas une faute : le Conseil de discipline n'a pas à intervenir.",
+      "La démission n'ouvre pas d'indemnité ; c'est le licenciement pour inaptitude qui en ouvre une."
+     ],
+     "src": {
+      "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+      "u": "https://loidici.biz/?p=48681"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261211pe07",
+     "niv": "pe07",
+     "m": "pes",
+     "titre": "Commerce international et ZLECAf : balance des paiements et intégration commerciale africaine",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez lire une balance des paiements : ranger une opération dans le bon compte, calculer la balance commerciale, le taux de couverture et le solde courant, puis expliquer comment un déficit est financé.",
+      "= Vous saurez aussi présenter la ZLECAf avec des faits datés (signature, entrée en vigueur, calendrier de démantèlement, instruments) et en tirer un débat utilisable dans une copie de PES.",
+      "## Ce que demande l'épreuve",
+      "L'épreuve de problèmes économiques et sociaux demande de raisonner sur les politiques publiques ivoiriennes. Le commerce extérieur y revient sous deux formes : une question sur l'ouverture et l'intégration africaine, ou un tableau de chiffres à commenter. Le correcteur attend des notions exactes et des chiffres datés et sourcés.",
+      "! Piège habituel : confondre la balance commerciale (les seuls biens) et la balance des paiements (toutes les opérations avec l'extérieur). Un pays peut vendre plus de biens qu'il n'en achète et rester en déficit courant : c'est le cas de la Côte d'Ivoire en 2024.",
+      "## La méthode, pas à pas, devant un tableau",
+      "- 1. Repérez les trois comptes : transactions courantes, capital, financier.",
+      "- 2. Dans le compte courant, lisez les quatre lignes : biens, services, revenu primaire, revenu secondaire.",
+      "- 3. Additionnez-les avec leur signe : vous obtenez le solde courant ; rapportez-le au PIB.",
+      "- 4. Regardez comment ce solde est financé : compte de capital, compte financier, solde global.",
+      "- 5. Concluez par une politique : diversifier les exportations, transformer sur place, profiter de la ZLECAf.",
+      "~ Exemple résolu (Côte d'Ivoire, 2024, milliards de FCFA, BCEAO) : biens +3 307,8 ; services −3 332,5 ; revenu primaire −2 269,9 ; revenu secondaire −65,4. Étape 1 : 3 307,8 − 3 332,5 = −24,7. Étape 2 : −24,7 − 2 269,9 = −2 294,6. Étape 3 : −2 294,6 − 65,4 = −2 360,0. La BCEAO publie −2 360,1 (écart d'arrondi), soit −4,5 % du PIB. Lecture : le gros excédent sur les biens est effacé par les services et les revenus versés à l'étranger.",
+      "> Pour retenir la méthode : « Trois comptes, quatre lignes, un solde, un financement. »"
+     ],
+     "fond": [
+      "## Notion 1 : la balance des paiements, une comptabilité des échanges avec l'extérieur",
+      "Définition : la balance des paiements est un état statistique qui retrace, sous forme comptable, tous les flux réels, financiers et monétaires entre les résidents d'une économie et les non-résidents, pendant une période donnée (définition de l'INSEE). Dans l'UEMOA, la BCEAO l'établit selon la 6e édition du Manuel de la balance des paiements du FMI (MBP6), appliquée depuis 2012.",
+      "Elle comprend trois comptes. Le compte des transactions courantes retrace les biens, les services, le revenu primaire et le revenu secondaire. Le compte de capital regroupe les transferts en capital, comme les remises de dette ou les dons d'équipement. Le compte financier enregistre les investissements directs, les investissements de portefeuille, les dérivés, les autres investissements et les avoirs de réserve. Une ligne « erreurs et omissions » équilibre l'ensemble.",
+      "Pourquoi ce découpage ? Il sépare ce que le pays gagne ou dépense (compte courant) de la façon dont il se finance (comptes de capital et financier). Le revenu primaire rémunère la participation à la production : salaires, intérêts, dividendes. Le revenu secondaire est surtout fait de transferts courants, sans contrepartie.",
+      "> Carte conceptuelle à recopier de mémoire : BALANCE DES PAIEMENTS → (1) compte courant → biens | services | revenu primaire | revenu secondaire ; (2) compte de capital → transferts en capital ; (3) compte financier → investissements directs (10 % au moins du capital) | portefeuille | dérivés | autres | réserves ; (4) erreurs et omissions.",
+      "~ Exemple résolu de classement : un exportateur de San Pedro vend des fèves de cacao à un chocolatier néerlandais → biens, compte courant. Une filiale ivoirienne verse des dividendes à sa maison mère française → revenu primaire, compte courant. Un bailleur annule une partie d'un prêt de l'État → transfert en capital, compte de capital. Un groupe marocain achète 30 % d'une banque d'Abidjan → investissement direct, compte financier, car le seuil de 10 % est dépassé.",
+      "? Classez ces opérations : a) une compagnie ivoirienne paie le fret d'un navire étranger ; b) l'État paie les intérêts de sa dette extérieure ; c) un fonds étranger achète 2 % des actions d'une société cotée à la BRVM. || a) Le fret est un service : compte courant, ligne services. b) Les intérêts rémunèrent un capital prêté : revenu primaire, compte courant. c) 2 % reste sous le seuil de 10 % : ce n'est pas un investissement direct mais un investissement de portefeuille, compte financier. Méthode : demandez-vous d'abord « est-ce un échange, un revenu, un transfert ou un placement ? ».",
+      "## Notion 2 : lire les soldes : balance commerciale, taux de couverture, solde courant",
+      "Règle : la balance commerciale (solde des biens) est égale aux exportations moins les importations de biens. Le taux de couverture mesure la part des importations payée par les exportations : exportations ÷ importations × 100. Au-dessus de 100 %, la balance commerciale est excédentaire.",
+      "~ Exemple résolu (Côte d'Ivoire 2024, BCEAO) : exportations de biens 12 609,1 milliards de FCFA ; importations 9 301,3 milliards. Étape 1 : solde = 12 609,1 − 9 301,3 = 3 307,8 milliards. Étape 2 : taux de couverture = 12 609,1 ÷ 9 301,3 × 100 ≈ 135,6 %. Vérification : 9 301,3 × 1,356 ≈ 12 612, proche de 12 609,1. Les exportations ont progressé de 21,4 % sur un an.",
+      "Pourquoi la structure compte autant que le solde ? En 2024, le cacao représente 34,5 % des exportations, les produits pétroliers 16,1 % et l'or 15,4 %. Les produits primaires pèsent 61,5 %, et sept produits font 83,0 % de la valeur exportée. Un pays aussi concentré dépend des cours mondiaux : c'est l'argument central en faveur de la transformation locale.",
+      "! Piège : un excédent commercial n'est pas un excédent courant. En 2024, le solde des services est de −3 332,5 milliards et le revenu primaire de −2 269,9 milliards ; le compte courant reste déficitaire (−2 360,1 milliards).",
+      "> Pour retenir : « Commercial = biens seulement ; courant = biens + services + revenus. »",
+      "? Le pays fictif de Kanéta exporte 800 milliards de biens et en importe 1 000. Calculez son solde commercial et son taux de couverture. || Solde = 800 − 1 000 = −200 milliards : la balance commerciale est déficitaire. Taux de couverture = 800 ÷ 1 000 × 100 = 80 % : les exportations ne paient que 80 % des importations. Vérification : un taux inférieur à 100 % correspond bien à un solde négatif.",
+      "## Notion 3 : comment le déficit courant est financé",
+      "Règle : un déficit courant doit être financé par des entrées de capitaux. Dans la présentation de la BCEAO, un compte financier négatif traduit des entrées nettes de capitaux étrangers. Le solde global résume le tout ; il mesure la variation des avoirs extérieurs.",
+      "~ Exemple résolu (Côte d'Ivoire 2024) : compte courant −2 360,1 ; compte de capital +100,2 ; compte financier −4 043,1, soit des entrées nettes de capitaux plus fortes qu'en 2023 ; erreurs et omissions +4,2. Calcul : −2 360,1 + 100,2 + 4 043,1 + 4,2 = 1 787,4, soit le solde global publié de 1 787,5 milliards (3,4 % du PIB) à l'arrondi près. En 2023, le solde global était de −1 191,9 milliards.",
+      "Pourquoi est-ce important pour une copie ? Financer un déficit par des investissements directs est plus stable que par de la dette. Le candidat montre ainsi qu'il distingue la situation d'une année et la soutenabilité à long terme.",
+      "## Notion 4 : la ZLECAf, un marché continental en construction",
+      "Faits : l'accord portant création de la Zone de libre-échange continentale africaine a été signé à Kigali le 21 mars 2018 par 44 États membres de l'Union africaine. Il est entré en vigueur le 30 mai 2019, 22 ratifications étant le minimum requis ; 24 États l'avaient alors ratifié. La phase opérationnelle a été lancée à Niamey le 7 juillet 2019 et les échanges ont officiellement débuté le 1er janvier 2021. En novembre 2023, on comptait 54 signataires et 47 États parties.",
+      "Objectifs : créer un marché unique des biens et des services, facilité par la libre circulation des personnes ; libéraliser les échanges par des négociations successives ; poser les bases d'une future union douanière continentale ; favoriser l'industrialisation par des chaînes de valeur régionales. L'ITC estime le marché à environ 1,3 milliard de personnes, pour un PIB combiné de 3,4 billions de dollars.",
+      "Pourquoi l'Afrique en a besoin ? Les exportations intra-africaines ne représentaient que 16,6 % des exportations du continent en 2017 (CNUCED, cité par l'ITC). Le Secrétariat avance qu'elle pourrait sortir 30 millions de personnes de l'extrême pauvreté et accroître les revenus de 450 milliards de dollars d'ici 2035 : ce sont des projections, à présenter comme telles.",
+      "## Notion 5 : les instruments du libre-échange africain",
+      "Règle du démantèlement tarifaire : au moins 90 % des lignes tarifaires sont des produits non sensibles, libéralisés en 5 ans (10 ans pour les pays les moins avancés). 7 % sont des produits sensibles, libéralisés en 10 ans (13 ans pour les PMA). 3 % au plus peuvent être exclus, sans dépasser 10 % des importations venant des autres États parties.",
+      "> Pour retenir : « 90-7-3 » et « 5-10, 10-13 » : 90 % en 5 ans (10 pour les PMA), 7 % en 10 ans (13 pour les PMA), 3 % exclus.",
+      "Les autres instruments : les règles d'origine (pour bénéficier du tarif préférentiel, un produit doit être réellement africain), le mécanisme en ligne de signalement des obstacles non tarifaires, le Système panafricain de paiement et de règlement (PAPSS) lancé avec Afreximbank, et l'Initiative du commerce guidé, lancée à Accra le 7 octobre 2022. Les différends entre États parties sont tranchés par des groupes spéciaux et un organe d'appel.",
+      "~ Exemple résolu (hypothèse d'un démantèlement linéaire) : un produit non sensible taxé à 20 % dans un pays qui n'est pas un PMA doit atteindre 0 % en 5 ans. Baisse annuelle : 20 ÷ 5 = 4 points. Calendrier : 16 %, 12 %, 8 %, 4 %, puis 0 % la cinquième année.",
+      "! Piège : une zone de libre-échange n'est pas une union douanière. Les membres suppriment les droits entre eux mais gardent chacun leur tarif face au reste du monde ; c'est pourquoi les règles d'origine sont indispensables. L'union douanière continentale reste un objectif futur.",
+      "? Un produit sensible est taxé à 26 % dans un PMA. Combien d'années pour atteindre 0 %, et quelle baisse annuelle moyenne si la baisse est linéaire sur toute la durée ? || Pour un PMA, les produits sensibles sont libéralisés en 13 ans. Baisse moyenne : 26 ÷ 13 = 2 points par an. Vérification : 2 × 13 = 26.",
+      "? Rédigez deux arguments opposés sur la ZLECAf pour la Côte d'Ivoire. || Pour : un marché de 1,3 milliard de personnes pour les produits transformés (cacao broyé, caoutchouc, produits pétroliers raffinés), ce qui réduit la dépendance à trois produits qui font plus de 65 % des exportations. Contre : la concurrence de pays plus industrialisés et la baisse des recettes douanières. Une bonne copie conclut sur les conditions du succès : infrastructures, règles d'origine respectées, PME préparées."
+     ],
+     "retenir": [
+      "La balance des paiements comprend trois comptes : transactions courantes, capital et financier, plus les erreurs et omissions.",
+      "Compte courant = biens + services + revenu primaire + revenu secondaire.",
+      "Taux de couverture = exportations ÷ importations × 100 ; au-dessus de 100 %, la balance commerciale est excédentaire.",
+      "Côte d'Ivoire 2024 : excédent des biens de 3 307,8 milliards de FCFA mais déficit courant de 2 360,1 milliards, soit 4,5 % du PIB.",
+      "Un investissement direct suppose au moins 10 % du capital ou des droits de vote ; en dessous, c'est un placement de portefeuille.",
+      "ZLECAf : signée à Kigali le 21 mars 2018, en vigueur le 30 mai 2019, échanges ouverts le 1er janvier 2021.",
+      "Démantèlement ZLECAf : 90 % des lignes en 5 ans (10 pour les PMA), 7 % sensibles en 10 ans (13), 3 % exclus au plus.",
+      "Une zone de libre-échange n'a pas de tarif extérieur commun : les règles d'origine y sont donc indispensables."
+     ],
+     "exo": {
+      "tag": "niv-pe07",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "INSEE – Définition : Balance des paiements (mise à jour du 06/08/2026)",
+       "u": "https://www.insee.fr/fr/metadonnees/definition/c1151"
+      },
+      {
+       "t": "BCEAO – Balance des paiements et position extérieure globale 2024 de la Côte d'Ivoire",
+       "u": "https://www.bceao.int/sites/default/files/2026-09/Balance_des_Paiements_et_Position_Ext%C3%A9rieure_Globale_2024-C%C3%B4te_d-Ivoire.pdf"
+      },
+      {
+       "t": "Secrétariat de la ZLECAf – Livret de fiches d'information (novembre 2023)",
+       "u": "https://au-afcfta.org/wp-content/uploads/2023/11/FRENCH-FACTSHEET-BOOKLET-.pdf"
+      },
+      {
+       "t": "ITC (Centre du commerce international) – Découvrir la ZLECAf, foire aux questions (16 décembre 2022)",
+       "u": "https://www.macmap.org/offlinedocument/AfCFTA/Discover_AfCFTA_ITC_16122022_fr.pdf"
+      },
+      {
+       "t": "IISD, Investment Treaty News – L'accord créant l'AfCFTA a été signé au Rwanda (avril 2018)",
+       "u": "https://www.iisd.org/itn/fr/?p=11862"
+      },
+      {
+       "t": "Nesbit et Adesope (2006), « Learning With Concept and Knowledge Maps: A Meta-Analysis », Review of Educational Research, 76(3)",
+       "u": "https://www.sfu.ca/~jcnesbit/articles/nesbitadesope2006.htm"
+      }
+     ]
+    },
+    {
+     "id": "L20261211sf09",
+     "niv": "sf09",
+     "m": "sfp",
+     "titre": "La cessation des fonctions : démission, licenciement, révocation, retraite",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez citer les cinq causes de cessation définitive des fonctions (article 105 de la loi n°2023-892) et dire, pour chacune, qui décide et avec quelles conséquences.",
+      "= Vous saurez distinguer la démission, le licenciement et la révocation, et appliquer les règles sur la limite d'âge et la retraite (articles 106 à 112).",
+      "## Ce que demande l'épreuve",
+      "Les questions portent sur la liste des causes, les trois motifs de licenciement, l'irrévocabilité de la démission acceptée et le maintien en activité au-delà de la limite d'âge. Les cas pratiques décrivent un agent qui part, ou que l'on fait partir, et demandent la qualification exacte et l'autorité compétente.",
+      "! Piège habituel : croire que le licenciement est une sanction. La loi le définit comme une mesure administrative non disciplinaire ; la sanction disciplinaire la plus lourde, la révocation, relève du régime disciplinaire vu au niveau précédent.",
+      "## La méthode, pas à pas",
+      "- 1. Qui est à l'origine du départ ? L'agent (démission, retraite anticipée), l'administration sans faute de l'agent (licenciement, retraite d'office), une faute (révocation), ou un fait (décès).",
+      "- 2. Nommez l'article : 106 démission, 107 licenciement, 110 à 112 retraite.",
+      "- 3. Vérifiez la condition de forme : acceptation du ministre, arrêté, avis de l'organe consultatif.",
+      "- 4. Tirez les conséquences : indemnité, droits à pension, possibilité d'être recruté de nouveau.",
+      "~ Exemple résolu : Mme Kouamé, attachée administrative à Bondoukou, écrit qu'elle quitte définitivement l'administration pour rejoindre une banque. Étape 1 : départ voulu par l'agent. Étape 2 : démission, article 106. Étape 3 : elle ne devient irrévocable qu'une fois régulièrement acceptée par le ministre chargé de la Fonction publique. Étape 4 : elle pourra seulement obtenir le remboursement des cotisations versées pour la pension.",
+      "> Pour retenir les cinq causes : « D-L-R-R-D » : Démission, Licenciement, Révocation, Retraite, Décès."
+     ],
+     "fond": [
+      "## Notion 1 : cinq causes, une conséquence",
+      "Règle : selon l'article 105, la cessation définitive de fonctions entraînant la perte de la qualité de fonctionnaire résulte de la démission, du licenciement, de la révocation, de l'admission à la retraite ou du décès. La liste est limitative : l'article 109 précise qu'en dehors des cas de l'article 107, une telle cessation ne peut intervenir qu'en vertu de dispositions législatives spéciales de dégagement des cadres, qui fixent le préavis et l'indemnisation.",
+      "Pourquoi une liste fermée ? Le fonctionnaire est titulaire de son grade. L'administration ne peut pas le congédier comme un employeur privé : il faut un motif prévu par la loi. C'est une garantie de stabilité et de neutralité du service public.",
+      "> Carte conceptuelle : CESSATION DÉFINITIVE (art. 105) → voulue par l'agent : démission (art. 106), retraite anticipée (art. 112) | décidée sans faute : licenciement (art. 107-108), retraite d'office (art. 111) | décidée pour faute : révocation (régime disciplinaire) | fait : décès. Hors liste : dégagement des cadres par loi spéciale (art. 109).",
+      "? Le directeur d'une administration veut se séparer d'un agent qu'il juge « trop lent », sans procédure ni avis. Est-ce possible ? || Non. La cessation définitive n'intervient que pour une cause de l'article 105. Une lenteur peut, au plus, relever de l'insuffisance professionnelle notoire (article 107), qui exige un arrêté du ministre chargé de la Fonction publique et l'avis de la Commission administrative de recours. Un simple jugement du directeur ne suffit pas.",
+      "## Notion 2 : la démission",
+      "Règle : selon l'article 106, la démission est l'acte par lequel le fonctionnaire manifeste sa volonté non équivoque de quitter définitivement son emploi. Régulièrement acceptée par le ministre chargé de la Fonction publique, elle devient irrévocable. Le démissionnaire ne peut prétendre qu'au remboursement des cotisations versées pour la constitution du droit à pension. Il ne peut pas être recruté de nouveau dans la Fonction publique pour occuper l'emploi dont il a démissionné.",
+      "Pourquoi exiger une volonté « non équivoque » ? Parce que la démission fait perdre un statut protecteur. Une phrase prononcée sous le coup de la colère, ou une lettre ambiguë, ne suffit pas.",
+      "Conseil pratique : un guide destiné aux fonctionnaires ivoiriens rappelle qu'aucun délai légal fixe n'impose à l'administration de répondre, et recommande de ne pas quitter son poste avant d'avoir reçu l'acte qui constate la fin des fonctions.",
+      "! Piège : la démission n'ouvre pas de pension ; l'agent récupère seulement ses cotisations. Ne la confondez pas avec la retraite anticipée, qui est une admission à la retraite.",
+      "? M. Gnagne a démissionné de son poste de contrôleur des impôts en 2025, et sa démission a été acceptée. En 2027, il veut revenir sur sa décision et reprendre ce même emploi. Que lui répondre ? || Sa démission, régulièrement acceptée par le ministre chargé de la Fonction publique, est irrévocable (article 106). La même disposition lui interdit d'être recruté de nouveau pour occuper l'emploi dont il a démissionné. Il ne peut donc ni annuler sa démission ni reprendre ce poste.",
+      "## Notion 3 : le licenciement, mesure non disciplinaire",
+      "Règle : selon l'article 107, le licenciement est une mesure administrative non disciplinaire, prononcée par arrêté du ministre chargé de la Fonction publique, pour trois motifs : l'inaptitude physique ou mentale, après avis du Conseil de santé et sécurité au travail de la Fonction publique ; l'insuffisance professionnelle notoire, après avis de la Commission administrative de recours ; la perte de la nationalité. Les deux premiers motifs ouvrent droit à une indemnité fixée par décret pris en Conseil des ministres. Selon l'article 108, l'agent licencié est admis à la retraite s'il remplit les conditions d'ouverture d'un droit à pension.",
+      "Pourquoi « non disciplinaire » ? Parce que l'agent n'a commis aucune faute : il ne peut plus, ou ne sait plus, exercer son emploi, ou il a perdu une condition d'accès à la fonction publique.",
+      "> Pour retenir les trois motifs : « Santé, Savoir-faire, Sol » : inaptitude (santé), insuffisance professionnelle (savoir-faire), perte de la nationalité (sol).",
+      "~ Exemple résolu : un agent devenu physiquement inapte à tout emploi n'a commis aucune faute. Étape 1 : motif d'inaptitude, article 107. Étape 2 : avis du Conseil de santé et sécurité au travail de la Fonction publique. Étape 3 : arrêté du ministre chargé de la Fonction publique. Étape 4 : indemnité prévue par décret ; s'il remplit les conditions, admission à la retraite (article 108).",
+      "! Piège : l'indemnité de licenciement n'est prévue que pour l'inaptitude et l'insuffisance professionnelle ; l'article 107 ne la prévoit pas pour la perte de la nationalité.",
+      "? Complétez le tableau mental : licenciement et révocation, qu'est-ce qui les distingue ? || Le licenciement (article 107) sanctionne une situation, sans faute : inaptitude, insuffisance professionnelle notoire, perte de la nationalité ; il peut ouvrir droit à indemnité. La révocation sanctionne une faute : c'est une sanction disciplinaire, prononcée selon la procédure disciplinaire. Question-test : « l'agent a-t-il commis une faute ? » Si oui, on est sur le terrain disciplinaire.",
+      "## Notion 4 : la limite d'âge et la retraite",
+      "Règle : selon l'article 110, nul fonctionnaire ne peut être maintenu en activité au-delà de la limite d'âge de son emploi. Exception : pour nécessité de service, un décret peut l'y maintenir pour une durée de deux ans au plus, renouvelable une seule fois. Les limites d'âge sont fixées par décrets pris en Conseil des ministres. Selon l'article 111, l'admission d'office à la retraite intervient quand l'agent atteint la limite d'âge de sa catégorie, de son grade et de son emploi, ou en cas d'invalidité. Selon l'article 112, l'agent peut aussi, sur sa demande, être admis à une retraite anticipée, dans les conditions prévues par les textes en vigueur.",
+      "Pourquoi une limite d'âge ? Elle renouvelle les effectifs et ouvre des postes aux jeunes recrues ; l'exception de nécessité de service évite de perdre brusquement une compétence rare.",
+      "~ Exemple résolu de durée : un ingénieur atteint la limite d'âge de son emploi le 1er juillet 2027. Étape 1 : un décret peut le maintenir deux ans au plus, jusqu'au 1er juillet 2029. Étape 2 : un seul renouvellement de deux ans au plus est possible, jusqu'au 1er juillet 2031. Étape 3 : au-delà, aucun maintien n'est permis. Durée maximale : 2 + 2 = 4 ans.",
+      "? Distinguez : admission d'office à la retraite et retraite anticipée. || L'admission d'office (article 111) s'impose à l'agent : elle intervient à la limite d'âge ou en cas d'invalidité. La retraite anticipée (article 112) est demandée par l'agent avant cette limite, dans les conditions des lois et règlements. Question-test : « qui prend l'initiative ? »"
+     ],
+     "retenir": [
+      "Article 105 : cinq causes de cessation définitive : démission, licenciement, révocation, admission à la retraite, décès.",
+      "La démission exprime une volonté non équivoque de quitter définitivement son emploi (article 106).",
+      "Une démission régulièrement acceptée par le ministre chargé de la Fonction publique est irrévocable.",
+      "Le démissionnaire n'obtient que le remboursement de ses cotisations pour pension et ne peut être recruté de nouveau dans l'emploi quitté.",
+      "Le licenciement est non disciplinaire : inaptitude, insuffisance professionnelle notoire, perte de la nationalité (article 107).",
+      "L'indemnité de licenciement concerne l'inaptitude et l'insuffisance professionnelle, selon un décret pris en Conseil des ministres.",
+      "Maintien au-delà de la limite d'âge : par décret, deux ans au plus, renouvelable une seule fois (article 110).",
+      "Retraite d'office : limite d'âge ou invalidité (article 111) ; retraite anticipée : à la demande de l'agent (article 112)."
+     ],
+     "exo": {
+      "tag": "niv-sf09",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
+       "u": "https://loidici.biz/?p=48681"
+      },
+      {
+       "t": "Loidici – Quels sont les motifs d'un licenciement à la Fonction publique ? (art. 107 et 108 de la loi n°2023-892)",
+       "u": "https://loidici.biz/?p=49346"
+      },
+      {
+       "t": "Guide du fonctionnaire – Fonctionnaire qui démissionne en Côte d'Ivoire : droits, procédure et conséquences (2026)",
+       "u": "https://guidedufonctionnaire.com/fonctionnaire-qui-demissionne-en-cote-divoire/"
+      },
+      {
+       "t": "Nesbit et Adesope (2006), « Learning With Concept and Knowledge Maps: A Meta-Analysis », Review of Educational Research, 76(3)",
+       "u": "https://www.sfu.ca/~jcnesbit/articles/nesbitadesope2006.htm"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "pes",
+     "src": "original",
+     "ref": "Entraînement · 11 déc. 2026",
+     "t": "« Un excédent commercial ne fait pas une économie ouverte en bonne santé. » À partir de l'exemple de la Côte d'Ivoire et des perspectives de la ZLECAf, commentez et discutez.",
+     "plan": [
+      "Introduction : définir balance commerciale (biens) et balance des paiements (tous les flux avec les non-résidents) ; problématique : l'excédent sur les biens suffit-il à mesurer la solidité extérieure ?",
+      "I. Un excédent réel mais trompeur : en 2024, +3 307,8 milliards de FCFA sur les biens (taux de couverture d'environ 136 %), mais un déficit courant de 2 360,1 milliards (−4,5 % du PIB) dû aux services et aux revenus versés à l'étranger ; exportations concentrées (cacao 34,5 %, produits pétroliers 16,1 %, or 15,4 %).",
+      "II. Un financement et des perspectives à consolider : entrées nettes de capitaux et solde global de +1 787,5 milliards en 2024 ; la ZLECAf (marché d'environ 1,3 milliard de personnes, 90 % des lignes libéralisées) peut favoriser la transformation locale, à condition de respecter les règles d'origine et de préparer les PME.",
+      "Conclusion : la santé extérieure se juge sur l'ensemble des comptes et sur la diversification ; ouverture sur la transformation du cacao et les services."
+     ]
+    }
+   ]
   }
  ]
 }
