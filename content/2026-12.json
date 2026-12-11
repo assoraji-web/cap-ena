@@ -26708,6 +26708,448 @@
       "t": "Loidici – Loi n°2023-892 du 23 novembre 2023 portant statut général de la fonction publique, chapitre VI : la cessation définitive de fonctions (art. 105 à 112)",
       "u": "https://loidici.biz/?p=48681"
      }
+    },
+    {
+     "id": "c20261211-or01-17",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Le jury vous demande : « Quel est votre principal défaut ? » Quelle réponse est la mieux construite ?",
+     "o": [
+      "« Je n'ai pas vraiment de défaut. »",
+      "« Je suis trop perfectionniste », sans autre explication.",
+      "« J'avais tendance à vouloir tout vérifier moi-même ; j'ai appris à déléguer avec des points d'étape réguliers. »",
+      "« Je m'énerve facilement quand on me contredit. »"
+     ],
+     "a": 2,
+     "e": "La bonne réponse cite un défaut réel mais maîtrisable, puis montre ce que le candidat fait pour le corriger : le jury évalue la lucidité sur soi et la capacité à progresser.",
+     "ed": [
+      "Nier tout défaut paraît peu lucide et peu sincère : le jury y voit un manque de recul sur soi.",
+      "Ce « défaut-qualité » est un cliché connu des jurys ; sans exemple ni correction, il ne prouve rien.",
+      null,
+      "Avouer un défaut incompatible avec le service public, sans dire comment on le corrige, dessert le candidat."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-or01-18",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Au milieu de l'entretien, vous vous rendez compte qu'une date que vous avez donnée plus tôt était fausse. Que faire ?",
+     "o": [
+      "Le signaler brièvement au jury et donner la bonne information, puis poursuivre calmement.",
+      "Ne rien dire en espérant que le jury ne l'a pas remarqué.",
+      "Vous excuser longuement et expliquer votre stress.",
+      "Attendre la fin de l'oral pour demander à refaire votre réponse."
+     ],
+     "a": 0,
+     "e": "Se corriger soi-même, simplement et sans dramatiser, montre honnêteté et maîtrise de soi, deux qualités attendues d'un futur cadre de l'administration.",
+     "ed": [
+      null,
+      "Le jury a souvent noté l'erreur : la laisser passer donne l'image d'un candidat qui ne se relit pas.",
+      "De longues excuses font perdre du temps et soulignent le manque d'assurance.",
+      "L'oral ne se rejoue pas : la correction doit venir dès que l'on s'aperçoit de l'erreur."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-or01-19",
+     "m": "oral",
+     "tag": "oral",
+     "q": "Un membre du jury vous demande votre opinion sur un sujet politique qui divise l'opinion. Quelle attitude adopter ?",
+     "o": [
+      "Prendre clairement parti pour le camp que vous jugez le meilleur.",
+      "Refuser de répondre en disant que la politique ne vous intéresse pas.",
+      "Changer de sujet pour parler de votre parcours.",
+      "Exposer les enjeux et les arguments en présence avec mesure, en restant neutre comme l'exige le futur service de l'État."
+     ],
+     "a": 3,
+     "e": "Le futur fonctionnaire doit servir l'État avec neutralité : le jury attend une analyse équilibrée des enjeux, pas un engagement partisan ni une fuite.",
+     "ed": [
+      "Un parti pris tranché contredit la neutralité attendue d'un agent public et peut braquer le jury.",
+      "Se déclarer indifférent à la vie publique est malvenu pour un candidat qui veut servir l'État.",
+      "Éluder la question donne l'impression que le candidat ne sait pas analyser un débat.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-or01-20",
+     "m": "oral",
+     "tag": "oral",
+     "q": "En fin d'entretien, le président du jury vous demande : « Avez-vous quelque chose à ajouter ? » Que répondre ?",
+     "o": [
+      "Reprendre en détail tout votre parcours pour être sûr de ne rien oublier.",
+      "Une ou deux phrases qui rappellent votre motivation, puis des remerciements.",
+      "« Non », sans un mot de plus.",
+      "Demander au jury quelle note il compte vous attribuer."
+     ],
+     "a": 1,
+     "e": "La dernière impression compte : une conclusion brève qui rappelle la motivation et remercie le jury termine l'entretien avec maîtrise, sans abuser du temps.",
+     "ed": [
+      "Un nouveau long exposé lasse le jury et montre que vous ne savez pas synthétiser.",
+      null,
+      "Un « non » sec laisse passer l'occasion de conclure positivement.",
+      "La note n'est jamais communiquée pendant l'épreuve : la question est déplacée."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-in02-13",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Où se situe la mémoire cache dans un ordinateur ?",
+     "o": [
+      "Sur le disque dur, à côté des fichiers enregistrés",
+      "Entre le microprocesseur et la mémoire vive (RAM)",
+      "Dans l'imprimante, pour accélérer l'impression",
+      "Sur une clé USB branchée en permanence"
+     ],
+     "a": 1,
+     "e": "Selon l'OQLF, la mémoire cache est une mémoire tampon à accès très rapide, située entre le microprocesseur et la mémoire vive, pour réduire les attentes du processeur.",
+     "ed": [
+      "Le disque dur est une mémoire de masse, lente ; la cache sert justement à éviter les accès lents.",
+      null,
+      "La cache dont parle la question appartient à l'unité centrale, pas à un périphérique de sortie.",
+      "Une clé USB est un support de stockage amovible, bien plus lent que la cache."
+     ],
+     "src": {
+      "t": "OQLF, Grand dictionnaire terminologique – « mémoire cache »",
+      "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8390823/memoire-cache"
+     }
+    },
+    {
+     "id": "c20261211-in02-14",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Pourquoi la mémoire cache accélère-t-elle le travail de l'ordinateur ?",
+     "o": [
+      "Parce qu'elle conserve les fichiers quand l'ordinateur est éteint",
+      "Parce qu'elle remplace le processeur pour les calculs",
+      "Parce qu'elle augmente la taille de l'écran",
+      "Parce qu'elle garde les données et instructions les plus utilisées, ce qui évite des échanges incessants avec la mémoire vive"
+     ],
+     "a": 3,
+     "e": "Futura Sciences explique que la cache, plus rapide et plus proche du processeur, stocke les données et instructions les plus utilisées et économise des échanges avec la mémoire vive.",
+     "ed": [
+      "La conservation des fichiers hors tension est le rôle de la mémoire de masse (disque, SSD).",
+      "La cache ne calcule pas : elle sert le processeur en lui fournissant plus vite les données.",
+      "La taille de l'écran ne dépend pas de la mémoire : la proposition est hors sujet.",
+      null
+     ],
+     "src": {
+      "t": "Futura Sciences – Mémoire cache : qu'est-ce que c'est ?",
+      "u": "https://www.futura-sciences.com/tech/definitions/informatique-memoire-cache-1911/"
+     }
+    },
+    {
+     "id": "c20261211-in02-15",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Classez ces mémoires de la plus rapide à la plus lente.",
+     "o": [
+      "Registres, mémoire cache, mémoire centrale (vive), mémoire de masse (disque)",
+      "Mémoire de masse, mémoire centrale, mémoire cache, registres",
+      "Mémoire cache, registres, mémoire de masse, mémoire centrale",
+      "Mémoire centrale, registres, mémoire cache, mémoire de masse"
+     ],
+     "a": 0,
+     "e": "Le cours d'architecture de l'université de Brest décrit des registres très rapides (à la vitesse du CPU), une cache rapide et petite, une mémoire centrale moins rapide, une mémoire de masse lente.",
+     "ed": [
+      null,
+      "C'est l'ordre exactement inverse : la mémoire de masse est la plus lente.",
+      "Les registres, intégrés au processeur, sont plus rapides que la cache, et le disque est plus lent que la mémoire centrale.",
+      "La mémoire centrale est plus lente que les registres et que la cache."
+     ],
+     "src": {
+      "t": "Université de Brest (E. Cariou) – Architecture des ordinateurs, cours 5 : la mémoire",
+      "u": "https://lab-sticc.univ-brest.fr/~ecariou/cours/archi/cours-5-memoire.pdf"
+     }
+    },
+    {
+     "id": "c20261211-in02-16",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Où se trouvent les registres ?",
+     "o": [
+      "Sur la carte graphique",
+      "Dans le disque dur",
+      "Intégrés dans le processeur (CPU)",
+      "Dans la mémoire morte (ROM)"
+     ],
+     "a": 2,
+     "e": "Les registres sont de très petites mémoires intégrées dans le CPU ; ils fonctionnent à la vitesse du processeur, ce qui en fait la mémoire la plus rapide de la hiérarchie.",
+     "ed": [
+      "La carte graphique a sa propre mémoire, mais les registres dont parle le cours sont ceux du processeur.",
+      "Le disque dur est une mémoire de masse lente, à l'opposé des registres.",
+      null,
+      "La ROM est une mémoire non volatile distincte du processeur, utile au démarrage."
+     ],
+     "src": {
+      "t": "Université de Brest (E. Cariou) – Architecture des ordinateurs, cours 5 : la mémoire",
+      "u": "https://lab-sticc.univ-brest.fr/~ecariou/cours/archi/cours-5-memoire.pdf"
+     }
+    },
+    {
+     "id": "c20261211-in02-17",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Pourquoi un ordinateur n'est-il pas équipé uniquement de mémoire cache, puisqu'elle est très rapide ?",
+     "o": [
+      "Parce que la cache est interdite par les normes internationales",
+      "Parce que plus une mémoire est rapide, plus elle est chère : la cache reste donc petite",
+      "Parce que la cache ne fonctionne qu'avec une imprimante",
+      "Parce que la cache est plus lente que le disque dur"
+     ],
+     "a": 1,
+     "e": "Le cours de Brest rappelle que plus une mémoire est rapide, plus elle est chère : on combine donc une petite cache rapide, une mémoire centrale moyenne et une grande mémoire de masse lente.",
+     "ed": [
+      "Aucune norme n'interdit la cache : la limite est économique.",
+      null,
+      "La cache sert le processeur, pas les périphériques de sortie.",
+      "C'est l'inverse : la cache est beaucoup plus rapide que le disque dur."
+     ],
+     "src": {
+      "t": "Université de Brest (E. Cariou) – Architecture des ordinateurs, cours 5 : la mémoire",
+      "u": "https://lab-sticc.univ-brest.fr/~ecariou/cours/archi/cours-5-memoire.pdf"
+     }
+    },
+    {
+     "id": "c20261211-in02-18",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Qu'est-ce qui caractérise la mémoire cache de niveau 1 (L1) ?",
+     "o": [
+      "Elle se trouve sur une clé USB",
+      "Elle est très grande mais lente",
+      "Elle conserve les fichiers après l'extinction",
+      "Elle est intégrée au processeur, très rapide mais de petite capacité"
+     ],
+     "a": 3,
+     "e": "Futura Sciences décrit la cache L1 comme intégrée au processeur, très rapide mais petite en capacité de stockage : vitesse et capacité varient en sens inverse.",
+     "ed": [
+      "Une clé USB est un support amovible de stockage, sans rapport avec la cache L1.",
+      "C'est l'inverse : la L1 est très rapide et de petite capacité.",
+      "La conservation hors tension est le rôle de la mémoire de masse, pas de la cache.",
+      null
+     ],
+     "src": {
+      "t": "Futura Sciences – Mémoire cache : qu'est-ce que c'est ?",
+      "u": "https://www.futura-sciences.com/tech/definitions/informatique-memoire-cache-1911/"
+     }
+    },
+    {
+     "id": "c20261211-in02-19",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Combien d'octets représentent 64 bits ?",
+     "o": [
+      "8 octets",
+      "16 octets",
+      "512 octets",
+      "4 octets"
+     ],
+     "a": 0,
+     "e": "Un octet vaut 8 bits : pour passer des bits aux octets, on divise par 8. 64 ÷ 8 = 8 octets. Vérification : 8 × 8 = 64 bits.",
+     "ed": [
+      null,
+      "16 octets feraient 128 bits : on a divisé par 4 au lieu de 8.",
+      "512 est le produit 64 × 8 : on a multiplié au lieu de diviser.",
+      "4 octets ne font que 32 bits, soit la moitié de 64."
+     ],
+     "verif": "calcul",
+     "calc": "64/8"
+    },
+    {
+     "id": "c20261211-in02-20",
+     "m": "info",
+     "tag": "niv-in02",
+     "q": "Quelle affirmation sur la mémoire de masse (disque dur, par exemple) est exacte ?",
+     "o": [
+      "Elle perd son contenu dès que le courant est coupé",
+      "Elle est la mémoire la plus rapide de l'ordinateur",
+      "Elle est non volatile mais lente par rapport à la mémoire centrale",
+      "Elle est intégrée dans le processeur"
+     ],
+     "a": 2,
+     "e": "Le cours de Brest présente la mémoire de masse comme une mémoire non volatile, lente et de très grande capacité, à l'opposé des registres et de la cache.",
+     "ed": [
+      "C'est la mémoire vive (RAM) qui perd son contenu hors alimentation, pas la mémoire de masse.",
+      "La mémoire de masse est la plus lente de la hiérarchie ; les registres sont les plus rapides.",
+      null,
+      "Ce sont les registres et la cache L1 qui sont intégrés au processeur."
+     ],
+     "src": {
+      "t": "Université de Brest (E. Cariou) – Architecture des ordinateurs, cours 5 : la mémoire",
+      "u": "https://lab-sticc.univ-brest.fr/~ecariou/cours/archi/cours-5-memoire.pdf"
+     }
+    },
+    {
+     "id": "c20261211-rd01-13",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Laquelle de ces phrases respecte la neutralité du style administratif ?",
+     "o": [
+      "« Je trouve ce dossier franchement mal présenté ! »",
+      "« Le dossier a été transmis au service compétent le 3 mars. »",
+      "« Ce dossier, comme d'habitude, arrive en retard… »",
+      "« À mon humble avis, ce dossier ne vaut pas grand-chose. »"
+     ],
+     "a": 1,
+     "e": "Le style administratif est neutre et factuel : il rapporte un fait daté, sans émotion ni jugement personnel, avec des phrases courtes et précises.",
+     "ed": [
+      "L'exclamation et l'appréciation personnelle sont contraires à la neutralité.",
+      null,
+      "L'ironie (« comme d'habitude ») et les points de suspension expriment une humeur, pas un fait.",
+      "« À mon humble avis » introduit une opinion personnelle et un jugement vague."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-rd01-14",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Quelle formulation est la plus concise et la plus précise pour annoncer une réunion ?",
+     "o": [
+      "« Il serait peut-être bon que nous puissions nous réunir un de ces jours prochains. »",
+      "« Une réunion aura sans doute lieu bientôt, à une date à préciser ultérieurement plus tard. »",
+      "« Comme vous le savez peut-être déjà, une réunion est envisagée. »",
+      "« La réunion se tiendra le 12 janvier à 9 heures, salle B. »"
+     ],
+     "a": 3,
+     "e": "La concision et la précision exigent l'essentiel en peu de mots : quoi, quand, où. Une date, une heure et un lieu valent mieux que des tournures vagues.",
+     "ed": [
+      "Le conditionnel et « un de ces jours » rendent l'information floue et inutilisable.",
+      "La phrase est vague et contient un pléonasme (« ultérieurement plus tard »).",
+      "La formule d'introduction est inutile et aucune information pratique n'est donnée.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-rd01-15",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Lors de la mise au net d'une lettre officielle, le brouillon contient l'abréviation « svp ». Que faire ?",
+     "o": [
+      "La remplacer par la forme développée, car cette abréviation n'est pas admise dans un document officiel",
+      "La conserver telle quelle, puisque la mise au net reproduit le brouillon",
+      "Supprimer toute la phrase qui la contient",
+      "La remplacer par « SVP » en majuscules"
+     ],
+     "a": 0,
+     "e": "La mise au net reproduit fidèlement le sens du brouillon, mais corrige la forme : orthographe, accords, ponctuation, et abréviations non admises dans un document officiel, développées.",
+     "ed": [
+      null,
+      "Fidélité au sens ne veut pas dire recopier les négligences de forme : elles doivent être corrigées.",
+      "Supprimer une phrase changerait le sens du texte, ce que la mise au net interdit.",
+      "Les majuscules ne changent rien : l'abréviation reste non admise dans un courrier officiel."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-rd01-16",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Pendant la mise au net, une phrase du brouillon vous paraît maladroite, mais aucun signe de correction n'y figure. Que faire ?",
+     "o": [
+      "La réécrire à votre façon pour l'améliorer",
+      "La supprimer pour alléger le texte",
+      "La reproduire en gardant son sens, en corrigeant seulement l'orthographe, les accords et la ponctuation",
+      "La déplacer à la fin du document"
+     ],
+     "a": 2,
+     "e": "La mise au net n'est pas une réécriture : on applique les corrections marquées et on corrige les fautes de forme, sans rien ajouter ni retrancher au sens du texte.",
+     "ed": [
+      "Réécrire le texte à sa manière est l'erreur classique de l'épreuve : le correcteur la sanctionne.",
+      "Supprimer une phrase retranche du sens au texte de l'auteur.",
+      null,
+      "Un déplacement non demandé modifie l'ordre voulu par l'auteur."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-rd01-17",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Quelle formule exprime une demande avec la courtoisie propre à la correspondance administrative ?",
+     "o": [
+      "« Envoyez-moi les pièces au plus vite. »",
+      "« Je vous saurais gré de bien vouloir me faire parvenir les pièces demandées. »",
+      "« Il faut que vous m'envoyiez les pièces. »",
+      "« J'attends toujours vos pièces. »"
+     ],
+     "a": 1,
+     "e": "« Je vous saurais gré de bien vouloir… » est une formule consacrée du style administratif : elle formule la demande avec courtoisie, sans ordre brutal.",
+     "ed": [
+      "L'impératif sec (« Envoyez-moi ») manque de la courtoisie due au correspondant.",
+      null,
+      "« Il faut que » exprime une injonction directe, peu courtoise dans une lettre.",
+      "Cette phrase sonne comme un reproche, contraire à la neutralité et à la courtoisie."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-rd01-18",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Pourquoi le style administratif privilégie-t-il les phrases courtes ?",
+     "o": [
+      "Pour remplir plus de pages",
+      "Parce que les phrases longues sont interdites par la loi",
+      "Pour pouvoir supprimer la formule de politesse",
+      "Parce qu'une phrase courte porte une seule idée et se comprend sans ambiguïté"
+     ],
+     "a": 3,
+     "e": "La clarté est la première qualité du style administratif : une idée par phrase rend le texte compréhensible à la première lecture et évite les interprétations divergentes.",
+     "ed": [
+      "Le but est la clarté, pas la longueur : les phrases courtes rendent au contraire le texte plus bref.",
+      "Aucune loi n'interdit les phrases longues : c'est une exigence de clarté, pas une règle légale.",
+      "La longueur des phrases n'a aucun lien avec la formule de politesse, qui reste due dans une lettre.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "c20261211-rd01-19",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Laquelle de ces phrases contient une faute à corriger lors de la mise au net ?",
+     "o": [
+      "« Je vous saurais gré de bien vouloir me répondre. »",
+      "« J'ai l'honneur de vous faire connaître que la séance est reportée. »",
+      "« Je vous prie de bien vouloir m'excusez de ce retard. »",
+      "« Les dossiers vous ont été transmis hier. »"
+     ],
+     "a": 2,
+     "e": "Après « vouloir », le verbe se met à l'infinitif : « bien vouloir m'excuser ». Astuce : remplacez par un verbe du 3e groupe (« bien vouloir me prendre ») pour entendre l'infinitif.",
+     "ed": [
+      "Phrase correcte : « vouloir me répondre », infinitif après vouloir.",
+      "Phrase correcte : formule consacrée suivie d'une complétive à l'indicatif.",
+      null,
+      "Phrase correcte : « transmis » s'accorde avec « les dossiers », sujet du passif."
+     ],
+     "verif": "regle"
+    },
+    {
+     "id": "c20261211-rd01-20",
+     "m": "redac",
+     "tag": "niv-rd01",
+     "q": "Dans un rapport, laquelle de ces phrases respecte le mieux l'exigence de précision ?",
+     "o": [
+      "« 37 dossiers sur 50 ont été traités au 30 juin. »",
+      "« Beaucoup de dossiers ont été traités récemment. »",
+      "« La plupart des dossiers sont presque terminés. »",
+      "« Le traitement des dossiers avance plutôt bien. »"
+     ],
+     "a": 0,
+     "e": "La précision administrative remplace les appréciations vagues par des données vérifiables : un nombre, un total de référence et une date permettent à l'autorité de décider.",
+     "ed": [
+      null,
+      "« Beaucoup » et « récemment » sont vagues : on ne sait ni combien ni quand.",
+      "« La plupart » et « presque » ne donnent aucune mesure exploitable.",
+      "« Plutôt bien » est une appréciation subjective, sans donnée chiffrée."
+     ],
+     "verif": "methode"
     }
    ],
    "lessons": [
@@ -26880,6 +27322,132 @@
       {
        "t": "Nesbit et Adesope (2006), « Learning With Concept and Knowledge Maps: A Meta-Analysis », Review of Educational Research, 76(3)",
        "u": "https://www.sfu.ca/~jcnesbit/articles/nesbitadesope2006.htm"
+      }
+     ]
+    },
+    {
+     "id": "L20261126lo13",
+     "niv": "lo13",
+     "m": "log",
+     "rev": 2,
+     "verif": "calcul",
+     "titre": "Dénombrement et probabilités simples",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez compter rapidement le nombre de possibilités d'une situation (codes, classements, comités, menus) en choisissant la bonne formule : principe multiplicatif, permutation, arrangement ou combinaison.",
+      "= Vous saurez aussi calculer une probabilité simple, celle d'un événement contraire, distinguer un tirage avec ou sans remise, et utiliser ce calcul pour décider quand répondre au QCM de logique.",
+      "## Ce que demande l'épreuve",
+      "En logique, le barème est +2 / 0 / −2. Les problèmes de dénombrement (« de combien de façons… ») ont une seule réponse chiffrée, et les mauvaises options sont fabriquées avec la mauvaise formule : on propose le nombre ordonné quand l'ordre ne compte pas, ou le nombre avec répétition quand un même élément ne peut servir deux fois. La vraie difficulté n'est donc pas de calculer, mais de reconnaître le type de problème. C'est pourquoi cette leçon se termine par une série mélangée : le jour de l'épreuve, aucune question n'annonce la formule à utiliser.",
+      "## La méthode, pas à pas",
+      "- 1. Posez deux questions : l'ordre compte-t-il (des places ou des postes différents) ? Un élément peut-il être répété ?",
+      "- 2. Ordre et répétition possibles : n multiplié k fois par lui-même (codes, plaques, mots de passe).",
+      "- 3. Ordre, sans répétition : arrangement n × (n − 1) × … sur k facteurs ; si l'on range tous les éléments, n! (« factorielle n » : n × (n − 1) × … × 1).",
+      "- 4. Sans ordre, sans répétition : combinaison = arrangement ÷ k!.",
+      "- 5. Probabilité (issues également possibles) : cas favorables ÷ cas possibles, puis vérifiez que le résultat est entre 0 et 1.",
+      "- 6. Contrôle de vraisemblance : une combinaison n'est jamais plus grande que l'arrangement correspondant.",
+      "> Pour retenir la méthode : « O-R » comme « Ordre ? Répétition ? ». Deux questions, toujours dans cet ordre, avant d'écrire le moindre calcul.",
+      "~ Exemple : un cadenas a 3 molettes portant chacune les chiffres de 0 à 9. Combien de codes ? Étape 1 : l'ordre compte (123 n'est pas 321) et un chiffre peut revenir (777). Étape 2 : 10 choix par molette, trois molettes : 10 × 10 × 10 = 1 000 codes. Vérification : les codes vont de 000 à 999, soit 1 000 nombres.",
+      "> Méthode du jour, la pratique mélangée (entrelacée) : s'entraîner sur des exercices de types différents mélangés, plutôt que sur dix exercices du même type à la suite, oblige à choisir soi-même la stratégie. Rohrer, Dedrick et Burgess (2014) ont suivi 140 élèves de 7e année pendant neuf semaines : au test surprise passé deux semaines plus tard, ils réussissaient 72 % des problèmes travaillés en mélange, contre 38 % pour ceux travaillés par blocs.",
+      "> Prétest (sans regarder le cours) : 1. De combien de façons classer 3 candidats premier, deuxième, troisième ? 2. Combien de binômes peut-on former avec 4 personnes ? 3. Quelle est la probabilité d'obtenir un nombre pair avec un dé ? Réponses : 6, 6 et 0,5, expliquées dans les notions 2, 3 et 4."
+     ],
+     "fond": [
+      "## Notion 1 : le principe multiplicatif",
+      "Règle : quand un choix se fait en étapes successives offrant a, puis b, puis c possibilités, le nombre total de résultats est a × b × c. On peut le visualiser par un arbre : chaque branche de la première étape se divise en b branches, et ainsi de suite.",
+      "Pourquoi ? Chaque option de la première étape se combine avec chaque option de la deuxième : c'est un tableau de a lignes et b colonnes, qui compte a × b cases.",
+      "~ Exemple résolu : un maquis propose 3 plats (attiéké-poisson, foutou-sauce graine, riz-sauce arachide), 2 boissons et 2 desserts. Combien de menus plat + boisson + dessert ? Étape 1 : trois choix successifs, donc on multiplie. Étape 2 : 3 × 2 × 2 = 12. Vérification par l'arbre : chaque plat ouvre 2 × 2 = 4 menus, et 3 × 4 = 12.",
+      "~ Exemple résolu (tableau) : un candidat choisit un centre d'examen parmi Abidjan, Bouaké, Daloa et Korhogo, puis une session parmi deux dates. Dessinez un tableau : 4 lignes (les villes) et 2 colonnes (les dates). Il compte 4 × 2 = 8 cases, soit 8 choix possibles. Le tableau rend visible pourquoi on multiplie.",
+      "! Piège : additionner au lieu de multiplier (3 + 2 + 2 = 7). On additionne seulement quand on choisit l'un OU l'autre : prendre un seul article parmi 3 plats ou 2 desserts offre 3 + 2 = 5 choix.",
+      "> Pour retenir : « ET successifs → je multiplie ; OU exclusif → j'additionne. »",
+      "? Un code d'accès comporte une lettre parmi A, B, C, D, puis deux chiffres de 0 à 9 (répétition permise). Combien de codes ? || Trois étapes successives, donc on multiplie : 4 × 10 × 10 = 400 codes. Vérification : pour la seule lettre A, il y a 100 suites de deux chiffres (de 00 à 99) ; quatre lettres donnent 400.",
+      "? Un numéro de dossier est formé de 2 lettres différentes prises parmi les 26 de l'alphabet, puis de 2 chiffres de 0 à 9 qui peuvent se répéter. Combien de numéros ? || On mélange deux règles dans le même calcul. Lettres : l'ordre compte (AB n'est pas BA) et pas de répétition, donc 26 × 25 = 650. Chiffres : répétition permise, donc 10 × 10 = 100. Étapes successives : 650 × 100 = 65 000 numéros. Piège : écrire 26 × 26 × 10 × 10 = 67 600, comme si la même lettre pouvait revenir.",
+      "## Notion 2 : permutations et arrangements (l'ordre compte)",
+      "Règle : ranger n objets distincts dans un ordre donne n! possibilités (permutations). Choisir k objets parmi n en tenant compte de l'ordre, sans répétition, donne n × (n − 1) × … × (n − k + 1), soit k facteurs décroissants (arrangements). Par convention, 0! = 1.",
+      "Pourquoi ? À chaque place, il reste un candidat de moins, puisque celui qui est placé ne peut pas l'être une seconde fois.",
+      "- Factorielles à connaître par cœur : 3! = 6 ; 4! = 24 ; 5! = 120 ; 6! = 720.",
+      "~ Exemple résolu : 8 candidats briguent un bureau de trois postes distincts : président, vice-président, trésorier. Combien de bureaux ? Étape 1 : les postes sont différents, l'ordre compte ; une personne n'occupe qu'un poste, pas de répétition. Étape 2 : 8 choix pour le président, puis 7, puis 6. Étape 3 : 8 × 7 × 6 = 336.",
+      "~ Exemple résolu : un conseil de 10 jeunes élit un président et un secrétaire, deux personnes différentes. Étape 1 : deux postes distincts, donc l'ordre compte. Étape 2 : 10 choix pour le président, puis 9 pour le secrétaire. Étape 3 : 10 × 9 = 90 bureaux. Calcul mental : on s'arrête après k = 2 facteurs, on ne descend pas jusqu'à 1.",
+      "! Piège : écrire 8 × 8 × 8 = 512, comme si la même personne pouvait cumuler les trois postes. Autre piège : calculer 10! alors qu'on ne pourvoit que 2 postes ; on n'écrit que k facteurs.",
+      "> Pour retenir : « Des places différentes → l'ordre compte → je descends : n × (n − 1) × … »",
+      "? De combien de façons 5 délégués peuvent-ils s'asseoir sur 5 chaises alignées ? || Chaque chaise reçoit une personne différente et tout le monde est placé : permutation, 5! = 5 × 4 × 3 × 2 × 1 = 120. Contrôle : la première chaise a 5 occupants possibles, la deuxième 4, et ainsi de suite.",
+      "? Six candidats passent l'oral l'un après l'autre. Combien d'ordres de passage différents le secrétariat peut-il établir ? || Tous les candidats sont rangés, chacun une seule fois : permutation de 6 éléments, 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720. Calcul mental : 5! = 120, puis 120 × 6 = 720.",
+      "## Notion 3 : les combinaisons (l'ordre ne compte pas)",
+      "Règle : choisir k objets parmi n, sans ordre et sans répétition, donne C(n, k) = arrangement ÷ k!. Cas fréquent : C(n, 2) = n × (n − 1) ÷ 2. Symétrie utile : choisir les k élus revient à choisir les n − k exclus, donc C(n, k) = C(n, n − k).",
+      "Pourquoi diviser par k! ? Un même groupe de 3 personnes apparaît, dans l'arrangement, sous ses 3! = 6 ordres différents. Si l'ordre ne compte pas, on l'a compté 6 fois de trop : on divise par 6.",
+      "~ Exemple résolu : on forme une commission de 3 membres, sans fonction particulière, parmi 8 agents. Étape 1 : un simple groupe, l'ordre ne compte pas. Étape 2 : arrangement 8 × 7 × 6 = 336. Étape 3 : on divise par 3! = 6 : 336 ÷ 6 = 56 commissions.",
+      "~ Exemple résolu (symétrie) : un chef de service envoie 4 agents en mission parmi 6. Calcul direct : 6 × 5 × 4 × 3 ÷ 4! = 360 ÷ 24 = 15. Raccourci : choisir les 4 qui partent revient à choisir les 2 qui restent, C(6, 2) = 6 × 5 ÷ 2 = 15. Même résultat, calcul deux fois plus court.",
+      "! Piège : confondre bureau (postes distincts → arrangement) et commission (membres équivalents → combinaison). Lisez si les élus ont des rôles différents.",
+      "> Pour retenir : « Des postes → arrangement ; un simple groupe → je divise par k!. »",
+      "? Un jury doit retenir 2 projets rizicoles parmi 6. Combien de paires possibles ? Et si l'un reçoit le 1er prix et l'autre le 2e prix ? || Sans ordre : C(6, 2) = 6 × 5 ÷ 2 = 15 paires. Avec ordre (1er et 2e prix) : 6 × 5 = 30. Le second résultat vaut le double du premier, car chaque paire peut être classée de 2! = 2 façons.",
+      "? Combien de diagonales possède un hexagone (polygone à 6 sommets) ? || Un segment joint 2 sommets, sans ordre : C(6, 2) = 15 segments. Parmi eux, 6 sont des côtés, pas des diagonales : 15 − 6 = 9 diagonales. Vérification : chaque sommet est relié par une diagonale aux 3 sommets non voisins, 6 × 3 = 18, et chaque diagonale est comptée deux fois : 18 ÷ 2 = 9.",
+      "## Notion 4 : la probabilité d'un événement",
+      "Règle : quand toutes les issues ont la même chance (équiprobabilité), la probabilité d'un événement A est P(A) = nombre de cas favorables ÷ nombre de cas possibles. Elle est toujours comprise entre 0 (impossible) et 1 (certain). L'événement contraire (« non A ») a pour probabilité 1 − P(A). Pour « A ou B » : P(A ou B) = P(A) + P(B) − P(A et B).",
+      "Pourquoi ? Une probabilité mesure la part des cas qui réalisent l'événement. Dans « A ou B », les cas communs aux deux seraient comptés deux fois : on les retire une fois.",
+      "~ Exemple résolu : on tire au sort 2 délégués parmi 5 agents (3 femmes, 2 hommes). Probabilité de tirer deux femmes ? Étape 1 : cas possibles, paires sans ordre : C(5, 2) = 10. Étape 2 : cas favorables, paires de femmes : C(3, 2) = 3. Étape 3 : P = 3 ÷ 10 = 0,3.",
+      "~ Exemple résolu : on lance deux pièces. Probabilité d'obtenir au moins un « pile » ? Étape 1 : le contraire de « au moins un pile » est « aucun pile », soit face-face. Étape 2 : il y a 4 issues (PP, PF, FP, FF) et une seule est face-face : 1 ÷ 4 = 0,25. Étape 3 : 1 − 0,25 = 0,75.",
+      "~ Exemple résolu : on lance un dé équilibré. Probabilité d'obtenir un multiple de 3 ? Étape 1 : cas possibles 1, 2, 3, 4, 5, 6, soit 6. Étape 2 : cas favorables 3 et 6, soit 2. Étape 3 : P = 2 ÷ 6 = 1/3, environ 0,33.",
+      "! Piège : compter les cas favorables avec ordre et les cas possibles sans ordre (ou l'inverse). Les deux comptes doivent suivre la même règle.",
+      "> Pour retenir : « Probabilité = favorables ÷ possibles ; au moins un = 1 − aucun. »",
+      "? Dans un service de 25 agents, 10 parlent anglais, 8 parlent espagnol et 3 parlent les deux langues. On tire un agent au hasard. Probabilité qu'il parle anglais ou espagnol ? || P(A ou E) = 10 ÷ 25 + 8 ÷ 25 − 3 ÷ 25 = 15 ÷ 25 = 0,6. On retire les 3 agents bilingues, sinon on les compterait deux fois.",
+      "? On lance deux dés équilibrés, un rouge et un vert. Quelle est la probabilité que la somme des deux faces fasse 7 ? || Cas possibles : 6 × 6 = 36 couples (rouge, vert). Cas favorables : (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1), soit 6. P = 6 ÷ 36 = 1/6, environ 0,17. Piège : compter (1, 6) et (6, 1) comme un seul cas alors que les 36 cas possibles sont ordonnés.",
+      "## Notion 5 : tirage avec remise ou sans remise",
+      "Règle : avec remise, l'objet tiré est remis dans l'urne ; la composition ne change pas et les probabilités des tirages successifs se multiplient à l'identique. Sans remise, l'objet est gardé de côté ; à chaque tirage, il reste un objet de moins, et parfois un objet favorable de moins.",
+      "Pourquoi ? La probabilité dépend de ce qui reste dans l'urne au moment du tirage. Sans remise, le premier tirage modifie le contenu de l'urne pour le second.",
+      "~ Exemple résolu : un sac contient 10 jetons, dont 3 gagnants. On tire 2 jetons. Avec remise : P(deux gagnants) = 3/10 × 3/10 = 9/100 = 0,09. Sans remise : 3/10 × 2/9 = 6/90 = 1/15, environ 0,067. Vérification par les combinaisons : C(3, 2) ÷ C(10, 2) = 3 ÷ 45 = 1/15. Les deux méthodes concordent.",
+      "! Piège : appliquer 3/10 × 3/10 à un tirage simultané. Tirer « en même temps » revient à tirer sans remise.",
+      "> Pour retenir : « Remise → même urne, même fraction ; sans remise → je retire un jeton au numérateur et au dénominateur. »",
+      "## Notion 6 : reconnaître le type de problème (série mélangée)",
+      "Règle : avant tout calcul, classez la question dans le tableau O-R. Ordre oui + répétition oui → n multiplié k fois par lui-même. Ordre oui + répétition non → arrangement. Ordre non + répétition non → combinaison. Puis, s'il y a « probabilité », calculez favorables et possibles avec la même règle.",
+      "Pourquoi ? Dans une série où tous les exercices utilisent la même formule, on applique la formule sans réfléchir. À l'épreuve, les types sont mélangés : c'est la reconnaissance du type qui rapporte les points.",
+      "- Indices de l'ordre : postes différents, classement, rangs, places, code, mot de passe.",
+      "- Indices de l'absence d'ordre : groupe, commission, équipe, paire, poignée de main, « en même temps ».",
+      "- Indices de la répétition : « peuvent se répéter », chiffres d'un code, plaque, avec remise.",
+      "? Série mélangée, identifiez le type avant de calculer. a) Combien de mots de passe de 3 chiffres tous différents ? b) Combien de façons de désigner 2 délégués, sans fonction, parmi 9 agents ? c) Combien de numéros à 2 chiffres, de 00 à 99 ? d) On forme au hasard un mot de passe de 3 chiffres tous différents : probabilité qu'il commence par 0 ? || a) Ordre oui, répétition non : arrangement 10 × 9 × 8 = 720. b) Ordre non : C(9, 2) = 9 × 8 ÷ 2 = 36. c) Ordre oui, répétition oui : 10 × 10 = 100. d) Cas possibles : 720 (question a). Cas favorables : 0 en tête, puis 9 × 8 = 72 suites pour les deux autres chiffres. P = 72 ÷ 720 = 0,1. Contrôle : chacun des 10 chiffres a la même chance d'être en tête, 1 sur 10.",
+      "## Notion 7 : la probabilité au service du barème",
+      "Règle : le gain moyen d'une réponse est la somme des gains possibles pondérés par leur probabilité. Avec le barème +2 / 0 / −2 et 4 options, une réponse au hasard rapporte en moyenne 1/4 × 2 + 3/4 × (−2) = −1 point. Si vous avez éliminé 2 options avec certitude, il reste 1 chance sur 2 : 1/2 × 2 − 1/2 × 2 = 0. Si vous en avez éliminé 3, le gain de 2 points est assuré.",
+      "Pourquoi ? Sur une série de questions, la moyenne de vos gains se rapproche de ce calcul : répondre au hasard fait perdre des points, répondre après élimination ne coûte rien en moyenne.",
+      "~ Exemple résolu : sur 10 questions de logique, vous hésitez chaque fois entre 2 options. Étape 1 : vous aurez en moyenne 5 bonnes réponses (+10) et 5 mauvaises (−10). Étape 2 : total moyen 0. Étape 3 : répondre ne rapporte rien en moyenne ; ne le faites que si une option vous paraît nettement plus probable que l'autre, et gardez votre temps pour les questions sûres.",
+      "! Piège : « tenter sa chance » sur quatre options sans rien éliminer coûte en moyenne 1 point par question au barème +2 / 0 / −2.",
+      "? Barème +2 / 0 / −2 : vous avez éliminé une seule option sur quatre et choisissez au hasard parmi les trois restantes. Gain moyen ? || Il reste 3 options : 1/3 × 2 − 2/3 × 2 = 2/3 − 4/3 = −2/3, soit environ −0,67 point. Le gain reste négatif : abstenez-vous, sauf si l'une des trois options vous paraît nettement plus probable.",
+      "? Barème +2 / 0 / −2 : entre deux options restantes, vous estimez que la première a 60 % de chances d'être juste. Faut-il répondre ? || Gain moyen : 0,6 × 2 − 0,4 × 2 = 1,2 − 0,8 = 0,4 point. Il est positif : répondez la première option. Dès que votre estimation dépasse 50 % entre deux options, le gain moyen devient positif."
+     ],
+     "retenir": [
+      "Avant tout calcul, deux questions : l'ordre compte-t-il ? un élément peut-il se répéter ?",
+      "Choix successifs : on multiplie les nombres de possibilités (3 plats × 2 boissons × 2 desserts = 12 menus).",
+      "Ranger n objets distincts : n! ; 3! = 6, 4! = 24, 5! = 120, 6! = 720.",
+      "Postes distincts sans répétition : arrangement n × (n − 1) × … sur k facteurs (8 candidats, 3 postes : 336).",
+      "Groupe sans ordre : combinaison = arrangement ÷ k! ; C(n, 2) = n × (n − 1) ÷ 2 ; C(n, k) = C(n, n − k).",
+      "Probabilité en équiprobabilité : cas favorables ÷ cas possibles ; au moins un = 1 − P(aucun).",
+      "Sans remise, le second tirage se fait avec un objet de moins : 3/10 × 2/9 et non 3/10 × 3/10.",
+      "Barème +2 / 0 / −2 : au hasard sur 4 options, gain moyen −1 ; entre 2 options, répondre seulement au-delà de 50 % de confiance."
+     ],
+     "exo": {
+      "tag": "niv-lo13",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Yvan Monka, maths-et-tiques — Combinatoire et dénombrement",
+       "u": "https://www.maths-et-tiques.fr/telech/Tcombi.pdf"
+      },
+      {
+       "t": "Maths-cours.fr — Probabilités (cours de seconde)",
+       "u": "https://www.maths-cours.fr/assets/pdfs/cours/seconde/probabilites.pdf"
+      },
+      {
+       "t": "University of Chicago Learning Lab — The Pre-Testing Effect",
+       "u": "https://learninglab.uchicago.edu/Pre-Testing.html"
+      },
+      {
+       "t": "Scientific American — The Pluses of Getting It Wrong",
+       "u": "https://www.scientificamerican.com/article/the-pluses-of-getting-it-wrong/"
+      },
+      {
+       "t": "Rohrer, Dedrick et Burgess (2014), « The benefit of interleaved mathematics practice is not limited to superficially similar kinds of problems », Psychonomic Bulletin & Review",
+       "u": "https://link.springer.com/article/10.3758/s13423-014-0588-3"
+      },
+      {
+       "t": "Rohrer et Hartwig (2023), « Spaced and interleaved mathematics practice », In Their Own Words (APA)",
+       "u": "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-spaced-and-interleaved-mathematics-practice-rohrer-hartwig.pdf"
       }
      ]
     }
