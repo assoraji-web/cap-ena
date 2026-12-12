@@ -28960,6 +28960,486 @@
      },
      "verif": "calcul",
      "calc": "2.6-2.3"
+    },
+    {
+     "id": "c20261212-in01-17",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Votre écran est encombré de fenêtres ouvertes et vous voulez afficher le bureau d'un seul geste. Quel raccourci utiliser ?",
+     "o": [
+      "Alt + F4",
+      "Windows + D",
+      "Ctrl + N",
+      "Windows + E"
+     ],
+     "a": 1,
+     "e": "Windows + D masque ou affiche le bureau : toutes les fenêtres s'effacent d'un coup, et le même raccourci les fait réapparaître.",
+     "ed": [
+      "Alt + F4 ferme le programme actif : on perdrait une fenêtre au lieu de dégager le bureau.",
+      null,
+      "Ctrl + N crée un nouveau document dans l'application ouverte ; il n'agit pas sur le bureau.",
+      "Windows + E ouvre l'Explorateur de fichiers, une fenêtre de plus, sans dégager le bureau."
+     ],
+     "src": {
+      "t": "Microsoft Support — Conseils et astuces sur le clavier Windows",
+      "u": "https://support.microsoft.com/fr-fr/windows/windows-conseils-et-astuces-clavier-588e0b72-0fff-6d3f-aeee-6e5116097942"
+     }
+    },
+    {
+     "id": "c20261212-in01-18",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Dans un traitement de texte, quel raccourci crée un nouveau document vierge ?",
+     "o": [
+      "Ctrl + S",
+      "Ctrl + V",
+      "Ctrl + Z",
+      "Ctrl + N"
+     ],
+     "a": 3,
+     "e": "Ctrl + N (N comme « nouveau ») crée un document dans la plupart des applications, selon la liste des raccourcis courants de Microsoft.",
+     "ed": [
+      "Ctrl + S enregistre le document en cours ; il n'en crée pas de nouveau.",
+      "Ctrl + V colle le contenu du presse-papiers à l'endroit du curseur.",
+      "Ctrl + Z annule la dernière action effectuée.",
+      null
+     ],
+     "src": {
+      "t": "Microsoft Support — Conseils et astuces sur le clavier Windows",
+      "u": "https://support.microsoft.com/fr-fr/windows/windows-conseils-et-astuces-clavier-588e0b72-0fff-6d3f-aeee-6e5116097942"
+     }
+    },
+    {
+     "id": "c20261212-in01-19",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Un logiciel est ouvert et vous avez fini votre travail. Quel raccourci ferme le programme actif ?",
+     "o": [
+      "Alt + F4",
+      "Ctrl + X",
+      "Windows + D",
+      "F1"
+     ],
+     "a": 0,
+     "e": "Alt + F4 ferme le programme actif. Pensez à enregistrer avant (Ctrl + S) : si le document n'est pas enregistré, le logiciel vous le proposera.",
+     "ed": [
+      null,
+      "Ctrl + X coupe la sélection (pour la déplacer) ; il ne ferme rien. La lettre X ne signifie pas « fermer ».",
+      "Windows + D affiche le bureau en masquant les fenêtres, sans fermer le programme.",
+      "F1 ouvre l'aide du logiciel ; il ne ferme pas le programme."
+     ],
+     "src": {
+      "t": "Microsoft Support — Conseils et astuces sur le clavier Windows",
+      "u": "https://support.microsoft.com/fr-fr/windows/windows-conseils-et-astuces-clavier-588e0b72-0fff-6d3f-aeee-6e5116097942"
+     }
+    },
+    {
+     "id": "c20261212-in01-20",
+     "m": "info",
+     "tag": "niv-in01",
+     "q": "Dans la plupart des logiciels, quelle touche ouvre l'aide ?",
+     "o": [
+      "Échap",
+      "Ctrl + N",
+      "F1",
+      "Alt + Tab"
+     ],
+     "a": 2,
+     "e": "F1 est la touche d'aide dans la plupart des applications : c'est le premier réflexe quand on ne sait pas utiliser une fonction.",
+     "ed": [
+      "Échap sert à annuler ou fermer un menu ou une boîte de dialogue, pas à ouvrir l'aide.",
+      "Ctrl + N crée un nouveau document.",
+      null,
+      "Alt + Tab permet de passer d'une fenêtre ouverte à une autre."
+     ],
+     "src": {
+      "t": "Microsoft Support — Conseils et astuces sur le clavier Windows",
+      "u": "https://support.microsoft.com/fr-fr/windows/windows-conseils-et-astuces-clavier-588e0b72-0fff-6d3f-aeee-6e5116097942"
+     }
+    },
+    {
+     "id": "c20261212-dp01-13",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Selon le Code pénal ivoirien de 2019, comment la loi pénale doit-elle être interprétée ?",
+     "o": [
+      "De façon large, pour qu'aucun fait nuisible ne reste impuni",
+      "Strictement",
+      "Librement, selon l'équité du juge",
+      "Par analogie avec les textes voisins"
+     ],
+     "a": 1,
+     "e": "Article 15 du Code pénal : « La loi pénale est d'interprétation stricte. » C'est le prolongement du principe de légalité : le juge ne punit que ce que le texte prévoit.",
+     "ed": [
+      "Une interprétation large étendrait la répression au-delà du texte, ce que l'article 15 interdit.",
+      null,
+      "L'équité ne permet pas au juge de créer ou d'étendre une infraction : seule la loi fixe ce qui est puni.",
+      "L'article 16 interdit expressément l'application par analogie d'une disposition pénale."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-dp01-14",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Un juge veut punir un comportement nuisible que la loi n'a pas prévu, en lui appliquant le texte d'une infraction qui lui ressemble. Que dit le Code pénal ?",
+     "o": [
+      "C'est permis si le comportement est aussi grave que l'infraction voisine",
+      "C'est permis pour les délits, pas pour les crimes",
+      "C'est permis si le procureur le demande",
+      "C'est interdit : l'application par analogie d'une disposition pénale à un fait qu'elle n'a pas prévu est prohibée"
+     ],
+     "a": 3,
+     "e": "Article 16 du Code pénal : la loi pénale est d'application restrictive et l'application par analogie à un fait non prévu est interdite. Sans texte, pas d'infraction.",
+     "ed": [
+      "La gravité ne remplace pas le texte : un fait non prévu par la loi ne peut être puni (article 14).",
+      "L'interdiction de l'analogie vaut pour toutes les infractions, sans distinction de catégorie.",
+      "Le procureur ne peut pas créer d'infraction : la légalité s'impose à lui comme au juge.",
+      null
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-dp01-15",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Une loi nouvelle réduit la peine d'un délit. Thomas, condamné en première instance pour ce délit, a fait appel : sa condamnation n'est pas définitive. Quelle loi s'applique ?",
+     "o": [
+      "La loi nouvelle, plus douce, car la condamnation n'est pas définitive",
+      "L'ancienne loi, en vigueur au jour des faits",
+      "Celle que le juge choisit librement",
+      "Aucune : les poursuites s'arrêtent"
+     ],
+     "a": 0,
+     "e": "Article 24 du Code pénal : la disposition nouvelle moins sévère s'applique aux infractions qui n'ont pas fait l'objet d'une condamnation devenue définitive. C'est la rétroactivité de la loi plus douce.",
+     "ed": [
+      null,
+      "L'ancienne loi ne s'applique qu'aux faits déjà définitivement jugés, ou si la loi nouvelle est plus sévère.",
+      "Le juge ne choisit pas : la règle de l'article 24 désigne la loi applicable.",
+      "La loi nouvelle réduit la peine sans supprimer l'infraction : les poursuites continuent."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-dp01-16",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Une loi nouvelle supprime une infraction : le fait n'est plus puni. Que devient la personne qui avait commis ce fait avant la loi et n'a pas encore été jugée ?",
+     "o": [
+      "Elle est jugée selon l'ancienne loi",
+      "Elle est jugée, mais sa peine est réduite de moitié",
+      "Elle ne peut plus être poursuivie ni jugée pour ce fait",
+      "Son infraction devient une contravention"
+     ],
+     "a": 2,
+     "e": "Article 23 du Code pénal : nul ne peut être poursuivi ou jugé en raison d'un fait qui ne constitue plus une infraction en vertu d'une disposition nouvelle.",
+     "ed": [
+      "Appliquer l'ancienne loi à un fait devenu licite contredirait l'article 23.",
+      "Aucune réduction forfaitaire n'est prévue : le fait n'étant plus une infraction, il n'y a plus de poursuite du tout.",
+      null,
+      "La loi supprime l'infraction ; elle ne la change pas de catégorie."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-dp01-17",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Koffi achète une barre de fer en vue d'un cambriolage, puis ne passe jamais à l'acte. Au regard du Code pénal, cet achat est :",
+     "o": [
+      "une tentative de vol punissable",
+      "un vol consommé",
+      "une complicité de vol",
+      "un acte simplement préparatoire, non punissable comme tel"
+     ],
+     "a": 3,
+     "e": "Article 27 du Code pénal : les actes simplement destinés à préparer ou à rendre possible l'infraction ne sont pas punissables (sauf s'ils constituent eux-mêmes une infraction, ce qui n'est pas le cas d'un achat licite).",
+     "ed": [
+      "La tentative suppose un acte impliquant sans équivoque l'intention irrévocable de commettre l'infraction (article 28) ; un simple achat n'en est pas un.",
+      "Rien n'a été soustrait : le vol n'est pas réalisé.",
+      "La complicité suppose une infraction commise par un autre (article 30) ; ici il n'y a ni auteur ni infraction.",
+      null
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-dp01-18",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Selon l'article 28 du Code pénal, quand la tentative de crime est-elle punie comme le crime lui-même ?",
+     "o": [
+      "Dès que l'auteur a formé le projet dans son esprit",
+      "Lorsqu'elle s'est manifestée par un acte impliquant sans équivoque l'intention irrévocable de le commettre, et n'a été suspendue ou n'a échoué que par des circonstances indépendantes de la volonté de l'auteur",
+      "Lorsque l'auteur a renoncé de lui-même avant d'agir",
+      "Uniquement lorsque la victime a été blessée"
+     ],
+     "a": 1,
+     "e": "L'article 28 exige un acte non équivoque traduisant une intention irrévocable, et un échec ou une suspension dus à des circonstances extérieures à la volonté de l'auteur.",
+     "ed": [
+      "Une simple pensée n'est jamais punissable : il faut un acte non équivoque.",
+      null,
+      "Si l'auteur renonce de lui-même, l'échec ne vient pas de circonstances indépendantes de sa volonté : la condition de l'article 28 manque.",
+      "La tentative est punissable même si le résultat n'est pas atteint : aucune blessure n'est exigée."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-dp01-19",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Awa fournit sciemment une arme à Paul, qui commet ensuite un meurtre. Awa n'était pas sur les lieux. Comment la qualifier ?",
+     "o": [
+      "Auteur, car elle a commis le meurtre",
+      "Elle n'encourt rien, car elle était absente",
+      "Complice, car elle a fourni en connaissance de cause un moyen de commettre le crime",
+      "Simple témoin"
+     ],
+     "a": 2,
+     "e": "Article 30 du Code pénal : est complice celui qui, sans prendre une part directe à la réalisation, fournit en connaissance de cause un moyen (arme, instrument) de commettre l'infraction.",
+     "ed": [
+      "L'auteur est celui qui commet matériellement l'infraction (article 29) ; c'est Paul, pas Awa.",
+      "La complicité n'exige pas la présence sur les lieux : fournir l'arme sciemment suffit.",
+      null,
+      "Awa a agi en connaissance de cause en fournissant l'arme : elle n'est pas une simple spectatrice."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-dp01-20",
+     "m": "dpen",
+     "tag": "niv-dp01",
+     "q": "Quelles peines le complice d'un crime ou d'un délit encourt-il selon le Code pénal ivoirien ?",
+     "o": [
+      "Les mêmes peines que l'auteur",
+      "Toujours la moitié de la peine de l'auteur",
+      "Seulement une amende",
+      "Une peine de contravention, quelle que soit l'infraction"
+     ],
+     "a": 0,
+     "e": "Article 32 du Code pénal : les complices encourent les mêmes peines que l'auteur. Le juge peut ensuite individualiser la peine prononcée dans les limites légales.",
+     "ed": [
+      null,
+      "Aucune réduction automatique de moitié n'est prévue : la peine encourue est celle de l'auteur.",
+      "Le complice encourt toutes les peines prévues pour l'infraction, pas seulement l'amende.",
+      "La catégorie de l'infraction ne change pas pour le complice : il encourt la peine de l'auteur."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire — Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261212-ec01-13",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "Selon l'article 48 de la Constitution, quelle est la langue officielle de la Côte d'Ivoire ?",
+     "o": [
+      "Le baoulé",
+      "Le dioula",
+      "Le français",
+      "Le français et l'anglais"
+     ],
+     "a": 2,
+     "e": "L'article 48 de la Constitution réunit les symboles de la République : drapeau, hymne (l'Abidjanaise), devise et langue officielle, le français.",
+     "ed": [
+      "Le baoulé est une langue nationale parlée en Côte d'Ivoire, mais pas la langue officielle.",
+      "Le dioula est une langue nationale très répandue, mais la Constitution ne lui donne pas le statut officiel.",
+      null,
+      "La Constitution désigne une seule langue officielle, le français ; l'anglais n'en fait pas partie."
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "c20261212-ec01-14",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "Parmi ces séries de mots, laquelle reprend exactement les caractères de la République de Côte d'Ivoire énoncés à l'article 49 de la Constitution ?",
+     "o": [
+      "Une et indivisible, laïque, démocratique et sociale",
+      "Fédérale, laïque et démocratique",
+      "Une, religieuse et sociale",
+      "Indivisible, monarchique et démocratique"
+     ],
+     "a": 0,
+     "e": "Article 49 : « La République de Côte d'Ivoire est une et indivisible, laïque, démocratique et sociale. » Retenez les quatre mots : indivisible, laïque, démocratique, sociale.",
+     "ed": [
+      null,
+      "Une république une et indivisible n'est pas fédérale : la Côte d'Ivoire est un État unitaire.",
+      "La République est laïque : aucune religion d'État.",
+      "La Côte d'Ivoire est une république, donc pas une monarchie."
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "c20261212-ec01-15",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "Quel est le principe de la République de Côte d'Ivoire, selon l'article 49 de la Constitution ?",
+     "o": [
+      "Union, Discipline, Travail",
+      "Le gouvernement du peuple, par le peuple et pour le peuple",
+      "Liberté, Égalité, Fraternité",
+      "Paix, Justice, Progrès"
+     ],
+     "a": 1,
+     "e": "Article 49 : le principe de la République est « le gouvernement du peuple, par le peuple et pour le peuple ». Ne le confondez pas avec la devise (article 48).",
+     "ed": [
+      "Union, Discipline, Travail est la devise de la République (article 48), pas son principe.",
+      null,
+      "Liberté, Égalité, Fraternité est la devise de la République française.",
+      "Cette formule ne figure pas dans la Constitution ivoirienne."
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "c20261212-ec01-16",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "À qui appartient la souveraineté selon l'article 50 de la Constitution ?",
+     "o": [
+      "Au Président de la République",
+      "Au Parlement",
+      "Au Conseil constitutionnel",
+      "Au peuple"
+     ],
+     "a": 3,
+     "e": "Article 50 : la souveraineté appartient au peuple, et aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice.",
+     "ed": [
+      "Le Président est élu par le peuple ; il exerce un pouvoir, il ne détient pas la souveraineté.",
+      "Le Parlement est composé de représentants du peuple : il agit en son nom.",
+      "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution ; il ne détient pas la souveraineté.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "c20261212-ec01-17",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "Par quels moyens le peuple exerce-t-il sa souveraineté, selon l'article 51 de la Constitution ?",
+     "o": [
+      "Par le référendum et par ses représentants élus",
+      "Uniquement par les manifestations publiques",
+      "Uniquement par les chefs traditionnels",
+      "Uniquement par les partis politiques"
+     ],
+     "a": 0,
+     "e": "Article 51 : le peuple exerce sa souveraineté par la voie du référendum (il vote directement) et par ses représentants élus (démocratie représentative).",
+     "ed": [
+      null,
+      "Manifester est une liberté, mais ce n'est pas le mode d'exercice de la souveraineté prévu par l'article 51.",
+      "Les chefs traditionnels ne sont pas désignés par l'article 51 comme moyens d'exercice de la souveraineté.",
+      "Les partis concourent à la vie politique, mais l'article 51 cite le référendum et les représentants élus."
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "c20261212-ec01-18",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "Selon l'article 52 de la Constitution, quel âge minimum faut-il avoir pour être électeur en Côte d'Ivoire ?",
+     "o": [
+      "16 ans",
+      "18 ans",
+      "21 ans",
+      "25 ans"
+     ],
+     "a": 1,
+     "e": "Article 52 : sont électeurs les nationaux ivoiriens des deux sexes âgés d'au moins dix-huit ans et jouissant de leurs droits civils et politiques ; le suffrage est universel, libre, égal et secret.",
+     "ed": [
+      "16 ans est inférieur à l'âge fixé par l'article 52.",
+      null,
+      "21 ans dépasse l'âge minimum : on est électeur dès 18 ans.",
+      "25 ans n'est pas l'âge électoral prévu par l'article 52."
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "c20261212-ec01-19",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "Un habitant arrache les lampadaires d'un jardin public pour les revendre. Quel devoir constitutionnel méconnaît-il d'abord ?",
+     "o": [
+      "Le devoir de défendre la Nation (article 39)",
+      "Le devoir de payer l'impôt (article 43)",
+      "Le devoir de respecter et de protéger les biens publics, qui sont inviolables (article 44)",
+      "Aucun : un bien public n'appartient à personne"
+     ],
+     "a": 2,
+     "e": "Article 44 : les biens publics sont inviolables et toute personne est tenue de les respecter et de les protéger. Un bien public appartient à tous, pas à personne.",
+     "ed": [
+      "Le devoir de défense concerne la Nation et l'intégrité du territoire, pas un vol de matériel public.",
+      "Le devoir fiscal porte sur les impôts ; ce n'est pas lui qui est en cause ici.",
+      null,
+      "C'est l'erreur à éviter : le bien public appartient à la collectivité et la Constitution impose de le protéger."
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
+    },
+    {
+     "id": "c20261212-ec01-20",
+     "m": "ecm",
+     "tag": "niv-ec01",
+     "q": "Laquelle de ces affirmations sur les devoirs inscrits dans la Constitution est fausse ?",
+     "o": [
+      "La protection de l'environnement est un devoir pour chaque personne physique ou morale",
+      "Tout résident a le devoir de s'acquitter de ses obligations fiscales",
+      "La défense de la Nation est un devoir pour tout Ivoirien",
+      "Seuls les Ivoiriens sont tenus de respecter la Constitution et les lois"
+     ],
+     "a": 3,
+     "e": "Article 47 : toute personne vivant sur le territoire national, Ivoirien ou étranger, est tenue de respecter la Constitution, les lois et les règlements.",
+     "ed": [
+      "Cette affirmation est exacte : c'est l'article 40.",
+      "Cette affirmation est exacte : c'est l'article 43, qui vise tout résident.",
+      "Cette affirmation est exacte : c'est l'article 39.",
+      null
+     ],
+     "src": {
+      "t": "Constitute Project — Constitution de la Côte d'Ivoire 2016 (rév. 2020)",
+      "u": "https://constituteproject.org/constitution/Cote_DIvoire_2020?lang=en"
+     }
     }
    ],
    "lessons": [
@@ -29224,6 +29704,136 @@
        "u": "https://www.purdue.edu/newsroom/research/2011/110120KarpickeScience.html"
       }
      ]
+    },
+    {
+     "id": "L20261126fr13",
+     "niv": "fr13",
+     "m": "fr",
+     "verif": "regle",
+     "titre": "Conjugaison 2 : futur, conditionnel, concordance des temps",
+     "min": 45,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez conjuguer sans faute le futur simple et le conditionnel présent des verbes pièges : courir, mourir, acquérir, voir, envoyer, cueillir, crier, continuer.",
+      "= Vous saurez aussi choisir entre futur et conditionnel (je serai ou je serais), appliquer la règle du « si » de condition et la concordance des temps au passé (il a dit qu'il viendrait).",
+      "## Ce que demande l'épreuve",
+      "En présélection, la conjugaison arrive en QCM : « choisissez la forme correcte », « repérez la phrase fautive ». Les fausses options exploitent toujours les mêmes erreurs : un r au lieu de deux (il courira), un e oublié ou ajouté (ils continuront, il cueillira), un conditionnel après si (si j'aurais), et un futur là où le récit au passé exige un conditionnel.",
+      "## La méthode, pas à pas",
+      "- 1. Identifiez le temps attendu : action future présentée comme certaine → futur ; hypothèse, souhait, politesse, futur vu depuis le passé → conditionnel.",
+      "- 2. Appliquez le test du « nous » : le futur fait -rons, le conditionnel -rions (je serai → nous serons ; je serais → nous serions).",
+      "- 3. Vérifiez le radical : les verbes en -ier, -ouer, -uer gardent leur e (crierai, jouera) ; courir, mourir, acquérir, voir, envoyer et pouvoir prennent deux r.",
+      "- 3 bis. Repérez les verbes à radical changeant : appeler et jeter doublent la consonne (appellera, jettera) ; acheter, geler, lever, mener prennent un accent grave (achètera, lèvera).",
+      "- 4. Si la phrase contient un si de condition : jamais de futur ni de conditionnel juste après si.",
+      "- 5. Si le verbe principal est au passé, le futur devient conditionnel (il dit qu'il viendra → il a dit qu'il viendrait).",
+      "- 6. Barème +1 / 0 / −1 : la règle du si et le test du nous suffisent souvent à éliminer deux options ; répondez alors. Sans règle sûre, abstenez-vous.",
+      "~ Exemple : « Je vous ___ le dossier demain matin. » (envoyer) Étape 1 : demain, action future certaine → futur. Étape 2 : test du nous : nous enverrons, et non enverrions. Étape 3 : le radical du futur d'envoyer est enverr-, avec deux r. Réponse : Je vous enverrai le dossier demain matin.",
+      "> Méthode du jour, le prétest : avant de lire le cours, essayez de répondre seul aux trois questions ci-dessous, même au hasard. Richland, Kornell et Kao (2009) ont interrogé des étudiants sur un texte avant qu'ils le lisent : même quand ils se trompaient, ils retenaient ensuite mieux ce texte que des étudiants qui avaient passé le même temps à l'étudier (environ 10 % de mieux selon le compte rendu de Scientific American). Condition indispensable : lire la bonne réponse juste après votre essai.",
+      "> Prétest (sans regarder le cours) : 1. « Il cou_ra » : un r ou deux ? 2. « Si j'___ le temps, je viendrais » : aurais ou avais ? 3. « Il avait promis qu'il ___ le lendemain » : viendra ou viendrait ? Les réponses sont dans les notions 2, 4 et 5."
+     ],
+     "fond": [
+      "## Notion 1 : la formation du futur simple",
+      "Règle : tous les verbes prennent au futur les mêmes terminaisons : -rai, -ras, -ra, -rons, -rez, -ront. Pour les verbes en -er et les verbes réguliers en -ir, on les ajoute à l'infinitif : chanter → je chanterai, finir → je finirai. Pour la plupart des verbes en -re, on retire le e final de l'infinitif : prendre → je prendrai, cuire → il cuira.",
+      "Pourquoi ? Retenir « infinitif + ai, as, a, ons, ez, ont » évite la faute la plus fréquente : oublier le e muet des verbes dont le radical finit par une voyelle. Ce e ne s'entend pas, mais il appartient à l'infinitif : crier → je crierai, nous crierons ; jouer → il jouera ; continuer → ils continueront.",
+      "- Verbes en -oyer et -uyer : y devient i (nettoyer → nous nettoierons, appuyer → il appuiera).",
+      "- Verbes en -ayer : deux formes admises (payer → ils paieront ou ils payeront).",
+      "~ Exemple résolu : complétez « Les agents ___ le directeur pour son appui. » (remercier) Étape 1 : verbe en -er, on part de l'infinitif entier : remercier. Étape 2 : on ajoute la terminaison de ils : -ont. Étape 3 : le e muet reste écrit. Réponse : Les agents remercieront le directeur pour son appui.",
+      "! Piège : « ils remercirons », « il joura », « nous crirons » : le e muet a disparu. Vérifiez toujours en relisant l'infinitif dans la forme.",
+      "> Pour retenir : « Futur = infinitif + ai, as, a, ons, ez, ont : je remercier-ai, il jouer-a. »",
+      "? Conjuguez au futur : « Nous (étudier) le dossier ; ils (nettoyer) la salle ; tu (payer) la facture. » || Nous étudierons : infinitif étudier + ons, le e muet reste écrit. Ils nettoieront : dans les verbes en -oyer, y devient i. Tu paieras ou tu payeras : les verbes en -ayer admettent les deux formes.",
+      "## Notion 2 : les radicaux irréguliers et les doubles r",
+      "Règle : quelques verbes changent de radical au futur, et ce radical sert aussi au conditionnel. Être → je serai ; avoir → j'aurai ; aller → j'irai ; faire → je ferai ; savoir → je saurai ; venir → je viendrai ; tenir → je tiendrai ; vouloir → je voudrai. Six verbes très demandés prennent deux r : courir → je courrai ; mourir → je mourrai ; acquérir → j'acquerrai ; voir → je verrai ; envoyer → j'enverrai ; pouvoir → je pourrai. Cueillir et accueillir se conjuguent au futur comme des verbes en -er : je cueillerai, j'accueillerai.",
+      "Pourquoi deux r ? Le radical se termine déjà par r (cour-, mour-, acquer-, ver-, enver-, pour-), puis vient le r de la terminaison. Décomposer la forme suffit à vérifier : cour + rai = courrai.",
+      "~ Exemple résolu : choisissez entre « l'équipe courira » et « l'équipe courra ». Étape 1 : le verbe est courir, du groupe des doubles r. Étape 2 : radical cour- + terminaison -ra. Étape 3 : cour + ra = courra. Réponse : l'équipe courra.",
+      "! Piège : acquérir perd son accent au futur : j'acquerrai, et non « j'acquièrerai ». Devoir, savoir et recevoir n'ont qu'un r : je devrai, je saurai, je recevrai.",
+      "> Pour retenir : « Courir, mourir, acquérir, voir, envoyer, pouvoir : six verbes qui roulent les deux r au futur et au conditionnel. »",
+      "? Corrigez : « Le ministère acquièrera de nouveaux véhicules ; l'agent accueillira les visiteurs ; nous mourirons de chaleur. » || Acquérir fait acquerra : radical acquer- sans accent, plus -ra, d'où deux r. Accueillir se conjugue au futur comme un verbe en -er : accueillera. Mourir fait nous mourrons : radical mour- + -rons.",
+      "## Notion 3 : accent grave ou consonne doublée",
+      "Règle : plusieurs verbes en -er modifient leur radical au futur et au conditionnel. Deux procédés existent, et chaque famille a le sien.",
+      "- Accent grave : acheter → j'achèterai ; geler → il gèlera ; lever → elle lèvera ; mener → ils mèneront ; peser → il pèsera.",
+      "- Consonne doublée : appeler → nous appellerons ; jeter → elle jettera, ainsi que leurs dérivés (rappeler, rejeter, projeter).",
+      "- Verbes comme céder ou aérer : l'orthographe rectifiée écrit un accent grave (nous cèderons), l'orthographe traditionnelle garde l'accent aigu (nous céderons) ; les deux sont admises.",
+      "- Autres verbes en -eler et -eter (épeler, feuilleter) : la forme traditionnelle double la consonne (j'épellerai), la forme rectifiée prend un accent grave (j'épèlerai) ; les deux sont admises.",
+      "Pourquoi ? Dans j'achèterai ou j'appellerai, on entend un son [è] dans le radical : l'écriture doit le marquer, soit par un accent grave, soit par une consonne doublée. Le choix du procédé dépend du verbe, d'où l'intérêt d'apprendre les deux familles.",
+      "~ Exemple résolu : complétez « Le secrétaire ___ (appeler) les candidats par ordre alphabétique, puis il ___ (acheter) des fournitures. » Étape 1 : appeler double la consonne : appell- + -era. Étape 2 : acheter prend un accent grave : achèt- + -era. Réponse : le secrétaire appellera les candidats, puis il achètera des fournitures.",
+      "! Piège : « il apèlera » et « il achettera » sont fautifs : on échange les procédés des deux familles. Appeler et jeter ne prennent jamais d'accent grave ; acheter et geler ne doublent jamais la consonne.",
+      "> Pour retenir : « J'appelle et je jette : deux consonnes. J'achète et je gèle : un accent. »",
+      "? Conjuguez au futur avec nous : (lever) la séance ; (rejeter) la requête ; (céder) la parole. || Nous lèverons la séance : les verbes en -ever prennent un accent grave. Nous rejetterons la requête : dérivé de jeter, la consonne double. Nous cèderons (orthographe rectifiée) ou nous céderons (orthographe traditionnelle) la parole : les deux formes sont admises.",
+      "## Notion 4 : futur ou conditionnel ? Le test du « nous »",
+      "Règle : le conditionnel présent se forme sur le radical du futur, avec les terminaisons de l'imparfait : -rais, -rais, -rait, -rions, -riez, -raient. À la première personne du singulier, seule une lettre sépare les deux temps : je serai (futur), je serais (conditionnel). Le futur présente une action à venir comme certaine ; le conditionnel exprime une hypothèse, un souhait, une demande polie ou une information non confirmée.",
+      "Pourquoi le test du nous ? À la première personne du pluriel, les deux temps se distinguent nettement : -rons pour le futur, -rions pour le conditionnel. Remplacer je par nous rend la différence visible.",
+      "~ Exemple résolu : complétez « Je ___ (vouloir) vous rencontrer, si vous le permettez. » Étape 1 : la phrase exprime une demande polie. Étape 2 : test du nous : « nous voudrions vous rencontrer » convient, « nous voudrons » ne convient pas. Étape 3 : conditionnel. Réponse : Je voudrais vous rencontrer, si vous le permettez.",
+      "~ Exemple résolu : complétez « Je ___ (être) à Bouaké lundi prochain. » Étape 1 : action future présentée comme certaine. Étape 2 : test du nous : nous serons. Réponse : Je serai à Bouaké lundi prochain.",
+      "! Piège : ne vous fiez pas à l'oreille. Beaucoup de locuteurs prononcent de la même façon je serai et je serais : seul le sens et le test du nous tranchent.",
+      "> Pour retenir : « Doute ? Je passe à nous : -rons = futur (-rai), -rions = conditionnel (-rais). »",
+      "? Complétez : « Demain, je ___ (passer) au bureau ; à ta place, je ___ (prendre) un congé. » || Demain annonce une action future certaine : nous passerons, donc je passerai. « À ta place » introduit une hypothèse : nous prendrions, donc je prendrais.",
+      "## Notion 5 : le si de condition",
+      "Règle : après le si qui exprime une condition, on n'emploie jamais le futur ni le conditionnel. Trois combinaisons sont à connaître : si + présent → futur, présent ou impératif (si tu viens, je serai content ; si tu le vois, dis-le-lui) ; si + imparfait → conditionnel présent (s'il pleuvait, nous resterions) ; si + plus-que-parfait → conditionnel passé pour un fait passé non réalisé (si j'avais su, je serais venu).",
+      "Pourquoi ? Le si pose déjà la condition : le verbe qui le suit n'a pas besoin d'une seconde marque d'hypothèse. C'est la principale qui porte le conditionnel.",
+      "~ Exemple résolu : complétez « Si la pluie ___ (cesser), la cérémonie aurait lieu dehors. » Étape 1 : la principale est au conditionnel présent (aurait lieu). Étape 2 : la combinaison est donc si + imparfait. Réponse : Si la pluie cessait, la cérémonie aurait lieu dehors.",
+      "! Piège : « Si j'aurais su » est fautif : si j'avais su. Exception : quand si introduit une question indirecte (au sens de « est-ce que »), le conditionnel est permis : « Le chef de service a demandé si nous serions disponibles samedi. »",
+      "> Pour retenir : « Les si n'aiment pas les -rais : si + imparfait, puis conditionnel. »",
+      "? Complétez : « Si tu (réviser) chaque jour, tu réussirais ; si tu avais révisé l'an dernier, tu (réussir) déjà. » || La principale tu réussirais est au conditionnel présent : si + imparfait, si tu révisais. Dans la seconde phrase, si + plus-que-parfait et fait passé non réalisé : conditionnel passé, tu aurais déjà réussi.",
+      "## Notion 6 : la concordance des temps au passé",
+      "Règle : quand le verbe principal est au passé, l'action future de la subordonnée se met au conditionnel présent (on l'appelle le futur du passé), et l'action future déjà accomplie se met au conditionnel passé. « Il annonce qu'il viendra » devient « Il a annoncé qu'il viendrait » ; « Elle pense qu'elle aura fini » devient « Elle pensait qu'elle aurait fini ».",
+      "Pourquoi ? Le conditionnel situe l'action dans l'avenir vu depuis un moment passé. Ici, il n'exprime aucune hypothèse : il est obligatoire même pour un fait certain.",
+      "~ Exemple résolu : mettez au discours indirect : Le préfet a déclaré : « Les travaux commenceront lundi. » Étape 1 : le verbe principal a déclaré est au passé. Étape 2 : le futur commenceront devient le conditionnel commenceraient. Étape 3 : l'indication de temps s'adapte au récit : lundi devient le lundi suivant. Réponse : Le préfet a déclaré que les travaux commenceraient le lundi suivant.",
+      "! Piège : garder le futur dans un récit au passé (« Il avait promis qu'il viendra le lendemain »). Nuance : si l'action est encore à venir au moment où l'on parle, l'usage admet aussi le futur ; au concours, choisissez la forme de concordance, toujours correcte.",
+      "? Mettez au passé : « Le directeur assure que le rapport sera prêt et qu'il l'aura signé avant vendredi. » || Le directeur a assuré que le rapport serait prêt et qu'il l'aurait signé avant vendredi. Le futur sera devient le conditionnel présent serait ; le futur antérieur aura signé devient le conditionnel passé aurait signé.",
+      "## Notion 7 : entraînement mêlé, comme le jour de l'épreuve",
+      "Le jour de la présélection, les pièges arrivent mélangés : une option fautive par le e muet, une autre par le si, une troisième par la concordance. La bonne méthode consiste donc à nommer d'abord la règle en jeu (e muet, double r, accent ou consonne doublée, futur ou conditionnel, si, concordance), puis seulement à conjuguer.",
+      "~ Exemple résolu : choisissez la forme correcte : « Nous (jeter) un œil au rapport demain. » a) jèterons b) jetterons c) jetrons d) jeterions. Étape 1 : règle en jeu : radical de jeter au futur, consonne doublée. Étape 2 : demain annonce un futur certain, donc -rons et non -rions, ce qui écarte d. Étape 3 : jett- + -erons. Réponse : b) nous jetterons.",
+      "? Une seule phrase est correcte. A : Si le directeur viendrait, nous serions prêts. B : Le comptable nous appelera demain. C : Elle a assuré qu'elle enverrait le courrier. D : Nous continurons la réunion. || C est correcte : verbe principal au passé, donc futur du passé au conditionnel, et envoyer prend deux r (enverr-). A est fautive : pas de conditionnel après si (si le directeur venait). B : appeler double le l (appellera). D : le e muet de continuer reste écrit (continuerons).",
+      "? Mettez au discours indirect : Le maire a dit : « Nous rejetterons les recours et nous achèterons un terrain. » || Le maire a dit qu'ils rejetteraient les recours et qu'ils achèteraient un terrain. Le futur devient conditionnel présent, car le verbe principal est au passé ; le radical du futur se conserve au conditionnel : rejett- (consonne doublée) et achèt- (accent grave).",
+      "? Barème +1 / 0 / −1 : vous hésitez entre « il gèlera » et « il gellera », mais vous avez déjà éliminé avec certitude les deux autres options. Faut-il répondre ? || Avec deux options restantes, répondre au hasard donne en moyenne 0,5 × (+1) + 0,5 × (−1) = 0 : vous ne perdez rien en moyenne, et la moindre règle sûre fait pencher la balance. Ici, elle tranche : geler suit acheter et prend un accent grave, donc il gèlera. Répondez."
+     ],
+     "retenir": [
+      "Futur simple : -rai, -ras, -ra, -rons, -rez, -ront ajoutées à l'infinitif ; cueillir et accueillir suivent ce modèle : je cueillerai.",
+      "Les verbes en -ier, -ouer, -uer gardent le e muet au futur : je crierai, il jouera, ils continueront.",
+      "Deux r au futur et au conditionnel : je courrai, je mourrai, j'acquerrai, je verrai, j'enverrai, je pourrai.",
+      "Appeler et jeter doublent la consonne au futur (j'appellerai, il jettera) ; acheter, geler, lever, mener prennent un accent grave (j'achèterai, il lèvera).",
+      "Futur ou conditionnel ? Remplacez par nous : -rons signale le futur (je serai), -rions le conditionnel (je serais).",
+      "Jamais de futur ni de conditionnel après le si de condition : si + imparfait, puis conditionnel présent.",
+      "Si + plus-que-parfait, puis conditionnel passé pour un fait passé non réalisé : si j'avais su, je serais venu.",
+      "Verbe principal au passé : le futur devient conditionnel présent (il a dit qu'il viendrait), le futur antérieur devient conditionnel passé."
+     ],
+     "exo": {
+      "tag": "niv-fr13",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Vitrine linguistique (OQLF) — Formes du futur simple",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24655/la-grammaire/le-verbe/conjugaison/formes-du-futur-simple"
+      },
+      {
+       "t": "Gymglish — Les verbes en -eler ou -eter au futur",
+       "u": "https://www.gymglish.com/en/frantastique/french-grammar/les-verbes-en-eler-ou-eter-au-futur"
+      },
+      {
+       "t": "Vitrine linguistique (OQLF) — Conditionnel dans les phrases hypothétiques",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24140/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/conditionnel-dans-les-phrases-hypothetiques"
+      },
+      {
+       "t": "Vitrine linguistique (OQLF) — Valeur temporelle du conditionnel",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24138/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-temporelle-du-conditionnel"
+      },
+      {
+       "t": "La langue française — 5 astuces pour ne plus confondre le conditionnel et le futur",
+       "u": "https://www.lalanguefrancaise.com/5-astuces-pour-ne-plus-confondre-le-conditionnel-et-le-futur"
+      },
+      {
+       "t": "Nos langues (Gouvernement du Canada) — Conjugaison du verbe envoyer",
+       "u": "https://our-languages.canada.ca/en/conjugart/envoyer"
+      },
+      {
+       "t": "University of Chicago Learning Lab — The Pre-Testing Effect",
+       "u": "https://learninglab.uchicago.edu/Pre-Testing.html"
+      },
+      {
+       "t": "Scientific American — The Pluses of Getting It Wrong",
+       "u": "https://www.scientificamerican.com/article/the-pluses-of-getting-it-wrong/"
+      }
+     ],
+     "rev": 2
     }
    ],
    "sujets": [
