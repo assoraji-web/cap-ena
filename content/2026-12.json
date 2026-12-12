@@ -27534,6 +27534,1712 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "questions": [
+    {
+     "id": "n20261212-so07-01",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Selon l'article 50 de la Constitution ivoirienne de 2016, à qui appartient la souveraineté ?",
+     "o": [
+      "Au Président de la République",
+      "Au Parlement réuni en Congrès",
+      "Au peuple",
+      "Au Conseil constitutionnel"
+     ],
+     "a": 2,
+     "e": "L'article 50 dispose : « La souveraineté appartient au peuple » et précise qu'aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice.",
+     "ed": [
+      "Le Président exerce des pouvoirs que lui confie la Constitution, mais il n'est pas le titulaire de la souveraineté.",
+      "Le Parlement exerce le pouvoir législatif au nom du peuple ; il ne détient pas la souveraineté.",
+      null,
+      "Le Conseil constitutionnel est une juridiction ; il contrôle, il ne détient pas la souveraineté."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-02",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "D'après l'article 51 de la Constitution, par quelles voies le peuple exerce-t-il sa souveraineté ?",
+     "o": [
+      "Par le référendum et par ses représentants élus",
+      "Par les seules élections présidentielles",
+      "Par les chefs traditionnels et les partis politiques",
+      "Par la Commission indépendante et le Conseil constitutionnel"
+     ],
+     "a": 0,
+     "e": "L'article 51 dispose : « Le peuple exerce sa souveraineté par la voie du référendum et par ses représentants élus » : démocratie directe et démocratie représentative combinées.",
+     "ed": [
+      null,
+      "L'élection présidentielle n'est qu'une des élections ; l'article cite aussi le référendum et tous les représentants élus.",
+      "Les chefs traditionnels et les partis ne sont pas les voies d'exercice de la souveraineté prévues par l'article 51.",
+      "Ces organes organisent et contrôlent les scrutins ; ils n'exercent pas la souveraineté du peuple."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-03",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "L'article 52 de la Constitution qualifie le suffrage de :",
+     "o": [
+      "direct, public, obligatoire et universel",
+      "universel, libre, égal et secret",
+      "libre, censitaire, égal et secret",
+      "universel, obligatoire, égal et public"
+     ],
+     "a": 1,
+     "e": "« Le suffrage est universel, libre, égal et secret » (article 52). Moyen mnémotechnique de la leçon : U-L-É-S.",
+     "ed": [
+      "Le vote est secret selon l'article 52, donc pas public, et « obligatoire » ne figure pas parmi ses quatre qualités.",
+      null,
+      "Un suffrage censitaire, réservé aux contribuables, est le contraire du suffrage universel.",
+      "Le vote public contredit le secret exigé par l'article 52, et « obligatoire » ne figure pas parmi ses quatre qualités."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-04",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Selon l'article 52, quel âge minimal faut-il avoir pour être électeur en Côte d'Ivoire ?",
+     "o": [
+      "16 ans",
+      "21 ans",
+      "25 ans",
+      "18 ans"
+     ],
+     "a": 3,
+     "e": "Sont électeurs les nationaux ivoiriens des deux sexes âgés d'au moins dix-huit ans et jouissant de leurs droits civils et politiques, dans les conditions fixées par la loi (article 52).",
+     "ed": [
+      "16 ans est l'âge minimal de la population en âge de travailler retenu par l'ANStat, pas l'âge électoral.",
+      "21 ans n'est pas l'âge fixé par l'article 52.",
+      "25 ans n'est pas l'âge électoral prévu par la Constitution.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-05",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Quelle formule Abraham Lincoln a-t-il prononcée dans son discours de Gettysburg ?",
+     "o": [
+      "« Le gouvernement du peuple, par le peuple, pour le peuple »",
+      "« L'État, c'est moi »",
+      "« La liberté guidant le peuple »",
+      "« Un homme, une voix »"
+     ],
+     "a": 0,
+     "e": "Le 19 novembre 1863, à l'inauguration du cimetière national de Gettysburg, Lincoln conclut sur « government of the people, by the people, for the people ».",
+     "ed": [
+      null,
+      "« L'État, c'est moi » exprime la confusion du pouvoir avec un seul homme, l'opposé exact de la formule démocratique de Gettysburg.",
+      "« La Liberté guidant le peuple » n'est pas la phrase finale du discours ; celle-ci définit le gouvernement par le peuple.",
+      "« Un homme, une voix » résume l'égalité du suffrage, mais ce n'est pas la conclusion du discours de Gettysburg."
+     ],
+     "src": {
+      "t": "National Constitution Center – Abraham Lincoln, The Gettysburg Address (1863)",
+      "u": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/abraham-lincoln-the-gettysburg-address-1863"
+     }
+    },
+    {
+     "id": "n20261212-so07-06",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "En quelle année Abraham Lincoln a-t-il prononcé le discours de Gettysburg ?",
+     "o": [
+      "1776",
+      "1789",
+      "1863",
+      "1948"
+     ],
+     "a": 2,
+     "e": "Le discours de Gettysburg date du 19 novembre 1863, pendant la guerre de Sécession, lors de l'inauguration d'un cimetière national près du champ de bataille.",
+     "ed": [
+      "1776 est antérieur de près d'un siècle ; le discours a été prononcé pendant la guerre de Sécession.",
+      "1789 est trop tôt : la guerre de Sécession, cadre du discours, se déroule dans les années 1860.",
+      null,
+      "1948 est bien trop tardif : Lincoln est mort au XIXe siècle, peu après la guerre de Sécession."
+     ],
+     "src": {
+      "t": "National Constitution Center – Abraham Lincoln, The Gettysburg Address (1863)",
+      "u": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/abraham-lincoln-the-gettysburg-address-1863"
+     }
+    },
+    {
+     "id": "n20261212-so07-07",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Selon l'article 21 de la Déclaration universelle des droits de l'homme, quel est le fondement de l'autorité des pouvoirs publics ?",
+     "o": [
+      "La force armée",
+      "La volonté du peuple",
+      "La tradition",
+      "La richesse nationale"
+     ],
+     "a": 1,
+     "e": "L'article 21, paragraphe 3, dispose : « La volonté du peuple est le fondement de l'autorité des pouvoirs publics », exprimée par des élections honnêtes et périodiques.",
+     "ed": [
+      "La force ne fonde aucune autorité légitime selon la Déclaration universelle ; c'est précisément ce que l'élection remplace.",
+      null,
+      "La tradition n'est pas citée par l'article 21 comme fondement de l'autorité publique.",
+      "La richesse n'est pas le fondement de l'autorité ; l'article 21 parle de la volonté du peuple."
+     ],
+     "src": {
+      "t": "UNRIC – Déclaration universelle des droits de l'homme, article 21",
+      "u": "https://unric.org/fr/article-21/"
+     }
+    },
+    {
+     "id": "n20261212-so07-08",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Quelle exigence l'article 21 de la Déclaration universelle pose-t-il pour les élections ?",
+     "o": [
+      "Elles doivent avoir lieu une seule fois, à l'indépendance",
+      "Elles doivent se tenir à main levée",
+      "Elles doivent être honnêtes et avoir lieu périodiquement",
+      "Elles doivent être réservées aux diplômés"
+     ],
+     "a": 2,
+     "e": "La volonté du peuple doit s'exprimer « par des élections honnêtes qui doivent avoir lieu périodiquement », au suffrage universel égal et au vote secret (article 21, § 3).",
+     "ed": [
+      "Une élection unique ne permet pas au peuple de renouveler sa confiance ; l'article 21 exige la périodicité.",
+      "Le vote à main levée n'est pas secret ; l'article 21 exige le vote secret ou une procédure équivalente.",
+      null,
+      "Réserver le vote aux diplômés violerait le suffrage universel exigé par l'article 21."
+     ],
+     "src": {
+      "t": "UNRIC – Déclaration universelle des droits de l'homme, article 21",
+      "u": "https://unric.org/fr/article-21/"
+     }
+    },
+    {
+     "id": "n20261212-so07-09",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "À quel organe l'article 51 de la Constitution confie-t-il l'organisation du référendum et des élections présidentielle, législatives et locales ?",
+     "o": [
+      "Au ministère de l'Intérieur",
+      "Au Conseil constitutionnel",
+      "À la Cour de cassation",
+      "À une Commission indépendante, Autorité administrative indépendante"
+     ],
+     "a": 3,
+     "e": "L'article 51 confie l'organisation des scrutins à une Commission indépendante, qualifiée d'« Autorité administrative indépendante », pour garantir un arbitre accepté de tous.",
+     "ed": [
+      "L'article 51 ne confie pas cette organisation à un ministère, précisément pour garantir l'indépendance de l'arbitre.",
+      "Le Conseil constitutionnel contrôle la régularité et juge le contentieux ; il n'organise pas le scrutin.",
+      "La Cour de cassation est une juridiction judiciaire, étrangère à l'organisation des élections.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-10",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Lequel de ces partis serait interdit par l'article 25 de la Constitution ?",
+     "o": [
+      "Un parti réservé aux membres d'une seule ethnie",
+      "Un parti écologiste national",
+      "Un parti qui défend l'économie libérale",
+      "Un parti dirigé par une femme"
+     ],
+     "a": 0,
+     "e": "L'article 25 interdit les partis et groupements politiques créés sur des bases régionales, confessionnelles, tribales, ethniques ou raciales, pour que la compétition ne divise pas les communautés.",
+     "ed": [
+      null,
+      "Un programme écologiste est une orientation politique ; il n'est pas fondé sur une base communautaire.",
+      "Défendre une doctrine économique est licite ; seules les bases communautaires sont interdites.",
+      "Le sexe du dirigeant n'est pas une base de création du parti ; aucune interdiction ne le vise."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-11",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "La Charte africaine de la démocratie, des élections et de la gouvernance est entrée en vigueur le :",
+     "o": [
+      "janvier 2007",
+      "15 février 2012",
+      "16 janvier 2012",
+      "30 octobre 2016"
+     ],
+     "a": 1,
+     "e": "Adoptée en janvier 2007 au sommet de l'UA à Addis-Abeba, la Charte est entrée en vigueur le 15 février 2012, trente jours après la quinzième ratification (Cameroun).",
+     "ed": [
+      "Janvier 2007 est le mois d'adoption de la Charte au sommet d'Addis-Abeba, pas celui de son entrée en vigueur.",
+      null,
+      "Le 16 janvier 2012 est la date du dépôt de la quinzième ratification ; l'entrée en vigueur intervient trente jours plus tard.",
+      "Le 30 octobre 2016 est la date du référendum constitutionnel ivoirien."
+     ],
+     "src": {
+      "t": "Union africaine – Communiqué n°003/2012 : entrée en vigueur de la Charte africaine de la démocratie, des élections et de la gouvernance",
+      "u": "https://au.int/sites/default/files/pressreleases/24771-pr-pr_003-_charter_for_democracy_3.pdf"
+     }
+    },
+    {
+     "id": "n20261212-so07-12",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Quel État a déposé la quinzième ratification qui a permis l'entrée en vigueur de la Charte africaine de la démocratie, des élections et de la gouvernance ?",
+     "o": [
+      "Le Sénégal",
+      "La Côte d'Ivoire",
+      "Le Cameroun",
+      "Le Gabon"
+     ],
+     "a": 2,
+     "e": "Selon le communiqué de l'Union africaine, le Cameroun a déposé le 16 janvier 2012 le quinzième instrument de ratification ; la Charte est entrée en vigueur trente jours plus tard.",
+     "ed": [
+      "Le Sénégal ne figure pas parmi les quinze premiers États parties listés par l'UA en 2012.",
+      "La Côte d'Ivoire ne figure pas parmi les quinze premiers États parties listés par l'UA en 2012.",
+      null,
+      "Le Gabon ne figure pas parmi les quinze premiers États parties listés par l'UA en 2012."
+     ],
+     "src": {
+      "t": "Union africaine – Communiqué n°003/2012 : entrée en vigueur de la Charte africaine de la démocratie, des élections et de la gouvernance",
+      "u": "https://au.int/sites/default/files/pressreleases/24771-pr-pr_003-_charter_for_democracy_3.pdf"
+     }
+    },
+    {
+     "id": "n20261212-so07-13",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Au référendum ivoirien du 30 octobre 2016, il y avait 2 678 601 votants pour 6 313 758 inscrits. Quel taux de participation la CEI a-t-elle proclamé ?",
+     "o": [
+      "42,42 %",
+      "39,28 %",
+      "57,58 %",
+      "93,42 %"
+     ],
+     "a": 0,
+     "e": "Participation = votants ÷ inscrits = 2 678 601 ÷ 6 313 758 ≈ 0,4242, soit 42,42 %, chiffre proclamé par la CEI le 1er novembre 2016.",
+     "ed": [
+      null,
+      "39,28 % est la part des « oui » rapportée aux inscrits, pas la participation.",
+      "57,58 % est le taux d'abstention (100 − 42,42), pas la participation.",
+      "93,42 % est le score du « oui » sur les suffrages exprimés."
+     ],
+     "src": {
+      "t": "CEI – Proclamation des résultats provisoires du référendum du 30 octobre 2016 (allocution du président)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/05/5-Proclamation-des-resultats-du-scrutin-referendaire-du-30-octobre-2016-allocution-du-president.pdf"
+     }
+    },
+    {
+     "id": "n20261212-so07-14",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Au même référendum, le « oui » a obtenu 2 480 287 voix sur 2 655 001 suffrages exprimés. Quel score la CEI a-t-elle proclamé ?",
+     "o": [
+      "6,58 %",
+      "42,42 %",
+      "92,60 %",
+      "93,42 %"
+     ],
+     "a": 3,
+     "e": "Le score se calcule sur les exprimés : 2 480 287 ÷ 2 655 001 ≈ 0,9342, soit 93,42 %. Rappel de la leçon : les pourcentages d'une option se calculent toujours sur les suffrages exprimés.",
+     "ed": [
+      "6,58 % est le score du « non ».",
+      "42,42 % est le taux de participation.",
+      "92,60 % s'obtient en divisant par les votants (2 678 601) au lieu des exprimés : c'est l'erreur classique.",
+      null
+     ],
+     "src": {
+      "t": "CEI – Proclamation des résultats provisoires du référendum du 30 octobre 2016 (allocution du président)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/05/5-Proclamation-des-resultats-du-scrutin-referendaire-du-30-octobre-2016-allocution-du-president.pdf"
+     }
+    },
+    {
+     "id": "n20261212-so07-15",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Commune fictive : 50 000 inscrits, 30 000 votants, 2 000 bulletins blancs ou nuls. Le candidat B obtient 14 000 voix. Quel est son score ?",
+     "o": [
+      "28 %",
+      "46,67 %",
+      "50 %",
+      "60 %"
+     ],
+     "a": 2,
+     "e": "Exprimés = 30 000 − 2 000 = 28 000 ; score de B = 14 000 ÷ 28 000 = 0,5, soit 50 %. On retire d'abord les blancs et nuls, puis on divise.",
+     "ed": [
+      "28 % rapporte les voix de B aux inscrits (14 000 ÷ 50 000), ce qui n'est pas un score électoral.",
+      "46,67 % divise par les votants (30 000) sans retirer les blancs et nuls.",
+      null,
+      "60 % est la participation (30 000 ÷ 50 000), pas le score de B."
+     ],
+     "verif": "calcul",
+     "calc": "14000/28000*100"
+    },
+    {
+     "id": "n20261212-so07-16",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Un candidat promet un sac de riz à chaque électeur qui photographiera son bulletin dans l'isoloir. Quelles qualités du suffrage sont directement atteintes ?",
+     "o": [
+      "L'universalité et l'égalité",
+      "La liberté et le secret",
+      "L'égalité et l'universalité",
+      "La périodicité et l'universalité"
+     ],
+     "a": 1,
+     "e": "Le cadeau conditionné pèse sur le choix (liberté) et la photo révèle le vote (secret). On applique la grille U-L-É-S qualité par qualité.",
+     "ed": [
+      "Personne n'est exclu du vote et chaque voix garde le même poids : universalité et égalité ne sont pas en cause.",
+      null,
+      "Ni l'égalité des voix ni l'universalité ne sont touchées : tous votent et chaque voix compte autant.",
+      "La périodicité concerne le rythme des élections, pas cette fraude ; l'universalité n'est pas atteinte."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-17",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Laquelle de ces affirmations sur le rôle électoral du Conseil constitutionnel est FAUSSE ?",
+     "o": [
+      "Le Conseil constitutionnel proclame les résultats définitifs de l'élection présidentielle.",
+      "Le Conseil constitutionnel contrôle la régularité des opérations de référendum.",
+      "Le Conseil constitutionnel organise matériellement le vote dans les bureaux.",
+      "Le Conseil constitutionnel juge le contentieux des élections législatives et sénatoriales."
+     ],
+     "a": 2,
+     "e": "L'organisation des scrutins revient à la Commission indépendante (article 51) ; le Conseil constitutionnel contrôle, juge et proclame (articles 126 et 127).",
+     "ed": [
+      "C'est exact : l'article 127 lui confie la proclamation des résultats définitifs de l'élection présidentielle.",
+      "C'est exact : l'article 127 lui confie le contrôle des opérations de référendum.",
+      null,
+      "C'est exact : il statue sur les contestations relatives à l'élection des députés et des sénateurs (article 127)."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-18",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Dans un devoir sur « L'élection suffit-elle à faire une démocratie ? », quel argument relève de l'antithèse (limite de l'élection) ?",
+     "o": [
+      "Le bulletin remplace la force pour désigner les gouvernants.",
+      "L'élection donne au pouvoir une légitimité issue du peuple.",
+      "Le vote permet l'alternance pacifique.",
+      "Un scrutin sans liberté d'expression entre deux votes ne garantit pas la démocratie."
+     ],
+     "a": 3,
+     "e": "L'antithèse montre les limites : une démocratie exige aussi des libertés et des contre-pouvoirs entre deux élections. Les trois autres arguments défendent l'élection (thèse).",
+     "ed": [
+      "C'est un argument favorable à l'élection : il appartient à la thèse.",
+      "La légitimité populaire est un atout de l'élection : argument de thèse.",
+      "L'alternance pacifique est un bienfait de l'élection : argument de thèse.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261212-so07-19",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Pourquoi l'article 51 confie-t-il l'organisation des élections à une autorité indépendante ?",
+     "o": [
+      "Pour que le résultat soit accepté par tous les candidats, y compris les perdants",
+      "Pour supprimer le contrôle du Conseil constitutionnel",
+      "Pour rendre le vote obligatoire",
+      "Pour réserver le droit de vote aux partis politiques"
+     ],
+     "a": 0,
+     "e": "Un arbitre indépendant rend le scrutin crédible : le perdant accepte plus facilement un résultat qu'il n'a pas soupçonné d'être fabriqué par son adversaire. Le Conseil constitutionnel garde son contrôle (articles 51 et 127).",
+     "ed": [
+      null,
+      "L'article 51 maintient le contrôle du Conseil constitutionnel sur la régularité du référendum et des élections nationales.",
+      "L'indépendance de l'organe vise la crédibilité du scrutin ; elle n'a rien à voir avec une obligation de voter.",
+      "Le droit de vote appartient aux électeurs définis par l'article 52, pas aux partis."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-so07-20",
+     "m": "sog",
+     "tag": "niv-so07",
+     "q": "Commune fictive : 80 000 inscrits et 52 000 votants. Quel est le taux d'abstention ?",
+     "o": [
+      "65 %",
+      "53,85 %",
+      "35 %",
+      "28 %"
+     ],
+     "a": 2,
+     "e": "Abstentionnistes = 80 000 − 52 000 = 28 000 ; taux d'abstention = 28 000 ÷ 80 000 = 0,35, soit 35 %. Contrôle : participation (65 %) + abstention (35 %) = 100 %.",
+     "ed": [
+      "65 % est le taux de participation (52 000 ÷ 80 000), pas l'abstention.",
+      "53,85 % rapporte les abstentionnistes aux votants (28 000 ÷ 52 000) : mauvais dénominateur.",
+      null,
+      "28 est le nombre d'abstentionnistes en milliers, pas un pourcentage."
+     ],
+     "verif": "calcul",
+     "calc": "(80000-52000)/80000*100"
+    },
+    {
+     "id": "n20261212-dc08-01",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Comment l'article 126 de la Constitution ivoirienne qualifie-t-il le Conseil constitutionnel ?",
+     "o": [
+      "Une autorité administrative indépendante",
+      "Une juridiction constitutionnelle, indépendante et impartiale",
+      "Un organe consultatif du Gouvernement",
+      "Une chambre de la Cour suprême"
+     ],
+     "a": 1,
+     "e": "L'article 126 dispose : « Le Conseil constitutionnel est une juridiction constitutionnelle. Il est indépendant et impartial. »",
+     "ed": [
+      "« Autorité administrative indépendante » qualifie la Commission chargée des élections (article 51), pas le Conseil constitutionnel.",
+      null,
+      "Le Conseil peut donner des avis (article 133), mais il est d'abord une juridiction, et non un organe du Gouvernement.",
+      "Le Conseil constitutionnel est une institution distincte ; il n'est pas une chambre d'une autre juridiction."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-02",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Combien de conseillers, en plus du président et des anciens Présidents de la République, siègent au Conseil constitutionnel ?",
+     "o": [
+      "Quatre",
+      "Neuf",
+      "Six",
+      "Douze"
+     ],
+     "a": 2,
+     "e": "L'article 128 prévoit six conseillers : trois désignés par le Président de la République, deux par le président de l'Assemblée nationale, un par le président du Sénat (règle 3-2-1).",
+     "ed": [
+      "Quatre ne correspond pas à l'article 128, qui en prévoit six.",
+      "Neuf ne correspond pas au texte ivoirien de 2016.",
+      null,
+      "Douze ne correspond à aucune disposition de l'article 128."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-03",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Combien de conseillers le président de l'Assemblée nationale désigne-t-il ?",
+     "o": [
+      "Un",
+      "Deux",
+      "Trois",
+      "Aucun"
+     ],
+     "a": 1,
+     "e": "Selon l'article 128, le président de l'Assemblée nationale désigne deux conseillers ; le Président de la République en désigne trois et le président du Sénat un.",
+     "ed": [
+      "Un seul conseiller est désigné par le président du Sénat, pas par celui de l'Assemblée.",
+      null,
+      "Trois conseillers sont désignés par le Président de la République.",
+      "Le président de l'Assemblée nationale participe bien à la désignation (article 128)."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-04",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Quelle est la durée du mandat du président du Conseil constitutionnel ?",
+     "o": [
+      "Cinq ans renouvelables une fois",
+      "Neuf ans non renouvelables",
+      "Sept ans renouvelables",
+      "Six ans non renouvelables"
+     ],
+     "a": 3,
+     "e": "L'article 129 : le président est nommé par le Président de la République pour une durée de six ans non renouvelable. La non-reconduction garantit son indépendance.",
+     "ed": [
+      "Le mandat du président du Conseil n'est ni de cinq ans ni renouvelable (article 129).",
+      "Neuf ans ne figure pas dans la Constitution ivoirienne de 2016.",
+      "Le mandat n'est ni de sept ans ni renouvelable.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-05",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Selon l'article 128, à quel rythme le Conseil constitutionnel est-il renouvelé ?",
+     "o": [
+      "Par moitié tous les trois ans",
+      "En totalité tous les six ans",
+      "Par tiers tous les deux ans",
+      "À chaque élection présidentielle"
+     ],
+     "a": 0,
+     "e": "Le Conseil est « renouvelé par moitié tous les trois ans » (article 128), ce qui assure la continuité de sa jurisprudence.",
+     "ed": [
+      null,
+      "Un renouvellement total romprait la continuité ; le texte prévoit un renouvellement par moitié.",
+      "Le renouvellement par tiers n'est pas celui de l'article 128.",
+      "Le renouvellement ne dépend pas du calendrier présidentiel, ce qui protège l'indépendance du Conseil."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-06",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Un conseiller du Conseil constitutionnel souhaite devenir député. Que prévoit l'article 131 ?",
+     "o": [
+      "Il peut cumuler les deux fonctions",
+      "Il doit obtenir l'autorisation du Président de la République",
+      "Les deux fonctions sont incompatibles",
+      "Il peut cumuler s'il renonce à son traitement"
+     ],
+     "a": 2,
+     "e": "L'article 131 rend la fonction de membre incompatible avec toute fonction politique, tout emploi public et tout mandat électif.",
+     "ed": [
+      "Le cumul avec un mandat électif est exclu par l'article 131.",
+      "Aucune autorisation ne peut lever une incompatibilité constitutionnelle.",
+      null,
+      "Renoncer au traitement ne supprime pas l'incompatibilité, qui vise la fonction elle-même."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-07",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Lequel de ces textes doit OBLIGATOIREMENT être soumis au Conseil constitutionnel avant sa promulgation ?",
+     "o": [
+      "Une loi ordinaire sur le code de la route",
+      "Un décret de nomination d'un directeur",
+      "Un arrêté municipal",
+      "Une loi organique"
+     ],
+     "a": 3,
+     "e": "L'article 134 impose la saisine pour les lois organiques, les lois constitutionnelles, les règlements des assemblées et les engagements internationaux ; l'article 102 interdit de promulguer une loi organique sans déclaration de conformité.",
+     "ed": [
+      "Une loi ordinaire peut être déférée (article 113), mais ce n'est pas obligatoire.",
+      "Un décret individuel ne relève pas de ce contrôle de constitutionnalité obligatoire.",
+      "Un arrêté municipal est un acte administratif local, étranger à l'article 134.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-08",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Avant promulgation, quelle fraction des députés peut saisir le Conseil constitutionnel d'une loi ordinaire ?",
+     "o": [
+      "La majorité absolue",
+      "Un dixième au moins",
+      "Un tiers au moins",
+      "Les deux tiers"
+     ],
+     "a": 1,
+     "e": "L'article 113 ouvre la saisine à un dixième au moins des députés ou des sénateurs, ce qui permet à l'opposition de contester une loi.",
+     "ed": [
+      "Exiger la majorité absolue empêcherait l'opposition d'agir ; le texte retient un dixième.",
+      null,
+      "Un tiers n'est pas le seuil de l'article 113.",
+      "Les deux tiers est un seuil de majorité renforcée, sans rapport avec la saisine."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-09",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Supposons une Assemblée nationale de 255 députés. Quel nombre minimal de députés peut saisir le Conseil constitutionnel avant promulgation ?",
+     "o": [
+      "25",
+      "26",
+      "51",
+      "128"
+     ],
+     "a": 1,
+     "e": "Il faut un dixième au moins (article 113) : 255 ÷ 10 = 25,5 ; un nombre de députés est entier, et 25 serait inférieur au dixième, donc 26.",
+     "ed": [
+      "25 est inférieur à 25,5 : ce n'est pas « un dixième au moins ».",
+      null,
+      "51 correspond à un cinquième de 255, pas à un dixième.",
+      "128 est la majorité absolue de 255, seuil bien supérieur à celui de l'article 113."
+     ],
+     "verif": "calcul",
+     "calc": "26"
+    },
+    {
+     "id": "n20261212-dc08-10",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Qui peut déférer au Conseil constitutionnel une loi relative aux libertés publiques, en plus des autorités politiques ?",
+     "o": [
+      "Les associations de défense des droits de l'homme légalement constituées",
+      "Tout électeur inscrit",
+      "Les syndicats patronaux uniquement",
+      "Les ambassades étrangères"
+     ],
+     "a": 0,
+     "e": "L'article 113 permet aux associations de défense des droits de l'homme légalement constituées de déférer les lois relatives aux libertés publiques avant leur promulgation.",
+     "ed": [
+      null,
+      "Le simple citoyen n'a pas d'action directe avant promulgation ; il peut seulement soulever l'exception lors d'un procès.",
+      "Les syndicats patronaux ne figurent pas parmi les auteurs de saisine de l'article 113.",
+      "Une ambassade étrangère ne peut pas intervenir dans le contrôle de constitutionnalité ivoirien."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-11",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Dans quel délai le Conseil constitutionnel statue-t-il sur une loi déférée avant promulgation ?",
+     "o": [
+      "Huit jours",
+      "Trente jours",
+      "Quinze jours",
+      "Deux mois"
+     ],
+     "a": 2,
+     "e": "L'article 113 : le Conseil statue dans un délai de quinze jours à compter de sa saisine, et la saisine suspend le délai de promulgation.",
+     "ed": [
+      "Huit jours est le délai prévu pour le contentieux de l'irrecevabilité (article 108), pas pour le contrôle d'une loi.",
+      "Trente jours est le délai de promulgation par le Président (article 74).",
+      null,
+      "Deux mois n'est prévu par aucun des articles étudiés."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-12",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Quel est l'effet de la saisine du Conseil constitutionnel sur le délai de promulgation ?",
+     "o": [
+      "Elle l'allonge automatiquement de six mois",
+      "Elle le suspend",
+      "Elle n'a aucun effet",
+      "Elle l'annule et oblige à revoter la loi"
+     ],
+     "a": 1,
+     "e": "« La saisine du Conseil constitutionnel suspend le délai de promulgation » (articles 113 et 134) : la loi contestée ne peut pas entrer en vigueur avant la décision.",
+     "ed": [
+      "Aucun allongement de six mois n'est prévu ; le délai est simplement suspendu.",
+      null,
+      "Sans effet, une loi contestée pourrait être promulguée avant la décision : c'est ce que le texte empêche.",
+      "La saisine ne fait pas revoter la loi ; elle suspend le délai le temps du contrôle."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-13",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Selon l'article 74, dans quel délai le Président de la République doit-il promulguer une loi, hors urgence ?",
+     "o": [
+      "Cinq jours",
+      "Quinze jours",
+      "Soixante jours",
+      "Trente jours"
+     ],
+     "a": 3,
+     "e": "L'article 74 : le Président promulgue les lois dans les trente jours qui suivent leur transmission ; ce délai est réduit à cinq jours en cas d'urgence.",
+     "ed": [
+      "Cinq jours est le délai réduit en cas d'urgence.",
+      "Quinze jours est le délai dans lequel le Conseil statue (article 113).",
+      "Soixante jours ne figure pas à l'article 74.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-14",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Lors d'un procès, un plaideur soulève l'inconstitutionnalité de la loi applicable. Que fait la juridiction ?",
+     "o": [
+      "Elle déclare elle-même la loi inconstitutionnelle",
+      "Elle sursoit à statuer et accorde quinze jours au plaideur pour saisir le Conseil",
+      "Elle transmet le dossier au Président de la République",
+      "Elle rejette l'exception, qui n'existe pas en droit ivoirien"
+     ],
+     "a": 1,
+     "e": "L'article 135 : la juridiction sursoit à statuer et donne au plaideur un délai de quinze jours pour saisir le Conseil constitutionnel ; seul le Conseil juge la constitutionnalité.",
+     "ed": [
+      "Le juge ordinaire ne peut pas juger la constitutionnalité d'une loi ; il renvoie au Conseil.",
+      null,
+      "Le Président de la République n'intervient pas dans l'exception d'inconstitutionnalité.",
+      "L'exception existe : l'article 135 la prévoit devant toute juridiction."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-15",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Le plaideur n'apporte pas la preuve de la saisine du Conseil dans le délai de quinze jours. Quelle est la conséquence ?",
+     "o": [
+      "La juridiction passe outre et juge l'affaire",
+      "La loi est automatiquement abrogée",
+      "Le procès est suspendu sans limite de temps",
+      "Le Conseil se saisit d'office"
+     ],
+     "a": 0,
+     "e": "L'article 135 : à défaut de preuve de la saisine dans le délai, « la juridiction passe outre » et applique la loi.",
+     "ed": [
+      null,
+      "L'abrogation ne résulte que d'une décision du Conseil (article 137), jamais de l'inaction du plaideur.",
+      "Le délai de quinze jours sert précisément à éviter un blocage indéfini du procès.",
+      "Le Conseil ne se saisit pas d'office dans cette procédure : il faut une saisine par le plaideur."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-16",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Une loi déclarée inconstitutionnelle à la suite d'une exception soulevée lors d'un procès :",
+     "o": [
+      "ne s'applique plus qu'aux parties au procès",
+      "est abrogée, la décision s'imposant à tous au-delà des parties",
+      "reste en vigueur jusqu'au prochain référendum",
+      "est renvoyée au Gouvernement pour avis"
+     ],
+     "a": 1,
+     "e": "L'article 137 : sur exception, la décision s'impose à tous, au-delà des parties au procès, et la loi est abrogée à compter de la publication de la décision ou d'une date ultérieure qu'elle fixe.",
+     "ed": [
+      "L'effet ne se limite pas aux parties : l'article 137 dit que la décision s'impose à tous.",
+      null,
+      "Aucun référendum n'est nécessaire ; la décision du Conseil suffit.",
+      "La décision est définitive ; aucun avis du Gouvernement n'est prévu."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-17",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Laquelle de ces affirmations sur l'autorité des décisions du Conseil constitutionnel est FAUSSE ?",
+     "o": [
+      "Les décisions du Conseil constitutionnel ne sont susceptibles d'aucun recours.",
+      "Elles s'imposent aux autorités administratives et juridictionnelles.",
+      "La Cour suprême peut annuler une décision du Conseil constitutionnel.",
+      "Elles s'imposent à toute personne."
+     ],
+     "a": 2,
+     "e": "L'article 138 : les décisions du Conseil ne sont susceptibles d'aucun recours et s'imposent aux pouvoirs publics, à toute autorité administrative, juridictionnelle ou militaire et à toute personne.",
+     "ed": [
+      "C'est exact : l'article 138 exclut tout recours.",
+      "C'est exact : l'article 138 vise expressément les autorités administratives et juridictionnelles.",
+      null,
+      "C'est exact : l'article 138 vise aussi toute personne physique ou morale."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-18",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Le Conseil juge qu'une clause d'un traité est contraire à la Constitution. Que prévoit l'article 122 ?",
+     "o": [
+      "Le traité est ratifié sans la clause, automatiquement",
+      "La ratification n'est possible qu'après révision de la Constitution",
+      "Le Parlement peut passer outre à la majorité simple",
+      "Le traité devient supérieur à la Constitution"
+     ],
+     "a": 1,
+     "e": "L'article 122 : si une clause d'un engagement international est contraire à la Constitution, l'autorisation de le ratifier ne peut intervenir qu'après la révision de la Constitution.",
+     "ed": [
+      "Aucun mécanisme de ratification partielle automatique n'est prévu par l'article 122.",
+      null,
+      "Le Parlement ne peut pas passer outre à une décision du Conseil, qui s'impose aux pouvoirs publics (article 138).",
+      "Les traités ont une autorité supérieure aux lois (article 123), pas à la Constitution."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-19",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Dans une dissertation sur « Le contrôle de constitutionnalité des lois avant leur promulgation », quel argument montre une LIMITE de ce contrôle ?",
+     "o": [
+      "Il empêche l'entrée en vigueur d'une loi contraire à la Constitution.",
+      "Il permet à l'opposition parlementaire de saisir le Conseil.",
+      "Il est obligatoire pour les lois organiques.",
+      "Hors textes obligatoires, il dépend de la saisine par des autorités politiques, qui peuvent s'abstenir."
+     ],
+     "a": 3,
+     "e": "Le contrôle a priori des lois ordinaires est facultatif et réservé aux auteurs de l'article 113 ; une loi non déférée peut être promulguée. D'où l'utilité complémentaire de l'exception de l'article 135.",
+     "ed": [
+      "C'est un atout du contrôle a priori, donc un argument de première partie.",
+      "L'ouverture à un dixième des parlementaires est un atout, pas une limite.",
+      "Le caractère obligatoire pour les lois organiques est une force du système.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-dc08-20",
+     "m": "dc",
+     "tag": "niv-dc08",
+     "q": "Le Conseil constitutionnel publie la liste définitive des candidats à l'élection présidentielle :",
+     "o": [
+      "la veille du scrutin",
+      "trente jours après le scrutin",
+      "quinze jours avant le premier tour",
+      "le jour de la proclamation des résultats"
+     ],
+     "a": 2,
+     "e": "L'article 127 : le Conseil arrête et publie la liste définitive des candidats quinze jours avant le premier tour du scrutin.",
+     "ed": [
+      "La veille du scrutin laisserait trop peu de temps à la campagne ; le texte retient quinze jours.",
+      "Une liste publiée après le scrutin n'aurait aucun sens : elle conditionne la candidature.",
+      null,
+      "La proclamation des résultats intervient après le vote ; la liste des candidats est publiée avant."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261212-pe08-01",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon l'ANStat, quel âge minimal une personne doit-elle avoir pour être comptée comme chômeuse en Côte d'Ivoire ?",
+     "o": [
+      "14 ans",
+      "16 ans",
+      "18 ans",
+      "15 ans"
+     ],
+     "a": 1,
+     "e": "L'ANStat retient au moins 16 ans, en référence au Code du travail de 2015 ; le BIT, lui, retient une population de référence de 15 ans et plus.",
+     "ed": [
+      "14 ans n'est retenu ni par l'ANStat ni par le BIT.",
+      null,
+      "18 ans est l'âge électoral, pas l'âge minimal retenu pour mesurer le chômage.",
+      "15 ans est la référence du BIT ; la Côte d'Ivoire retient 16 ans."
+     ],
+     "src": {
+      "t": "Africa Check – Décryptage : la polémique sur le taux de chômage de 2,3 % en Côte d'Ivoire (14 octobre 2025)",
+      "u": "https://africacheck.org/fr/fact-checks/fiches-dinformation/decryptage-election-presidentielle-chomage-polemique-CIV"
+     }
+    },
+    {
+     "id": "n20261212-pe08-02",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Laquelle de ces conditions N'EST PAS exigée pour être chômeur au sens du BIT appliqué par l'ANStat ?",
+     "o": [
+      "Être inscrit dans une agence publique pour l'emploi",
+      "Ne pas avoir travaillé contre rémunération au cours des sept derniers jours",
+      "Avoir effectué des démarches actives de recherche d'emploi",
+      "Être disponible pour travailler dans les quinze jours"
+     ],
+     "a": 0,
+     "e": "Les conditions sont : âge minimal, absence d'emploi rémunéré sur sept jours, recherche active et disponibilité sous quinze jours. L'inscription administrative n'en fait pas partie.",
+     "ed": [
+      null,
+      "C'est une condition exigée : l'absence de travail rémunéré pendant les sept jours précédant l'enquête.",
+      "C'est une condition exigée : la recherche active distingue le chômeur de l'inactif.",
+      "C'est une condition exigée : la disponibilité dans les quinze jours suivant l'enquête."
+     ],
+     "src": {
+      "t": "Africa Check – Décryptage : la polémique sur le taux de chômage de 2,3 % en Côte d'Ivoire (14 octobre 2025)",
+      "u": "https://africacheck.org/fr/fact-checks/fiches-dinformation/decryptage-election-presidentielle-chomage-polemique-CIV"
+     }
+    },
+    {
+     "id": "n20261212-pe08-03",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon les données de l'ANStat reprises par l'OIT (enquête EHCVM), quel était le taux de chômage de la Côte d'Ivoire en 2022 ?",
+     "o": [
+      "23 %",
+      "12,3 %",
+      "2,3 %",
+      "8,9 %"
+     ],
+     "a": 2,
+     "e": "Le taux de chômage au sens strict du BIT était de 2,3 % en 2022 (et 2,6 % en 2021), selon les données de l'EHCVM 2021-2022 de l'ANStat reprises par l'OIT.",
+     "ed": [
+      "23 % est une erreur de lecture fréquente du chiffre de 2,3 %.",
+      "12,3 % est le taux combiné SU2 de l'ENE 2019 (chômage et sous-emploi lié au temps de travail).",
+      null,
+      "8,9 % ne correspond à aucun indicateur officiel cité pour 2022."
+     ],
+     "src": {
+      "t": "Africa Check – Décryptage : la polémique sur le taux de chômage de 2,3 % en Côte d'Ivoire (14 octobre 2025)",
+      "u": "https://africacheck.org/fr/fact-checks/fiches-dinformation/decryptage-election-presidentielle-chomage-polemique-CIV"
+     }
+    },
+    {
+     "id": "n20261212-pe08-04",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon l'ENE 2019, quelle part des emplois était informelle en Côte d'Ivoire ?",
+     "o": [
+      "23,7 %",
+      "61,3 %",
+      "71,1 %",
+      "89,2 %"
+     ],
+     "a": 3,
+     "e": "Le taux d'emploi informel était de 89,2 % en 2019 (ENE), après 93,6 % en 2016 et 91,9 % en 2017 : près de 9 emplois sur 10.",
+     "ed": [
+      "23,7 % est la part des salariés parmi les actifs occupés en 2019.",
+      "61,3 % est le taux d'emploi (personnes en emploi rapportées à la population en âge de travailler).",
+      "71,1 % est la part des emplois vulnérables en 2019.",
+      null
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-05",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Le taux de chômage se calcule en rapportant le nombre de chômeurs :",
+     "o": [
+      "à la population totale du pays",
+      "à la population en emploi seulement",
+      "à la population active, c'est-à-dire les personnes en emploi et les chômeurs",
+      "à la population en âge de travailler"
+     ],
+     "a": 2,
+     "e": "Taux de chômage = chômeurs ÷ population active × 100 ; la population active réunit les personnes en emploi et les chômeurs.",
+     "ed": [
+      "La population totale inclut les enfants et les inactifs, qui ne sont pas sur le marché du travail.",
+      "Rapporter aux seules personnes en emploi gonfle le taux : les chômeurs doivent être au dénominateur.",
+      null,
+      "La population en âge de travailler est le dénominateur du taux d'emploi, pas du taux de chômage."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261212-pe08-06",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon l'ENE 2019, 8 566 094 personnes étaient en emploi sur 13 977 197 personnes en âge de travailler. Quel taux d'emploi en résulte, selon les chiffres publiés ?",
+     "o": [
+      "61,3 %",
+      "38,7 %",
+      "89,2 %",
+      "163,2 %"
+     ],
+     "a": 0,
+     "e": "Taux d'emploi = 8 566 094 ÷ 13 977 197 ≈ 0,613, soit 61,3 % : un peu plus de six personnes en âge de travailler sur dix ont un emploi.",
+     "ed": [
+      null,
+      "38,7 % est la part de ceux qui ne sont pas en emploi (100 − 61,3).",
+      "89,2 % est le taux d'emploi informel de 2019.",
+      "163,2 % résulte d'une division inversée ; un taux d'emploi ne peut pas dépasser 100 %."
+     ],
+     "src": {
+      "t": "Fraternité Matin – Emploi : chiffres de l'Enquête nationale sur l'emploi 2019 (15 juillet 2023)",
+      "u": "https://www.fratmat.info/article/230582"
+     }
+    },
+    {
+     "id": "n20261212-pe08-07",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Une ville fictive compte 380 000 actifs occupés et 20 000 chômeurs. Quel est le taux de chômage ?",
+     "o": [
+      "5,26 %",
+      "5 %",
+      "20 %",
+      "2 %"
+     ],
+     "a": 1,
+     "e": "Population active = 380 000 + 20 000 = 400 000 ; taux = 20 000 ÷ 400 000 = 0,05, soit 5 %. On ajoute d'abord les chômeurs aux actifs occupés.",
+     "ed": [
+      "5,26 % s'obtient en divisant par les seuls actifs occupés (20 000 ÷ 380 000) : erreur de dénominateur.",
+      null,
+      "20 % ne correspond à aucun calcul correct à partir de ces données.",
+      "2 % ne correspond à aucun calcul correct à partir de ces données."
+     ],
+     "verif": "calcul",
+     "calc": "20000/(380000+20000)*100"
+    },
+    {
+     "id": "n20261212-pe08-08",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Que mesure l'indicateur SU2 du BIT ?",
+     "o": [
+      "Le chômage seul",
+      "Le chômage et la main-d'œuvre potentielle",
+      "La part des emplois informels",
+      "Le chômage et le sous-emploi lié au temps de travail"
+     ],
+     "a": 3,
+     "e": "SU2 combine le chômage et le sous-emploi lié au temps de travail (ceux qui travaillent moins qu'ils le souhaiteraient) ; il valait 12,3 % selon l'ENE 2019.",
+     "ed": [
+      "Le chômage seul est l'indicateur SU1.",
+      "Chômage et main-d'œuvre potentielle forment l'indicateur SU3.",
+      "L'informalité n'est pas mesurée par la série SU1 à SU4.",
+      null
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-09",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon l'ENE 2019, quel était le taux combiné SU4 (chômage, sous-emploi lié au temps de travail et main-d'œuvre potentielle) ?",
+     "o": [
+      "2,9 %",
+      "12,9 %",
+      "21,3 %",
+      "27,9 %"
+     ],
+     "a": 2,
+     "e": "SU4 valait 21,3 % en 2019 (15,9 % pour les hommes, 28,2 % pour les femmes) : environ un actif élargi sur cinq est sous-utilisé.",
+     "ed": [
+      "2,9 % est le taux de chômage SU1 de 2019.",
+      "12,9 % est le taux combiné SU3 de 2019.",
+      null,
+      "27,9 % est la part des jeunes de 16-24 ans ni en emploi, ni en éducation, ni en formation."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-10",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Un jeune de Daloa a abandonné toute recherche d'emploi par découragement, mais accepterait un travail immédiatement. Dans quelle catégorie le classe-t-on ?",
+     "o": [
+      "Chômeur au sens strict du BIT",
+      "Main-d'œuvre potentielle",
+      "Actif occupé",
+      "Sous-emploi lié au temps de travail"
+     ],
+     "a": 1,
+     "e": "Sans recherche active, il ne remplit pas toutes les conditions du chômage ; disponible, il relève de la main-d'œuvre potentielle, prise en compte dans SU3 et SU4.",
+     "ed": [
+      "Il manque la condition de recherche active : il n'est pas chômeur au sens strict.",
+      null,
+      "Il n'exerce aucune activité : il n'est pas actif occupé.",
+      "Le sous-emploi lié au temps de travail concerne des personnes qui travaillent déjà, mais trop peu d'heures."
+     ],
+     "src": {
+      "t": "Africa Check – Décryptage : la polémique sur le taux de chômage de 2,3 % en Côte d'Ivoire (14 octobre 2025)",
+      "u": "https://africacheck.org/fr/fact-checks/fiches-dinformation/decryptage-election-presidentielle-chomage-polemique-CIV"
+     }
+    },
+    {
+     "id": "n20261212-pe08-11",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon l'ENE 2019, quelle part des jeunes de 16 à 24 ans n'étaient ni en emploi, ni en éducation, ni en formation ?",
+     "o": [
+      "27,9 %",
+      "2,3 %",
+      "38,4 %",
+      "12,3 %"
+     ],
+     "a": 0,
+     "e": "27,9 % des 16-24 ans étaient dans cette situation en 2019, soit près de trois jeunes sur dix ; l'écart entre jeunes femmes (38,4 %) et jeunes hommes (16,7 %) est marqué.",
+     "ed": [
+      null,
+      "2,3 % est le taux de chômage de 2022, sans rapport avec cet indicateur.",
+      "38,4 % concerne les seules jeunes femmes de 16-24 ans.",
+      "12,3 % est le taux combiné SU2 de 2019."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-12",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Quelle période couvre la Politique nationale de l'emploi qui a fait suite à celle de 2016-2020 ?",
+     "o": [
+      "2011-2015",
+      "2021-2025",
+      "2026-2030",
+      "2019-2023"
+     ],
+     "a": 1,
+     "e": "La Politique nationale de l'emploi 2021-2025 succède à celle de 2016-2020, évaluée par des experts du BIT ; elle vise un emploi décent.",
+     "ed": [
+      "2011-2015 est antérieure à la politique 2016-2020, et non postérieure.",
+      null,
+      "2026-2030 n'est pas la période de cette politique, qui a directement succédé à celle de 2016-2020.",
+      "2019-2023 ne correspond à aucune Politique nationale de l'emploi citée."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-13",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Quel texte a créé l'Observatoire national de l'emploi et de la formation (ONEF) ?",
+     "o": [
+      "Le Code du travail de 2015",
+      "Un arrêté interministériel de 2024",
+      "Le décret n° 2021-354 du 7 juillet 2021",
+      "La Constitution de 2016"
+     ],
+     "a": 2,
+     "e": "L'ONEF a été créé par le décret n° 2021-354 du 7 juillet 2021, selon la Direction générale de l'Économie.",
+     "ed": [
+      "Le Code du travail ne crée pas cet observatoire.",
+      "L'arrêté interministériel de 2024 (n° 0070 du 30 juillet 2024) a créé le Système d'information sur le marché du travail, pas l'ONEF.",
+      null,
+      "La Constitution ne crée pas d'observatoire de l'emploi."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-14",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Quand la Recommandation n° 204 de l'OIT sur la transition de l'économie informelle vers l'économie formelle a-t-elle été adoptée ?",
+     "o": [
+      "Le 12 juin 2015",
+      "Le 10 décembre 1948",
+      "Le 30 janvier 2007",
+      "Le 7 juillet 2021"
+     ],
+     "a": 0,
+     "e": "Elle a été adoptée le 12 juin 2015, à la 104e session de la Conférence internationale du travail, à Genève.",
+     "ed": [
+      null,
+      "Une recommandation sur l'économie informelle ne date pas de l'immédiat après-guerre ; le texte a été adopté en 2015.",
+      "2007 est l'année d'adoption de la Charte africaine de la démocratie, sans lien avec l'OIT.",
+      "Le 7 juillet 2021 est la date du décret ivoirien créant l'ONEF."
+     ],
+     "src": {
+      "t": "OIT – Recommandation n° 204 sur la transition de l'économie informelle vers l'économie formelle, 2015",
+      "u": "https://www.un.org/en/ga/second/70/wcms_377774.pdf"
+     }
+    },
+    {
+     "id": "n20261212-pe08-15",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon la Recommandation n° 204 de l'OIT, laquelle de ces activités N'APPARTIENT PAS à l'économie informelle ?",
+     "o": [
+      "Une vendeuse d'attiéké non déclarée",
+      "Un réparateur de téléphones sans registre de commerce",
+      "Un réseau de trafic de drogue",
+      "Un transporteur de wôrô-wôrô sans couverture sociale"
+     ],
+     "a": 2,
+     "e": "L'économie informelle exclut les activités illicites, comme le trafic de drogue ou la traite des personnes ; elle vise des activités légales insuffisamment couvertes par des dispositions formelles.",
+     "ed": [
+      "Activité légale non déclarée : elle relève bien de l'économie informelle.",
+      "Activité légale exercée sans formalités : elle relève de l'économie informelle.",
+      null,
+      "Activité légale sans couverture sociale formelle : elle relève de l'économie informelle."
+     ],
+     "src": {
+      "t": "OIT – Recommandation n° 204 sur la transition de l'économie informelle vers l'économie formelle, 2015",
+      "u": "https://www.un.org/en/ga/second/70/wcms_377774.pdf"
+     }
+    },
+    {
+     "id": "n20261212-pe08-16",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "District fictif : 300 000 jeunes de 16-24 ans, dont 170 000 scolarisés ou en formation et 55 000 en emploi. Quelle est la part des jeunes ni en emploi, ni en éducation, ni en formation ?",
+     "o": [
+      "18,3 %",
+      "56,7 %",
+      "75 %",
+      "25 %"
+     ],
+     "a": 3,
+     "e": "Jeunes concernés = 300 000 − 170 000 − 55 000 = 75 000 ; part = 75 000 ÷ 300 000 = 0,25, soit 25 %.",
+     "ed": [
+      "18,3 % est la part des jeunes en emploi (55 000 ÷ 300 000).",
+      "56,7 % est la part des jeunes scolarisés ou en formation.",
+      "75 % confond le nombre de jeunes concernés (75 000) avec un pourcentage.",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "75000/300000*100"
+    },
+    {
+     "id": "n20261212-pe08-17",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Pourquoi un taux de chômage officiel de 2,3 % ne suffit-il pas à décrire le marché du travail ivoirien ?",
+     "o": [
+      "Parce que ce chiffre est faux",
+      "Parce qu'il ne mesure pas la qualité des emplois, alors que près de 9 emplois sur 10 sont informels",
+      "Parce que l'OIT interdit de calculer un taux de chômage en Afrique",
+      "Parce qu'il compte les étudiants comme chômeurs"
+     ],
+     "a": 1,
+     "e": "Le taux est exact selon sa définition, mais il ignore la précarité : en 2019, 89,2 % des emplois étaient informels et SU4 atteignait 21,3 %. Il faut croiser les indicateurs.",
+     "ed": [
+      "Le chiffre n'est pas faux : il est exact selon la définition stricte du BIT.",
+      null,
+      "L'OIT publie au contraire ces taux, dont celui de la Côte d'Ivoire.",
+      "Les étudiants qui ne cherchent pas d'emploi sont inactifs ; ils ne sont pas comptés comme chômeurs."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-18",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Dans un devoir « L'économie informelle, levier ou frein ? », lequel de ces arguments soutient la thèse du FREIN ?",
+     "o": [
+      "Elle fournit un revenu à ceux que le secteur formel n'absorbe pas.",
+      "Elle amortit les chocs économiques pour les ménages.",
+      "Elle prive l'État de recettes fiscales et laisse les travailleurs sans protection sociale.",
+      "Elle forme des entrepreneurs par la pratique."
+     ],
+     "a": 2,
+     "e": "Le manque de recettes fiscales et l'absence de protection sociale freinent la croissance et l'inclusion ; les trois autres arguments présentent l'informel comme un levier.",
+     "ed": [
+      "C'est un argument de levier : l'informel offre un revenu.",
+      "C'est un argument de levier : l'informel joue un rôle d'amortisseur.",
+      null,
+      "C'est un argument de levier : l'informel est un vivier d'entrepreneurs."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261212-pe08-19",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Laquelle de ces affirmations est FAUSSE au sujet des données de l'ENE 2019 ?",
+     "o": [
+      "Le taux d'emploi informel était plus élevé chez les femmes que chez les hommes.",
+      "Le taux combiné SU4 était plus élevé chez les femmes que chez les hommes.",
+      "Les salariés représentaient environ un quart des actifs occupés.",
+      "Le taux de chômage SU1 dépassait 10 %."
+     ],
+     "a": 3,
+     "e": "Le taux de chômage SU1 était de 2,9 % en 2019 ; ce sont les indicateurs élargis (SU2 à SU4) qui dépassent 10 %.",
+     "ed": [
+      "C'est exact : 94,5 % pour les femmes contre 85,5 % pour les hommes.",
+      "C'est exact : 28,2 % pour les femmes contre 15,9 % pour les hommes.",
+      "C'est exact : 23,7 % des actifs occupés étaient salariés.",
+      null
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+     }
+    },
+    {
+     "id": "n20261212-pe08-20",
+     "m": "pes",
+     "tag": "niv-pe08",
+     "q": "Selon les données reprises par l'OIT, le taux de chômage est passé de 2,6 % en 2021 à 2,3 % en 2022. De combien de points de pourcentage a-t-il baissé ?",
+     "o": [
+      "0,3",
+      "3",
+      "11,5",
+      "0,03"
+     ],
+     "a": 0,
+     "e": "Écart en points = 2,6 − 2,3 = 0,3 point. Ne confondez pas avec la variation relative (environ −11,5 %), qui rapporte cet écart au taux de départ.",
+     "ed": [
+      null,
+      "3 points serait une baisse de 2,6 % à −0,4 %, impossible.",
+      "11,5 est la variation relative en pour cent (0,3 ÷ 2,6), pas l'écart en points.",
+      "0,03 confond les points avec une proportion décimale."
+     ],
+     "src": {
+      "t": "Africa Check – Décryptage : la polémique sur le taux de chômage de 2,3 % en Côte d'Ivoire (14 octobre 2025)",
+      "u": "https://africacheck.org/fr/fact-checks/fiches-dinformation/decryptage-election-presidentielle-chomage-polemique-CIV"
+     },
+     "verif": "calcul",
+     "calc": "2.6-2.3"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261212so07",
+     "niv": "so07",
+     "m": "sog",
+     "titre": "Thèmes : démocratie, élections, citoyenneté — définitions, repères vérifiés et débats",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir démocratie, élection et citoyenneté avec précision, et citer les articles 25, 50, 51 et 52 de la Constitution ivoirienne sans erreur.",
+      "= Vous saurez aussi exploiter cinq repères vérifiés (Lincoln 1863, article 21 de la Déclaration universelle, Charte africaine de 2007, référendum de 2016, rôle de la Commission indépendante) pour construire une argumentation nuancée.",
+      "## Ce que demande l'épreuve",
+      "Le sujet d'ordre général propose le plus souvent une assertion à commenter et discuter. Les élections et la vie démocratique en sont un thème central, parce qu'elles touchent à la paix, à la légitimité du pouvoir et à la place du citoyen. Le correcteur attend des définitions exactes, une tension clairement posée et des exemples analysés, pas une liste de dates.",
+      "> Déjà tombé : cycle supérieur, juin 2025 (entrée 2026) : « Les élections sont un levier pertinent de la paix ». Commentez et discutez cette assertion.",
+      "! Piège habituel : confondre démocratie et élection. Un pays peut voter régulièrement sans être pleinement démocratique, si le scrutin n'est ni libre ni honnête, ou si les libertés manquent entre deux votes.",
+      "## La méthode, pas à pas",
+      "- 1. Définissez chaque mot clé : démocratie (pouvoir qui vient du peuple), élection (procédure de choix des gouvernants), citoyenneté (appartenance à la cité, avec droits et devoirs).",
+      "- 2. Posez la tension : procédure ou valeurs ? légalité ou légitimité ? droit de vote ou devoir de voter ?",
+      "- 3. Mobilisez un fondement juridique (Constitution, Déclaration universelle, Charte africaine) et un fait chiffré vérifié.",
+      "- 4. Tirez de chaque exemple une idée, puis rattachez-la au sujet en une phrase.",
+      "- 5. Concluez en montrant que l'élection est nécessaire mais ne suffit pas : elle exige des règles acceptées, un arbitre impartial et des citoyens actifs.",
+      "> Méthode du jour, la feuille blanche : après chaque notion, fermez la leçon et écrivez de mémoire tout ce que vous en retenez, puis comparez et complétez en couleur. Karpicke et Blunt (Science, 2011) ont comparé cette récupération à la construction d'une carte mentale : sur environ 200 étudiants, la récupération l'a emporté une semaine plus tard, même quand l'examen final consistait à dessiner une carte mentale. La plupart des étudiants prévoyaient pourtant l'inverse."
+     ],
+     "fond": [
+      "## Notion 1 : définir la démocratie à partir de la souveraineté du peuple",
+      "Règle : la démocratie est un régime où le pouvoir appartient au peuple. La Constitution ivoirienne l'affirme à l'article 50 : « La souveraineté appartient au peuple. » Elle ajoute qu'aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice. L'article 51 précise comment le peuple exerce cette souveraineté : par le référendum et par ses représentants élus.",
+      "Pourquoi cette double voie ? Le référendum permet au peuple de décider lui-même (démocratie directe). L'élection lui permet de choisir ceux qui décideront en son nom (démocratie représentative). La Côte d'Ivoire combine les deux, comme la plupart des États modernes.",
+      "> Pour retenir : la formule d'Abraham Lincoln, prononcée à Gettysburg le 19 novembre 1863 : « le gouvernement du peuple, par le peuple, pour le peuple ». Trois mots, trois idées : l'origine du pouvoir, son exercice, son but.",
+      "~ Exemple résolu : sujet « La démocratie, c'est le pouvoir de la majorité. » Étape 1 : définir la démocratie par la souveraineté du peuple (article 50). Étape 2 : repérer la tension, la majorité décide, mais le peuple comprend aussi la minorité. Étape 3 : tirer l'idée, l'article 50 interdit à une « section du peuple » de confisquer la souveraineté ; une majorité qui écrase la minorité trahit donc la démocratie. Problématique : la loi du nombre suffit-elle à fonder un pouvoir démocratique ?",
+      "? Expliquez en deux phrases la différence entre démocratie directe et démocratie représentative, avec un exemple ivoirien pour chacune. || Dans la démocratie directe, le peuple décide lui-même : c'est le référendum, par exemple celui du 30 octobre 2016 sur la Constitution. Dans la démocratie représentative, il élit des représentants qui décident pour lui : les députés de l'Assemblée nationale. L'article 51 de la Constitution prévoit les deux voies.",
+      "## Notion 2 : les quatre qualités du suffrage",
+      "Règle : selon l'article 52 de la Constitution, « Le suffrage est universel, libre, égal et secret. » Universel : tous les nationaux ivoiriens des deux sexes âgés d'au moins dix-huit ans, jouissant de leurs droits civils et politiques, sont électeurs, dans les conditions fixées par la loi. Libre : personne ne peut être contraint dans son choix. Égal : chaque voix pèse le même poids. Secret : nul ne peut connaître le vote d'autrui.",
+      "Pourquoi ces quatre qualités ? Chacune protège contre un abus. Sans universalité, une partie du peuple est exclue. Sans liberté et sans secret, l'électeur peut être acheté ou menacé. Sans égalité, certains citoyens comptent plus que d'autres.",
+      "> Pour retenir : « U-L-É-S » : Universel, Libre, Égal, Secret, dans l'ordre de l'article 52.",
+      "Au niveau international, l'article 21 de la Déclaration universelle des droits de l'homme pose que « La volonté du peuple est le fondement de l'autorité des pouvoirs publics » ; cette volonté doit s'exprimer par des élections honnêtes et périodiques, au suffrage universel égal et au vote secret.",
+      "! Piège : « universel » ne veut pas dire que tout le monde vote. Les mineurs et les étrangers ne votent pas, et la loi peut priver certaines personnes de leurs droits civils et politiques. L'universalité interdit les exclusions arbitraires, comme le sexe ou la fortune.",
+      "? Un candidat distribue des tee-shirts et exige qu'on lui montre son bulletin avant de le glisser dans l'urne. Quelles qualités du suffrage sont atteintes ? || Deux qualités sont violées. Le secret, puisque l'électeur doit montrer son bulletin. La liberté, puisque le cadeau et le contrôle visent à orienter son choix. On raisonne qualité par qualité : universel (non concerné), libre (atteint), égal (non concerné), secret (atteint).",
+      "## Notion 3 : des règles et un arbitre acceptés par tous",
+      "Règle : l'article 51 confie l'organisation du référendum et des élections présidentielle, législatives et locales à une Commission indépendante, qualifiée d'« Autorité administrative indépendante ». Le Conseil constitutionnel est juge du contrôle de l'élection présidentielle et des élections parlementaires (article 126) ; il proclame les résultats définitifs de l'élection présidentielle et du référendum (article 127). Enfin, l'article 25 interdit les partis créés sur des bases régionales, confessionnelles, tribales, ethniques ou raciales.",
+      "Pourquoi un organe indépendant et un juge ? Parce qu'un scrutin organisé et jugé par l'un des candidats inspirerait la méfiance. L'interdiction des partis communautaires empêche que la compétition électorale se transforme en affrontement entre groupes.",
+      "Sur le continent, la Charte africaine de la démocratie, des élections et de la gouvernance a été adoptée en janvier 2007 au sommet de l'Union africaine à Addis-Abeba. Elle est entrée en vigueur le 15 février 2012, trente jours après le dépôt de la quinzième ratification, celle du Cameroun.",
+      "~ Exemple résolu : sujet « Les élections sont un levier pertinent de la paix. » Étape 1 : l'élection remplace la force par le bulletin. Étape 2 : mais ce levier ne fonctionne que si le perdant accepte le résultat. Étape 3 : idée tirée de l'article 51, un arbitre indépendant et un juge électoral rendent le résultat acceptable. Phrase de rattachement : l'élection pacifie quand ses règles sont consensuelles ; sinon, elle peut devenir un facteur de crise.",
+      "## Notion 4 : participation, abstention et légitimité",
+      "Règle : le taux de participation se calcule en divisant le nombre de votants par le nombre d'inscrits. Le score d'une option se calcule sur les suffrages exprimés, c'est-à-dire les votants moins les bulletins blancs et nuls. Au référendum constitutionnel du 30 octobre 2016, selon les résultats provisoires proclamés par la CEI le 1er novembre 2016, il y avait 6 313 758 inscrits, 2 678 601 votants et 2 655 001 suffrages exprimés ; le « oui » a obtenu 93,42 % et la participation a été de 42,42 %.",
+      "~ Exemple résolu : vérifions la participation. 2 678 601 ÷ 6 313 758 ≈ 0,4242, soit 42,42 %. Le « oui » : 2 480 287 ÷ 2 655 001 ≈ 0,9342, soit 93,42 %. Rapporté aux inscrits, le « oui » représente 2 480 287 ÷ 6 313 758 ≈ 39,3 % du corps électoral.",
+      "Pourquoi ce calcul est-il utile dans une dissertation ? Il permet de distinguer la légalité (le texte est adopté à la majorité des suffrages exprimés) et la légitimité perçue (l'adhésion de l'ensemble des électeurs). C'est une tension classique, à manier sans parti pris.",
+      "! Piège : ne confondez pas « votants » et « suffrages exprimés ». Les pourcentages des candidats ou des options se calculent toujours sur les exprimés.",
+      "? Dans une commune fictive, 40 000 inscrits, 26 000 votants, 1 000 bulletins blancs ou nuls. Le candidat A obtient 15 000 voix. Calculez la participation et le score de A. || Participation : 26 000 ÷ 40 000 = 0,65, soit 65 %. Exprimés : 26 000 − 1 000 = 25 000. Score de A : 15 000 ÷ 25 000 = 0,60, soit 60 %. On calcule d'abord les exprimés, puis le pourcentage.",
+      "## Notion 5 : la citoyenneté au-delà du vote",
+      "Règle : le citoyen n'est pas seulement un électeur. Il participe aussi à la vie publique par l'engagement associatif, le débat, le respect de la loi et l'accès aux fonctions publiques. L'article 21 de la Déclaration universelle reconnaît à toute personne le droit de prendre part à la direction des affaires publiques, directement ou par des représentants librement choisis, et d'accéder aux fonctions publiques dans des conditions d'égalité.",
+      "Pourquoi l'ajouter au devoir ? Parce qu'une démocratie où le citoyen ne s'exprime qu'une fois tous les cinq ans reste fragile. Le contrôle citoyen entre deux élections fait vivre la démocratie au quotidien.",
+      "> Pour retenir : « voter, participer, contrôler » : les trois verbes du citoyen actif."
+     ],
+     "retenir": [
+      "Article 50 de la Constitution : « La souveraineté appartient au peuple » ; aucune section du peuple ni aucun individu ne peut s'en attribuer l'exercice.",
+      "Article 51 : le peuple exerce sa souveraineté par le référendum et par ses représentants élus.",
+      "Article 52 : le suffrage est universel, libre, égal et secret ; sont électeurs les nationaux ivoiriens d'au moins dix-huit ans.",
+      "L'organisation des élections est confiée à une Commission indépendante, Autorité administrative indépendante (article 51).",
+      "L'article 25 interdit les partis créés sur des bases régionales, confessionnelles, tribales, ethniques ou raciales.",
+      "La Charte africaine de la démocratie, des élections et de la gouvernance (Addis-Abeba, janvier 2007) est en vigueur depuis le 15 février 2012.",
+      "Taux de participation = votants ÷ inscrits ; le score d'une option se calcule sur les suffrages exprimés.",
+      "Référendum du 30 octobre 2016 (résultats provisoires CEI) : 93,42 % de « oui », participation de 42,42 %."
+     ],
+     "exo": {
+      "tag": "niv-so07",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "UNRIC – Déclaration universelle des droits de l'homme, article 21",
+       "u": "https://unric.org/fr/article-21/"
+      },
+      {
+       "t": "Union africaine – Communiqué n°003/2012 : entrée en vigueur de la Charte africaine de la démocratie, des élections et de la gouvernance",
+       "u": "https://au.int/sites/default/files/pressreleases/24771-pr-pr_003-_charter_for_democracy_3.pdf"
+      },
+      {
+       "t": "National Constitution Center – Abraham Lincoln, The Gettysburg Address (1863)",
+       "u": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/abraham-lincoln-the-gettysburg-address-1863"
+      },
+      {
+       "t": "CEI – Proclamation des résultats provisoires du référendum du 30 octobre 2016 (allocution du président)",
+       "u": "https://www.cei.ci/wp-content/uploads/2020/05/5-Proclamation-des-resultats-du-scrutin-referendaire-du-30-octobre-2016-allocution-du-president.pdf"
+      },
+      {
+       "t": "Karpicke et Blunt, « Retrieval practice produces more learning than elaborative studying with concept mapping », Science, 2011 (PubMed)",
+       "u": "https://pubmed.ncbi.nlm.nih.gov/21252317/"
+      },
+      {
+       "t": "Purdue University – Research finds practicing retrieval is best tool for learning (20 janvier 2011)",
+       "u": "https://www.purdue.edu/newsroom/research/2011/110120KarpickeScience.html"
+      }
+     ]
+    },
+    {
+     "id": "L20261212dc08",
+     "niv": "dc08",
+     "m": "dc",
+     "titre": "Le Conseil constitutionnel et le contrôle de constitutionnalité",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez présenter le Conseil constitutionnel ivoirien (nature, composition, statut des membres, compétences) en citant les articles 126 à 138 de la Constitution du 8 novembre 2016, révisée en 2020.",
+      "= Vous saurez aussi distinguer le contrôle a priori (avant promulgation, articles 113 et 134) du contrôle a posteriori par voie d'exception (article 135), et en préciser les effets (articles 137 et 138).",
+      "## Ce que demande l'épreuve",
+      "En présélection, les questions portent sur un chiffre ou un acteur : nombre de conseillers, durée du mandat, autorité qui désigne, délai pour statuer, auteurs de la saisine. À l'écrit de droit constitutionnel, le contrôle de constitutionnalité est un sujet classique : le correcteur attend la distinction entre les deux voies de contrôle, des articles exacts et une appréciation des forces et des limites du système.",
+      "> Déjà tombé : écrit de droit constitutionnel du cycle moyen supérieur, septembre 2019 (entrée 2020) : « Le contrôle de constitutionnalité des lois avant leur promulgation ».",
+      "! Piège habituel : croire que seul le Président de la République peut saisir le Conseil. Avant la promulgation, l'article 113 ouvre la saisine aux présidents des deux chambres, à un dixième des députés ou des sénateurs, aux groupes parlementaires et, pour les lois sur les libertés publiques, aux associations de défense des droits de l'homme.",
+      "## La méthode, pas à pas",
+      "- 1. Situez le moment : la loi est-elle déjà promulguée ? Non : contrôle a priori. Oui et appliquée dans un procès : exception d'inconstitutionnalité.",
+      "- 2. Identifiez le texte : loi ordinaire (saisine facultative) ou loi organique, loi constitutionnelle, règlement d'une chambre, engagement international (saisine obligatoire, article 134).",
+      "- 3. Vérifiez l'auteur de la saisine et le délai : quinze jours pour statuer (article 113), quinze jours laissés au plaideur pour saisir (article 135).",
+      "- 4. Tirez l'effet : non-promulgation et nullité à l'égard de tous (voie d'action), ou abrogation (voie d'exception) ; aucune voie de recours (article 138).",
+      "- 5. Au QCM, un délai incertain coûte un point : abstenez-vous si vous hésitez entre huit et quinze jours.",
+      "> Méthode du jour, la feuille blanche : à la fin de chaque notion, fermez la leçon et écrivez de mémoire qui saisit, dans quel délai, avec quel effet. Comparez ensuite avec le texte et complétez en couleur. Karpicke et Blunt (Science, 2011) ont montré qu'une telle récupération fait mieux retenir, une semaine plus tard, que la construction d'une carte mentale, même quand l'examen consiste à dessiner une carte."
+     ],
+     "fond": [
+      "## Notion 1 : une juridiction indépendante, aux compétences larges",
+      "Règle : selon l'article 126, « Le Conseil constitutionnel est une juridiction constitutionnelle. Il est indépendant et impartial. » Il est juge de la conformité de la loi au bloc de constitutionnalité et juge du contrôle de l'élection présidentielle et des élections parlementaires. L'article 127 précise ses compétences électorales : il statue sur l'éligibilité des candidats à l'élection présidentielle et publie leur liste définitive quinze jours avant le premier tour ; il juge les contestations des élections présidentielle, des députés et des sénateurs ; il proclame les résultats définitifs de l'élection présidentielle ; il contrôle la régularité du référendum et en proclame les résultats. L'article 133 ajoute une fonction consultative : un projet de loi peut lui être soumis pour avis par le Président de la République, le président de l'Assemblée nationale ou celui du Sénat.",
+      "Pourquoi une juridiction ? La Constitution est la norme suprême. Sans juge pour la faire respecter, le législateur pourrait la contourner par une simple loi. Le Conseil garantit donc la hiérarchie des normes.",
+      "> Pour retenir : « Juge de la loi, juge de l'élection, conseiller du pouvoir » : les trois casquettes du Conseil.",
+      "! Piège : le Conseil ne fait pas les élections. Il juge et proclame ; l'organisation revient à la Commission indépendante (article 51).",
+      "## Notion 2 : composition et statut des membres",
+      "Règle : l'article 128 compose le Conseil d'un président, des anciens Présidents de la République, sauf renonciation expresse de leur part, et de six conseillers : trois désignés par le Président de la République, deux par le président de l'Assemblée nationale et un par le président du Sénat. Le Conseil est renouvelé par moitié tous les trois ans. Le président est nommé par le Président de la République pour six ans non renouvelables, parmi des personnalités reconnues pour leur compétence en matière juridique ou administrative (article 129) ; les conseillers ont aussi un mandat de six ans non renouvelable (article 130). Les fonctions de membre sont incompatibles avec toute fonction politique, tout emploi public et tout mandat électif (article 131). Pendant leur mandat, ils ne peuvent être poursuivis ou arrêtés en matière criminelle ou correctionnelle qu'avec l'autorisation du Conseil, sauf flagrant délit (article 132).",
+      "Pourquoi un mandat non renouvelable ? Un membre qui ne peut pas être reconduit n'a rien à attendre de l'autorité qui l'a désigné : il peut juger librement. Le renouvellement par moitié assure la continuité de la jurisprudence.",
+      "> Pour retenir : « 3-2-1 » : trois conseillers du Président de la République, deux du président de l'Assemblée, un du président du Sénat ; six ans, une seule fois.",
+      "~ Exemple résolu : « Un conseiller peut-il se présenter aux élections municipales tout en restant au Conseil ? » Étape 1 : on cherche une incompatibilité. Étape 2 : l'article 131 rend la fonction incompatible avec tout mandat électif. Étape 3 : conclusion, il doit choisir ; s'il est élu, il ne peut pas cumuler.",
+      "? Combien de conseillers le président du Sénat désigne-t-il, et pourquoi le mandat de six ans n'est-il pas renouvelable ? || Un seul conseiller (article 128 : trois par le Président de la République, deux par le président de l'Assemblée nationale, un par le président du Sénat). Le mandat est non renouvelable pour garantir l'indépendance : le membre n'a pas à plaire à l'autorité qui pourrait le reconduire.",
+      "## Notion 3 : le contrôle a priori, avant la promulgation",
+      "Règle : le contrôle a priori intervient entre le vote de la loi et sa promulgation. Il est obligatoire pour certains textes : selon l'article 134, les engagements internationaux soumis à autorisation (article 120), les lois constitutionnelles, les lois organiques et les règlements des assemblées doivent être déférés au Conseil avant leur ratification, promulgation ou application. L'article 102 rappelle que les lois organiques ne peuvent être promulguées qu'après déclaration de conformité. Il est facultatif pour les lois ordinaires : l'article 113 permet de les déférer avant promulgation au Président de la République, au président de l'Assemblée nationale, au président du Sénat, à un dixième au moins des députés ou des sénateurs, aux groupes parlementaires, et aux associations de défense des droits de l'homme légalement constituées pour les lois relatives aux libertés publiques. Le Conseil statue dans les quinze jours de sa saisine, et la saisine suspend le délai de promulgation.",
+      "Pourquoi suspendre ce délai ? Le Président doit promulguer dans les trente jours de la transmission, cinq jours en cas d'urgence (article 74). Sans suspension, une loi contestée pourrait entrer en vigueur avant que le juge se prononce.",
+      "~ Exemple résolu : supposons une Assemblée nationale de 255 députés. Combien de députés faut-il au minimum pour saisir le Conseil ? Étape 1 : la règle est un dixième au moins (article 113). Étape 2 : 255 ÷ 10 = 25,5. Étape 3 : un nombre de députés est entier ; 25 serait inférieur au dixième, il faut donc 26 députés.",
+      "? Une loi organique sur l'organisation de la Commission indépendante vient d'être votée. Le Président de la République peut-il la promulguer directement si personne ne saisit le Conseil ? || Non. Une loi organique fait partie des textes que l'article 134 impose de soumettre au Conseil, et l'article 102 interdit sa promulgation avant la déclaration de conformité. La saisine n'est pas une option : c'est un passage obligé.",
+      "## Notion 4 : le contrôle a posteriori, par voie d'exception",
+      "Règle : selon l'article 135, « Tout plaideur peut, par voie d'exception, soulever l'inconstitutionnalité d'une loi devant toute juridiction. » La juridiction sursoit à statuer et accorde au plaideur un délai de quinze jours pour saisir le Conseil. Si la preuve de la saisine n'est pas apportée dans ce délai, la juridiction passe outre et juge l'affaire.",
+      "Pourquoi cette voie ? Le contrôle a priori est réservé à des autorités politiques, qui peuvent ne pas saisir. L'exception donne au simple citoyen, au moment où une loi lui est appliquée, un moyen de défendre ses droits constitutionnels.",
+      "> Pour retenir : « a priori : les autorités, avant ; par exception : le plaideur, pendant le procès ».",
+      "? Devant le tribunal de première instance d'Abengourou, un commerçant soutient que la loi fiscale qu'on lui applique viole l'égalité devant l'impôt. Que fait le juge, et que se passe-t-il si le commerçant ne fait rien pendant vingt jours ? || Le juge sursoit à statuer et donne au commerçant quinze jours pour saisir le Conseil constitutionnel (article 135). S'il ne prouve pas la saisine dans ce délai, le juge passe outre : il reprend le procès et applique la loi. Vingt jours dépassent le délai de quinze jours.",
+      "## Notion 5 : les effets des décisions",
+      "Règle : selon l'article 137, une disposition déclarée inconstitutionnelle sur saisine par voie d'action ne peut être promulguée ni mise en application, et elle est nulle à l'égard de tous. Sur exception, la décision s'impose à tous, au-delà des parties au procès, et la loi est abrogée à compter de la publication de la décision ou d'une date ultérieure qu'elle fixe. L'article 138 ajoute que les décisions ne sont susceptibles d'aucun recours et s'imposent aux pouvoirs publics, à toute autorité administrative, juridictionnelle ou militaire et à toute personne. Pour les traités, si une clause est jugée contraire à la Constitution, la ratification n'est possible qu'après révision de la Constitution (article 122).",
+      "Pourquoi aucun recours ? Il faut un dernier mot en matière constitutionnelle ; sinon, l'incertitude juridique serait permanente.",
+      "! Piège : nullité et abrogation ne se confondent pas. La nullité frappe une loi avant son entrée en vigueur ; l'abrogation fait disparaître pour l'avenir une loi qui s'appliquait déjà."
+     ],
+     "retenir": [
+      "Article 126 : le Conseil constitutionnel est une juridiction constitutionnelle, indépendante et impartiale.",
+      "Le Conseil comprend un président, les anciens Présidents de la République sauf renonciation, et six conseillers désignés selon la règle 3-2-1.",
+      "Président et conseillers ont un mandat de six ans non renouvelable ; le Conseil est renouvelé par moitié tous les trois ans.",
+      "Lois organiques, lois constitutionnelles, règlements des assemblées et engagements internationaux sont obligatoirement soumis au Conseil (article 134).",
+      "Avant promulgation, un dixième au moins des députés ou des sénateurs peut saisir le Conseil, qui statue en quinze jours (article 113).",
+      "Par voie d'exception, tout plaideur dispose de quinze jours pour saisir le Conseil ; à défaut, le juge passe outre (article 135).",
+      "Voie d'action : la loi inconstitutionnelle est nulle à l'égard de tous ; voie d'exception : elle est abrogée (article 137).",
+      "Les décisions du Conseil constitutionnel ne sont susceptibles d'aucun recours et s'imposent à toutes les autorités (article 138)."
+     ],
+     "exo": {
+      "tag": "niv-dc08",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Constitution de la Côte d'Ivoire du 8 novembre 2016, version consolidée 2020 (Digithèque MJP)",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "Karpicke et Blunt, « Retrieval practice produces more learning than elaborative studying with concept mapping », Science, 2011 (PubMed)",
+       "u": "https://pubmed.ncbi.nlm.nih.gov/21252317/"
+      },
+      {
+       "t": "Purdue University – Research finds practicing retrieval is best tool for learning (20 janvier 2011)",
+       "u": "https://www.purdue.edu/newsroom/research/2011/110120KarpickeScience.html"
+      }
+     ]
+    },
+    {
+     "id": "L20261212pe08",
+     "niv": "pe08",
+     "m": "pes",
+     "titre": "Emploi, chômage, jeunesse et informel : mesurer, comprendre, débattre",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir le chômage au sens du BIT tel que l'applique l'ANStat, calculer un taux de chômage, un taux d'emploi et un taux d'informalité, et lire les indicateurs de sous-utilisation de la main-d'œuvre.",
+      "= Vous saurez aussi expliquer le paradoxe ivoirien (un chômage officiel faible et une informalité très élevée) et construire une argumentation sur l'économie informelle, levier ou frein.",
+      "## Ce que demande l'épreuve",
+      "L'emploi et l'économie informelle sont au cœur de l'épreuve de problèmes économiques et sociaux. Le correcteur attend des concepts rigoureux, des chiffres sourcés et datés, et une discussion équilibrée qui débouche sur des politiques publiques. Un chiffre cité sans sa définition ou sans son année est un point faible.",
+      "> Déjà tombé : épreuve de PES du cycle moyen supérieur, juillet 2025 (entrée 2026) : « L'économie informelle est-elle un levier ou un frein à la croissance et à l'inclusion ? ». Le thème du premier emploi des jeunes était aussi au cœur du sujet d'ordre général de septembre 2019 sur la tentation de l'émigration clandestine.",
+      "! Piège habituel : conclure qu'il n'y a « presque pas de chômage » parce que le taux officiel est d'environ 2 %. Ce chiffre mesure une situation précise ; il ne dit rien de la qualité des emplois.",
+      "## La méthode, pas à pas",
+      "- 1. Définissez chaque indicateur avant de le citer : qui est compté, sur quelle population, à quelle date.",
+      "- 2. Calculez proprement : numérateur, dénominateur, résultat en pourcentage, puis vérification de vraisemblance.",
+      "- 3. Croisez les indicateurs : chômage, sous-emploi, informalité, jeunes sans emploi ni formation.",
+      "- 4. Posez la tension : l'informel protège à court terme, mais freine la productivité et les recettes publiques à long terme.",
+      "- 5. Terminez par des politiques publiques précises et réalistes : formalisation progressive, protection sociale, formation.",
+      "> Méthode du jour, la feuille blanche : avant de passer à la notion suivante, fermez la leçon et écrivez de mémoire la définition, les chiffres clés et un argument pour ou contre. Comparez ensuite et complétez en couleur. Karpicke et Blunt (Science, 2011) ont montré que cette récupération fait mieux retenir, une semaine plus tard, que la construction d'une carte mentale. Pour un devoir de PES, c'est exactement l'exercice du jour J : produire sans document."
+     ],
+     "fond": [
+      "## Notion 1 : qui est chômeur ? La définition du BIT appliquée par l'ANStat",
+      "Règle : selon l'Agence nationale de la statistique (ANStat), une personne est au chômage si elle remplit en même temps quatre conditions. Elle a au moins 16 ans, âge retenu en référence au Code du travail de 2015. Elle n'a exercé aucun travail rémunéré au cours des sept jours précédant l'enquête. Elle a effectué des démarches actives de recherche d'emploi. Elle est disponible pour occuper un emploi dans les quinze jours suivant l'enquête. Le Bureau international du travail (BIT) retient une population de référence de 15 ans et plus ; la Côte d'Ivoire retient 16 ans.",
+      "Pourquoi des conditions cumulatives ? Pour distinguer le chômeur de l'inactif. L'étudiant qui ne cherche pas de travail, ou la personne découragée qui a cessé de chercher, n'est pas comptée comme chômeuse.",
+      "> Pour retenir : « S-R-D » : Sans emploi, en Recherche active, Disponible, et l'âge minimal de 16 ans en Côte d'Ivoire.",
+      "Les formules de base : taux de chômage = chômeurs ÷ population active × 100, la population active réunissant les personnes en emploi et les chômeurs. Taux d'emploi = personnes en emploi ÷ population en âge de travailler × 100.",
+      "~ Exemple résolu : selon l'Enquête nationale sur l'emploi (ENE) 2019, 8 566 094 personnes étaient en emploi sur 13 977 197 personnes en âge de travailler. Étape 1 : le numérateur est la population en emploi. Étape 2 : le dénominateur est la population en âge de travailler. Étape 3 : 8 566 094 ÷ 13 977 197 ≈ 0,613, soit un taux d'emploi de 61,3 %. Vérification : un peu plus de six personnes sur dix travaillent, ce qui est vraisemblable.",
+      "? Une jeune diplômée de Bondoukou a cessé de chercher un emploi depuis trois mois, découragée, mais accepterait un poste demain. Est-elle chômeuse au sens du BIT ? || Non. Elle est disponible et sans emploi, mais elle ne fait plus de démarches actives : la condition de recherche active manque. Elle relève de la « main-d'œuvre potentielle », que mesurent les indicateurs élargis de sous-utilisation.",
+      "## Notion 2 : le paradoxe ivoirien, un chômage faible et une informalité massive",
+      "Règle : selon les données de l'ANStat (enquête EHCVM 2021-2022) reprises par l'OIT, le taux de chômage était de 2,6 % en 2021 et de 2,3 % en 2022. Mais selon la Direction générale de l'Économie, le taux d'emploi informel atteignait 93,6 % en 2016 (ENSESI), 91,9 % en 2017 (ERI-ESI) et 89,2 % en 2019 (ENE) : près de 9 emplois sur 10. En 2019, 71,1 % des emplois étaient vulnérables et seulement 23,7 % des actifs occupés étaient salariés.",
+      "Pourquoi ce paradoxe ? Lorsque la protection contre la perte de revenu est faible, peu de personnes peuvent se permettre de rester sans aucune activité. On travaille quelques heures dans le commerce, l'agriculture ou les services, même faiblement payés. Le vrai problème est donc moins l'absence d'emploi que la qualité de l'emploi.",
+      "! Piège : ne dites jamais que le taux de 2,3 % est « faux ». Il est exact selon sa définition. Dites qu'il est insuffisant pour décrire le marché du travail, et complétez-le par d'autres indicateurs.",
+      "## Notion 3 : mesurer la sous-utilisation de la main-d'œuvre",
+      "Règle : le BIT propose quatre indicateurs, de SU1 à SU4. SU1 est le taux de chômage. SU2 ajoute le sous-emploi lié au temps de travail (ceux qui travaillent moins qu'ils le voudraient). SU3 ajoute au chômage la main-d'œuvre potentielle (ceux qui ne remplissent pas toutes les conditions, comme les découragés). SU4 cumule les trois. Selon l'ENE 2019 : SU1 = 2,9 %, SU2 = 12,3 %, SU3 = 12,9 %, SU4 = 21,3 %. Les femmes sont plus touchées : SU4 de 28,2 %, contre 15,9 % pour les hommes.",
+      "Pourquoi ces indicateurs ? Ils révèlent ce que le chômage strict cache. Passer de 2,9 % à 21,3 % signifie qu'environ un actif élargi sur cinq voudrait travailler davantage ou travailler tout court.",
+      "> Pour retenir : « SU1 le chômage ; SU2 + le temps ; SU3 + les découragés ; SU4 tout ensemble » : 2,9 – 12,3 – 12,9 – 21,3 en 2019.",
+      "? Dans un devoir, un candidat écrit : « Avec 2,9 % de chômage en 2019, la Côte d'Ivoire est proche du plein emploi. » Corrigez l'argument en citant un indicateur. || L'argument confond absence de chômage et emploi satisfaisant. Le taux combiné SU4 de l'ENE 2019 atteint 21,3 % : environ un actif élargi sur cinq est sous-utilisé. Et près de 9 emplois sur 10 sont informels. On doit écrire que le chômage strict est faible, mais que la sous-utilisation et la précarité sont élevées.",
+      "## Notion 4 : la jeunesse face à l'emploi",
+      "Règle : l'indicateur clé est la part des jeunes ni en emploi, ni en éducation, ni en formation (en anglais NEET). Selon l'ENE 2019, elle atteint 27,9 % chez les 16-24 ans, et 38,4 % chez les jeunes femmes de cet âge contre 16,7 % chez les jeunes hommes : près de trois jeunes sur dix. Pour y répondre, l'État a adopté une Politique nationale de l'emploi 2021-2025, qui fait suite à celle de 2016-2020, et une Stratégie nationale d'insertion professionnelle et d'emploi des jeunes 2021-2025 visant plus de 3,4 millions de jeunes. L'Observatoire national de l'emploi et de la formation (ONEF) a été créé par le décret n° 2021-354 du 7 juillet 2021.",
+      "Pourquoi l'indicateur NEET plutôt que le chômage des jeunes ? Il compte aussi les jeunes découragés et inactifs, que le chômage strict ignore. Il mesure le risque de décrochage durable.",
+      "~ Exemple résolu : un district fictif compte 200 000 jeunes de 16 à 24 ans ; 120 000 sont scolarisés ou en formation, 30 000 travaillent. Étape 1 : jeunes NEET = 200 000 − 120 000 − 30 000 = 50 000. Étape 2 : part = 50 000 ÷ 200 000 = 0,25, soit 25 %. Étape 3 : comparaison, c'est un peu moins que les 27,9 % nationaux de 2019.",
+      "## Notion 5 : l'économie informelle, levier ou frein ?",
+      "Règle : selon la Recommandation n° 204 de l'OIT, adoptée le 12 juin 2015 à la 104e session de la Conférence internationale du travail, l'économie informelle désigne toutes les activités économiques des travailleurs et des unités économiques qui, en droit ou en pratique, ne sont pas couvertes, ou insuffisamment couvertes, par des dispositions formelles. Elle exclut les activités illicites, comme le trafic de drogue ou la traite des personnes. La Recommandation vise à faciliter la transition vers l'économie formelle, à promouvoir les entreprises et les emplois décents formels, et à prévenir l'informalisation des emplois formels.",
+      "Pourquoi cette exclusion des activités illicites ? Pour ne pas confondre la vendeuse d'attiéké non déclarée avec un trafiquant : la première exerce une activité légale dans des conditions non formelles.",
+      "~ Exemple résolu de plan : thèse, l'informel est un levier, car il amortit les chocs, fournit l'essentiel des revenus et forme des entrepreneurs. Antithèse, c'est un frein, car il réduit la productivité, prive l'État de recettes et laisse les travailleurs sans protection sociale. Synthèse, la formalisation doit être progressive et incitative : régimes fiscaux simplifiés, protection sociale des indépendants, accès au crédit.",
+      "? Donnez un argument montrant que l'informel est un levier d'inclusion et un argument montrant qu'il freine la croissance. || Levier : il donne un revenu à ceux que le secteur formel n'absorbe pas ; en 2019, près de 9 emplois sur 10 étaient informels. Frein : sans protection sociale ni accès au crédit, les unités restent petites et peu productives, et l'État perd des recettes fiscales. Un bon devoir articule les deux, puis propose une formalisation progressive."
+     ],
+     "retenir": [
+      "Chômeur selon l'ANStat : au moins 16 ans, sans travail rémunéré sur sept jours, en recherche active, disponible sous quinze jours.",
+      "Taux de chômage = chômeurs ÷ population active ; la population active réunit les personnes en emploi et les chômeurs.",
+      "Selon l'ANStat (EHCVM), le chômage au sens du BIT était de 2,6 % en 2021 et de 2,3 % en 2022.",
+      "Le taux d'emploi informel était de 89,2 % en 2019 (ENE) : près de 9 emplois sur 10.",
+      "ENE 2019 : SU1 (chômage) 2,9 % ; SU4 (chômage, sous-emploi et main-d'œuvre potentielle) 21,3 %.",
+      "En 2019, 27,9 % des 16-24 ans n'étaient ni en emploi, ni en éducation, ni en formation.",
+      "La Recommandation n° 204 de l'OIT (12 juin 2015) porte sur la transition de l'économie informelle vers l'économie formelle.",
+      "L'économie informelle exclut les activités illicites : elle désigne des activités légales insuffisamment couvertes par des dispositions formelles."
+     ],
+     "exo": {
+      "tag": "niv-pe08",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Africa Check – Décryptage : la polémique sur le taux de chômage de 2,3 % en Côte d'Ivoire (14 octobre 2025)",
+       "u": "https://africacheck.org/fr/fact-checks/fiches-dinformation/decryptage-election-presidentielle-chomage-polemique-CIV"
+      },
+      {
+       "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Activités sectorielles : Emplois (mise à jour du 27/11/2025)",
+       "u": "https://economie-ivoirienne.ci/activites-sectorielles/emplois.html"
+      },
+      {
+       "t": "Fraternité Matin – Emploi : chiffres de l'Enquête nationale sur l'emploi 2019 (15 juillet 2023)",
+       "u": "https://www.fratmat.info/article/230582"
+      },
+      {
+       "t": "OIT – Recommandation n° 204 sur la transition de l'économie informelle vers l'économie formelle, 2015",
+       "u": "https://www.un.org/en/ga/second/70/wcms_377774.pdf"
+      },
+      {
+       "t": "Karpicke et Blunt, « Retrieval practice produces more learning than elaborative studying with concept mapping », Science, 2011 (PubMed)",
+       "u": "https://pubmed.ncbi.nlm.nih.gov/21252317/"
+      },
+      {
+       "t": "Purdue University – Research finds practicing retrieval is best tool for learning (20 janvier 2011)",
+       "u": "https://www.purdue.edu/newsroom/research/2011/110120KarpickeScience.html"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "sog",
+     "src": "original",
+     "ref": "Entraînement · 12 déc. 2026",
+     "t": "« Voter est un droit ; s'abstenir en est un aussi. » Commentez et discutez cette assertion.",
+     "plan": [
+      "Introduction : définir le vote (expression de la souveraineté, article 50) et l'abstention (non-participation d'un inscrit) ; problématique : la liberté de ne pas voter est-elle compatible avec les exigences d'une démocratie vivante ?",
+      "I. L'abstention, une liberté réelle : A. Le suffrage est libre (article 52) : l'électeur choisit, y compris de ne pas se déplacer. B. L'abstention peut exprimer un message (défiance, refus de l'offre politique).",
+      "II. Une liberté qui fragilise la démocratie : A. Une faible participation affaiblit la légitimité perçue des élus (référendum de 2016 : 42,42 % de participation). B. Le citoyen a aussi des devoirs : s'informer, voter, contrôler ; la réponse passe par l'éducation civique et des scrutins crédibles.",
+      "Conclusion : un droit juridiquement incontestable, mais un choix civique coûteux ; ouverture sur la participation des jeunes."
+     ]
+    }
+   ]
   }
  ]
 }
