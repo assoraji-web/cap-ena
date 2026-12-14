@@ -34367,6 +34367,106 @@
        "u": "https://andymatuschak.org/prompts/Blunt2014.pdf"
       }
      ]
+    },
+    {
+     "id": "L20261127lo14",
+     "niv": "lo14",
+     "m": "log",
+     "verif": "calcul",
+     "titre": "Calendriers, horloges et dates",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez trouver le jour de la semaine d'une date lointaine, reconnaître une année bissextile et calculer une durée qui passe minuit ou un fuseau horaire.",
+      "= Vous saurez aussi calculer en moins d'une minute l'angle des aiguilles d'une horloge, trouver l'heure exacte où elles se superposent ou forment un angle droit, et corriger une montre qui avance ou retarde.",
+      "## Ce que demande l'épreuve",
+      "En logique, le barème est de +2 / 0 / −2 : une erreur annule une bonne réponse. Les questions de calendrier et d'horloge sont rentables, car elles reposent sur trois outils seulement : le reste de la division par 7, la règle des années bissextiles et deux vitesses d'aiguilles. Les pièges sont toujours les mêmes : compter les jours « en piquets » (inclure ou non le premier jour), oublier le 29 février, oublier que l'aiguille des heures bouge aussi.",
+      "Le mot clé est le « reste ». Diviser 25 par 7 donne 3 semaines complètes (21 jours) et il reste 4 jours : ce 4 est le reste. C'est lui, et lui seul, qui fait changer le jour de la semaine.",
+      "## La méthode, pas à pas",
+      "- 1. Jour de la semaine : calculez l'écart en jours, divisez par 7, gardez le reste, avancez d'autant de jours (reculez si la date cherchée est dans le passé).",
+      "- 2. D'une année à l'autre, à la même date : +1 jour, ou +2 si un 29 février se trouve dans l'intervalle.",
+      "- 3. Angle des aiguilles : angle = |30 × H − 5,5 × M| ; si le résultat dépasse 180°, prenez 360° moins ce résultat.",
+      "- 4. Durées : convertissez tout en minutes, calculez, puis reconvertissez.",
+      "- 5. Vérifiez par un second chemin (compter les dimanches du mois, dessiner l'horloge) : dix secondes de contrôle évitent les −2.",
+      "- 6. Barème : avec quatre options, répondre au hasard coûte en moyenne 1 point ; après deux éliminations sûres, le hasard ne coûte plus rien en moyenne, mais ne rapporte rien non plus.",
+      "~ Exemple : quel angle font les aiguilles à 8 h 20 ? Étape 1 : 30 × 8 = 240. Étape 2 : 5,5 × 20 = 110. Étape 3 : |240 − 110| = 130°. Étape 4 : 130 est inférieur à 180, la réponse est 130°.",
+      "> Méthode du jour, l'interrogation élaborative : après avoir retrouvé une règle de mémoire, demandez-vous « pourquoi est-ce vrai ? » et « pourquoi est-ce vrai pour X, mais pas pour Y ? », puis répondez par écrit en une phrase. La revue de Dunlosky et al. (2013) lui attribue une utilité « modérée » ; elle marche surtout pour des faits précis et quand on a déjà quelques connaissances. Deux conditions : une explication précise (pas « parce que c'est comme ça ») et une vérification avec le cours. Combinez-la au rappel : d'abord retrouver, ensuite expliquer."
+     ],
+     "fond": [
+      "## Notion 1 : le jour de la semaine, ou l'art du reste",
+      "Règle : les jours de la semaine reviennent tous les 7 jours. Pour savoir quel jour tombe dans N jours, on ne garde que le reste de la division de N par 7 : c'est le nombre de jours dont on avance.",
+      "Pourquoi ? 7, 14, 21, 28… jours plus tard, on retombe sur le même jour. Ces semaines complètes ne changent rien : seul le reste compte.",
+      "~ Exemple résolu : le 9 d'un mois est un mercredi. Quel jour est le 27 du même mois ? Étape 1 : écart = 27 − 9 = 18 jours. Étape 2 : 18 = 2 × 7 + 4, le reste est 4. Étape 3 : mercredi + 4 jours = dimanche. Vérification : le 16 et le 23 sont des mercredis ; 23 + 4 = 27, et mercredi + 4 donne bien dimanche.",
+      "! Piège : l'écart entre deux dates n'est pas le nombre de jours « du … au … inclus ». Du 9 au 27 inclus, il y a 27 − 9 + 1 = 19 jours ; l'écart, lui, est de 18. C'est le piège des piquets et des intervalles.",
+      "Pour une date située dans un autre mois, additionnez d'abord les jours restants du mois de départ, puis les jours des mois entiers traversés, puis le quantième d'arrivée. Mois de 31 jours : janvier, mars, mai, juillet, août, octobre, décembre ; avril, juin, septembre et novembre ont 30 jours ; février a 28 jours, 29 les années bissextiles.",
+      "> Pour retenir les mois : comptez sur les bosses de vos poings fermés. Bosse = 31 jours, creux = 30 (ou février) ; juillet et août tombent tous deux sur une bosse, au passage d'un poing à l'autre.",
+      "~ Exemple résolu : le 1er janvier 2026 est un jeudi. Quel jour est le 14 décembre 2026 ? Étape 1 : les onze mois de janvier à novembre font 31 + 28 + 31 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 30 = 334 jours. Étape 2 : le 14 décembre est le 334 + 14 = 348e jour de l'année ; l'écart avec le 1er janvier est de 347 jours. Étape 3 : 347 = 49 × 7 + 4, le reste est 4. Étape 4 : jeudi + 4 = lundi.",
+      "> Pour retenir : « Écart = différence ; jours inclus = différence + 1 ; jour de la semaine = reste de l'écart par 7. »",
+      "? Un festival commence un samedi et dure 45 jours, le premier jour compris. Quel jour est le dernier jour ? || Le dernier jour est 44 jours après le premier (45 jours inclus = écart de 44). 44 = 6 × 7 + 2 : le reste est 2. Samedi + 2 jours = lundi. Le dernier jour est un lundi.",
+      "? Le 3 d'un mois de 30 jours est un vendredi. Quel jour est le 3 du mois suivant ? || L'écart est égal à la longueur du mois, soit 30 jours. 30 = 4 × 7 + 2 : le reste est 2. Vendredi + 2 jours = dimanche. Astuce : après un mois de 30 jours, on avance de 2 jours ; après un mois de 31 jours, de 3 jours.",
+      "## Notion 2 : les années bissextiles et le décalage d'une année sur l'autre",
+      "Règle (calendrier grégorien, introduit en 1582 par le pape Grégoire XIII) : une année divisible par 4 est bissextile ; mais une année divisible par 100 ne l'est pas, sauf si elle est divisible par 400. Ainsi 1900 n'était pas bissextile, 2000 l'était.",
+      "Pourquoi ? L'année solaire dure environ 365,2422 jours. Ajouter un jour tous les quatre ans donnerait 365,25 jours, un peu trop ; supprimer trois années bissextiles sur quatre siècles ramène la moyenne à 365,2425 jours.",
+      "Conséquence : 365 = 52 × 7 + 1. Une année ordinaire décale donc une date d'un jour de la semaine ; une année qui contient un 29 février la décale de deux jours.",
+      "~ Exemple résolu : le 1er janvier 2026 est un jeudi. Quel jour est le 31 décembre 2026 ? Étape 1 : 2026 n'est pas divisible par 4, elle compte 365 jours. Étape 2 : l'écart entre le 1er janvier et le 31 décembre est de 364 jours. Étape 3 : 364 = 52 × 7, le reste est 0. Réponse : jeudi. Une année ordinaire commence et finit le même jour de la semaine.",
+      "! Piège : le 29 février ne compte que s'il se trouve entre les deux dates. Du 1er mars 2027 au 1er mars 2028, on traverse le 29 février 2028 : décalage de 2 jours. Du 1er janvier 2028 au 1er février 2028, aucun 29 février n'est traversé.",
+      "> Pour retenir : « 4 oui, 100 non, 400 oui. » Puis : « année ordinaire +1, année bissextile +2 ».",
+      "? Les années 2100, 2024 et 2400 sont-elles bissextiles ? || 2100 est divisible par 100 mais pas par 400 : non bissextile. 2024 est divisible par 4 et pas par 100 : bissextile. 2400 est divisible par 400 : bissextile. Réponse : 2024 et 2400 seulement.",
+      "? Le 10 juin 2027 est un jeudi. Quel jour sera le 10 juin 2029 ? || De juin 2027 à juin 2028, on traverse le 29 février 2028 : +2 jours, donc samedi. De juin 2028 à juin 2029, aucun 29 février n'est traversé (2029 n'est pas bissextile et le 29 février 2028 est déjà passé) : +1 jour. Réponse : dimanche.",
+      "## Notion 3 : les horloges et l'angle des aiguilles",
+      "Règle : l'aiguille des minutes fait 360° en 60 minutes, soit 6° par minute. L'aiguille des heures fait 360° en 12 heures, soit 30° par heure et 0,5° par minute. À H heures et M minutes, l'aiguille des heures est à 30H + 0,5M degrés de midi, celle des minutes à 6M degrés. D'où la formule : angle = |30H − 5,5M|.",
+      "Pourquoi 5,5 ? Parce que 6M − 0,5M = 5,5M : c'est l'avance que prend l'aiguille des minutes sur celle des heures, minute après minute.",
+      "~ Exemple résolu : angle à 11 h 50 ? Étape 1 : 30 × 11 = 330. Étape 2 : 5,5 × 50 = 275. Étape 3 : |330 − 275| = 55°. Vérification par l'image : à 11 h 50, la grande aiguille est sur le 10 et la petite presque sur le 12 ; l'écart d'un peu moins de deux « heures » (60°) est cohérent avec 55°.",
+      "! Piège : ne raisonnez pas comme si la petite aiguille restait sur le chiffre de l'heure. À 11 h 50, elle a parcouru 50 × 0,5 = 25° depuis le 11 : oublier ce déplacement donne une réponse fausse (30° au lieu de 55°).",
+      "Les aiguilles se superposent 11 fois en 12 heures (et non 12), car l'aiguille des minutes doit faire un peu plus d'un tour pour rattraper celle des heures.",
+      "> Pour retenir : « 30 par heure, 5,5 par minute ; au-delà de 180, je retire de 360. »",
+      "? Quel angle font les aiguilles à 7 h 24 ? || 30 × 7 = 210 ; 5,5 × 24 = 132 ; |210 − 132| = 78°. 78 est inférieur à 180 : la réponse est 78°.",
+      "? Quel angle font les aiguilles à 1 h 50 ? || 30 × 1 = 30 ; 5,5 × 50 = 275 ; |30 − 275| = 245°. 245 dépasse 180 : on prend l'autre côté, 360 − 245 = 115°. Contrôle par l'image : la grande aiguille est sur le 10, la petite presque sur le 2 ; quatre « heures » d'écart font 120°, un peu moins à cause du déplacement : 115° est cohérent.",
+      "## Notion 4 : durées, minuit et fuseaux horaires",
+      "Règle : pour une durée qui passe minuit, calculez séparément le temps jusqu'à minuit et le temps après minuit, puis additionnez. Pour un fuseau horaire, ajoutez le décalage quand on va vers une ville en avance (UTC+3 par rapport à UTC+0) et retranchez-le dans l'autre sens.",
+      "Pourquoi ? Une heure locale n'est qu'une étiquette : la durée réelle d'un trajet ne dépend pas du fuseau. On calcule donc la durée dans un seul fuseau, puis on change l'étiquette à l'arrivée.",
+      "~ Exemple résolu : un train part à 21 h 50 et arrive à 5 h 15 le lendemain. Étape 1 : de 21 h 50 à minuit : 2 h 10, soit 130 minutes. Étape 2 : de minuit à 5 h 15 : 315 minutes. Étape 3 : 130 + 315 = 445 minutes, soit 7 h 25.",
+      "! Piège : en changeant de fuseau, appliquez le décalage une seule fois, et à l'heure d'arrivée, pas à la durée du vol.",
+      "? Un avion quitte une ville à UTC+0 à 16 h 30 (heure locale) et vole 5 h 45 vers une ville à UTC+2. Quelle heure locale est-il à l'arrivée ? || Heure d'arrivée dans le fuseau de départ : 16 h 30 + 5 h 45 = 22 h 15. On change ensuite l'étiquette : la ville d'arrivée a 2 heures d'avance, donc 22 h 15 + 2 h = 0 h 15, le lendemain.",
+      "## Notion 5 : rencontres d'aiguilles, angles droits et montres déréglées",
+      "Règle : les aiguilles se superposent quand l'angle est nul, c'est-à-dire quand 30H = 5,5M. Entre H heures et H + 1 heures, cela arrive à M = 60H / 11 minutes. Elles forment un angle droit quand |30H − 5,5M| = 90.",
+      "Pourquoi 11 ? En 12 heures, la grande aiguille fait 12 tours et la petite 1 seul : la grande ne gagne donc que 11 tours sur la petite. D'où 11 rencontres en 12 heures, et des fractions en onzièmes.",
+      "~ Exemple résolu : à quelle heure les aiguilles se superposent-elles entre 3 h et 4 h ? Étape 1 : on écrit 30 × 3 = 5,5M, soit 90 = 5,5M. Étape 2 : M = 90 / 5,5 = 180 / 11 = 16 et 4/11 minutes. Réponse : vers 3 h 16 min 22 s. Vérification : 5,5 × 16,36 ≈ 90.",
+      "! Piège : la réponse n'est presque jamais un nombre rond de minutes. Si une option propose « 3 h 15 », c'est le piège de celui qui place la petite aiguille sur le 3 sans la faire bouger.",
+      "Montres qui avancent ou retardent : multipliez l'écart par heure (ou par jour) par le nombre d'heures (ou de jours) écoulées. Une montre qui retarde de 3 minutes par heure, réglée à 8 h, indique à 12 h réelle 12 h moins 4 × 3 minutes, soit 11 h 48.",
+      "> Pour retenir : « 11 rencontres, des onzièmes partout ; montre déréglée = écart unitaire × temps écoulé. »",
+      "? Entre 2 h et 3 h, à quel moment les aiguilles forment-elles un angle droit pour la première fois ? || On résout |60 − 5,5M| = 90. Le cas 60 − 5,5M = 90 donne M négatif : impossible. Le cas 5,5M − 60 = 90 donne 5,5M = 150, soit M = 300 / 11 = 27 et 3/11 minutes. Réponse : environ 2 h 27 min 16 s.",
+      "? Une montre avance de 4 minutes par jour. On la règle exactement un lundi à midi. Quelle heure indique-t-elle le samedi suivant à midi (heure réelle) ? || Du lundi midi au samedi midi, il s'écoule 5 jours. Avance totale : 5 × 4 = 20 minutes. La montre indique 12 h 20.",
+      "? Au test de logique (+2 / 0 / −2), un candidat traite 14 questions sur 20 : 11 justes et 3 fausses. Quel est son score ? Aurait-il dû répondre à une 15e question où il hésitait entre deux options ? || Score : 11 × 2 − 3 × 2 = 22 − 6 = 16 points. Entre deux options, l'espérance vaut ½ × 2 − ½ × 2 = 0 : répondre ne rapporte rien en moyenne. Il ne répond que s'il peut éliminer une option de plus, ou s'il retrouve la règle par le calcul."
+     ],
+     "retenir": [
+      "Jour de la semaine dans N jours : on avance du reste de la division de N par 7.",
+      "Du jour a au jour b inclus, il y a b − a + 1 jours ; l'écart entre les deux dates est b − a.",
+      "Année bissextile : divisible par 4, sauf les années divisibles par 100 qui ne sont pas divisibles par 400 (1900 non, 2000 oui).",
+      "D'une année sur l'autre, une date avance d'un jour de la semaine, ou de deux si un 29 février est traversé.",
+      "Après un mois de 30 jours, le même quantième avance de 2 jours de la semaine ; après un mois de 31 jours, de 3.",
+      "Angle des aiguilles à H h M min : |30H − 5,5M| ; au-delà de 180°, prendre 360° moins le résultat.",
+      "Les aiguilles se superposent 11 fois en 12 heures ; entre H h et H + 1 h, la rencontre a lieu à 60H/11 minutes.",
+      "Fuseaux : calculer la durée dans un seul fuseau, puis ajouter le décalage à l'heure d'arrivée."
+     ],
+     "exo": {
+      "tag": "niv-lo14",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Université de Warwick, « Leap years » (J. McCormac, 26 février 2020)",
+       "u": "https://warwick.ac.uk/news/knowledgecentre/science/physics-astrophysics/leap_years"
+      },
+      {
+       "t": "Structural Learning, « Elaborative Interrogation: Examples and Teaching Guide »",
+       "u": "https://www.structural-learning.com/post/elaborative-interrogation"
+      },
+      {
+       "t": "LITFL, « Elaboration and Elaborative Interrogation »",
+       "u": "https://litfl.com/elaboration-and-elaborative-interrogation"
+      }
+     ],
+     "rev": 2
     }
    ],
    "sujets": [
