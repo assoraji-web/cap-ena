@@ -34571,6 +34571,1882 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "questions": [
+    {
+     "id": "n20261215-so10-01",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Quelle définition correspond à la déontologie ?",
+     "o": [
+      "La réflexion personnelle sur le bien agir face à un dilemme",
+      "L'ensemble des devoirs propres à une profession",
+      "L'ensemble des règles du bien et du mal admises par une société",
+      "La manière dont le pouvoir gère les ressources publiques"
+     ],
+     "a": 1,
+     "e": "La déontologie regroupe les devoirs d'une profession (fonctionnaire, médecin, magistrat), souvent écrits dans un code ; l'éthique est la réflexion personnelle sur la bonne manière d'agir.",
+     "ed": [
+      "C'est la définition de travail de l'éthique, pas de la déontologie.",
+      null,
+      "C'est la définition de la morale.",
+      "C'est la définition de la gouvernance."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261215-so10-02",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Selon Max Weber, qu'est-ce qui guide l'éthique de responsabilité ?",
+     "o": [
+      "La fidélité aux principes, quelles qu'en soient les conséquences",
+      "L'obéissance absolue au supérieur hiérarchique",
+      "La recherche du profit personnel",
+      "Les conséquences prévisibles de l'action, qu'il faut assumer"
+     ],
+     "a": 3,
+     "e": "Pour Weber, l'éthique de responsabilité consiste à agir en fonction des conséquences prévisibles de ses actes et à les assumer (« responsabilité : les conséquences d'abord »).",
+     "ed": [
+      "C'est l'éthique de conviction, l'autre attitude décrite par Weber.",
+      "Weber ne définit pas l'éthique de responsabilité par l'obéissance.",
+      "Le profit personnel n'est pas un critère éthique chez Weber.",
+      null
+     ],
+     "src": {
+      "t": "Major Prépa – Éthique de conviction et éthique de responsabilité chez Weber",
+      "u": "https://major-prepa.com/culture-generale/ethique-conviction-ethique-responsabilite-weber/"
+     }
+    },
+    {
+     "id": "n20261215-so10-03",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "En quelle année Max Weber a-t-il prononcé la conférence sur le métier d'homme politique, reprise dans Le Savant et le Politique ?",
+     "o": [
+      "1919",
+      "1848",
+      "1945",
+      "1968"
+     ],
+     "a": 0,
+     "e": "Le Savant et le Politique réunit deux conférences de Weber, de 1917 et de 1919 ; celle sur l'homme politique, où il oppose conviction et responsabilité, date de 1919.",
+     "ed": [
+      null,
+      "1848 est l'année des révolutions européennes, bien avant ces conférences.",
+      "Weber est mort bien avant 1945.",
+      "1968 n'a aucun lien avec ces conférences."
+     ],
+     "src": {
+      "t": "Major Prépa – Éthique de conviction et éthique de responsabilité chez Weber",
+      "u": "https://major-prepa.com/culture-generale/ethique-conviction-ethique-responsabilite-weber/"
+     }
+    },
+    {
+     "id": "n20261215-so10-04",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Sur quelle échelle l'indice de perception de la corruption (IPC) note-t-il les pays ?",
+     "o": [
+      "De 0 (très intègre) à 100 (très corrompu)",
+      "De 1 à 10, 10 étant le plus corrompu",
+      "De 0 (très corrompu) à 100 (très intègre)",
+      "De A à E, comme une notation financière"
+     ],
+     "a": 2,
+     "e": "L'IPC de Transparency International va de 0, pays perçu comme très corrompu, à 100, pays perçu comme très intègre : plus la note est haute, mieux c'est.",
+     "ed": [
+      "C'est l'inverse : 100 correspond au pays perçu comme le plus intègre.",
+      "L'IPC est noté sur 100 et 100 est la meilleure note.",
+      null,
+      "L'IPC donne une note chiffrée, pas une lettre."
+     ],
+     "src": {
+      "t": "Afrique Sur 7 – IPC 2025 : rang de la Côte d'Ivoire et du Bénin",
+      "u": "https://www.afrique-sur7.fr/corruption-ipc-2025-rang-de-la-cote-divoire-et-du-benin"
+     }
+    },
+    {
+     "id": "n20261215-so10-05",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Quelle note la Côte d'Ivoire a-t-elle obtenue dans l'IPC 2024 de Transparency International ?",
+     "o": [
+      "40 sur 100, 87e",
+      "43 sur 100, 76e sur 182",
+      "45 sur 100, 69e sur 180",
+      "62 sur 100, 30e"
+     ],
+     "a": 2,
+     "e": "Dans l'IPC 2024, publié en février 2025, la Côte d'Ivoire obtient 45 sur 100 et la 69e place sur 180, en progrès de cinq points et de 18 places sur 2023.",
+     "ed": [
+      "C'est le résultat de l'IPC 2023.",
+      "C'est le résultat de l'IPC 2025.",
+      null,
+      "Ce chiffre est inventé : il est très loin de la note ivoirienne."
+     ],
+     "src": {
+      "t": "AIP – IPC 2024 : la Côte d'Ivoire progresse de cinq points et gagne 18 places",
+      "u": "https://www.aip.ci/aip-indice-de-perception-de-la-corruption-2024-la-cote-divoire-progresse-de-cinq-points-et-gagne-18-places/"
+     }
+    },
+    {
+     "id": "n20261215-so10-06",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Par quel texte la Haute Autorité pour la Bonne Gouvernance (HABG) est-elle régie ?",
+     "o": [
+      "L'ordonnance n° 2013-661 du 20 septembre 2013",
+      "La loi n° 93-668 du 9 août 1993",
+      "L'ordonnance n° 2020-356 du 8 avril 2020",
+      "La Constitution du 3 novembre 1960"
+     ],
+     "a": 0,
+     "e": "La HABG est régie par l'ordonnance n° 2013-661 du 20 septembre 2013, qui fixe ses attributions, sa composition, son organisation et son fonctionnement.",
+     "ed": [
+      null,
+      "La loi de 1993 porte sur les partis et groupements politiques.",
+      "Ce texte révise le Code électoral.",
+      "La HABG date de 2013 ; la Constitution de 1960 ne la crée pas."
+     ],
+     "src": {
+      "t": "Loi d'ici – Ordonnance n° 2013-661 du 20 septembre 2013 (HABG)",
+      "u": "https://loidici.biz/?p=72319"
+     }
+    },
+    {
+     "id": "n20261215-so10-07",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Laquelle de ces missions l'article 4 de l'ordonnance n° 2013-661 confie-t-il à la HABG ?",
+     "o": [
+      "Prononcer des peines d'emprisonnement",
+      "Proclamer les résultats des élections",
+      "Voter le budget de l'État",
+      "Recevoir les déclarations de patrimoine des assujettis"
+     ],
+     "a": 3,
+     "e": "L'article 4 charge la HABG notamment de recevoir les déclarations de patrimoine, de mener des investigations, de recueillir les dénonciations et de saisir le procureur.",
+     "ed": [
+      "La HABG ne juge pas : seule une juridiction prononce une peine.",
+      "C'est le rôle de la commission électorale et du Conseil constitutionnel.",
+      "Le budget est voté par le Parlement.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Ordonnance n° 2013-661, chapitre 2 : missions et attributions de la HABG",
+      "u": "https://loidici.biz/2025/06/24/chapitre-2-missions-et-attributions/lois-article-par-article/plus-de-textes-de-lois/72324/naty/"
+     }
+    },
+    {
+     "id": "n20261215-so10-08",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "À quelle date la Convention des Nations unies contre la corruption est-elle entrée en vigueur ?",
+     "o": [
+      "Le 31 octobre 2003",
+      "Le 14 décembre 2005",
+      "Le 10 décembre 1948",
+      "Le 5 août 2006"
+     ],
+     "a": 1,
+     "e": "Adoptée le 31 octobre 2003 par la résolution 58/4, la CNUCC est entrée en vigueur le 14 décembre 2005 (« 96 – 99 – 03 – 05 »).",
+     "ed": [
+      "C'est la date d'adoption par l'Assemblée générale, pas d'entrée en vigueur.",
+      null,
+      "C'est la date de la Déclaration universelle des droits de l'homme.",
+      "C'est l'entrée en vigueur de la convention de l'Union africaine."
+     ],
+     "src": {
+      "t": "Nations unies, Audiovisual Library of International Law – Convention des Nations unies contre la corruption",
+      "u": "https://legal.un.org/avl/ha/uncc/uncc.html"
+     }
+    },
+    {
+     "id": "n20261215-so10-09",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Une agente signale à la HABG qu'un chef de service détourne des fonds. Après enquête, quelle suite la HABG peut-elle donner ?",
+     "o": [
+      "Condamner elle-même le chef de service à une amende pénale",
+      "Saisir le procureur de la République près la juridiction compétente",
+      "Révoquer le chef de service de la fonction publique",
+      "Classer l'affaire, car la HABG ne traite que les déclarations de patrimoine"
+     ],
+     "a": 1,
+     "e": "L'article 4 de l'ordonnance n° 2013-661 permet à la HABG d'identifier les auteurs présumés et de saisir le procureur de la République ; le jugement appartient ensuite au tribunal.",
+     "ed": [
+      "La HABG n'a pas de pouvoir de jugement pénal.",
+      null,
+      "La révocation relève de l'autorité disciplinaire, pas de la HABG.",
+      "La HABG mène aussi des investigations sur la corruption et recueille les dénonciations."
+     ],
+     "src": {
+      "t": "Loi d'ici – Ordonnance n° 2013-661, chapitre 2 : missions et attributions de la HABG",
+      "u": "https://loidici.biz/2025/06/24/chapitre-2-missions-et-attributions/lois-article-par-article/plus-de-textes-de-lois/72324/naty/"
+     }
+    },
+    {
+     "id": "n20261215-so10-10",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Dans une copie, quelle phrase utilise correctement l'IPC ?",
+     "o": [
+      "« L'IPC 2025 prouve que les affaires de corruption ont doublé. »",
+      "« Avec 43 sur 100, la Côte d'Ivoire est plus intègre qu'en 2024. »",
+      "« La note de 43 signifie que 43 % des fonctionnaires sont corrompus. »",
+      "« La corruption est perçue comme un peu plus forte en 2025 (43) qu'en 2024 (45). »"
+     ],
+     "a": 3,
+     "e": "L'IPC mesure une perception : on parle de corruption « perçue ». La note est passée de 45 (2024) à 43 (2025), soit une légère dégradation de la perception.",
+     "ed": [
+      "L'IPC ne compte pas les affaires et ne mesure pas un doublement.",
+      "43 est inférieur à 45 : la perception s'est légèrement dégradée.",
+      "La note est un score sur 100, pas un pourcentage d'agents corrompus.",
+      null
+     ],
+     "src": {
+      "t": "Transparency International – Côte d'Ivoire (IPC 2025)",
+      "u": "https://www.transparency.org/fr/countries/cote-divoire"
+     }
+    },
+    {
+     "id": "n20261215-so10-11",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Combien de points la Côte d'Ivoire a-t-elle gagnés à l'IPC entre 2023 (40) et 2024 (45) ?",
+     "o": [
+      "5 points",
+      "18 points",
+      "2 points",
+      "85 points"
+     ],
+     "a": 0,
+     "e": "On soustrait la note de 2023 de celle de 2024 : 45 − 40 = 5 points, ce que l'AIP présente comme un gain de cinq points et de 18 places.",
+     "ed": [
+      null,
+      "18 correspond au nombre de places gagnées, pas aux points.",
+      "2 points est la baisse entre 2024 et 2025.",
+      "C'est la somme des deux notes, ce qui n'a pas de sens ici."
+     ],
+     "verif": "calcul",
+     "calc": "45 - 40"
+    },
+    {
+     "id": "n20261215-so10-12",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Quelle convention fut la première convention internationale consacrée à la corruption ?",
+     "o": [
+      "La Convention des Nations unies contre la corruption (2003)",
+      "La Convention de l'Union africaine (Maputo, 2003)",
+      "La Convention interaméricaine contre la corruption (Caracas, 1996)",
+      "La Charte des Nations unies (1945)"
+     ],
+     "a": 2,
+     "e": "Signée à Caracas le 29 mars 1996 dans le cadre de l'Organisation des États américains, la Convention interaméricaine est la première convention internationale sur la corruption.",
+     "ed": [
+      "La CNUCC date de 2003, sept ans après Caracas.",
+      "La convention africaine date de 2003.",
+      null,
+      "La Charte de 1945 ne porte pas sur la corruption."
+     ],
+     "src": {
+      "t": "Wikipedia – Inter-American Convention Against Corruption",
+      "u": "https://en.wikipedia.org/wiki/Inter-American_Convention_Against_Corruption"
+     }
+    },
+    {
+     "id": "n20261215-so10-13",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Quand la Côte d'Ivoire a-t-elle ratifié la Convention des Nations unies contre la corruption ?",
+     "o": [
+      "Le 10 décembre 2003",
+      "Le 20 septembre 2013",
+      "Le 25 octobre 2012",
+      "Le 14 décembre 2005"
+     ],
+     "a": 2,
+     "e": "La Côte d'Ivoire a signé la CNUCC le 10 décembre 2003, pendant la conférence de Mérida, puis l'a ratifiée le 25 octobre 2012.",
+     "ed": [
+      "C'est la date de la signature, pas de la ratification.",
+      "C'est la date des ordonnances ivoiriennes sur la HABG et la corruption.",
+      null,
+      "C'est l'entrée en vigueur générale de la convention."
+     ],
+     "src": {
+      "t": "Collection des traités des Nations unies – État de la Convention contre la corruption (XVIII-14)",
+      "u": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/xviii-14.fr.pdf"
+     }
+    },
+    {
+     "id": "n20261215-so10-14",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Lequel de ces éléments n'est PAS l'un des quatre piliers de la Convention des Nations unies contre la corruption ?",
+     "o": [
+      "L'harmonisation des monnaies",
+      "La prévention",
+      "La coopération internationale",
+      "Le recouvrement des avoirs"
+     ],
+     "a": 0,
+     "e": "La CNUCC s'organise autour de la prévention, de l'incrimination et de la répression, de la coopération internationale et du recouvrement des avoirs ; la monnaie lui est étrangère.",
+     "ed": [
+      null,
+      "La prévention est bien un pilier (articles 5 à 14).",
+      "La coopération internationale est bien un pilier.",
+      "Le recouvrement des avoirs est bien un pilier (articles 51 à 59)."
+     ],
+     "src": {
+      "t": "Nations unies, Audiovisual Library of International Law – Convention des Nations unies contre la corruption",
+      "u": "https://legal.un.org/avl/ha/uncc/uncc.html"
+     }
+    },
+    {
+     "id": "n20261215-so10-15",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Une commune publie chaque trimestre ses recettes et ses dépenses et répond aux questions des habitants en réunion publique. Quels principes de bonne gouvernance applique-t-elle surtout ?",
+     "o": [
+      "La centralisation et le secret",
+      "La séparation des pouvoirs législatif et judiciaire",
+      "La décentralisation fiscale uniquement",
+      "La transparence et la redevabilité"
+     ],
+     "a": 3,
+     "e": "Publier les comptes, c'est la transparence ; rendre compte aux habitants et répondre à leurs questions, c'est la redevabilité : deux piliers de la bonne gouvernance.",
+     "ed": [
+      "Publier ses comptes est l'inverse du secret.",
+      "Le cas ne concerne ni le Parlement ni la justice.",
+      "Le cas illustre la publication et le compte rendu, pas un transfert d'impôts.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261215-so10-16",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Quelle phrase confond gouvernance et gouvernement ?",
+     "o": [
+      "« Une mairie peut pratiquer une bonne gouvernance. »",
+      "« La gouvernance, c'est le Premier ministre et ses ministres. »",
+      "« La transparence est un critère de bonne gouvernance. »",
+      "« La gouvernance associe aussi la société civile. »"
+     ],
+     "a": 1,
+     "e": "Le gouvernement est une institution (Premier ministre et ministres) ; la gouvernance est une manière d'exercer le pouvoir et de gérer, qui vaut aussi pour une mairie ou une entreprise publique.",
+     "ed": [
+      "C'est exact : la gouvernance concerne toute organisation publique.",
+      null,
+      "C'est exact : la transparence fait partie des critères.",
+      "C'est exact : la participation des citoyens en fait partie."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261215-so10-17",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Quel organe le Conseil de l'Europe a-t-il créé en 1999 pour veiller au respect de ses normes anticorruption ?",
+     "o": [
+      "L'OLAF",
+      "Le GRECO (Groupe d'États contre la corruption)",
+      "Transparency International",
+      "La Cour pénale internationale"
+     ],
+     "a": 1,
+     "e": "Le GRECO a été créé en 1999 par le Conseil de l'Europe ; il évalue les États membres par les pairs pour vérifier qu'ils respectent les normes anticorruption.",
+     "ed": [
+      "L'OLAF est l'office antifraude de l'Union européenne, pas un organe du Conseil de l'Europe créé en 1999 pour cela.",
+      null,
+      "Transparency International est une ONG, pas un organe du Conseil de l'Europe.",
+      "La CPI juge les crimes internationaux les plus graves, pas la corruption."
+     ],
+     "src": {
+      "t": "Conseil de l'Europe – Qu'est-ce que le GRECO ?",
+      "u": "https://www.coe.int/fr/web/greco/about-greco/what-is-greco"
+     }
+    },
+    {
+     "id": "n20261215-so10-18",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Un sujet affirme : « La loi pénale suffit à éradiquer la corruption. » Quel argument de discussion est le plus pertinent ?",
+     "o": [
+      "La corruption n'existe pas dans les administrations modernes",
+      "Il suffit de supprimer tous les contrôles pour supprimer la corruption",
+      "La corruption est un problème purement moral qui échappe au droit",
+      "La sanction intervient après le dommage ; la prévention (transparence, procédures simplifiées) agit avant"
+     ],
+     "a": 3,
+     "e": "C'est la synthèse de la leçon : la répression est nécessaire mais tardive ; la prévention réduit les occasions de corruption avant qu'elle ne se produise.",
+     "ed": [
+      "Généralisation fausse : aucun pays n'a une note parfaite à l'IPC.",
+      "Supprimer les contrôles augmenterait les occasions de corruption.",
+      "Le droit l'incrimine : ordonnances ivoiriennes, CNUCC.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261215-so10-19",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Un candidat écrit : « La Convention de l'Union africaine contre la corruption, adoptée à Maputo en 2003, est entrée en vigueur en 2006. » Que vaut cette phrase ?",
+     "o": [
+      "Elle est exacte : l'entrée en vigueur date du 5 août 2006",
+      "Elle est fausse : la convention a été adoptée à Mérida",
+      "Elle est fausse : la convention n'est jamais entrée en vigueur",
+      "Elle est fausse : la convention date de 1996"
+     ],
+     "a": 0,
+     "e": "L'Union africaine indique une adoption en juillet 2003 (à Maputo) et une entrée en vigueur le 5 août 2006 : la phrase est juste.",
+     "ed": [
+      null,
+      "Mérida est le lieu de signature de la convention des Nations unies.",
+      "L'UA indique une entrée en vigueur le 5 août 2006.",
+      "1996 est l'année de la convention interaméricaine."
+     ],
+     "src": {
+      "t": "Union africaine – Convention sur la prévention et la lutte contre la corruption",
+      "u": "https://au.int/sw/treaties/african-union-convention-preventing-and-combating-corruption"
+     }
+    },
+    {
+     "id": "n20261215-so10-20",
+     "m": "sog",
+     "tag": "niv-so10",
+     "q": "Un préfet refuse de suspendre une procédure, même pour éviter un conflit local, au motif que « la règle est la règle ». De quelle attitude relève-t-il selon Weber ?",
+     "o": [
+      "De l'éthique de responsabilité",
+      "De la corruption passive",
+      "De l'éthique de conviction",
+      "De la mauvaise gouvernance par définition"
+     ],
+     "a": 2,
+     "e": "Agir selon un principe sans tenir compte des conséquences prévisibles, c'est l'éthique de conviction ; tenir compte du risque de conflit relèverait de l'éthique de responsabilité.",
+     "ed": [
+      "Il écarte justement la prise en compte des conséquences.",
+      "Il ne sollicite ni n'accepte aucun avantage.",
+      null,
+      "Appliquer une règle n'est pas en soi de la mauvaise gouvernance."
+     ],
+     "src": {
+      "t": "Major Prépa – Éthique de conviction et éthique de responsabilité chez Weber",
+      "u": "https://major-prepa.com/culture-generale/ethique-conviction-ethique-responsabilite-weber/"
+     }
+    },
+    {
+     "id": "n20261215-pe11-01",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Comment l'OIT définit-elle la transformation structurelle ?",
+     "o": [
+      "Le remplacement de toutes les cultures par des mines",
+      "La production s'oriente vers des activités à plus forte valeur ajoutée et à plus forte productivité",
+      "La hausse des prix mondiaux des matières premières",
+      "La réduction du nombre de fonctionnaires"
+     ],
+     "a": 1,
+     "e": "Pour l'OIT, la transformation structurelle signifie que la production se déplace vers des activités à plus forte valeur ajoutée et à plus forte productivité.",
+     "ed": [
+      "La définition ne vise aucun secteur précis, mais la productivité et la valeur ajoutée.",
+      null,
+      "Une hausse des prix ne change pas la structure de la production.",
+      "La définition ne porte pas sur l'emploi public."
+     ],
+     "src": {
+      "t": "OIT – La centralité de la transformation structurelle",
+      "u": "https://www.ilo.org/fr/resource/article/la-centralit%C3%A9-de-la-transformation-structurelle"
+     }
+    },
+    {
+     "id": "n20261215-pe11-02",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Comment calcule-t-on la valeur ajoutée d'une entreprise ?",
+     "o": [
+      "Production plus consommations intermédiaires",
+      "Chiffre d'affaires moins salaires",
+      "Bénéfice net multiplié par le nombre d'employés",
+      "Production moins consommations intermédiaires"
+     ],
+     "a": 3,
+     "e": "La valeur ajoutée est la richesse créée : valeur de la production moins les matières et services achetés pour produire (« VA = P − CI »).",
+     "ed": [
+      "On retranche les consommations intermédiaires, on ne les ajoute pas.",
+      "Les salaires sont payés sur la valeur ajoutée ; on ne les retranche pas pour la calculer.",
+      "Cette formule n'a pas de sens économique.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261215-pe11-03",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Quel a été le taux de transformation locale du cacao en Côte d'Ivoire en 2023-2024, selon la Direction générale de l'Économie ?",
+     "o": [
+      "42,0 %",
+      "28,6 %",
+      "36,4 %",
+      "90 %"
+     ],
+     "a": 0,
+     "e": "La DGE indique 739 027 tonnes de fèves broyées en 2023-2024, soit un taux de transformation de 42,0 %, contre 28,6 % en 2016-2017 (« cacao 42, cajou 36 »).",
+     "ed": [
+      null,
+      "C'est le taux de 2016-2017.",
+      "C'est le taux de transformation du cajou en 2024.",
+      "Ce chiffre est très éloigné du taux réel."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Agroalimentaire",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/agroalimentaire.html"
+     }
+    },
+    {
+     "id": "n20261215-pe11-04",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Quel objectif de transformation locale l'État ivoirien fixe-t-il pour le cacao et le cajou à l'horizon 2030 ?",
+     "o": [
+      "10 %",
+      "100 % dès 2026",
+      "Au moins 50 %",
+      "25 %"
+     ],
+     "a": 2,
+     "e": "La DGE et la Banque mondiale citent un objectif d'au moins 50 % de transformation locale en 2030 pour ces filières (« cible 50 »).",
+     "ed": [
+      "Ce niveau est déjà largement dépassé (42,0 % pour le cacao).",
+      "Aucune source ne fixe un tel objectif.",
+      null,
+      "Ce niveau est déjà dépassé par les deux filières."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Agroalimentaire",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/agroalimentaire.html"
+     }
+    },
+    {
+     "id": "n20261215-pe11-05",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Quelle était la capacité électrique installée de la Côte d'Ivoire en 2024 ?",
+     "o": [
+      "1 391 MW",
+      "5 128 MW",
+      "3 019 MW",
+      "13 919 MW"
+     ],
+     "a": 2,
+     "e": "Selon la Direction générale de l'Économie, la capacité installée est passée de 1 391 MW en 2011 à 3 019 MW en 2024.",
+     "ed": [
+      "C'est la capacité de 2011.",
+      "C'est l'objectif pour 2030.",
+      null,
+      "13 919 est la production de 2024 en GWh, pas une puissance en MW."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Électricité",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/electricite.html"
+     }
+    },
+    {
+     "id": "n20261215-pe11-06",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Quelle unité mesure une énergie produite pendant une durée, et non une puissance ?",
+     "o": [
+      "Le mégawattheure (MWh)",
+      "Le mégawatt (MW)",
+      "Le volt (V)",
+      "L'ampère (A)"
+     ],
+     "a": 0,
+     "e": "Le MW mesure une puissance, le MWh une énergie : énergie = puissance × durée (« le MW, c'est le débit ; le MWh, c'est la quantité »).",
+     "ed": [
+      null,
+      "Le MW est une unité de puissance.",
+      "Le volt mesure une tension électrique.",
+      "L'ampère mesure une intensité électrique."
+     ],
+     "verif": "regle"
+    },
+    {
+     "id": "n20261215-pe11-07",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "En 2024, quelle était la part du thermique dans la production d'électricité de la Côte d'Ivoire ?",
+     "o": [
+      "24,87 %",
+      "45 %",
+      "100 %",
+      "75,13 %"
+     ],
+     "a": 3,
+     "e": "La DGE indique pour 2024 un mix de 75,13 % thermique et 24,87 % renouvelable ; l'objectif 2030 est de 55 % thermique et 45 % renouvelable.",
+     "ed": [
+      "C'est la part du renouvelable en 2024.",
+      "45 % est l'objectif de renouvelable pour 2030.",
+      "Le pays produit aussi de l'hydroélectricité et du solaire.",
+      null
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Électricité",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/electricite.html"
+     }
+    },
+    {
+     "id": "n20261215-pe11-08",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Une usine vend 40 millions de FCFA de produits ; elle a acheté 22 millions de matières premières et 6 millions d'énergie et de transport. Quelle est sa valeur ajoutée, en millions de FCFA ?",
+     "o": [
+      "18 millions",
+      "12 millions",
+      "34 millions",
+      "68 millions"
+     ],
+     "a": 1,
+     "e": "VA = production − consommations intermédiaires = 40 − (22 + 6) = 12 millions de FCFA. L'énergie et le transport sont des consommations intermédiaires.",
+     "ed": [
+      "On a oublié de retrancher l'énergie et le transport (40 − 22).",
+      null,
+      "On n'a retranché que l'énergie et le transport (40 − 6).",
+      "On a additionné au lieu de soustraire."
+     ],
+     "verif": "calcul",
+     "calc": "40 - (22 + 6)"
+    },
+    {
+     "id": "n20261215-pe11-09",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "En 2024, la Côte d'Ivoire a produit 13 919 GWh et en a exporté 730. Quelle part de la production a été exportée (arrondi au dixième) ?",
+     "o": [
+      "19,1 %",
+      "5,2 %",
+      "73 %",
+      "0,5 %"
+     ],
+     "a": 1,
+     "e": "Part exportée = 730 ÷ 13 919 × 100 ≈ 5,2 % : environ un vingtième de la production.",
+     "ed": [
+      "C'est le rapport inverse mal calculé (13 919 ÷ 730 ≈ 19,1), qui n'est pas un pourcentage.",
+      null,
+      "On a confondu 730 GWh avec un pourcentage.",
+      "Erreur d'un facteur 10 dans le calcul."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Électricité",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/electricite.html"
+     }
+    },
+    {
+     "id": "n20261215-pe11-10",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "La capacité installée est passée de 1 391 MW (2011) à 3 019 MW (2024). Quelle a été l'augmentation en mégawatts ?",
+     "o": [
+      "4 410 MW",
+      "117 MW",
+      "2 109 MW",
+      "1 628 MW"
+     ],
+     "a": 3,
+     "e": "Augmentation absolue = 3 019 − 1 391 = 1 628 MW, soit environ 117 % de hausse.",
+     "ed": [
+      "C'est la somme des deux capacités, pas l'augmentation.",
+      "117 est la hausse en pourcentage, pas en MW.",
+      "C'est l'écart entre 2024 et l'objectif 2030 (5 128 − 3 019).",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "3019 - 1391"
+    },
+    {
+     "id": "n20261215-pe11-11",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Combien de mégawatts faut-il encore installer pour passer de 3 019 MW (2024) à l'objectif de 5 128 MW en 2030 ?",
+     "o": [
+      "2 109 MW",
+      "1 628 MW",
+      "8 147 MW",
+      "3 019 MW"
+     ],
+     "a": 0,
+     "e": "Écart à combler = 5 128 − 3 019 = 2 109 MW, à installer en six ans, d'où l'appel aux investissements privés.",
+     "ed": [
+      null,
+      "C'est la hausse réalisée entre 2011 et 2024.",
+      "C'est la somme des deux valeurs.",
+      "C'est la capacité actuelle, pas ce qui manque."
+     ],
+     "verif": "calcul",
+     "calc": "5128 - 3019"
+    },
+    {
+     "id": "n20261215-pe11-12",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Une centrale de 44 MW fonctionne à pleine puissance pendant 24 heures. Quelle énergie produit-elle ?",
+     "o": [
+      "68 MWh",
+      "1 056 MW",
+      "1 056 MWh",
+      "1,83 MWh"
+     ],
+     "a": 2,
+     "e": "Énergie = puissance × durée = 44 MW × 24 h = 1 056 MWh. On multiplie des MW par des heures pour obtenir des MWh.",
+     "ed": [
+      "On a additionné 44 et 24 au lieu de multiplier.",
+      "Le résultat est une énergie, en MWh, pas une puissance en MW.",
+      null,
+      "On a divisé 44 par 24 au lieu de multiplier."
+     ],
+     "verif": "calcul",
+     "calc": "44 * 24"
+    },
+    {
+     "id": "n20261215-pe11-13",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Une usine de broyage a une capacité de 80 000 tonnes et broie 60 000 tonnes dans l'année. Quel est son taux d'utilisation ?",
+     "o": [
+      "133 %",
+      "25 %",
+      "75 %",
+      "60 %"
+     ],
+     "a": 2,
+     "e": "Taux d'utilisation = quantité broyée ÷ capacité × 100 = 60 000 ÷ 80 000 × 100 = 75 % ; 20 000 tonnes de capacité restent inutilisées.",
+     "ed": [
+      "C'est le rapport inverse (capacité ÷ quantité) ; un taux d'utilisation ne dépasse pas 100 %.",
+      "C'est la part de capacité inutilisée.",
+      null,
+      "On a confondu la quantité en milliers de tonnes avec un pourcentage."
+     ],
+     "verif": "calcul",
+     "calc": "60000 / 80000 * 100"
+    },
+    {
+     "id": "n20261215-pe11-14",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Un pays produit 900 000 tonnes de noix et en transforme 270 000 sur place. Quel est son taux de transformation locale ?",
+     "o": [
+      "30 %",
+      "70 %",
+      "333 %",
+      "27 %"
+     ],
+     "a": 0,
+     "e": "Taux de transformation = quantité transformée ÷ production × 100 = 270 000 ÷ 900 000 × 100 = 30 %.",
+     "ed": [
+      null,
+      "C'est la part exportée brute, pas la part transformée.",
+      "C'est le rapport inverse, sans signification ici.",
+      "On a confondu 270 000 tonnes avec un pourcentage."
+     ],
+     "verif": "calcul",
+     "calc": "270000 / 900000 * 100"
+    },
+    {
+     "id": "n20261215-pe11-15",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "En 2023-2024, l'industrie ivoirienne du cacao avait une capacité de broyage de 972 040 tonnes et a broyé 739 027 tonnes. Quelle conclusion est juste ?",
+     "o": [
+      "Le pays a broyé plus que sa capacité",
+      "Le taux de transformation est de 100 %",
+      "La capacité installée et la quantité broyée sont la même chose",
+      "Une partie de la capacité installée n'a pas été utilisée"
+     ],
+     "a": 3,
+     "e": "Capacité et quantité broyée diffèrent : 972 040 − 739 027 = 233 013 tonnes de capacité non utilisée. La capacité n'est pas la production.",
+     "ed": [
+      "739 027 est inférieur à 972 040.",
+      "Le taux de transformation 2023-2024 est de 42,0 %.",
+      "Ce sont deux mesures différentes, comme le montrent les chiffres.",
+      null
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Agroalimentaire",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/agroalimentaire.html"
+     }
+    },
+    {
+     "id": "n20261215-pe11-16",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "La Banque mondiale indique un taux de desserte de 71 % en 2024 ; la Direction générale de l'Économie, un taux d'accès de 98,6 %. Comment l'utiliser dans une copie ?",
+     "o": [
+      "Faire la moyenne des deux chiffres",
+      "Préciser l'indicateur et la source, car ce sont deux mesures différentes",
+      "Conclure que l'une des sources ment",
+      "Choisir le chiffre le plus favorable sans le dire"
+     ],
+     "a": 1,
+     "e": "Desserte et accès sont deux indicateurs distincts : la bonne pratique est de nommer l'indicateur et la source de chaque chiffre, sans conclure à une contradiction.",
+     "ed": [
+      "On ne moyenne pas deux indicateurs différents.",
+      null,
+      "Rien ne permet de le dire : les indicateurs diffèrent.",
+      "C'est une faute de méthode : la source doit être citée."
+     ],
+     "src": {
+      "t": "Banque mondiale, blog Africa Can (2 juin 2025) – La Côte d'Ivoire accueille les investissements privés pour son programme énergétique",
+      "u": "https://blogs.worldbank.org/fr/africacan/la-cote-ivoire-accueille-les-investissements-prives-pour-son-ambitieux-programme-energetique"
+     }
+    },
+    {
+     "id": "n20261215-pe11-17",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Parmi ces centrales électriques ivoiriennes recensées en 2024, laquelle est une centrale solaire ?",
+     "o": [
+      "Soubré",
+      "Boundiali",
+      "Kossou",
+      "Buyo"
+     ],
+     "a": 1,
+     "e": "La DGE recense en 2024 huit barrages hydroélectriques (dont Soubré, Kossou et Buyo), six centrales thermiques et une seule centrale solaire, à Boundiali.",
+     "ed": [
+      "Soubré est un barrage hydroélectrique.",
+      null,
+      "Kossou est un barrage hydroélectrique.",
+      "Buyo est un barrage hydroélectrique."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Électricité",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/electricite.html"
+     }
+    },
+    {
+     "id": "n20261215-pe11-18",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Selon la Banque mondiale, combien d'emplois le projet d'appui à la transformation du cajou a-t-il créés, et quelle part en occupent les femmes ?",
+     "o": [
+      "1 200 emplois, dont 10 % de femmes",
+      "344 028 emplois",
+      "18 321 emplois, tous occupés par des hommes",
+      "18 321 emplois, dont 66 % occupés par des femmes"
+     ],
+     "a": 3,
+     "e": "La Banque mondiale recense 18 321 emplois créés grâce au projet cajou, dont 66 % occupés par des femmes, dans trois zones agro-industrielles.",
+     "ed": [
+      "Ces chiffres ne correspondent pas aux résultats publiés.",
+      "344 028 est le tonnage de cajou transformé en 2024.",
+      "La majorité des emplois est occupée par des femmes.",
+      null
+     ],
+     "src": {
+      "t": "Banque mondiale – La transformation agricole ajoute de la valeur à la filière cajou ivoirienne (avril 2025)",
+      "u": "https://www.banquemondiale.org/fr/results/2025/04/15/agri-processing-adds-value-in-cote-d-ivoire-s-cashew-industry"
+     }
+    },
+    {
+     "id": "n20261215-pe11-19",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Selon le ministre chargé de l'Énergie (Banque mondiale, 2025), quelle part du parc électrique ivoirien est exploitée par le secteur privé ?",
+     "o": [
+      "Environ 65 %",
+      "0 %, tout est public",
+      "Environ 10 %",
+      "100 %"
+     ],
+     "a": 0,
+     "e": "Le ministre indique qu'environ 65 % du parc est exploité par le secteur privé ; le Pacte national de l'énergie vise aussi 2 milliards de dollars d'investissements privés.",
+     "ed": [
+      null,
+      "Le privé exploite la majorité du parc.",
+      "Ce chiffre est très inférieur à celui cité par le ministre.",
+      "Le chiffre cité est d'environ 65 %, pas la totalité."
+     ],
+     "src": {
+      "t": "Banque mondiale, blog Africa Can (2 juin 2025) – La Côte d'Ivoire accueille les investissements privés pour son programme énergétique",
+      "u": "https://blogs.worldbank.org/fr/africacan/la-cote-ivoire-accueille-les-investissements-prives-pour-son-ambitieux-programme-energetique"
+     }
+    },
+    {
+     "id": "n20261215-pe11-20",
+     "m": "pes",
+     "tag": "niv-pe11",
+     "q": "Quel argument constitue une LIMITE de la stratégie d'industrialisation ivoirienne d'après les chiffres de 2024 ?",
+     "o": [
+      "L'absence totale de barrages hydroélectriques",
+      "Le recul de la transformation du cajou depuis 2014",
+      "La forte dépendance au thermique (75,13 % de l'électricité)",
+      "La baisse de la capacité installée depuis 2011"
+     ],
+     "a": 2,
+     "e": "En 2024, 75,13 % de l'électricité est thermique : le coût de l'énergie dépend du combustible, d'où l'objectif de 45 % de renouvelable en 2030.",
+     "ed": [
+      "Le pays compte huit barrages en 2024.",
+      "Le taux est passé de 6,7 % à 36,4 % : il a progressé.",
+      null,
+      "La capacité a plus que doublé, de 1 391 à 3 019 MW."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Électricité",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/electricite.html"
+     }
+    },
+    {
+     "id": "n20261215-dc11-01",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Quel âge minimum le Code électoral exige-t-il d'un candidat à l'élection présidentielle ?",
+     "o": [
+      "18 ans",
+      "35 ans",
+      "25 ans",
+      "40 ans"
+     ],
+     "a": 1,
+     "e": "L'article 43 du Code électoral (ordonnance n° 2020-356) exige que le candidat soit âgé de trente-cinq ans au moins (« 35 – 5 – 1 – 6 »).",
+     "ed": [
+      "18 ans est l'âge pour être électeur, pas candidat à la présidence.",
+      null,
+      "25 ans est l'âge minimum pour être candidat aux législatives.",
+      "Le Code fixe trente-cinq ans, pas quarante."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-02",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Quel est le montant du cautionnement exigé d'un candidat à l'élection présidentielle ?",
+     "o": [
+      "Cinq millions de francs CFA",
+      "Cent millions de francs CFA",
+      "Aucun cautionnement n'est exigé",
+      "Cinquante millions de francs CFA"
+     ],
+     "a": 3,
+     "e": "L'article 55 du Code électoral dispose : « Le cautionnement est fixé à cinquante millions de francs. »",
+     "ed": [
+      "Le montant est dix fois plus élevé.",
+      "Le Code fixe cinquante millions, pas cent.",
+      "L'article 55 impose bien un cautionnement.",
+      null
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-03",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Quel organe arrête et publie la liste définitive des candidats à l'élection présidentielle ?",
+     "o": [
+      "Le Conseil constitutionnel",
+      "La commission chargée des élections",
+      "Le ministère de l'Intérieur",
+      "L'Assemblée nationale"
+     ],
+     "a": 0,
+     "e": "Selon l'article 56 du Code électoral, le Conseil constitutionnel arrête et publie la liste définitive des candidats quarante-cinq jours avant le premier tour.",
+     "ed": [
+      null,
+      "Elle reçoit les candidatures et les transmet au Conseil constitutionnel, qui arrête la liste.",
+      "Le ministère n'arrête pas la liste des candidats à la présidentielle.",
+      "Le Parlement n'intervient pas dans la liste des candidats."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-04",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Pour combien de temps les députés sont-ils élus, et combien de fois peuvent-ils être réélus ?",
+     "o": [
+      "Cinq ans, une seule réélection",
+      "Sept ans, sans réélection",
+      "Cinq ans, et ils sont rééligibles sans limitation",
+      "Quatre ans, deux réélections au plus"
+     ],
+     "a": 2,
+     "e": "L'article 67 du Code électoral dispose : « Les députés sont élus pour cinq ans. Ils sont rééligibles. » Aucune limite n'est fixée, contrairement au Président.",
+     "ed": [
+      "La limite d'une réélection vise le Président, pas les députés.",
+      "Le mandat est de cinq ans et renouvelable.",
+      null,
+      "Le Code fixe cinq ans, sans limite de réélection."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-05",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Selon la loi n° 93-668 du 9 août 1993, qu'est-ce qu'un parti politique ?",
+     "o": [
+      "Un service public chargé d'organiser les élections",
+      "Une personne morale de droit public créée par décret",
+      "Une association de personnes physiques qui adhèrent aux mêmes idéaux politiques",
+      "Une société commerciale à but lucratif"
+     ],
+     "a": 2,
+     "e": "L'article 1er de la loi n° 93-668 définit le parti politique comme une association de personnes physiques qui adhèrent aux mêmes idéaux politiques.",
+     "ed": [
+      "L'organisation des élections relève de la commission électorale.",
+      "Les partis sont des personnes morales de droit privé qui se créent librement (article 2).",
+      null,
+      "Un parti est une association, pas une société commerciale."
+     ],
+     "src": {
+      "t": "Loi d'ici – Loi n° 93-668 du 9 août 1993 relative aux partis et groupements politiques, titre premier : principes généraux",
+      "u": "https://loidici.biz/2018/09/15/titre-premier-principes-generaux/"
+     }
+    },
+    {
+     "id": "n20261215-dc11-06",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Auprès de quelle autorité un parti politique fait-il sa déclaration préalable ?",
+     "o": [
+      "Le ministère chargé de l'Intérieur, contre récépissé",
+      "Le Conseil constitutionnel",
+      "La commission électorale",
+      "Le greffe du tribunal de commerce"
+     ],
+     "a": 0,
+     "e": "L'article 11 de la loi n° 93-668 impose une déclaration préalable au ministère chargé de l'Intérieur, contre récépissé ; le ministre a trois mois pour vérifier le dossier.",
+     "ed": [
+      null,
+      "Le Conseil constitutionnel ne reçoit pas les déclarations de partis.",
+      "La commission n'enregistre pas la création des partis.",
+      "Un parti n'est pas une société commerciale."
+     ],
+     "src": {
+      "t": "Loi d'ici – Loi n° 93-668, titre II : les formalités",
+      "u": "https://loidici.biz/2018/09/15/titre-ii-les-formalites/"
+     }
+    },
+    {
+     "id": "n20261215-dc11-07",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Dans quel délai la commission chargée des élections doit-elle proclamer les résultats provisoires de l'élection présidentielle ?",
+     "o": [
+      "Dans les vingt-quatre heures",
+      "Dans les trente jours",
+      "Dans les quarante-cinq jours",
+      "Au plus tard dans les cinq jours qui suivent la clôture du scrutin"
+     ],
+     "a": 3,
+     "e": "L'article 59 du Code électoral prévoit la proclamation des résultats provisoires au plus tard dans les cinq jours qui suivent la clôture du scrutin.",
+     "ed": [
+      "24 heures est le délai de décision du Conseil dans les circonstances graves (article 47).",
+      "Le Code fixe cinq jours.",
+      "45 jours est le délai du nouveau scrutin après une annulation.",
+      null
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-08",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "M. Ouattara, 38 ans, de nationalité ivoirienne et burkinabè, né d'une mère ivoirienne d'origine, veut être candidat à la présidence. Que lui manque-t-il ?",
+     "o": [
+      "Avoir au moins 40 ans",
+      "Être exclusivement de nationalité ivoirienne",
+      "Être né d'un père ivoirien d'origine",
+      "Être député sortant"
+     ],
+     "a": 1,
+     "e": "L'article 43 exige que le candidat soit « exclusivement de nationalité ivoirienne » : la double nationalité fait obstacle à la candidature, même si l'âge et la filiation sont remplis.",
+     "ed": [
+      "L'âge minimum est trente-cinq ans ; 38 ans suffit.",
+      null,
+      "L'article 43 dit « de père ou de mère » : une mère ivoirienne d'origine suffit.",
+      "Aucune fonction antérieure n'est exigée."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-09",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Un candidat à la présidentielle obtient 4,2 % des suffrages exprimés. Que devient son cautionnement ?",
+     "o": [
+      "Il lui est intégralement restitué",
+      "Il reste acquis à l'État",
+      "Il est restitué à moitié",
+      "Il est versé à son parti"
+     ],
+     "a": 1,
+     "e": "L'article 24 ne restitue le cautionnement qu'en cas de rejet du dossier ou si le candidat obtient au moins 5 % des suffrages exprimés ; avec 4,2 %, il reste acquis à l'État.",
+     "ed": [
+      "Il faudrait au moins 5 % des suffrages exprimés.",
+      null,
+      "Le Code ne prévoit pas de restitution partielle.",
+      "Le cautionnement non restitué revient à l'État."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-10",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Une candidate réunit des parrains représentant 1 % de l'électorat local dans 60 % des districts autonomes et régions. La condition de parrainage est-elle remplie ?",
+     "o": [
+      "Non, il faut 1 % dans 100 % des districts et régions",
+      "Non, il faut 5 % de l'électorat national",
+      "Non, les parrainages ont été supprimés",
+      "Oui, car 60 % dépasse le seuil de 50 % des districts et régions"
+     ],
+     "a": 3,
+     "e": "L'article 51 exige 1 % de l'électorat local dans au moins 50 % des districts autonomes et régions ; 60 % est supérieur à ce seuil.",
+     "ed": [
+      "Le Code exige au moins 50 %, pas la totalité.",
+      "5 % est le seuil de remboursement du cautionnement.",
+      "L'article 51 prévoit bien des parrainages.",
+      null
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-11",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Le scrutin présidentiel est prévu le 31 octobre. Jusqu'à quelle date au plus tard le Conseil constitutionnel doit-il publier la liste définitive des candidats ?",
+     "o": [
+      "Le 16 septembre",
+      "Le 31 août",
+      "Le 1er septembre",
+      "Le 26 octobre"
+     ],
+     "a": 0,
+     "e": "L'article 56 impose la publication quarante-cinq jours avant le premier tour : 31 octobre moins 45 jours. On remonte 31 jours d'octobre jusqu'au 30 septembre, puis 14 jours : le 16 septembre.",
+     "ed": [
+      null,
+      "Ce serait soixante et un jours avant, pas quarante-cinq.",
+      "Ce serait soixante jours avant : c'est le délai de réception des candidatures.",
+      "Ce serait cinq jours avant, bien trop tard."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-12",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Un candidat battu veut contester les résultats provisoires de l'élection présidentielle. Quel organe saisit-il, et dans quel délai ?",
+     "o": [
+      "La Cour suprême, dans les trente jours",
+      "La commission électorale, dans les sept jours",
+      "Le Conseil constitutionnel, dans les cinq jours qui suivent la proclamation des résultats provisoires",
+      "Le tribunal de première instance, dans les quinze jours"
+     ],
+     "a": 2,
+     "e": "L'article 60 du Code électoral ouvre une requête devant le Conseil constitutionnel dans les cinq jours qui suivent la proclamation des résultats provisoires ; le Conseil statue en sept jours.",
+     "ed": [
+      "La Cour suprême n'est pas juge de l'élection présidentielle.",
+      "La commission n'est pas juge du contentieux ; sept jours est le délai de décision du Conseil.",
+      null,
+      "Le contentieux présidentiel relève du Conseil constitutionnel."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-13",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Une fonctionnaire a démissionné il y a sept mois pour se présenter à l'élection présidentielle. L'article 50 du Code électoral lui fait-il obstacle ?",
+     "o": [
+      "Oui, un ancien fonctionnaire ne peut jamais être candidat",
+      "Oui, le délai est d'un an",
+      "Non, le délai de six mois après la cessation des fonctions est écoulé",
+      "Oui, elle doit attendre deux ans"
+     ],
+     "a": 2,
+     "e": "L'article 50 interdit la candidature des fonctionnaires pendant leurs fonctions et pendant les six mois qui suivent leur cessation ; sept mois après, l'interdiction est levée.",
+     "ed": [
+      "L'interdiction est limitée à la durée des fonctions plus six mois.",
+      "Le Code fixe six mois, pas un an.",
+      null,
+      "Le Code fixe six mois."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-14",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Un groupe veut fonder le « Rassemblement des chrétiens de l'Indénié » comme parti politique. Que prévoit la loi n° 93-668 ?",
+     "o": [
+      "Le parti ne peut pas s'identifier à une religion ni à une région",
+      "C'est possible si le parti compte au moins mille membres",
+      "C'est possible avec l'accord du préfet de région",
+      "C'est possible car les partis se créent librement, sans aucune limite"
+     ],
+     "a": 0,
+     "e": "L'article 4 de la loi n° 93-668 interdit aux partis de s'identifier à une race, une ethnie, un sexe, une religion, une secte, une langue, une profession ou une région.",
+     "ed": [
+      null,
+      "Aucun effectif ne lève l'interdiction de l'article 4.",
+      "Le préfet ne peut pas déroger à la loi.",
+      "La liberté de création (article 2) s'exerce dans les limites de l'article 4."
+     ],
+     "src": {
+      "t": "Loi d'ici – Loi n° 93-668 du 9 août 1993 relative aux partis et groupements politiques, titre premier : principes généraux",
+      "u": "https://loidici.biz/2018/09/15/titre-premier-principes-generaux/"
+     }
+    },
+    {
+     "id": "n20261215-dc11-15",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Le ministre de l'Intérieur estime qu'un parti viole la loi n° 93-668 et veut le dissoudre par arrêté. Le peut-il ?",
+     "o": [
+      "Oui, par simple arrêté ministériel",
+      "Oui, après avis de la commission électorale",
+      "Oui, si le Parlement vote une résolution",
+      "Non, la dissolution pour violation de la loi ne peut intervenir que par voie judiciaire"
+     ],
+     "a": 3,
+     "e": "L'article 26 de la loi n° 93-668 dispose que la dissolution pour violation de ses dispositions ne peut intervenir que par voie judiciaire : seul un juge peut la prononcer.",
+     "ed": [
+      "L'article 26 réserve cette dissolution au juge.",
+      "La commission n'a aucun rôle dans la dissolution des partis.",
+      "Une résolution parlementaire ne remplace pas la décision judiciaire.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Loi n° 93-668, titre V : dissolution",
+      "u": "https://loidici.biz/2018/09/15/titre-v-dissolution/"
+     }
+    },
+    {
+     "id": "n20261215-dc11-16",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Le Conseil constitutionnel annule l'élection présidentielle pour irrégularités graves. Dans quel délai maximal doit se tenir le nouveau scrutin ?",
+     "o": [
+      "Cinq jours",
+      "Quarante-cinq jours au plus tard après la décision",
+      "Six mois",
+      "Un an"
+     ],
+     "a": 1,
+     "e": "L'article 64 du Code électoral prévoit qu'en cas d'annulation, un nouveau scrutin a lieu au plus tard quarante-cinq jours après la décision du Conseil constitutionnel.",
+     "ed": [
+      "Cinq jours est le délai de proclamation provisoire ou de recours.",
+      null,
+      "Le Code fixe quarante-cinq jours.",
+      "Le Code fixe quarante-cinq jours."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-17",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Laquelle de ces affirmations sur les législatives est FAUSSE ?",
+     "o": [
+      "Le candidat doit avoir au moins 25 ans",
+      "Les députés sont élus au scrutin proportionnel à deux tours",
+      "Un électeur ivoirien peut se présenter dans la circonscription de son choix",
+      "Les députés sont rééligibles"
+     ],
+     "a": 1,
+     "e": "L'article 68 du Code électoral prévoit le suffrage universel direct et le scrutin majoritaire à un tour, uninominal ou de liste majoritaire bloquée : ni proportionnelle ni second tour.",
+     "ed": [
+      "C'est exact (article 71).",
+      null,
+      "C'est exact (article 70).",
+      "C'est exact (article 67)."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-18",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Pour les élections législatives, qui établit et publie la liste définitive des candidats ?",
+     "o": [
+      "Le Conseil constitutionnel, comme pour la présidentielle",
+      "Le Président de l'Assemblée nationale sortante",
+      "Le ministère de la Justice",
+      "La Commission électorale indépendante, le Conseil constitutionnel n'intervenant qu'en cas de contestation"
+     ],
+     "a": 3,
+     "e": "Pour les législatives, la CEI établit et publie la liste définitive ; le Conseil constitutionnel n'intervient qu'en cas de contentieux, à la différence de la présidentielle.",
+     "ed": [
+      "C'est justement la différence : pour les législatives, la CEI publie la liste.",
+      "Il n'a aucun rôle dans la liste des candidats.",
+      "Le ministère n'établit pas les listes de candidats.",
+      null
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin), 3 décembre 2025 – Candidatures et contentieux aux législatives : le rôle du juge constitutionnel",
+      "u": "https://fr.allafrica.com/stories/202512030381.html"
+     }
+    },
+    {
+     "id": "n20261215-dc11-19",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Un candidat dépose sa candidature présidentielle cinquante jours avant le scrutin. Est-elle recevable ?",
+     "o": [
+      "Non, la réception des candidatures expire soixante jours avant le scrutin",
+      "Oui, le délai est de quarante-cinq jours",
+      "Oui, les candidatures sont reçues jusqu'à la veille du scrutin",
+      "Oui, si le Conseil constitutionnel l'accepte à titre exceptionnel"
+     ],
+     "a": 0,
+     "e": "L'article 52 du Code électoral dispose que le délai de réception des candidatures expire soixante jours avant le scrutin : à cinquante jours, il est trop tard.",
+     "ed": [
+      null,
+      "Quarante-cinq jours est le délai de publication de la liste définitive, pas de dépôt.",
+      "Le Code fixe une limite de soixante jours.",
+      "Le Code ne prévoit pas une telle dérogation."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-dc11-20",
+     "m": "dc",
+     "tag": "niv-dc11",
+     "q": "Quelle pièce ne figure PAS parmi celles exigées du candidat à la présidentielle par l'article 54 du Code électoral ?",
+     "o": [
+      "Un extrait du casier judiciaire",
+      "Une attestation de régularité fiscale",
+      "Un diplôme universitaire",
+      "Le reçu du cautionnement"
+     ],
+     "a": 2,
+     "e": "L'article 54 exige notamment un certificat de nationalité, un extrait du casier judiciaire, une attestation de régularité fiscale et le reçu du cautionnement ; aucun diplôme n'est requis.",
+     "ed": [
+      "Cette pièce est bien exigée.",
+      "Cette pièce est bien exigée.",
+      null,
+      "Cette pièce est bien exigée."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+      "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+     }
+    },
+    {
+     "id": "n20261215-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville la Convention interaméricaine contre la corruption, première convention internationale sur le sujet, a-t-elle été signée le 29 mars 1996 ?",
+     "o": [
+      "Mérida",
+      "Caracas",
+      "Bogota",
+      "Maputo"
+     ],
+     "a": 1,
+     "e": "La Convention interaméricaine contre la corruption a été signée à Caracas (Venezuela) le 29 mars 1996, dans le cadre de l'Organisation des États américains ; elle est entrée en vigueur le 6 mars 1997.",
+     "ed": [
+      "Mérida a accueilli en 2003 la signature de la convention des Nations unies.",
+      null,
+      "La convention de 1996 n'a pas été signée à Bogota.",
+      "Maputo est le lieu d'adoption de la convention africaine de 2003."
+     ],
+     "src": {
+      "t": "Wikipedia – Inter-American Convention Against Corruption",
+      "u": "https://en.wikipedia.org/wiki/Inter-American_Convention_Against_Corruption"
+     }
+    },
+    {
+     "id": "n20261215-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quelle organisation a créé en 1999 le GRECO (Groupe d'États contre la corruption) ?",
+     "o": [
+      "L'Union africaine",
+      "L'OCDE",
+      "L'Organisation des États américains",
+      "Le Conseil de l'Europe"
+     ],
+     "a": 3,
+     "e": "Le GRECO a été créé en 1999 par le Conseil de l'Europe pour veiller, par l'évaluation mutuelle entre États, au respect de ses normes anticorruption.",
+     "ed": [
+      "L'Union africaine a sa propre convention anticorruption (2003), mais n'a pas créé le GRECO.",
+      "Le GRECO n'est pas un organe de l'OCDE.",
+      "L'OEA a adopté la convention de Caracas, pas le GRECO.",
+      null
+     ],
+     "src": {
+      "t": "Conseil de l'Europe – Qu'est-ce que le GRECO ?",
+      "u": "https://www.coe.int/fr/web/greco/about-greco/what-is-greco"
+     }
+    },
+    {
+     "id": "n20261215-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville mexicaine la Convention des Nations unies contre la corruption a-t-elle été ouverte à la signature, du 9 au 11 décembre 2003 ?",
+     "o": [
+      "Mérida",
+      "Mexico",
+      "Monterrey",
+      "Cancún"
+     ],
+     "a": 0,
+     "e": "Adoptée par l'Assemblée générale le 31 octobre 2003 (résolution 58/4), la convention a été ouverte à la signature lors de la conférence de Mérida (Mexique), du 9 au 11 décembre 2003.",
+     "ed": [
+      null,
+      "La conférence de signature ne s'est pas tenue dans la capitale, mais à Mérida.",
+      "La convention n'a pas été ouverte à la signature à Monterrey, mais à Mérida.",
+      "La convention n'a pas été ouverte à la signature à Cancún."
+     ],
+     "src": {
+      "t": "Nations unies, Audiovisual Library of International Law – Convention des Nations unies contre la corruption",
+      "u": "https://legal.un.org/avl/ha/uncc/uncc.html"
+     }
+    },
+    {
+     "id": "n20261215-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "À quelle date la Convention de l'Union africaine sur la prévention et la lutte contre la corruption est-elle entrée en vigueur ?",
+     "o": [
+      "Le 14 décembre 2005",
+      "Le 1er janvier 1995",
+      "Le 5 août 2006",
+      "Le 1er juillet 2003"
+     ],
+     "a": 2,
+     "e": "Selon l'Union africaine, la convention adoptée en juillet 2003 est entrée en vigueur le 5 août 2006.",
+     "ed": [
+      "C'est l'entrée en vigueur de la convention des Nations unies.",
+      "Ce n'est pas la date d'entrée en vigueur de la convention africaine, qui date de 2006.",
+      null,
+      "C'est la date d'adoption indiquée par l'UA, pas celle de l'entrée en vigueur."
+     ],
+     "src": {
+      "t": "Union africaine – Convention sur la prévention et la lutte contre la corruption",
+      "u": "https://au.int/sw/treaties/african-union-convention-preventing-and-combating-corruption"
+     }
+    },
+    {
+     "id": "n20261215-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Le Grand barrage de la Renaissance, inauguré le 9 septembre 2025 en Éthiopie, est construit sur quel fleuve ?",
+     "o": [
+      "Le Congo",
+      "Le Niger",
+      "Le Nil bleu",
+      "Le Zambèze"
+     ],
+     "a": 2,
+     "e": "Le Grand barrage de la Renaissance (GERD), inauguré le 9 septembre 2025, est construit sur le Nil bleu ; sa capacité annoncée est de 5 150 mégawatts.",
+     "ed": [
+      "Le Congo coule en Afrique centrale, pas en Éthiopie.",
+      "Le Niger traverse l'Afrique de l'Ouest.",
+      null,
+      "Le Zambèze coule en Afrique australe."
+     ],
+     "src": {
+      "t": "APA News – L'Éthiopie inaugure le Grand barrage de la Renaissance (9 septembre 2025)",
+      "u": "https://fr.apanews.net/news/lethiopie-inaugure-le-grand-barrage-de-la-renaissance/"
+     }
+    },
+    {
+     "id": "n20261215-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Sur quel fleuve a été construit le barrage chinois des Trois-Gorges ?",
+     "o": [
+      "Le Yangzi Jiang (fleuve Bleu)",
+      "Le fleuve Jaune (Huang He)",
+      "Le Mékong",
+      "Le Gange"
+     ],
+     "a": 0,
+     "e": "Le barrage des Trois-Gorges est construit sur le Yangzi Jiang, aussi appelé fleuve Bleu, près de Yichang, dans la province du Hubei ; son inauguration officielle date de 2006.",
+     "ed": [
+      null,
+      "Le fleuve Jaune est l'autre grand fleuve chinois, mais le barrage n'y est pas construit.",
+      "Le Mékong n'accueille pas le barrage des Trois-Gorges.",
+      "Le Gange coule en Inde et au Bangladesh."
+     ],
+     "src": {
+      "t": "Larousse – Barrage des Trois-Gorges",
+      "u": "https://www.larousse.fr/encyclopedie/divers/barrage_des_Trois-Gorges/103161"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261215so10",
+     "niv": "so10",
+     "m": "sog",
+     "titre": "Thèmes : éthique, gouvernance, lutte contre la corruption — définitions, repères vérifiés et débats",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir sans confusion éthique, morale, déontologie, gouvernance et corruption, et les illustrer chacune par plusieurs exemples concrets.",
+      "= Vous saurez aussi citer des repères exacts et datés (indice de perception de la corruption, HABG, conventions internationales) et bâtir une discussion nuancée sur la moralisation de la vie publique.",
+      "## Ce que demande l'épreuve",
+      "En culture générale (SOG), on vous donne une assertion à commenter et à discuter. L'éthique et la gouvernance font partie des thèmes relevés dans les sujets de l'ENA. Le correcteur attend trois choses : des termes définis dès l'introduction, des exemples exacts et datés, et une discussion qui ne se contente pas de condamner la corruption.",
+      "! Piège habituel : écrire « tout le monde est corrompu » ou avancer un chiffre approximatif. Une généralisation ou un chiffre faux coûte plus cher qu'un exemple absent. Autre piège : présenter l'indice de Transparency International comme une mesure de la corruption réelle, alors qu'il mesure une perception.",
+      "## La méthode pas à pas",
+      "- 1. Définissez les mots clés de l'assertion (éthique, gouvernance, corruption) en une phrase chacun.",
+      "- 2. Situez le niveau du problème : l'individu (l'agent), l'institution (le service), l'État, la coopération internationale.",
+      "- 3. Choisissez trois repères : un chiffre (l'IPC), un texte national (l'ordonnance sur la HABG), un texte international (la Convention des Nations unies).",
+      "- 4. Construisez la tension : la loi et la sanction suffisent-elles, ou faut-il aussi la prévention, la transparence et l'éducation ?",
+      "- 5. Concluez par une réponse nette, puis une ouverture (le rôle du citoyen, du numérique, de la presse).",
+      "> Méthode du jour, les exemples concrets multiples : n'apprenez jamais une définition seule. Associez-lui au moins deux exemples variés, puis dites à voix haute en quoi chacun illustre la définition. Rawson, Thomas et Jacoby (Educational Psychology Review, 2015) ont comparé l'étude de définitions suivies d'exemples à l'étude des seules définitions : le groupe « exemples » a mieux classé de nouveaux cas, avec des effets de 0,74 à 1,67 écart-type. L'ordre (exemple avant ou après la définition) changeait peu ; mélanger les exemples de notions différentes aidait. Dans cette leçon, chaque notion est donc suivie de plusieurs cas à classer."
+     ],
+     "fond": [
+      "## Notion 1 : morale, éthique, déontologie",
+      "Définitions de travail. La morale est l'ensemble des règles du bien et du mal admises dans une société. L'éthique est la réflexion personnelle sur la bonne manière d'agir dans une situation donnée, surtout quand plusieurs valeurs s'opposent. La déontologie est l'ensemble des devoirs propres à une profession (médecin, magistrat, fonctionnaire), souvent écrits dans un code.",
+      "Pourquoi distinguer ? Parce que les sujets jouent sur ces nuances. Un agent peut respecter sa déontologie (il applique la procédure) et se poser une question éthique (la procédure est-elle juste dans ce cas ?).",
+      "Le sociologue allemand Max Weber, dans une conférence de 1919 publiée dans Le Savant et le Politique, oppose deux attitudes. L'éthique de conviction : agir selon ses principes, quelles qu'en soient les conséquences. L'éthique de responsabilité : agir en fonction des conséquences prévisibles de ses actes et les assumer. Weber ne les présente pas comme strictement exclusives.",
+      "> Pour retenir : « Conviction : les principes d'abord. Responsabilité : les conséquences d'abord. »",
+      "~ Exemple résolu : un directeur régional découvre que le fournisseur des tables-bancs d'écoles de Séguéla a livré du bois de mauvaise qualité. Étape 1 : réponse de conviction, rompre le contrat sur-le-champ, car le contrat n'est pas respecté. Étape 2 : réponse de responsabilité, mesurer la conséquence (des élèves sans tables pendant des mois), exiger le remplacement sous un délai court et préparer une nouvelle consultation. Étape 3 : dans une copie, montrez que les deux logiques se complètent : la règle fixe la limite, l'analyse des conséquences fixe la manière.",
+      "? Classez chaque attitude : (a) un journaliste refuse de révéler sa source, même sous la pression ; (b) un ministre retarde une hausse de tarif pour éviter une crise sociale ; (c) une infirmière refuse un cadeau d'un patient, par principe. || (a) et (c) relèvent de l'éthique de conviction : un principe guide l'acte quoi qu'il arrive. (b) relève de l'éthique de responsabilité : la décision découle des conséquences prévisibles. Notez que (c) est aussi une règle de déontologie si son code professionnel l'impose.",
+      "## Notion 2 : gouvernance et bonne gouvernance",
+      "Définition de travail : la gouvernance désigne la manière dont le pouvoir est exercé pour gérer les affaires et les ressources publiques. On parle de bonne gouvernance quand cette gestion est transparente (l'information est publiée), redevable (les responsables rendent des comptes), participative (les citoyens sont associés) et soumise au droit.",
+      "Pourquoi ce mot ? Il élargit le regard : la qualité d'une politique dépend non seulement du gouvernement, mais aussi des administrations, des collectivités, des contrôles et de la société civile.",
+      "! Piège : gouvernance n'est pas synonyme de gouvernement. Le gouvernement est une institution ; la gouvernance est une façon de gérer, qui concerne aussi une mairie, une entreprise publique ou une association.",
+      "~ Exemple résolu, deux cas à comparer : cas A, une commune affiche chaque trimestre ses recettes et ses dépenses devant la mairie et répond aux questions des habitants ; cas B, une autre commune vote un budget sans le publier. Point commun : les deux gèrent des fonds publics. Différence : A pratique la transparence et la redevabilité, B non. Conclusion : A illustre la bonne gouvernance.",
+      "## Notion 3 : mesurer la corruption sans se tromper",
+      "Règle : l'indice de perception de la corruption (IPC) de Transparency International classe les pays sur une échelle de 0 (très corrompu) à 100 (très intègre). La Côte d'Ivoire obtient 40 et la 87e place en 2023, puis 45 et la 69e place sur 180 en 2024 (gain de cinq points et de 18 places), puis 43 et la 76e place sur 182 dans l'IPC 2025, publié le 10 février 2026.",
+      "Pourquoi « perception » ? L'indice agrège des appréciations portées sur la corruption ; il ne compte pas des affaires jugées. C'est un thermomètre utile pour comparer et suivre une tendance, pas une preuve à lui seul.",
+      "> Pour retenir : « 40 – 45 – 43 » : la note ivoirienne de 2023, 2024 et 2025.",
+      "~ Exemple résolu : comment citer l'IPC dans une copie. Étape 1 : nommer l'indice et l'organisation. Étape 2 : donner l'année et la note exacte. Étape 3 : donner le sens de l'évolution. Résultat : « Selon Transparency International, la note de la Côte d'Ivoire est passée de 40 sur 100 en 2023 à 45 en 2024, avant de revenir à 43 dans l'IPC 2025 : des progrès réels mais fragiles. »",
+      "? Un candidat écrit : « L'IPC 2025 prouve que la corruption a augmenté en Côte d'Ivoire. » Corrigez. || L'IPC mesure une perception, pas des faits constatés : on peut dire que la corruption est perçue comme un peu plus forte (43 contre 45), non qu'elle a « augmenté ». Une baisse de deux points sur une seule année reste à replacer dans la tendance : la note de 2025 demeure supérieure à celle de 2023 (40).",
+      "## Notion 4 : les instruments de la lutte, du national à l'international",
+      "En Côte d'Ivoire, la Haute Autorité pour la Bonne Gouvernance (HABG) est régie par l'ordonnance n° 2013-661 du 20 septembre 2013. Selon son article 4, elle mène des investigations sur les pratiques de corruption, identifie les auteurs présumés, recueille les dénonciations et les plaintes, reçoit les déclarations de patrimoine des assujettis et saisit le procureur de la République. Elle ne juge pas : la condamnation appartient au juge.",
+      "Sur le plan international, la Convention des Nations unies contre la corruption (CNUCC) a été adoptée par l'Assemblée générale le 31 octobre 2003 (résolution 58/4), ouverte à la signature à Mérida (Mexique) du 9 au 11 décembre 2003, et elle est entrée en vigueur le 14 décembre 2005. Elle repose sur quatre piliers : prévention, incrimination et répression, coopération internationale, recouvrement des avoirs. La Côte d'Ivoire l'a signée le 10 décembre 2003 et ratifiée le 25 octobre 2012.",
+      "D'autres textes régionaux l'ont précédée : la Convention interaméricaine contre la corruption, signée à Caracas le 29 mars 1996 dans le cadre de l'Organisation des États américains, première convention internationale sur le sujet ; le Groupe d'États contre la corruption (GRECO), créé en 1999 par le Conseil de l'Europe ; la Convention de l'Union africaine adoptée à Maputo en juillet 2003 et entrée en vigueur le 5 août 2006.",
+      "> Pour retenir : « 96 – 99 – 03 – 05 » : Caracas, GRECO, Maputo et Mérida, entrée en vigueur de la CNUCC.",
+      "~ Exemple résolu : une usagère de Yamoussoukro dénonce à la HABG un agent qui exige de l'argent pour délivrer un acte. Étape 1 : la HABG recueille la dénonciation (article 4). Étape 2 : elle enquête et identifie l'auteur présumé. Étape 3 : elle saisit le procureur de la République. Étape 4 : seul le tribunal pourra condamner l'agent.",
+      "? « La HABG a condamné hier un directeur financier à cinq ans de prison. » Qu'y a-t-il d'inexact ? || La HABG ne prononce pas de condamnation. L'ordonnance n° 2013-661 lui confie des missions d'enquête, de réception des dénonciations et des déclarations de patrimoine, et de saisine du procureur de la République. La peine ne peut être prononcée que par une juridiction pénale.",
+      "## Notion 5 : construire le débat",
+      "Thèse 1 : la répression est indispensable. Sans sanction, la règle n'est pas crue ; les poursuites engagées après enquête montrent que nul n'est au-dessus de la loi. Thèse 2 : la répression ne suffit pas. Elle intervient après le dommage ; la prévention agit avant, par la transparence (publication des budgets), la simplification des procédures (moins de guichets, moins d'occasions de monnayer) et l'éducation civique. Synthèse : un dispositif efficace combine la règle, le contrôle, la sanction et l'exemplarité des responsables.",
+      "? Rédigez le plan d'un paragraphe sur l'idée : « La transparence est une arme contre la corruption. » || Idée : ce qui est publié peut être contrôlé. Explication : quand recettes, marchés et patrimoines sont connus, l'écart entre revenus et train de vie se voit, et chacun peut alerter. Exemple : la déclaration de patrimoine reçue par la HABG (ordonnance n° 2013-661). Limite pour la transition : publier ne suffit pas si personne n'exploite l'information."
+     ],
+     "retenir": [
+      "Éthique de conviction : agir selon ses principes ; éthique de responsabilité : agir selon les conséquences prévisibles (Max Weber, conférence de 1919).",
+      "Gouvernance n'est pas gouvernement : c'est la manière d'exercer le pouvoir et de gérer les ressources publiques.",
+      "L'IPC de Transparency International va de 0 (très corrompu) à 100 (très intègre) et mesure une perception.",
+      "Côte d'Ivoire à l'IPC : 40 (87e) en 2023, 45 (69e sur 180) en 2024, 43 (76e sur 182) en 2025.",
+      "La HABG, régie par l'ordonnance n° 2013-661 du 20 septembre 2013, enquête et saisit le procureur ; elle ne juge pas.",
+      "La CNUCC, adoptée le 31 octobre 2003, est en vigueur depuis le 14 décembre 2005 ; la Côte d'Ivoire l'a ratifiée le 25 octobre 2012.",
+      "Première convention internationale anticorruption : la Convention interaméricaine, signée à Caracas le 29 mars 1996.",
+      "La Convention de l'Union africaine contre la corruption, adoptée à Maputo en 2003, est entrée en vigueur le 5 août 2006."
+     ],
+     "exo": {
+      "tag": "niv-so10",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Transparency International – Côte d'Ivoire (IPC 2025)",
+       "u": "https://www.transparency.org/fr/countries/cote-divoire"
+      },
+      {
+       "t": "AIP – IPC 2024 : la Côte d'Ivoire progresse de cinq points et gagne 18 places",
+       "u": "https://www.aip.ci/aip-indice-de-perception-de-la-corruption-2024-la-cote-divoire-progresse-de-cinq-points-et-gagne-18-places/"
+      },
+      {
+       "t": "Afrique Sur 7 – IPC 2025 : rang de la Côte d'Ivoire et du Bénin",
+       "u": "https://www.afrique-sur7.fr/corruption-ipc-2025-rang-de-la-cote-divoire-et-du-benin"
+      },
+      {
+       "t": "Nations unies, Audiovisual Library of International Law – Convention des Nations unies contre la corruption",
+       "u": "https://legal.un.org/avl/ha/uncc/uncc.html"
+      },
+      {
+       "t": "Collection des traités des Nations unies – État de la Convention contre la corruption (XVIII-14)",
+       "u": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/xviii-14.fr.pdf"
+      },
+      {
+       "t": "Union africaine – Convention sur la prévention et la lutte contre la corruption",
+       "u": "https://au.int/sw/treaties/african-union-convention-preventing-and-combating-corruption"
+      },
+      {
+       "t": "Conseil de l'Europe – Qu'est-ce que le GRECO ?",
+       "u": "https://www.coe.int/fr/web/greco/about-greco/what-is-greco"
+      },
+      {
+       "t": "Wikipedia – Inter-American Convention Against Corruption",
+       "u": "https://en.wikipedia.org/wiki/Inter-American_Convention_Against_Corruption"
+      },
+      {
+       "t": "Loi d'ici – Ordonnance n° 2013-661, chapitre 2 : missions et attributions de la HABG",
+       "u": "https://loidici.biz/2025/06/24/chapitre-2-missions-et-attributions/lois-article-par-article/plus-de-textes-de-lois/72324/naty/"
+      },
+      {
+       "t": "Major Prépa – Éthique de conviction et éthique de responsabilité chez Weber",
+       "u": "https://major-prepa.com/culture-generale/ethique-conviction-ethique-responsabilite-weber/"
+      },
+      {
+       "t": "Rawson, Thomas et Jacoby, « The Power of Examples », Educational Psychology Review, 2015",
+       "u": "https://link.springer.com/doi/10.1007/s10648-014-9273-3"
+      },
+      {
+       "t": "The Learning Scientists – Concrete Examples (Weinstein et Smith)",
+       "u": "https://hopeacademy.org.uk/wp-content/uploads/2023/12/ConcreteExamples.pdf"
+      }
+     ]
+    },
+    {
+     "id": "L20261215pe11",
+     "niv": "pe11",
+     "m": "pes",
+     "titre": "Industrialisation, énergie et infrastructures : la transformation structurelle de l'économie ivoirienne",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir la transformation structurelle et la valeur ajoutée, calculer un taux de transformation locale et un taux de croissance, et lire correctement un indicateur énergétique.",
+      "= Vous saurez aussi citer des chiffres officiels récents sur le cacao, le cajou et l'électricité en Côte d'Ivoire, et discuter les conditions d'une industrialisation réussie.",
+      "## Ce que demande l'épreuve",
+      "En problèmes économiques et sociaux (PES), le sujet porte souvent sur une politique publique ivoirienne. Sur ce thème, on peut vous demander si la transformation locale des matières premières est la clé de l'émergence, ou si l'énergie est une condition de l'industrialisation. Le correcteur attend des définitions précises, des chiffres exacts avec leur année et leur source, et une discussion des limites.",
+      "! Piège habituel : confondre production et transformation, ou capacité installée et quantité réellement transformée. Autre piège : citer un taux sans dire de quel indicateur il s'agit.",
+      "## La méthode pas à pas",
+      "- 1. Définissez : industrialisation, transformation structurelle, valeur ajoutée.",
+      "- 2. Posez le diagnostic chiffré : ce qui est produit, ce qui est transformé sur place, ce que coûte et rapporte l'énergie.",
+      "- 3. Expliquez le mécanisme : transformer sur place retient la valeur ajoutée, crée des emplois et des recettes.",
+      "- 4. Énoncez les conditions : énergie abondante et bon marché, routes et ports, financement, compétences.",
+      "- 5. Discutez les limites : dépendance au thermique, prix mondiaux, compétitivité, et concluez par des propositions.",
+      "> Méthode du jour, les exemples concrets multiples : pour chaque concept économique, apprenez au moins deux exemples différents et dites ce qu'ils ont en commun. Rawson, Thomas et Jacoby (Educational Psychology Review, 2015) ont montré qu'étudier des définitions accompagnées d'exemples améliore nettement la capacité à reconnaître de nouveaux cas, par rapport à l'étude des seules définitions (effets de 0,74 à 1,67 écart-type). Ici, la notion de transformation locale est illustrée par le cacao et par le cajou, à comparer."
+     ],
+     "fond": [
+      "## Notion 1 : la transformation structurelle et la valeur ajoutée",
+      "Règle : pour l'Organisation internationale du travail (OIT), il y a transformation structurelle quand la production s'oriente vers des activités à plus forte valeur ajoutée et à plus forte productivité. L'industrialisation en est une voie : on passe de la vente de produits bruts à la fabrication de biens plus élaborés.",
+      "La valeur ajoutée d'une entreprise est la richesse qu'elle crée : valeur de sa production moins valeur des consommations intermédiaires (matières et services achetés pour produire).",
+      "Pourquoi est-ce central ? Un pays qui exporte ses fèves brutes laisse à l'étranger la valeur ajoutée du broyage, de la fabrication et des emplois qui vont avec.",
+      "> Pour retenir : « VA = Production − Consommations intermédiaires ». Transformer, c'est garder la VA chez soi.",
+      "~ Exemple résolu (chiffres fictifs) : une coopérative de Daloa achète 10 millions de FCFA de fèves et 2 millions d'énergie et d'emballages ; elle vend 18 millions de produits semi-finis. Étape 1 : consommations intermédiaires = 10 + 2 = 12 millions. Étape 2 : valeur ajoutée = 18 − 12 = 6 millions. Étape 3 : vérification, 12 + 6 = 18. Ces 6 millions paient les salaires, les impôts et le profit.",
+      "? Une unité de Bouaké vend pour 25 millions de FCFA d'amandes de cajou ; elle a acheté 15 millions de noix brutes et 3 millions d'électricité et de transport. Quelle est sa valeur ajoutée ? || Consommations intermédiaires : 15 + 3 = 18 millions. Valeur ajoutée : 25 − 18 = 7 millions de FCFA. Vérification : 18 + 7 = 25. Le piège serait de soustraire seulement les noix (25 − 15 = 10) en oubliant l'électricité et le transport.",
+      "## Notion 2 : transformer sur place, l'exemple du cacao et du cajou",
+      "Règle : le taux de transformation locale se calcule ainsi : quantité transformée sur place ÷ production × 100. Selon la Direction générale de l'Économie, la Côte d'Ivoire a broyé 739 027 tonnes de fèves de cacao en 2023-2024, pour un taux de transformation de 42,0 %, contre 28,6 % en 2016-2017 ; sa capacité installée de broyage est passée de 730 000 tonnes (2016-2017) à 972 040 tonnes (2023-2024). Pour le cajou, dont la Côte d'Ivoire est le premier producteur mondial, le taux de transformation atteint 36,4 % en 2024 (344 028 tonnes), contre 6,7 % en 2014. L'objectif public est d'atteindre au moins 50 % pour ces deux filières en 2030.",
+      "Pourquoi ces progrès ? Pour le cajou, la Banque mondiale décrit un projet qui a appuyé trois zones agro-industrielles (Bondoukou, Korhogo, Séguéla) et des pistes rurales ; elle compte 18 321 emplois créés, dont 66 % occupés par des femmes. La production brute de noix est passée de 380 000 tonnes en 2010 à 1,2 million de tonnes en 2023, environ 40 % de l'offre mondiale.",
+      "> Pour retenir : « Cacao 42, cajou 36, cible 50 en 2030. »",
+      "! Piège : capacité installée et quantité transformée ne sont pas la même chose. En 2023-2024, l'industrie du cacao pouvait broyer 972 040 tonnes, mais elle en a broyé 739 027 : une partie des usines tournait en dessous de sa capacité.",
+      "~ Exemple résolu, deux cas comparés : cas A, le cacao (42,0 % en 2023-2024) ; cas B, le cajou (36,4 % en 2024). Point commun : deux filières d'exportation où l'État pousse la transformation locale, avec la même cible de 50 % en 2030. Différence : le cajou partait de beaucoup plus bas (6,7 % en 2014), sa progression relative est donc plus forte.",
+      "? Une usine a une capacité de 50 000 tonnes et broie 35 000 tonnes dans l'année. Quel est son taux d'utilisation ? || Taux d'utilisation = quantité broyée ÷ capacité × 100 = 35 000 ÷ 50 000 × 100 = 70 %. Elle a donc 15 000 tonnes de capacité inutilisée. Ne confondez pas ce taux avec le taux de transformation, qui rapporte la quantité transformée à la production nationale.",
+      "## Notion 3 : l'énergie, condition de l'industrie",
+      "Règle : la capacité électrique installée de la Côte d'Ivoire est passée de 1 391 MW en 2011 à 3 019 MW en 2024. En 2024, la production atteint 13 919 GWh, dont 75,13 % d'origine thermique et 24,87 % renouvelable ; le pays compte huit barrages hydroélectriques (dont Kossou, Buyo, Soubré et Gribo-Popoli) et une centrale solaire à Boundiali. Il a exporté 730 GWh en 2024, notamment vers le Mali, le Burkina Faso et le Ghana. Selon le ministre chargé de l'Énergie (Banque mondiale, 2025), ce parc est le troisième d'Afrique de l'Ouest, après ceux du Nigeria et du Ghana. Les objectifs pour 2030 : 5 128 MW installés et un mix de 55 % thermique et 45 % renouvelable.",
+      "Pourquoi l'énergie compte-t-elle ? Une usine de broyage ou de transformation tourne avec de l'électricité : une coupure arrête la production, un courant cher réduit la compétitivité.",
+      "Le MW mesure une puissance ; le MWh ou le GWh mesure une énergie produite pendant un temps. Énergie = puissance × durée.",
+      "> Pour retenir : « Le MW, c'est le débit ; le MWh, c'est la quantité. »",
+      "~ Exemple résolu : quelle part de la production de 2024 a été exportée ? Étape 1 : exportations = 730 GWh. Étape 2 : production = 13 919 GWh. Étape 3 : 730 ÷ 13 919 × 100 ≈ 5,2 %. Conclusion : environ un vingtième de la production part à l'export.",
+      "? De combien de pour cent la capacité installée a-t-elle augmenté entre 2011 (1 391 MW) et 2024 (3 019 MW) ? || Variation = (3 019 − 1 391) ÷ 1 391 × 100 = 1 628 ÷ 1 391 × 100 ≈ 117 %. La capacité a donc plus que doublé. Vérification : 1 391 × 2,17 ≈ 3 018, proche de 3 019.",
+      "## Notion 4 : infrastructures, financement et débat",
+      "Règle : selon le ministre chargé de l'Énergie, environ 65 % du parc électrique est exploité par le secteur privé ; le Pacte national de l'énergie de janvier 2025 vise 6,56 milliards de dollars d'investissements, dont 2 milliards privés. Pour la desserte, il cite un passage de 38 % en 2017 à 71 % en 2024, alors que la Direction générale de l'Économie donne un taux d'accès de 98,6 % en 2024.",
+      "! Piège : ces deux chiffres ne se contredisent pas forcément, ce sont deux indicateurs différents (desserte et accès). Dans une copie, nommez toujours l'indicateur et la source.",
+      "Pour : transformer sur place crée des emplois (18 321 dans le cajou), retient la valeur ajoutée et rend l'économie moins dépendante des prix mondiaux des produits bruts. Contre ou limites : 75 % de l'électricité est encore thermique ; les usines doivent être compétitives face aux transformateurs étrangers ; une capacité non utilisée immobilise du capital. Synthèse : l'industrialisation réussit quand énergie, infrastructures, financement et compétences avancent ensemble."
+     ],
+     "retenir": [
+      "Transformation structurelle (OIT) : la production s'oriente vers des activités à plus forte valeur ajoutée et à plus forte productivité.",
+      "Valeur ajoutée = production − consommations intermédiaires.",
+      "Taux de transformation locale = quantité transformée sur place ÷ production × 100.",
+      "Cacao : 739 027 tonnes broyées en 2023-2024, taux de transformation de 42,0 % ; objectif d'au moins 50 % en 2030.",
+      "Cajou : taux de transformation de 36,4 % en 2024 contre 6,7 % en 2014 ; la Côte d'Ivoire est premier producteur mondial.",
+      "Capacité électrique ivoirienne : 1 391 MW en 2011, 3 019 MW en 2024 ; objectif de 5 128 MW en 2030.",
+      "En 2024, l'électricité ivoirienne est à 75,13 % thermique ; objectif de 45 % de renouvelable en 2030.",
+      "Le MW mesure une puissance, le MWh une énergie : énergie = puissance × durée."
+     ],
+     "exo": {
+      "tag": "niv-pe11",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "OIT – La centralité de la transformation structurelle",
+       "u": "https://www.ilo.org/fr/resource/article/la-centralit%C3%A9-de-la-transformation-structurelle"
+      },
+      {
+       "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Agroalimentaire",
+       "u": "https://economie-ivoirienne.ci/activites-sectorielles/agroalimentaire.html"
+      },
+      {
+       "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Électricité",
+       "u": "https://economie-ivoirienne.ci/activites-sectorielles/electricite.html"
+      },
+      {
+       "t": "Banque mondiale, blog Africa Can (2 juin 2025) – La Côte d'Ivoire accueille les investissements privés pour son programme énergétique",
+       "u": "https://blogs.worldbank.org/fr/africacan/la-cote-ivoire-accueille-les-investissements-prives-pour-son-ambitieux-programme-energetique"
+      },
+      {
+       "t": "Banque mondiale – La transformation agricole ajoute de la valeur à la filière cajou ivoirienne (avril 2025)",
+       "u": "https://www.banquemondiale.org/fr/results/2025/04/15/agri-processing-adds-value-in-cote-d-ivoire-s-cashew-industry"
+      },
+      {
+       "t": "Rawson, Thomas et Jacoby, « The Power of Examples », Educational Psychology Review, 2015",
+       "u": "https://link.springer.com/doi/10.1007/s10648-014-9273-3"
+      }
+     ]
+    },
+    {
+     "id": "L20261215dc11",
+     "niv": "dc11",
+     "m": "dc",
+     "titre": "Élections, partis politiques et CEI : candidatures, contentieux et liberté des partis",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez vérifier si une personne peut être candidate à l'élection présidentielle ou aux législatives, et suivre le calendrier d'une candidature jusqu'à la liste définitive.",
+      "= Vous saurez aussi indiquer qui proclame quoi et dans quel délai, qui juge le contentieux, et comment un parti politique se crée et peut être dissous.",
+      "## Ce que demande l'épreuve",
+      "En droit constitutionnel, le droit électoral sert de terrain aux cas pratiques : un candidat est-il éligible ? un recours est-il recevable ? qui est compétent ? En QCM, on vous demande un âge, un délai, un montant ou l'organe compétent. Le correcteur attend l'article exact du Code électoral ou de la loi sur les partis, la condition, puis une conclusion nette.",
+      "! Piège habituel : confondre la commission électorale, qui organise le scrutin et proclame des résultats provisoires, et le Conseil constitutionnel, qui arrête la liste définitive des candidats à la présidentielle, juge les réclamations et proclame les résultats définitifs.",
+      "## La méthode du cas pratique, pas à pas",
+      "- 1. Identifiez l'élection (présidentielle ou législatives) : les conditions ne sont pas les mêmes.",
+      "- 2. Vérifiez les conditions de fond : âge, nationalité, absence d'inéligibilité ou d'incompatibilité.",
+      "- 3. Vérifiez les conditions de forme : dossier, parrainages, cautionnement, délai de dépôt.",
+      "- 4. Repérez l'organe compétent et le délai de recours.",
+      "- 5. Concluez : candidature recevable ou non, recours possible ou non, en citant l'article.",
+      "> Méthode du jour, les exemples concrets multiples : pour chaque condition, ne retenez pas seulement l'article ; associez-lui deux cas, l'un où la condition est remplie, l'autre où elle ne l'est pas. Rawson, Thomas et Jacoby (Educational Psychology Review, 2015) ont constaté que des définitions accompagnées d'exemples permettent de mieux reconnaître de nouveaux cas que les définitions seules, et que mélanger des exemples de notions différentes aide à les distinguer. Les exercices ci-dessous mêlent donc présidentielle, législatives et partis."
+     ],
+     "fond": [
+      "## Notion 1 : qui peut être candidat à la présidence ?",
+      "Règle : selon l'article 43 du Code électoral (ordonnance n° 2020-356 du 8 avril 2020), le candidat « doit être âgé de trente-cinq ans au moins », être « exclusivement de nationalité ivoirienne » et être « né de père ou de mère ivoirien d'origine ». Le Président est élu pour cinq ans et n'est rééligible qu'une fois. L'article 49 rend inéligibles les personnes privées par décision judiciaire de leur droit d'éligibilité et celles pourvues d'un conseil judiciaire. L'article 50 interdit à certains agents publics (membres du Conseil constitutionnel, magistrats, fonctionnaires, militaires, membres de la commission chargée des élections…) de se porter candidats pendant leurs fonctions et pendant les six mois qui suivent leur cessation.",
+      "Pourquoi le délai de six mois ? Pour qu'un agent ne profite pas de sa fonction (moyens, autorité, information) pour faire campagne, et pour garantir la neutralité de l'administration et du juge.",
+      "> Pour retenir : « 35 – 5 – 1 – 6 » : trente-cinq ans, cinq ans de mandat, une seule réélection, six mois de délai pour les agents concernés.",
+      "~ Exemple résolu, deux cas comparés : cas A, Mme Koffi, 41 ans, uniquement ivoirienne, née d'un père ivoirien d'origine ; cas B, M. Bamba, 33 ans, mêmes autres qualités. Étape 1 : nationalité et filiation remplies pour les deux. Étape 2 : âge, 41 ≥ 35 pour A, mais 33 < 35 pour B. Conclusion : A remplit les conditions de l'article 43, B non.",
+      "? Un magistrat a quitté ses fonctions il y a quatre mois. Peut-il déposer sa candidature à l'élection présidentielle ? || Non. L'article 50 du Code électoral interdit la candidature des magistrats pendant leurs fonctions et pendant les six mois qui suivent leur cessation. Quatre mois ne suffisent pas : il devra attendre que les six mois soient écoulés.",
+      "## Notion 2 : le dossier, les parrainages et le cautionnement",
+      "Règle : le candidat dépose une déclaration de candidature signée, avec une signature dûment légalisée, et doit être parrainé par 1 % de l'électorat local dans au moins 50 % des districts autonomes et régions (article 51). La commission chargée des élections reçoit les candidatures et les transmet au Conseil constitutionnel dans les soixante-douze heures ; la réception des candidatures expire soixante jours avant le scrutin (article 52). Le dossier comprend notamment un certificat de nationalité, un extrait du casier judiciaire, une attestation de régularité fiscale et le reçu du cautionnement, pièces datées de moins de trois mois (article 54). Le cautionnement est de cinquante millions de francs (article 55). Il est restitué si le dossier est rejeté ou si le candidat obtient au moins 5 % des suffrages exprimés ; sinon, il reste acquis à l'État (article 24).",
+      "Pourquoi des parrainages et une caution ? Pour écarter les candidatures fantaisistes : le candidat doit montrer un ancrage sur une large partie du territoire et engager une somme qu'il perd s'il recueille trop peu de voix.",
+      "> Pour retenir : « 1 % dans 50 %, 50 millions, 5 % pour être remboursé. »",
+      "~ Exemple résolu : un candidat obtient 3,8 % des suffrages exprimés. Étape 1 : son dossier a été accepté, il n'entre donc pas dans le cas du rejet. Étape 2 : 3,8 % < 5 %. Conclusion : son cautionnement de cinquante millions reste acquis à l'État (article 24).",
+      "? Un candidat réunit des parrains représentant 1 % de l'électorat dans 40 % des districts autonomes et régions. Sa candidature est-elle recevable ? || Non. L'article 51 exige 1 % de l'électorat local dans au moins 50 % des districts autonomes et régions. Avec 40 %, la condition de répartition territoriale n'est pas remplie, même si le pourcentage de 1 % est atteint là où il a des parrains.",
+      "## Notion 3 : de la liste des candidats aux résultats définitifs",
+      "Règle : le Conseil constitutionnel arrête et publie la liste définitive des candidats quarante-cinq jours avant le premier tour ; les réclamations contre cette liste sont possibles dans les soixante-douze heures suivant sa publication (article 56). Le premier tour a lieu le dernier samedi d'octobre de la cinquième année du mandat, le second le dernier samedi de novembre (article 45). La commission chargée des élections proclame les résultats provisoires au plus tard dans les cinq jours qui suivent la clôture du scrutin (article 59). Un candidat peut saisir le Conseil constitutionnel d'une requête dans les cinq jours qui suivent cette proclamation (article 60) ; le Conseil statue dans les sept jours de sa saisine (article 61) et proclame les résultats définitifs (article 63). En cas d'irrégularités graves, il peut annuler l'élection ; un nouveau scrutin a lieu au plus tard quarante-cinq jours après sa décision (article 64).",
+      "Pourquoi deux organes ? La commission organise et compte ; le juge contrôle. Séparer l'organisateur du juge permet un contrôle indépendant des opérations.",
+      "> Pour retenir : « 60 – 45 – 72 h » avant le vote ; « 5 – 5 – 7 – 45 » après : proclamation provisoire, recours, décision, nouveau scrutin.",
+      "~ Exemple résolu : le scrutin est clos un samedi soir ; la commission proclame les résultats provisoires le mercredi suivant. Étape 1 : le délai de cinq jours de l'article 59 est respecté. Étape 2 : un candidat battu dispose de cinq jours à compter de cette proclamation pour saisir le Conseil constitutionnel (article 60). Étape 3 : le Conseil a sept jours pour statuer (article 61).",
+      "? Un candidat saisit la commission électorale pour contester les résultats provisoires de la présidentielle. Est-ce le bon organe ? || Non. L'article 60 prévoit une requête adressée au Conseil constitutionnel, dans les cinq jours qui suivent la proclamation des résultats provisoires. La commission organise le scrutin et proclame les résultats provisoires ; elle ne juge pas le contentieux.",
+      "## Notion 4 : les législatives, des règles différentes",
+      "Règle : les députés sont élus pour cinq ans et sont rééligibles (article 67), au suffrage universel direct et au scrutin majoritaire à un tour ; dans les circonscriptions à plusieurs sièges, on vote pour une liste majoritaire bloquée (article 68). Tout Ivoirien qui a la qualité d'électeur peut se présenter dans la circonscription de son choix (article 70) et doit avoir au moins 25 ans (article 71). Pour les législatives, la commission électorale établit et publie la liste définitive des candidats ; le Conseil constitutionnel n'intervient qu'en cas de contestation.",
+      "! Piège : le député, lui, peut être réélu sans limite ; seul le Président est limité à une réélection.",
+      "## Notion 5 : les partis politiques, libres mais encadrés",
+      "Règle : la loi n° 93-668 du 9 août 1993 définit le parti politique comme une association de personnes physiques qui adhèrent aux mêmes idéaux politiques (article 1er). Les partis, personnes morales de droit privé, « se créent librement » (article 2), mais ne peuvent s'identifier à une race, une ethnie, un sexe, une religion, une secte, une langue, une profession ou une région (article 4). Aucun parti ne peut être un parti étranger ou la section d'un parti étranger (article 5) ; fondateurs et dirigeants doivent être ivoiriens et jouir de leurs droits civils et politiques (article 8). Le parti fait une déclaration préalable au ministère chargé de l'Intérieur, contre récépissé (article 11) ; le ministre dispose de trois mois pour vérifier le dossier (article 13). La dissolution pour violation de la loi ne peut intervenir que par voie judiciaire (article 26).",
+      "Pourquoi ces limites ? Un parti doit rassembler des citoyens autour d'idées, et non diviser la nation selon l'origine ou la croyance. La dissolution judiciaire protège les partis contre une suppression décidée par le pouvoir exécutif seul.",
+      "? Des commerçants veulent créer le « Parti des transporteurs de Côte d'Ivoire », réservé à leur profession. Que dit la loi ? || L'article 4 de la loi n° 93-668 interdit à un parti de s'identifier à une profession. Le projet n'est pas conforme ; ces commerçants peuvent défendre leurs intérêts par un syndicat ou une association professionnelle, ou fonder un parti ouvert à tous les citoyens."
+     ],
+     "retenir": [
+      "Candidat à la présidence : 35 ans au moins, exclusivement ivoirien, né de père ou de mère ivoirien d'origine (article 43 du Code électoral).",
+      "Parrainage présidentiel : 1 % de l'électorat local dans au moins 50 % des districts autonomes et régions (article 51).",
+      "Cautionnement présidentiel : cinquante millions de francs, restitué si le candidat obtient au moins 5 % des suffrages exprimés.",
+      "Le Conseil constitutionnel publie la liste définitive des candidats à la présidentielle quarante-cinq jours avant le premier tour.",
+      "Résultats provisoires sous cinq jours par la commission ; recours au Conseil constitutionnel sous cinq jours ; décision sous sept jours.",
+      "Député : élu pour cinq ans, rééligible sans limite, 25 ans au moins, scrutin majoritaire à un tour.",
+      "Un parti ne peut s'identifier à une race, une ethnie, une religion, une langue, une profession ou une région (loi n° 93-668, article 4).",
+      "Un parti se déclare au ministère de l'Intérieur ; sa dissolution pour violation de la loi est uniquement judiciaire."
+     ],
+     "exo": {
+      "tag": "niv-dc11",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Ordonnance n° 2020-356 du 8 avril 2020 portant révision du Code électoral (site de la CEI)",
+       "u": "https://www.cei.ci/wp-content/uploads/2020/07/Ordonnance-N°-2020-356-portant-Nouveau-Code-électoral-du-08-Avr.2020.pdf"
+      },
+      {
+       "t": "Loi d'ici – Loi n° 93-668 du 9 août 1993 relative aux partis et groupements politiques, titre premier : principes généraux",
+       "u": "https://loidici.biz/2018/09/15/titre-premier-principes-generaux/"
+      },
+      {
+       "t": "Loi d'ici – Loi n° 93-668, titre II : les formalités",
+       "u": "https://loidici.biz/2018/09/15/titre-ii-les-formalites/"
+      },
+      {
+       "t": "Loi d'ici – Loi n° 93-668, titre V : dissolution",
+       "u": "https://loidici.biz/2018/09/15/titre-v-dissolution/"
+      },
+      {
+       "t": "AllAfrica (Fraternité Matin), 3 décembre 2025 – Candidatures et contentieux aux législatives : le rôle du juge constitutionnel",
+       "u": "https://fr.allafrica.com/stories/202512030381.html"
+      },
+      {
+       "t": "Rawson, Thomas et Jacoby, « The Power of Examples », Educational Psychology Review, 2015",
+       "u": "https://link.springer.com/doi/10.1007/s10648-014-9273-3"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "sog",
+     "src": "original",
+     "ref": "Entraînement · 15 déc. 2026",
+     "t": "« La corruption ne recule pas devant les lois, mais devant la transparence. » Commentez et discutez cette assertion.",
+     "plan": [
+      "Introduction : définir corruption et transparence ; repère : la Côte d'Ivoire passe de 40 à 45 puis 43 sur 100 à l'IPC (2023-2025) ; problématique : la règle pénale est-elle impuissante sans publicité de l'action publique ?",
+      "I. La transparence, arme préventive : A. Ce qui est publié peut être contrôlé (budgets, marchés, déclarations de patrimoine reçues par la HABG). B. Elle réduit les occasions de monnayer un service.",
+      "II. Mais la loi reste indispensable : A. Sans incrimination ni juge, l'information n'aboutit à rien (la HABG enquête puis saisit le procureur). B. Le cadre international (CNUCC, en vigueur depuis 2005, ratifiée par la Côte d'Ivoire en 2012) repose d'abord sur des règles.",
+      "Conclusion : transparence et loi sont complémentaires ; ouverture sur le rôle du citoyen et de la presse dans l'exploitation des informations publiées."
+     ]
+    },
+    {
+     "e": "pes",
+     "src": "original",
+     "ref": "Entraînement · 15 déc. 2026",
+     "t": "Transformer localement ses matières premières suffit-il à industrialiser la Côte d'Ivoire ?",
+     "plan": [
+      "Introduction : définir transformation structurelle (OIT) et valeur ajoutée ; repères : cacao transformé à 42,0 % (2023-2024), cajou à 36,4 % (2024), objectif 50 % en 2030 ; problématique : la transformation est-elle une condition suffisante ou seulement nécessaire ?",
+      "I. Un levier réel : A. Elle retient la valeur ajoutée et crée des emplois (18 321 dans le projet cajou appuyé par la Banque mondiale). B. Elle s'appuie sur une capacité électrique passée de 1 391 MW (2011) à 3 019 MW (2024).",
+      "II. Des conditions qui la dépassent : A. Énergie encore thermique à 75,13 % en 2024, capacités de broyage sous-utilisées. B. Financement, infrastructures et compétences : Pacte national de l'énergie (6,56 milliards de dollars visés).",
+      "Conclusion : nécessaire mais pas suffisante ; ouverture sur la diversification vers d'autres industries."
+     ]
+    }
+   ]
   }
  ]
 }
