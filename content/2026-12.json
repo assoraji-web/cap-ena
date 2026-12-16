@@ -37228,6 +37228,1956 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "questions": [
+    {
+     "id": "n20261216-dc12-01",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Sous quel titre de la Constitution de 2016 le Médiateur de la République est-il régi ?",
+     "o": [
+      "Le Titre XII",
+      "Le Titre XI",
+      "Le Titre XIII",
+      "Le Titre XIV"
+     ],
+     "a": 0,
+     "e": "Le Médiateur de la République fait l'objet du Titre XII (articles 165 à 169). Formule de la leçon : « 11 – 12 – 14 : Conseiller, Concilier, Coutume ».",
+     "ed": [
+      null,
+      "Le Titre XI concerne le CESEC.",
+      "Le Titre XIII porte sur les collectivités territoriales.",
+      "Le Titre XIV porte sur la chefferie traditionnelle."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-02",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Comment l'article 165 qualifie-t-il juridiquement le Médiateur de la République ?",
+     "o": [
+      "Une juridiction administrative spécialisée",
+      "Une autorité administrative indépendante investie d'une mission de service public",
+      "Un organe consultatif du Gouvernement",
+      "Un service rattaché à la Présidence de la République"
+     ],
+     "a": 1,
+     "e": "L'article 165 institue le Médiateur comme « Autorité administrative indépendante investie d'une mission de service public », qui ne reçoit d'instruction d'aucune autorité.",
+     "ed": [
+      "Le Médiateur ne juge pas : il est un intercesseur gracieux, pas une juridiction.",
+      null,
+      "Ce n'est pas un organe consultatif : il intervient entre l'administration et les administrés.",
+      "Il ne reçoit d'instruction d'aucune autorité, ce qui exclut un rattachement hiérarchique à la Présidence."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-03",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Selon l'article 175, quelle mission la Chambre nationale des Rois et Chefs traditionnels exerce-t-elle à l'égard des conflits ?",
+     "o": [
+      "Le jugement en premier ressort des litiges fonciers ruraux",
+      "L'arbitrage obligatoire des différends entre l'État et les communes",
+      "Le règlement non juridictionnel des conflits dans les villages et entre les communautés",
+      "L'appel des décisions des tribunaux coutumiers"
+     ],
+     "a": 2,
+     "e": "L'article 175 charge la Chambre « du règlement non juridictionnel des conflits dans les villages et entre les communautés » : elle concilie, elle ne juge pas.",
+     "ed": [
+      "Juger des litiges est le rôle des tribunaux ; la Chambre agit de façon non juridictionnelle.",
+      "Aucun arbitrage obligatoire entre l'État et les communes ne lui est confié.",
+      null,
+      "La Constitution ne lui donne aucun rôle de juridiction d'appel."
+     ],
+     "src": {
+      "t": "Loi d'ici – Constitution ivoirienne, Titre XIV, chapitre premier : attributions de la Chambre nationale des Rois et Chefs traditionnels (art. 175)",
+      "u": "https://loidici.biz/?p=27"
+     }
+    },
+    {
+     "id": "n20261216-dc12-04",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Quel texte fixe la composition du Conseil économique, social, environnemental et culturel ?",
+     "o": [
+      "Un décret pris en Conseil des ministres",
+      "Le règlement intérieur de l'Assemblée nationale",
+      "Un arrêté du ministre de l'Économie",
+      "La loi organique n° 2018-867 du 19 novembre 2018"
+     ],
+     "a": 3,
+     "e": "L'article 164 renvoie à une loi organique ; il s'agit de la loi organique n° 2018-867 du 19 novembre 2018, citée par l'avis n° CI-2021-145 du Conseil constitutionnel.",
+     "ed": [
+      "La Constitution exige une loi organique, pas un décret.",
+      "Le règlement de l'Assemblée nationale n'organise pas le CESEC.",
+      "Un arrêté ministériel ne peut pas fixer la composition d'une institution constitutionnelle.",
+      null
+     ],
+     "src": {
+      "t": "Conseil constitutionnel – Avis n° CI-2021-145 du 16 novembre 2021 (loi organique n° 2018-867 sur le CESEC)",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/avis_ndeg_ci-2021-145_du_16.11.2021.pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-05",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Pour quelle durée le Médiateur de la République est-il nommé, et peut-il être reconduit ?",
+     "o": [
+      "Cinq ans, renouvelables une fois",
+      "Sept ans, non renouvelables",
+      "Six ans, non renouvelables",
+      "Six ans, renouvelables une fois"
+     ],
+     "a": 2,
+     "e": "L'article 166 prévoit un mandat de six ans non renouvelable. Moyen mnémotechnique : « 6 – 0 – 8 » (six ans, zéro renouvellement, huit jours pour le remplacer).",
+     "ed": [
+      "Le mandat du Médiateur est de six ans, et l'article 166 exclut tout renouvellement.",
+      "Le mandat est de six ans, pas de sept.",
+      null,
+      "Le mandat n'est pas renouvelable."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-06",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Selon le décret n° 2015-358 du 20 mai 2015, sous la tutelle de quel ministre la Chambre nationale des rois et chefs traditionnels est-elle placée ?",
+     "o": [
+      "Le ministre chargé de l'Administration du territoire",
+      "Le ministre de la Justice",
+      "Le ministre de la Culture",
+      "Le ministre de la Cohésion nationale"
+     ],
+     "a": 0,
+     "e": "L'article 3 du décret n° 2015-358 place la Chambre sous la tutelle du ministre chargé de l'Administration du territoire, logique puisque la chefferie participe à l'administration du territoire.",
+     "ed": [
+      null,
+      "La Chambre ne juge pas : elle ne relève pas de la Justice.",
+      "Le décret ne la rattache pas au ministère de la Culture, malgré sa mission de valorisation des coutumes.",
+      "Le décret désigne le ministre de l'Administration du territoire, pas celui de la Cohésion nationale."
+     ],
+     "src": {
+      "t": "Journal officiel n° 55 du 9 juillet 2015 (FAOLEX) – Décret n° 2015-358 du 20 mai 2015 portant organisation et fonctionnement de la Chambre nationale des rois et chefs traditionnels",
+      "u": "https://faolex.fao.org/docs/pdf/IVC166997.pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-07",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Le Gouvernement adopte un projet de loi de programme sur l'économie verte sans demander l'avis du CESEC. Quelle règle est méconnue ?",
+     "o": [
+      "Aucune, la consultation du CESEC est toujours facultative",
+      "L'article 166, qui impose l'avis des présidents des chambres",
+      "L'article 175, qui impose la consultation de la chefferie",
+      "L'article 163, qui prévoit que ces projets lui sont soumis pour avis"
+     ],
+     "a": 3,
+     "e": "L'article 163 dispose que les projets de loi de programme à caractère économique, social, environnemental et culturel sont soumis pour avis au CESEC : la saisine est ici obligatoire, même si l'avis ne lie pas.",
+     "ed": [
+      "Pour les lois de programme de ce type, la saisine n'est pas facultative.",
+      "L'article 166 concerne la nomination du Médiateur.",
+      "L'article 175 ne prévoit aucune consultation obligatoire de la chefferie sur les lois.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-08",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Le CESEC rend un avis défavorable sur un projet de loi qui lui a été soumis. Quelle est la conséquence ?",
+     "o": [
+      "Le projet ne peut plus être déposé au Parlement",
+      "Le projet peut poursuivre son cours, car l'avis ne lie pas",
+      "Le Parlement doit adopter le texte à la majorité des deux tiers",
+      "Le Conseil constitutionnel est automatiquement saisi"
+     ],
+     "a": 1,
+     "e": "Le CESEC « donne son avis » (article 163) : il éclaire la décision, mais ne la remplace pas. Un avis défavorable n'empêche ni le dépôt ni le vote du texte.",
+     "ed": [
+      "Aucun texte ne donne au CESEC un droit de veto.",
+      null,
+      "La Constitution n'exige aucune majorité renforcée après un avis défavorable du CESEC.",
+      "Un avis du CESEC ne déclenche aucune saisine automatique du Conseil constitutionnel."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-09",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Une enseignante attend depuis dix mois le versement d'un rappel de salaire. Elle veut une solution rapide et amiable avec l'administration. Vers qui l'orienter en priorité ?",
+     "o": [
+      "Le Médiateur de la République",
+      "Le Conseil constitutionnel",
+      "Le CESEC",
+      "La Chambre nationale des Rois et Chefs traditionnels"
+     ],
+     "a": 0,
+     "e": "Le Médiateur est « l'intercesseur gracieux entre l'Administration et les administrés » (article 165) : il intervient à l'amiable, sans procès, pour débloquer un différend avec l'administration.",
+     "ed": [
+      null,
+      "Le Conseil constitutionnel juge la constitutionnalité des lois et le contentieux électoral, pas les retards administratifs.",
+      "Le CESEC donne des avis sur les textes, il ne traite pas les réclamations individuelles.",
+      "La Chambre règle des conflits villageois et intercommunautaires, pas les litiges avec l'administration."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-10",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Le Médiateur de la République décède en cours de mandat. Dans quel délai doit-il être remplacé, une fois l'empêchement constaté ?",
+     "o": [
+      "Quinze jours",
+      "Huit jours",
+      "Un mois",
+      "Trois mois"
+     ],
+     "a": 1,
+     "e": "L'article 166 prévoit qu'en cas de décès, de démission ou d'empêchement absolu constaté par le Conseil constitutionnel saisi par le Président de la République, il est pourvu au remplacement dans un délai de huit jours.",
+     "ed": [
+      "Le texte fixe huit jours, pas quinze : la vacance doit être brève.",
+      null,
+      "Le texte fixe huit jours, pas un mois.",
+      "Le texte fixe huit jours, pas trois mois."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-11",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Un député en fonction est pressenti pour devenir Médiateur de la République. Que prévoit l'article 167 ?",
+     "o": [
+      "Il peut cumuler les deux fonctions avec l'accord du Sénat",
+      "Il peut garder son siège s'il renonce à son indemnité",
+      "Il doit renoncer à toute fonction politique, car elle est incompatible avec celle de Médiateur",
+      "Il doit seulement se mettre en congé de son parti"
+     ],
+     "a": 2,
+     "e": "L'article 167 rend les fonctions de Médiateur incompatibles avec toute fonction politique, tout autre emploi public et toute activité professionnelle : le mandat de député doit cesser.",
+     "ed": [
+      "Aucun accord du Sénat ne permet ce cumul.",
+      "L'incompatibilité porte sur la fonction elle-même, pas sur l'indemnité.",
+      null,
+      "Se mettre en congé de son parti ne suffit pas : c'est toute fonction politique qui est exclue."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-12",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Deux communautés voisines s'opposent sur l'usage d'un point d'eau. Elles saisissent la Chambre nationale des Rois et Chefs traditionnels. Que peut faire la Chambre ?",
+     "o": [
+      "Rendre un jugement exécutoire par la force publique",
+      "Condamner la partie fautive à une amende",
+      "Renvoyer obligatoirement l'affaire au Médiateur de la République",
+      "Rechercher une conciliation, sans pouvoir imposer une décision juridictionnelle"
+     ],
+     "a": 3,
+     "e": "L'article 175 confie à la Chambre le règlement non juridictionnel des conflits entre communautés : elle concilie et propose un accord, mais ne rend pas de jugement.",
+     "ed": [
+      "Un jugement exécutoire relève des tribunaux.",
+      "Prononcer une amende est une sanction juridictionnelle ou administrative qui ne lui appartient pas.",
+      "Le Médiateur traite les différends avec l'administration, pas les conflits entre communautés.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Constitution ivoirienne, Titre XIV, chapitre premier : attributions de la Chambre nationale des Rois et Chefs traditionnels (art. 175)",
+      "u": "https://loidici.biz/?p=27"
+     }
+    },
+    {
+     "id": "n20261216-dc12-13",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "D'après le décret de 2015, comment les membres de l'Assemblée de la Chambre nationale des rois et chefs traditionnels sont-ils choisis ?",
+     "o": [
+      "Élus au suffrage universel direct dans chaque région",
+      "Nommés par décret sur proposition des préfets",
+      "Désignés par leurs pairs, à raison de deux par département, par consensus",
+      "Tirés au sort parmi les chefs de village"
+     ],
+     "a": 2,
+     "e": "Les articles 7 et 8 du décret n° 2015-358 prévoient des membres désignés par leurs pairs, à raison de deux par département, et une désignation par consensus.",
+     "ed": [
+      "Aucune élection au suffrage universel n'est prévue pour la Chambre.",
+      "Les membres ne sont pas nommés sur proposition des préfets.",
+      null,
+      "Le décret ne prévoit pas de tirage au sort."
+     ],
+     "src": {
+      "t": "Journal officiel n° 55 du 9 juillet 2015 (FAOLEX) – Décret n° 2015-358 du 20 mai 2015 portant organisation et fonctionnement de la Chambre nationale des rois et chefs traditionnels",
+      "u": "https://faolex.fao.org/docs/pdf/IVC166997.pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-14",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Selon le décret de 2015, un chef traditionnel élu maire peut-il siéger à la Chambre nationale des rois et chefs traditionnels ?",
+     "o": [
+      "Non, les rois et chefs exerçant des mandats électifs ne peuvent être désignés membres",
+      "Oui, sa double légitimité est un atout",
+      "Oui, s'il obtient l'accord du ministre de tutelle",
+      "Oui, mais sans droit de vote"
+     ],
+     "a": 0,
+     "e": "L'article 33 du décret n° 2015-358 dispose que les rois et chefs traditionnels exerçant des mandats électifs ne peuvent être désignés membres : la Chambre doit rester à l'écart de la compétition électorale.",
+     "ed": [
+      null,
+      "Le décret écarte justement ce cumul.",
+      "Aucune dérogation ministérielle n'est prévue.",
+      "Le décret n'organise pas de statut de membre sans droit de vote pour les élus."
+     ],
+     "src": {
+      "t": "Journal officiel n° 55 du 9 juillet 2015 (FAOLEX) – Décret n° 2015-358 du 20 mai 2015 portant organisation et fonctionnement de la Chambre nationale des rois et chefs traditionnels",
+      "u": "https://faolex.fao.org/docs/pdf/IVC166997.pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-15",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Laquelle de ces affirmations sur le Médiateur de la République est FAUSSE ?",
+     "o": [
+      "Il ne reçoit d'instruction d'aucune autorité",
+      "Il ne peut être poursuivi pour les opinions émises dans l'exercice de ses fonctions",
+      "Ses attributions sont fixées par une loi organique",
+      "Il est nommé sur proposition conforme du président de l'Assemblée nationale"
+     ],
+     "a": 3,
+     "e": "Le Médiateur est nommé par le Président de la République « après avis » des présidents de l'Assemblée nationale et du Sénat (article 166) : un avis se demande mais ne lie pas, ce n'est pas une proposition conforme.",
+     "ed": [
+      "C'est exact : l'article 165 le précise.",
+      "C'est exact : l'article 168 lui accorde cette immunité.",
+      "C'est exact : l'article 169 renvoie à une loi organique.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-16",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Le 23 mars 2022, quelle décision le Conseil constitutionnel a-t-il rendue sur la loi organique relative au Médiateur de la République ?",
+     "o": [
+      "Il l'a déclarée partiellement contraire à la Constitution",
+      "Il l'a déclarée conforme à la Constitution",
+      "Il s'est déclaré incompétent",
+      "Il a renvoyé le texte au Sénat pour une seconde lecture"
+     ],
+     "a": 1,
+     "e": "Par sa décision n° CI-2022-001 du 23 mars 2022, rendue sur saisine du Président de la République, le Conseil a jugé la loi organique fixant les attributions, l'organisation et le fonctionnement du Médiateur conforme à la Constitution.",
+     "ed": [
+      "La décision n'a relevé aucune disposition contraire à la Constitution.",
+      null,
+      "Le Conseil a statué au fond, il ne s'est pas déclaré incompétent.",
+      "Le Conseil ne renvoie pas un texte en seconde lecture : il se prononce sur sa conformité."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel – Décision n° CI-2022-001 du 23 mars 2022 (loi organique sur le Médiateur de la République)",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_2022.001_du_23.03.2022_mediateur_de_la_republique.pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-17",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "En novembre 2021, que permettait l'avis n° CI-2021-145 du Conseil constitutionnel à propos de la loi organique sur le CESEC ?",
+     "o": [
+      "Modifier certaines dispositions de cette loi organique par voie d'ordonnance",
+      "Supprimer le CESEC par décret",
+      "Transférer les missions du CESEC au Sénat",
+      "Prolonger sans limite le mandat des membres en fonction"
+     ],
+     "a": 0,
+     "e": "L'avis du 16 novembre 2021 conclut que le Président de la République peut procéder par voie d'ordonnance, sur le fondement de l'article 106, à la modification de certaines dispositions de la loi organique n° 2018-867.",
+     "ed": [
+      null,
+      "Le CESEC est prévu par la Constitution : un décret ne peut pas le supprimer.",
+      "L'avis ne parle d'aucun transfert de missions au Sénat.",
+      "L'avis ne porte pas sur une prolongation des mandats ; la demande évoquait au contraire un renouvellement des membres."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel – Avis n° CI-2021-145 du 16 novembre 2021 (loi organique n° 2018-867 sur le CESEC)",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/avis_ndeg_ci-2021-145_du_16.11.2021.pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-18",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Un candidat écrit : « Le CESEC peut bloquer une loi de programme en rendant un avis négatif. » Quelle correction est juste ?",
+     "o": [
+      "Exact, car la consultation est obligatoire",
+      "Inexact : la saisine est obligatoire pour ces lois, mais l'avis ne lie ni le Gouvernement ni le Parlement",
+      "Exact, mais seulement pour les lois environnementales",
+      "Inexact, car le CESEC ne peut jamais examiner un projet de loi"
+     ],
+     "a": 1,
+     "e": "Il ne faut pas confondre consultation obligatoire et avis contraignant : l'article 163 impose de soumettre ces projets au CESEC, qui donne un avis ; la décision reste aux pouvoirs élus.",
+     "ed": [
+      "Une consultation obligatoire ne donne pas pour autant un droit de veto.",
+      null,
+      "Aucune catégorie de loi ne rend l'avis du CESEC contraignant.",
+      "L'article 163 prévoit précisément qu'il donne son avis sur des projets de loi."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-19",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Quel est le point commun entre les articles 164, 169 et 176 de la Constitution ?",
+     "o": [
+      "Ils fixent chacun la durée d'un mandat de six ans",
+      "Ils prévoient chacun une nomination par le Président de la République",
+      "Ils renvoient chacun à une loi organique pour l'organisation d'une institution",
+      "Ils confèrent chacun un pouvoir de décision juridictionnelle"
+     ],
+     "a": 2,
+     "e": "L'article 164 (CESEC), l'article 169 (Médiateur) et l'article 176 (Chambre nationale des Rois et Chefs traditionnels) renvoient tous à une loi organique pour la composition, les attributions ou le fonctionnement.",
+     "ed": [
+      "Seul l'article 166 fixe un mandat de six ans ; ces trois articles n'en parlent pas.",
+      "Ces articles ne traitent pas de nomination.",
+      null,
+      "Aucune de ces institutions n'exerce de pouvoir juridictionnel."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-dc12-20",
+     "m": "dc",
+     "tag": "niv-dc12",
+     "q": "Quelle proposition range correctement chaque institution selon l'effet de son intervention ?",
+     "o": [
+      "CESEC : jugement ; Médiateur : avis ; Chambre : conciliation",
+      "CESEC : conciliation ; Médiateur : jugement ; Chambre : avis",
+      "CESEC : avis ; Médiateur : jugement ; Chambre : arbitrage obligatoire",
+      "CESEC : avis ; Médiateur : intercession amiable ; Chambre : règlement non juridictionnel"
+     ],
+     "a": 3,
+     "e": "Le CESEC « donne son avis » (article 163), le Médiateur est « l'intercesseur gracieux » (article 165), la Chambre assure le « règlement non juridictionnel » des conflits (article 175). Aucune ne juge.",
+     "ed": [
+      "Le CESEC ne juge pas et le Médiateur ne se limite pas à un avis sur des textes.",
+      "Le Médiateur ne rend pas de jugement et le CESEC ne concilie pas.",
+      "Le Médiateur ne juge pas et la Chambre n'impose aucun arbitrage.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+      "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+     }
+    },
+    {
+     "id": "n20261216-pe12-01",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Quelle définition du capital humain l'OCDE retient-elle ?",
+     "o": [
+      "Le stock de machines et de bâtiments d'une entreprise",
+      "La somme des salaires versés dans une économie",
+      "Les connaissances, qualifications, compétences et autres qualités d'un individu qui favorisent le bien-être personnel, social et économique",
+      "Le nombre de diplômés de l'enseignement supérieur"
+     ],
+     "a": 2,
+     "e": "L'OCDE définit le capital humain comme les connaissances, les qualifications, les compétences et les autres qualités d'un individu qui favorisent le bien-être personnel, social et économique.",
+     "ed": [
+      "Machines et bâtiments constituent le capital physique, pas le capital humain.",
+      "La masse salariale est un flux de revenus, pas un stock de compétences.",
+      null,
+      "Le nombre de diplômés n'est qu'un indicateur partiel : le capital humain inclut toutes les compétences."
+     ],
+     "src": {
+      "t": "OCDE, Les essentiels de l'OCDE : Le capital humain (2007), définition du capital humain",
+      "u": "https://www.oecd.org/education/le-capital-humain_9789264029118-fr"
+     }
+    },
+    {
+     "id": "n20261216-pe12-02",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "En quelle année l'économiste Gary Becker a-t-il publié Human Capital, ouvrage décisif pour la théorie du capital humain ?",
+     "o": [
+      "1964",
+      "1944",
+      "1958",
+      "1992"
+     ],
+     "a": 0,
+     "e": "Becker publie Human Capital, A Theoretical and Empirical Analysis en 1964 ; l'ouvrage donne une impulsion déterminante à la théorie. Il reçoit le prix Nobel d'économie en 1992.",
+     "ed": [
+      null,
+      "1944 précède de vingt ans la publication de l'ouvrage.",
+      "L'ouvrage paraît en 1964, pas en 1958.",
+      "1992 est l'année de son prix Nobel, pas de la publication."
+     ],
+     "src": {
+      "t": "Encyclopædia Universalis – « Le capital humain, une analyse théorique et empirique », Gary Stanley Becker (fiche de lecture)",
+      "u": "https://www.universalis.fr/encyclopedie/le-capital-humain-une-analyse-theorique-et-empirique/"
+     }
+    },
+    {
+     "id": "n20261216-pe12-03",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Entre quelles valeurs varie l'indice de capital humain de la Banque mondiale ?",
+     "o": [
+      "Entre 0 et 10",
+      "Entre 0 et 100",
+      "Entre 300 et 625",
+      "Entre 0 et 1"
+     ],
+     "a": 3,
+     "e": "L'indice de capital humain varie entre 0 et 1 ; 1 correspond à un enfant qui survit, grandit sans retard de croissance et suit 14 années de scolarité de qualité avant 18 ans.",
+     "ed": [
+      "L'indice n'est pas noté sur 10.",
+      "L'indice n'est pas un pourcentage sur 100, même si on l'interprète en pourcentage de productivité.",
+      "300 à 625 est l'échelle des scores harmonisés aux tests, une composante de l'indice.",
+      null
+     ],
+     "src": {
+      "t": "Banque mondiale – Le projet sur le capital humain : questions fréquentes (19 mars 2019)",
+      "u": "https://www.banquemondiale.org/fr/publication/human-capital/brief/the-human-capital-project-frequently-asked-questions"
+     }
+    },
+    {
+     "id": "n20261216-pe12-04",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Quelles sont les trois composantes de l'indice de capital humain ?",
+     "o": [
+      "Revenu, emploi et logement",
+      "Survie, scolarité et santé",
+      "Croissance, inflation et dette",
+      "Alphabétisation, natalité et urbanisation"
+     ],
+     "a": 1,
+     "e": "La Banque mondiale construit l'indice avec trois composantes : la survie jusqu'à 5 ans, la scolarité (quantité et qualité) et la santé (survie des adultes, retard de croissance). Formule : « Savoir + Savoir-faire + Santé ».",
+     "ed": [
+      "Revenu, emploi et logement ne sont pas les composantes de l'indice.",
+      null,
+      "Ce sont des agrégats macroéconomiques, pas des composantes de l'indice.",
+      "Natalité et urbanisation ne figurent pas dans l'indice."
+     ],
+     "src": {
+      "t": "Banque mondiale – Le projet sur le capital humain : questions fréquentes (19 mars 2019)",
+      "u": "https://www.banquemondiale.org/fr/publication/human-capital/brief/the-human-capital-project-frequently-asked-questions"
+     }
+    },
+    {
+     "id": "n20261216-pe12-05",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Quelle valeur l'indice de capital humain 2020 de la Côte d'Ivoire atteint-il ?",
+     "o": [
+      "0,38",
+      "0,28",
+      "0,48",
+      "0,58"
+     ],
+     "a": 0,
+     "e": "La fiche 2020 de la Banque mondiale donne 0,38 pour la Côte d'Ivoire : un enfant né avant la pandémie sera, adulte, productif à 38 % de son potentiel ; la moyenne subsaharienne est de 0,40.",
+     "ed": [
+      null,
+      "0,28 est inférieur à la valeur publiée.",
+      "0,48 est la moyenne des pays à revenu intermédiaire de la tranche inférieure, pas la valeur ivoirienne.",
+      "0,58 est très au-dessus de la valeur publiée."
+     ],
+     "src": {
+      "t": "Banque mondiale – Indice de capital humain 2020, fiche Côte d'Ivoire (HCI 2020, septembre 2020)",
+      "u": "https://thedocs.worldbank.org/en/doc/7c9b64c34a8833378194a026ebe4e247-0140022022/related/HCI-AM22-CIV.pdf"
+     }
+    },
+    {
+     "id": "n20261216-pe12-06",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Selon les statistiques 2024-2025 du ministère de l'Éducation nationale, quel est le taux d'achèvement du primaire en Côte d'Ivoire ?",
+     "o": [
+      "65,67 %",
+      "85,67 %",
+      "75,67 %",
+      "95,67 %"
+     ],
+     "a": 1,
+     "e": "Les statistiques de poche 2024-2025 donnent un taux d'achèvement du primaire de 85,67 % (84,74 % pour les garçons, 86,64 % pour les filles).",
+     "ed": [
+      "65,67 % sous-estime nettement le taux publié.",
+      null,
+      "75,67 % reste inférieur de dix points au taux publié.",
+      "95,67 % surestime le taux publié."
+     ],
+     "src": {
+      "t": "MENA-DESPS – Statistiques scolaires de poche 2024-2025 (Côte d'Ivoire)",
+      "u": "https://www.mena-desps.org/static/docs/statistics/poche/poche_20242025.pdf"
+     }
+    },
+    {
+     "id": "n20261216-pe12-07",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Un enfant ivoirien peut espérer 8,1 années de scolarité ; les scores harmonisés aux tests valent 373 sur une échelle dont 625 est le niveau avancé. Combien d'années de scolarité ajustées sur l'apprentissage cela représente-t-il, arrondi au dixième ?",
+     "o": [
+      "3,8 années",
+      "5,4 années",
+      "4,8 années",
+      "6,1 années"
+     ],
+     "a": 2,
+     "e": "Années ajustées = 8,1 × 373 ÷ 625 ≈ 4,83, soit 4,8 années : c'est la valeur publiée par la Banque mondiale pour la Côte d'Ivoire.",
+     "ed": [
+      "3,8 résulte d'une erreur de calcul : 8,1 × 0,597 ≈ 4,8.",
+      "5,4 surestime le résultat : le rapport 373 ÷ 625 vaut environ 0,6.",
+      null,
+      "6,1 correspond à un rapport de 0,75, trop élevé ici."
+     ],
+     "src": {
+      "t": "Banque mondiale – Indice de capital humain 2020, fiche Côte d'Ivoire (HCI 2020, septembre 2020)",
+      "u": "https://thedocs.worldbank.org/en/doc/7c9b64c34a8833378194a026ebe4e247-0140022022/related/HCI-AM22-CIV.pdf"
+     }
+    },
+    {
+     "id": "n20261216-pe12-08",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Au PASEC, la part d'élèves de fin de primaire au-dessus du seuil en mathématiques passe de 17,2 % en 2019 à 23 % en 2024. De combien de points de pourcentage a-t-elle augmenté ?",
+     "o": [
+      "4,8 points",
+      "6,8 points",
+      "33,7 points",
+      "5,8 points"
+     ],
+     "a": 3,
+     "e": "Écart absolu : 23 − 17,2 = 5,8 points de pourcentage. On parle de « points » pour une différence entre deux pourcentages.",
+     "ed": [
+      "4,8 provient d'une erreur de soustraction.",
+      "6,8 provient d'une erreur de soustraction.",
+      "33,7 serait une hausse relative en pourcentage (5,8 ÷ 17,2), pas un écart en points.",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "23-17.2",
+     "src": {
+      "t": "AllAfrica (Fraternité Matin, 26 octobre 2026) – PASEC 2024 : la Côte d'Ivoire améliore les performances de ses élèves en lecture et en mathématiques",
+      "u": "https://fr.allafrica.com/stories/202610260689.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-09",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Une entreprise privée verse 500 millions de F CFA de masse salariale. Quel montant doit-elle au titre de la taxe additionnelle à la formation professionnelle continue (1,2 %) ?",
+     "o": [
+      "2 millions de F CFA",
+      "8 millions de F CFA",
+      "6 millions de F CFA",
+      "12 millions de F CFA"
+     ],
+     "a": 2,
+     "e": "500 millions × 1,2 % = 6 millions de F CFA. La taxe d'apprentissage (0,4 %) s'y ajouterait : 2 millions, soit 8 millions au total (« 0,4 pour apprendre, 1,2 pour continuer »).",
+     "ed": [
+      "2 millions correspond à la taxe d'apprentissage (0,4 %), pas à la formation continue.",
+      "8 millions est le total des deux taxes, pas la seule taxe de formation continue.",
+      null,
+      "12 millions correspondrait à un taux de 2,4 %."
+     ],
+     "verif": "calcul",
+     "calc": "500*1.2/100",
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Enseignement technique et formation professionnelle",
+      "u": "https://economie-ivoirienne.ci/index.php/activites-sectorielles/enseignement-technique-et-formation-professionnelle.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-10",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Les effectifs de la formation professionnelle passent de 52 579 (2014-2015) à 82 865 (2021-2022). Quelle est l'augmentation en nombre d'apprenants ?",
+     "o": [
+      "30 286",
+      "20 286",
+      "35 286",
+      "40 286"
+     ],
+     "a": 0,
+     "e": "82 865 − 52 579 = 30 286 apprenants de plus, ce qui correspond à une croissance annuelle moyenne de 6,7 % selon la Direction générale de l'Économie.",
+     "ed": [
+      null,
+      "20 286 résulte d'une erreur de soustraction.",
+      "35 286 résulte d'une erreur de soustraction.",
+      "40 286 résulte d'une erreur de soustraction."
+     ],
+     "verif": "calcul",
+     "calc": "82865-52579",
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Enseignement technique et formation professionnelle",
+      "u": "https://economie-ivoirienne.ci/index.php/activites-sectorielles/enseignement-technique-et-formation-professionnelle.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-11",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Le taux brut de scolarisation du primaire ivoirien atteint 109,53 % en 2024-2025. Comment interpréter un taux supérieur à 100 % ?",
+     "o": [
+      "C'est forcément une erreur statistique",
+      "Tous les enfants d'âge scolaire sont scolarisés et l'école est de qualité",
+      "Il y a plus d'écoles que d'enfants",
+      "Le TBS compte aussi les élèves plus jeunes ou plus âgés que l'âge officiel, d'où un dépassement possible"
+     ],
+     "a": 3,
+     "e": "Le TBS rapporte tous les inscrits, quel que soit leur âge, à la population d'âge officiel : les élèves en retard ou en avance le font dépasser 100 % (109,53 % au primaire en 2024-2025).",
+     "ed": [
+      "Un TBS supérieur à 100 % est courant et n'indique pas une erreur.",
+      "Le TBS ne mesure ni la scolarisation de chaque enfant d'âge officiel ni la qualité.",
+      "Le TBS porte sur des élèves, pas sur le nombre d'écoles.",
+      null
+     ],
+     "src": {
+      "t": "MENA-DESPS – Statistiques scolaires de poche 2024-2025 (Côte d'Ivoire)",
+      "u": "https://www.mena-desps.org/static/docs/statistics/poche/poche_20242025.pdf"
+     }
+    },
+    {
+     "id": "n20261216-pe12-12",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Que finance le Fonds de développement de la formation professionnelle (FDFP) ?",
+     "o": [
+      "Les bourses de l'enseignement supérieur public",
+      "La formation professionnelle initiale et continue, grâce à des taxes assises sur la masse salariale du secteur privé",
+      "Les salaires des enseignants du primaire",
+      "La construction des universités publiques"
+     ],
+     "a": 1,
+     "e": "Le FDFP finance la formation initiale et continue à partir de la taxe d'apprentissage (0,4 %) et de la taxe additionnelle à la formation professionnelle continue (1,2 %) de la masse salariale privée.",
+     "ed": [
+      "Les bourses universitaires ne relèvent pas du FDFP.",
+      null,
+      "Les salaires des enseignants relèvent du budget de l'État.",
+      "La construction d'universités n'est pas la mission du FDFP."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Enseignement technique et formation professionnelle",
+      "u": "https://economie-ivoirienne.ci/index.php/activites-sectorielles/enseignement-technique-et-formation-professionnelle.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-13",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "En 2022-2023, combien de salariés ont été touchés par les plans de formation agréés par le FDFP ?",
+     "o": [
+      "290 583",
+      "29 058",
+      "162 293",
+      "2 905 830"
+     ],
+     "a": 0,
+     "e": "Pour l'exercice 2022-2023, 14 262 entreprises ont bénéficié de plans de formation agréés, touchant 290 583 salariés.",
+     "ed": [
+      null,
+      "29 058 est dix fois trop faible.",
+      "162 293 correspond aux salariés concernés par les plans agréés de la seule année 2023.",
+      "2 905 830 est dix fois trop élevé."
+     ],
+     "src": {
+      "t": "KOACI (5 juillet 2024) – Capital humain : 14 262 entreprises bénéficient de plans de formation agréés (FDFP)",
+      "u": "https://www.koaci.com/index.php/article/2024/07/05/cote-divoire/economie/cote-divoire-developpement-du-capital-humain-14-262-entreprises-beneficient-de-plans-de-formation-agrees-touchant-290-583-salaries_179230.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-14",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Selon la Banque mondiale, que signifie un indice de capital humain de 0,70 ?",
+     "o": [
+      "70 % des enfants terminent l'école primaire",
+      "L'enfant aura, adulte, un revenu futur égal à 70 % de celui qu'il aurait avec une éducation complète et une pleine santé",
+      "Le pays consacre 70 % de son budget à l'éducation",
+      "70 % de la population sait lire"
+     ],
+     "a": 1,
+     "e": "Un indice de 0,70 signifie une productivité, donc un revenu futur, égale à 70 % de la référence « éducation complète et pleine santé ».",
+     "ed": [
+      "L'indice ne mesure pas un taux d'achèvement.",
+      null,
+      "L'indice ne porte pas sur le budget.",
+      "L'indice n'est pas un taux d'alphabétisation."
+     ],
+     "src": {
+      "t": "Banque mondiale – Le projet sur le capital humain : questions fréquentes (19 mars 2019)",
+      "u": "https://www.banquemondiale.org/fr/publication/human-capital/brief/the-human-capital-project-frequently-asked-questions"
+     }
+    },
+    {
+     "id": "n20261216-pe12-15",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Un candidat écrit : « L'indice de capital humain de 0,38 prouve que 38 % des enfants ivoiriens vont à l'école. » Quelle correction est juste ?",
+     "o": [
+      "Il a raison",
+      "Il faut lire 38 % des adultes savent écrire",
+      "Il confond : 0,38 signifie qu'un enfant sera, adulte, productif à 38 % de son potentiel en pleine santé et pleine éducation",
+      "Il faut lire 38 % du budget va à l'éducation"
+     ],
+     "a": 2,
+     "e": "L'indice de capital humain mesure la productivité future attendue d'un enfant par rapport à une référence idéale ; ce n'est pas un taux de scolarisation (le TBS du primaire dépasse 100 %).",
+     "ed": [
+      "L'indice n'est pas un taux de scolarisation.",
+      "L'indice n'est pas un taux d'alphabétisation des adultes.",
+      null,
+      "L'indice ne porte pas sur le budget de l'éducation."
+     ],
+     "src": {
+      "t": "Banque mondiale – Indice de capital humain 2020, fiche Côte d'Ivoire (HCI 2020, septembre 2020)",
+      "u": "https://thedocs.worldbank.org/en/doc/7c9b64c34a8833378194a026ebe4e247-0140022022/related/HCI-AM22-CIV.pdf"
+     }
+    },
+    {
+     "id": "n20261216-pe12-16",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "En lecture, le PASEC donne 40,4 % d'élèves au-dessus du seuil en 2019 et 46 % en 2024. Laquelle de ces formulations est exacte ?",
+     "o": [
+      "La part a augmenté de 46 %",
+      "La part a augmenté de 5,6 %",
+      "La part a doublé",
+      "La part a augmenté de 5,6 points de pourcentage"
+     ],
+     "a": 3,
+     "e": "46 − 40,4 = 5,6 points de pourcentage. En valeur relative, la hausse est d'environ 13,9 % (5,6 ÷ 40,4) : écrire « +5,6 % » serait donc faux.",
+     "ed": [
+      "46 % est le niveau atteint, pas la hausse.",
+      "Une différence de deux pourcentages s'exprime en points ; la hausse relative est d'environ 13,9 %.",
+      "Passer de 40,4 % à 46 % est loin d'un doublement.",
+      null
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin, 26 octobre 2026) – PASEC 2024 : la Côte d'Ivoire améliore les performances de ses élèves en lecture et en mathématiques",
+      "u": "https://fr.allafrica.com/stories/202610260689.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-17",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Quel indicateur répond le mieux à la question « les élèves apprennent-ils vraiment ? »",
+     "o": [
+      "Le taux brut de scolarisation",
+      "Le nombre d'écoles construites",
+      "Le score des élèves à une évaluation standardisée comme le PASEC",
+      "Le taux d'achèvement du cycle"
+     ],
+     "a": 2,
+     "e": "Les taux de scolarisation et d'achèvement mesurent l'accès et le parcours ; seule une évaluation standardisée (PASEC, scores harmonisés de la Banque mondiale) mesure les apprentissages.",
+     "ed": [
+      "Le TBS mesure l'accès, pas ce que les élèves savent.",
+      "Le nombre d'écoles mesure l'offre, pas les apprentissages.",
+      null,
+      "Achever un cycle ne garantit pas d'avoir acquis les compétences attendues."
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin, 26 octobre 2026) – PASEC 2024 : la Côte d'Ivoire améliore les performances de ses élèves en lecture et en mathématiques",
+      "u": "https://fr.allafrica.com/stories/202610260689.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-18",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Quelle affirmation sur le préscolaire ivoirien en 2024-2025 est exacte ?",
+     "o": [
+      "Son taux brut de scolarisation est d'environ 12 %",
+      "Son taux brut de scolarisation dépasse 100 %",
+      "Il est obligatoire et universel",
+      "Il scolarise plus d'élèves que le primaire"
+     ],
+     "a": 0,
+     "e": "Les statistiques 2024-2025 donnent un TBS de 12,29 % au préscolaire, avec 302 232 élèves : c'est le maillon le plus faible de l'accès, alors que le primaire dépasse 100 %.",
+     "ed": [
+      null,
+      "C'est le primaire qui dépasse 100 % (109,53 %).",
+      "Un TBS de 12,29 % montre qu'il est loin d'être universel.",
+      "Le préscolaire compte environ 302 000 élèves, contre plus de 5 millions au primaire."
+     ],
+     "src": {
+      "t": "MENA-DESPS – Statistiques scolaires de poche 2024-2025 (Côte d'Ivoire)",
+      "u": "https://www.mena-desps.org/static/docs/statistics/poche/poche_20242025.pdf"
+     }
+    },
+    {
+     "id": "n20261216-pe12-19",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Pourquoi l'idée d'une taxe de formation professionnelle payée par les entreprises est-elle cohérente avec la théorie du capital humain ?",
+     "o": [
+      "Parce que l'éducation est une dépense de consommation sans rendement",
+      "Parce que l'État ne doit jamais financer la formation",
+      "Parce que la taxe remplace les salaires",
+      "Parce que l'entreprise bénéficie du rendement des compétences de ses salariés et participe donc à leur financement"
+     ],
+     "a": 3,
+     "e": "La formation est un investissement dont l'entreprise recueille une partie du rendement (productivité) : il est logique qu'elle contribue, comme le prévoient la taxe d'apprentissage (0,4 %) et la taxe de formation continue (1,2 %).",
+     "ed": [
+      "C'est l'inverse : la théorie traite l'éducation comme un investissement rentable.",
+      "Le FDFP complète l'action publique, il ne l'exclut pas.",
+      "Ces taxes s'ajoutent aux salaires, elles ne les remplacent pas.",
+      null
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Enseignement technique et formation professionnelle",
+      "u": "https://economie-ivoirienne.ci/index.php/activites-sectorielles/enseignement-technique-et-formation-professionnelle.html"
+     }
+    },
+    {
+     "id": "n20261216-pe12-20",
+     "m": "pes",
+     "tag": "niv-pe12",
+     "q": "Sujet : « Faut-il former plus ou former mieux ? » Quel argument relève de la seconde partie (« former mieux ») ?",
+     "o": [
+      "Le TBS du primaire dépasse déjà 100 %",
+      "Seuls 23 % des élèves de fin de primaire dépassent le seuil en mathématiques au PASEC 2024",
+      "Les effectifs de la formation professionnelle ont augmenté de 6,7 % par an",
+      "92 enfants sur 100 survivent jusqu'à 5 ans"
+     ],
+     "a": 1,
+     "e": "« Former mieux » porte sur la qualité : le faible taux d'élèves au-dessus du seuil en mathématiques (23 % au PASEC 2024) montre que l'accès ne suffit pas.",
+     "ed": [
+      "Le TBS concerne l'accès : il sert plutôt à montrer que « former plus » progresse.",
+      null,
+      "La croissance des effectifs illustre la quantité, pas la qualité.",
+      "La survie infantile relève de la santé, pas de la qualité de l'enseignement."
+     ],
+     "src": {
+      "t": "AllAfrica (Fraternité Matin, 26 octobre 2026) – PASEC 2024 : la Côte d'Ivoire améliore les performances de ses élèves en lecture et en mathématiques",
+      "u": "https://fr.allafrica.com/stories/202610260689.html"
+     }
+    },
+    {
+     "id": "n20261216-so11-01",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Selon l'encyclopédie Larousse, à partir de quand le terme « mondialisation » entre-t-il dans le vocabulaire courant ?",
+     "o": [
+      "Au début des années 1980",
+      "Au début des années 1950",
+      "Au début des années 2000",
+      "À la fin du XIXe siècle"
+     ],
+     "a": 0,
+     "e": "Le Larousse précise que le terme n'apparaît dans le vocabulaire courant qu'au début des années 1980, même si le phénomène est plus ancien (« 1880-1914, la première ; 1980, le mot »).",
+     "ed": [
+      null,
+      "Le mot n'est pas encore courant dans les années 1950.",
+      "Le mot est déjà courant bien avant les années 2000.",
+      "La fin du XIXe siècle correspond à la « première mondialisation », pas à l'apparition du mot."
+     ],
+     "src": {
+      "t": "Larousse, Encyclopédie – « Mondialisation »",
+      "u": "https://www.larousse.fr/encyclopedie/divers/mondialisation/71051"
+     }
+    },
+    {
+     "id": "n20261216-so11-02",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Pour quelle période parle-t-on d'une « première mondialisation » ?",
+     "o": [
+      "1492-1550",
+      "1880-1914",
+      "1945-1973",
+      "1990-2008"
+     ],
+     "a": 1,
+     "e": "Le Larousse évoque une « première mondialisation » pour les années 1880-1914, bien avant Internet.",
+     "ed": [
+      "1492-1550 correspond aux Grandes Découvertes, qui ne sont pas qualifiées de « première mondialisation » dans cette définition.",
+      null,
+      "1945-1973 est la période de l'après-guerre, pas la « première mondialisation ».",
+      "1990-2008 est une période récente d'accélération, pas la première mondialisation."
+     ],
+     "src": {
+      "t": "Larousse, Encyclopédie – « Mondialisation »",
+      "u": "https://www.larousse.fr/encyclopedie/divers/mondialisation/71051"
+     }
+    },
+    {
+     "id": "n20261216-so11-03",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Selon l'UIT, quelle part de la population mondiale utilise Internet en 2025 ?",
+     "o": [
+      "Environ la moitié (50 %)",
+      "Environ deux tiers (64 %)",
+      "Environ trois quarts (74 %)",
+      "Presque tout le monde (95 %)"
+     ],
+     "a": 2,
+     "e": "Les chiffres 2025 de l'UIT indiquent que 74 % de la population mondiale, soit environ 6 milliards de personnes, sont en ligne.",
+     "ed": [
+      "La moitié était dépassée depuis longtemps en 2025.",
+      "64 % sous-estime le chiffre publié pour 2025.",
+      null,
+      "95 % est le seuil de l'« universalité » selon l'UIT, pas encore atteint."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : Internet use",
+      "u": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"
+     }
+    },
+    {
+     "id": "n20261216-so11-04",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Selon l'UIT, combien de personnes restent hors ligne dans le monde en 2025 ?",
+     "o": [
+      "220 millions",
+      "1,2 milliard",
+      "3,2 milliards",
+      "2,2 milliards"
+     ],
+     "a": 3,
+     "e": "Le communiqué de l'UIT du 17 novembre 2025 indique que 2,2 milliards de personnes restent hors ligne, contre une estimation révisée de 2,3 milliards en 2024.",
+     "ed": [
+      "220 millions est dix fois trop faible.",
+      "1,2 milliard sous-estime le chiffre publié.",
+      "3,2 milliards surestime le chiffre publié.",
+      null
+     ],
+     "src": {
+      "t": "UIT – Communiqué du 17 novembre 2025 : Facts and Figures 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261216-so11-05",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Quelle loi ivoirienne est relative à la lutte contre la cybercriminalité ?",
+     "o": [
+      "La loi n° 2013-450",
+      "La loi n° 2013-546",
+      "La loi n° 2013-451 du 19 juin 2013",
+      "La loi n° 2014-428"
+     ],
+     "a": 2,
+     "e": "Le 19 juin 2013, la Côte d'Ivoire a adopté la loi n° 2013-451 relative à la lutte contre la cybercriminalité.",
+     "ed": [
+      "La loi n° 2013-450 porte sur la protection des données à caractère personnel.",
+      "La loi n° 2013-546 porte sur les transactions électroniques.",
+      null,
+      "La loi n° 2014-428 porte statut des rois et chefs traditionnels."
+     ],
+     "src": {
+      "t": "Conseil de l'Europe, Octopus – Côte d'Ivoire : politiques et législation en matière de cybercriminalité",
+      "u": "https://www.coe.int/fr/web/octopus/-/cote-ivoire"
+     }
+    },
+    {
+     "id": "n20261216-so11-06",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "À quelle date la Conférence générale de l'UNESCO a-t-elle adopté la Convention sur la protection et la promotion de la diversité des expressions culturelles ?",
+     "o": [
+      "Le 20 octobre 2005",
+      "Le 16 novembre 1945",
+      "Le 18 mars 2007",
+      "Le 17 octobre 2003"
+     ],
+     "a": 0,
+     "e": "La Convention a été adoptée à Paris le 20 octobre 2005, par 148 voix contre 2 et 4 abstentions ; elle est entrée en vigueur le 18 mars 2007.",
+     "ed": [
+      null,
+      "Cette date est antérieure de soixante ans à la Convention de 2005.",
+      "Le 18 mars 2007 est la date d'entrée en vigueur, pas d'adoption.",
+      "Cette date n'est pas celle de l'adoption de la Convention de 2005."
+     ],
+     "src": {
+      "t": "Nations unies, Audiovisual Library of International Law – Convention sur la protection et la promotion de la diversité des expressions culturelles (note de H. Ruiz Fabri)",
+      "u": "https://legal.un.org/avl/ha/cppdce/cppdce.html"
+     }
+    },
+    {
+     "id": "n20261216-so11-07",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "En 2025, selon l'UIT, 85 % des urbains et 58 % des ruraux utilisent Internet. Quel est l'écart, en points de pourcentage ?",
+     "o": [
+      "17 points",
+      "37 points",
+      "47 points",
+      "27 points"
+     ],
+     "a": 3,
+     "e": "85 − 58 = 27 points de pourcentage : c'est la fracture numérique entre villes et campagnes mesurée par l'UIT en 2025.",
+     "ed": [
+      "17 résulte d'une erreur de soustraction.",
+      "37 résulte d'une erreur de soustraction.",
+      "47 résulte d'une erreur de soustraction.",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "85-58",
+     "src": {
+      "t": "UIT – Communiqué du 17 novembre 2025 : Facts and Figures 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261216-so11-08",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Selon l'UIT, 94 % des habitants des pays à revenu élevé utilisent Internet en 2025, contre 23 % dans les pays à faible revenu. Quel est l'écart, en points ?",
+     "o": [
+      "61 points",
+      "71 points",
+      "81 points",
+      "117 points"
+     ],
+     "a": 1,
+     "e": "94 − 23 = 71 points : la fracture entre pays riches et pays pauvres est bien plus profonde que l'écart urbain-rural (27 points).",
+     "ed": [
+      "61 résulte d'une erreur de soustraction.",
+      null,
+      "81 résulte d'une erreur de soustraction.",
+      "117 est une addition des deux taux, pas un écart."
+     ],
+     "verif": "calcul",
+     "calc": "94-23",
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : Internet use",
+      "u": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"
+     }
+    },
+    {
+     "id": "n20261216-so11-09",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Un candidat écrit : « Avec un taux de pénétration mobile de 172,2 % en 2024, tous les Ivoiriens possèdent un téléphone. » Que faut-il lui répondre ?",
+     "o": [
+      "Il se trompe : ce taux compte des abonnements (cartes SIM actives), et une personne peut en avoir plusieurs",
+      "Il a raison, puisque le taux dépasse 100 %",
+      "Il se trompe : le taux réel est de 17,2 %",
+      "Il a raison, mais seulement en ville"
+     ],
+     "a": 0,
+     "e": "La Direction générale de l'Économie avertit que le nombre d'abonnements ne correspond pas au nombre de personnes. Pour les personnes, l'enquête ARTCI de 2023 indique 41 % d'utilisateurs d'Internet parmi les 5 ans et plus.",
+     "ed": [
+      null,
+      "Un taux supérieur à 100 % signale justement que l'on compte des cartes SIM, pas des personnes.",
+      "Le taux publié est bien de 172,2 % d'abonnements.",
+      "Le taux ne permet aucune conclusion sur la possession par personne, en ville ou ailleurs."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Télécommunications (mise à jour du 22/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/telecommunication.html"
+     }
+    },
+    {
+     "id": "n20261216-so11-10",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Pour illustrer l'inclusion financière numérique en Côte d'Ivoire, quelle phrase est la plus rigoureuse ?",
+     "o": [
+      "« 26 millions d'Ivoiriens utilisent le mobile money. »",
+      "« Au 30 juin 2025, l'ARTCI recensait plus de 26 millions de comptes de mobile money. »",
+      "« Tous les Ivoiriens ont un compte de mobile money. »",
+      "« Le mobile money a remplacé les banques en Côte d'Ivoire. »"
+     ],
+     "a": 1,
+     "e": "Le rapport de l'ARTCI du 2e trimestre 2025 recense 26 521 575 comptes de mobile money : on parle de comptes, datés et sourcés, sans les assimiler à des personnes.",
+     "ed": [
+      "Le chiffre porte sur des comptes, pas sur des personnes.",
+      null,
+      "Aucune source ne permet d'affirmer que tous les Ivoiriens ont un compte.",
+      "Cette généralisation n'est appuyée par aucune donnée lue."
+     ],
+     "src": {
+      "t": "KOACI (11 septembre 2025) – Téléphonie mobile : 59 942 676 abonnés au 30 juin 2025 (rapport ARTCI du 2e trimestre 2025)",
+      "u": "https://www.koaci.com/article/2025/09/11/cote-divoire/societe/cote-divoire-telephonie-mobile-59942676-dabonnes-au-30-juin-2025-et-un-chiffre-daffaires-de-plus-de-257-milliards-ht_190072.html"
+     }
+    },
+    {
+     "id": "n20261216-so11-11",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Quelle part des personnes de 5 ans et plus utilisaient Internet en Côte d'Ivoire selon l'enquête de l'ARTCI de 2023 ?",
+     "o": [
+      "21 %",
+      "66 %",
+      "41 %",
+      "93,7 %"
+     ],
+     "a": 2,
+     "e": "L'enquête 2023 sur les technologies de l'information citée par la Direction générale de l'Économie indique que 41 % des individus de 5 ans et plus, soit environ 11 millions, utilisent Internet.",
+     "ed": [
+      "21 % sous-estime le chiffre de l'enquête.",
+      "66 % correspond à la part des individus qui possèdent un téléphone mobile.",
+      null,
+      "93,7 % est le taux de pénétration des abonnements à l'Internet mobile, pas une part de personnes."
+     ],
+     "src": {
+      "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Télécommunications (mise à jour du 22/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/telecommunication.html"
+     }
+    },
+    {
+     "id": "n20261216-so11-12",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Quel droit la Convention de l'UNESCO de 2005 affirme-t-elle au profit des États ?",
+     "o": [
+      "Le droit d'interdire toute importation de biens culturels",
+      "Le droit de censurer les œuvres étrangères",
+      "Le droit d'imposer une langue unique dans les médias",
+      "Le droit souverain d'adopter et de mettre en œuvre des politiques et mesures culturelles"
+     ],
+     "a": 3,
+     "e": "La Convention affirme le droit souverain des États de conserver, d'adopter et de mettre en œuvre des politiques et des mesures pour protéger et promouvoir la diversité des expressions culturelles.",
+     "ed": [
+      "La Convention ne prévoit pas d'interdiction générale des importations.",
+      "La Convention protège la diversité ; elle n'autorise pas la censure.",
+      "Imposer une langue unique irait contre la diversité culturelle que la Convention protège.",
+      null
+     ],
+     "src": {
+      "t": "Nations unies, Audiovisual Library of International Law – Convention sur la protection et la promotion de la diversité des expressions culturelles (note de H. Ruiz Fabri)",
+      "u": "https://legal.un.org/avl/ha/cppdce/cppdce.html"
+     }
+    },
+    {
+     "id": "n20261216-so11-13",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Quand la Côte d'Ivoire a-t-elle ratifié la Convention de l'UNESCO de 2005 sur la diversité des expressions culturelles ?",
+     "o": [
+      "Le 20 octobre 2005",
+      "Le 18 mars 2007",
+      "Le 16 avril 2007",
+      "Le 16 juillet 2007"
+     ],
+     "a": 2,
+     "e": "Selon le registre de l'OMPI, la Côte d'Ivoire a ratifié la Convention le 16 avril 2007 ; elle est entrée en vigueur pour elle trois mois plus tard, le 16 juillet 2007.",
+     "ed": [
+      "Le 20 octobre 2005 est la date d'adoption de la Convention.",
+      "Le 18 mars 2007 est la date d'entrée en vigueur générale de la Convention.",
+      null,
+      "Le 16 juillet 2007 est la date d'entrée en vigueur pour la Côte d'Ivoire, pas celle de la ratification."
+     ],
+     "src": {
+      "t": "OMPI, WIPO Lex – Parties à la Convention de l'UNESCO sur la diversité des expressions culturelles",
+      "u": "https://www.wipo.int/wipolex/fr/treaties/parties/285"
+     }
+    },
+    {
+     "id": "n20261216-so11-14",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Dans quel ouvrage Marshall McLuhan commence-t-il à développer la notion de « village global » ?",
+     "o": [
+      "La Galaxie Gutenberg",
+      "Pour comprendre les médias",
+      "Le Choc des civilisations",
+      "La Société du spectacle"
+     ],
+     "a": 0,
+     "e": "L'Universalis indique que c'est dans La Galaxie Gutenberg (traduction française en 1967) que McLuhan commence à développer la notion de « village global » ou « village planétaire ».",
+     "ed": [
+      null,
+      "Pour comprendre les médias (1964) est son grand succès, mais la notion commence dans La Galaxie Gutenberg.",
+      "Le Choc des civilisations n'est pas un ouvrage de McLuhan.",
+      "La Société du spectacle n'est pas un ouvrage de McLuhan."
+     ],
+     "src": {
+      "t": "Encyclopædia Universalis – « La Galaxie Gutenberg », Marshall McLuhan (fiche de lecture)",
+      "u": "https://www.universalis.fr/encyclopedie/la-galaxie-gutenberg/"
+     }
+    },
+    {
+     "id": "n20261216-so11-15",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Un candidat écrit : « Selon l'UIT, 74 % des Africains utilisent Internet en 2025. » Quelle correction est juste ?",
+     "o": [
+      "Aucune, le chiffre est exact",
+      "74 % est le chiffre des pays à faible revenu",
+      "L'Afrique dépasse 90 %",
+      "74 % est la moyenne mondiale ; l'Afrique n'atteint en moyenne que 36 %"
+     ],
+     "a": 3,
+     "e": "L'UIT donne 74 % pour le monde, mais seulement 36 % en moyenne pour l'Afrique en 2025 : appliquer la moyenne mondiale à l'Afrique efface la fracture numérique.",
+     "ed": [
+      "Le chiffre de 74 % est mondial, pas africain.",
+      "Les pays à faible revenu sont à 23 %.",
+      "Ce sont l'Europe, la CEI et les Amériques qui sont entre 88 et 93 %.",
+      null
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : Internet use",
+      "u": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"
+     }
+    },
+    {
+     "id": "n20261216-so11-16",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Laquelle de ces affirmations sur la mondialisation est FAUSSE ?",
+     "o": [
+      "Elle étend le champ d'activité des agents économiques vers un marché mondial unifié",
+      "Elle est née avec Internet dans les années 2000",
+      "Le mot devient courant au début des années 1980",
+      "On évoque une première mondialisation en 1880-1914"
+     ],
+     "a": 1,
+     "e": "Le phénomène est bien antérieur à Internet : le Larousse évoque une première mondialisation en 1880-1914 et un usage courant du mot dès le début des années 1980.",
+     "ed": [
+      "C'est la définition du Larousse.",
+      null,
+      "C'est exact selon le Larousse.",
+      "C'est exact selon le Larousse."
+     ],
+     "src": {
+      "t": "Larousse, Encyclopédie – « Mondialisation »",
+      "u": "https://www.larousse.fr/encyclopedie/divers/mondialisation/71051"
+     }
+    },
+    {
+     "id": "n20261216-so11-17",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Quelle confusion commet le candidat qui écrit : « La loi n° 2013-450 réprime les escroqueries en ligne des brouteurs » ?",
+     "o": [
+      "Il confond avec la loi n° 2013-451, relative à la lutte contre la cybercriminalité ; la loi n° 2013-450 protège les données personnelles",
+      "Aucune",
+      "Il confond avec la Convention de l'UNESCO de 2005",
+      "Il confond avec la loi sur le statut des rois et chefs"
+     ],
+     "a": 0,
+     "e": "Les trois lois numériques de 2013 sont voisines : 2013-450 pour les données personnelles, 2013-451 pour la cybercriminalité, 2013-546 pour les transactions électroniques.",
+     "ed": [
+      null,
+      "La loi n° 2013-450 ne porte pas sur la répression de la cybercriminalité.",
+      "La Convention de 2005 porte sur la diversité culturelle.",
+      "Le statut des rois et chefs est la loi n° 2014-428."
+     ],
+     "src": {
+      "t": "Conseil de l'Europe, Octopus – Côte d'Ivoire : politiques et législation en matière de cybercriminalité",
+      "u": "https://www.coe.int/fr/web/octopus/-/cote-ivoire"
+     }
+    },
+    {
+     "id": "n20261216-so11-18",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "L'UIT parle d'universalité de l'accès à Internet à partir de quel taux d'utilisation ?",
+     "o": [
+      "50 %",
+      "95 %",
+      "74 %",
+      "90 %"
+     ],
+     "a": 1,
+     "e": "Pour l'UIT, l'universalité correspond à un taux d'utilisation d'Internet d'au moins 95 % ; avec 74 % en 2025, le monde en reste éloigné.",
+     "ed": [
+      "50 % est très loin du seuil retenu.",
+      null,
+      "74 % est le niveau mondial atteint en 2025, pas le seuil d'universalité.",
+      "90 % reste en dessous du seuil retenu."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : Internet use",
+      "u": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"
+     }
+    },
+    {
+     "id": "n20261216-so11-19",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Sujet : « Le numérique abolit les distances. » Quel exemple sert le mieux la partie critique ?",
+     "o": [
+      "74 % de la population mondiale est en ligne en 2025",
+      "Le mobile money compte plus de 26 millions de comptes en Côte d'Ivoire",
+      "Seuls 58 % des ruraux sont en ligne en 2025, contre 85 % des urbains",
+      "La Convention de 2005 est entrée en vigueur en 2007"
+     ],
+     "a": 2,
+     "e": "La partie critique doit montrer que des distances subsistent : l'écart de 27 points entre ruraux (58 %) et urbains (85 %) prouve que le numérique ne les abolit pas pour tous.",
+     "ed": [
+      "Ce chiffre sert plutôt la thèse du rapprochement.",
+      "Cet exemple illustre un progrès, donc plutôt la première partie.",
+      null,
+      "Cette date n'illustre pas la question des distances."
+     ],
+     "src": {
+      "t": "UIT – Communiqué du 17 novembre 2025 : Facts and Figures 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261216-so11-20",
+     "m": "sog",
+     "tag": "niv-so11",
+     "q": "Sujet ENA de 2009 : « La mondialisation accentuera la pauvreté des pays du tiers monde. » Quelle problématique est la plus pertinente ?",
+     "o": [
+      "Qu'est-ce que la mondialisation ?",
+      "Quels sont les pays du tiers monde ?",
+      "Faut-il supprimer Internet ?",
+      "La mondialisation condamne-t-elle les pays du Sud à la pauvreté, ou peut-elle devenir une chance selon les politiques qu'ils mènent ?"
+     ],
+     "a": 3,
+     "e": "Une bonne problématique reprend la tension de l'assertion (fatalité ou chance) et ouvre la discussion sur les conditions, au lieu de se limiter à une définition.",
+     "ed": [
+      "C'est une simple question de définition, à traiter dans l'introduction.",
+      "Une énumération de pays n'ouvre aucun débat.",
+      "Cette question sort du sujet et propose une solution absurde.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Le Partenariat économique régional global (RCEP), signé le 15 novembre 2020, réunit les dix membres de l'ASEAN et cinq partenaires. Lequel de ces pays n'en fait PAS partie ?",
+     "o": [
+      "L'Australie",
+      "La Nouvelle-Zélande",
+      "L'Inde",
+      "La Corée du Sud"
+     ],
+     "a": 2,
+     "e": "Le RCEP compte quinze signataires : les dix pays de l'ASEAN plus l'Australie, la Chine, le Japon, la Corée du Sud et la Nouvelle-Zélande. L'Inde s'est retirée des négociations en 2019 ; l'accord est entré en vigueur le 1er janvier 2022.",
+     "ed": [
+      "L'Australie fait partie des cinq partenaires signataires.",
+      "La Nouvelle-Zélande fait partie des cinq partenaires signataires.",
+      null,
+      "La Corée du Sud fait partie des cinq partenaires signataires."
+     ],
+     "src": {
+      "t": "IISD – La ratification du RCEP permettra l'entrée en vigueur du plus large accord commercial mondial en janvier (24 novembre 2021)",
+      "u": "https://www.iisd.org/fr/node/16156"
+     }
+    },
+    {
+     "id": "n20261216-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville siège la Banque asiatique d'investissement pour les infrastructures (BAII), déclarée ouverte le 16 janvier 2016 ?",
+     "o": [
+      "Shanghai",
+      "Singapour",
+      "Tokyo",
+      "Pékin"
+     ],
+     "a": 3,
+     "e": "La BAII a été déclarée ouverte le 16 janvier 2016 et a commencé ses activités à Pékin ; son premier président est Jin Liqun.",
+     "ed": [
+      "La BAII a commencé ses activités à Pékin, pas à Shanghai.",
+      "La BAII a commencé ses activités à Pékin, pas à Singapour.",
+      "La BAII a commencé ses activités à Pékin, pas à Tokyo.",
+      null
+     ],
+     "src": {
+      "t": "AIIB – The AIIB was declared open for business on January 16, 2016 and Mr. Jin Liqun was elected as the Bank's first President",
+      "u": "https://www.aiib.org/en/news-events/news/2016/The-AIIB-was-declared-open-for-business-on-January-16-2016-and-Mr-Jin-Liqun-was-elected-as-the-Banks-first-President.html"
+     }
+    },
+    {
+     "id": "n20261216-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "En quelle année l'Union européenne a-t-elle lancé le programme d'échanges universitaires Erasmus ?",
+     "o": [
+      "1957",
+      "1987",
+      "1992",
+      "2014"
+     ],
+     "a": 1,
+     "e": "Le programme Erasmus a été créé en 1987 : le Conseil l'a adopté le 15 juin 1987 et il a été lancé le 1er juillet 1987.",
+     "ed": [
+      "1957 précède de trente ans la création du programme.",
+      null,
+      "En 1992, Erasmus fonctionnait déjà depuis cinq ans.",
+      "En 2014, Erasmus existait déjà depuis plus de vingt-cinq ans."
+     ],
+     "src": {
+      "t": "Commission européenne – Erasmus to Erasmus+: history, funding and future",
+      "u": "https://erasmus-plus.ec.europa.eu/about-erasmus/history-funding-and-future"
+     }
+    },
+    {
+     "id": "n20261216-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Sous quel nom l'actuelle Union internationale des télécommunications (UIT) a-t-elle été fondée à Paris, le 17 mai 1865 ?",
+     "o": [
+      "L'Union télégraphique internationale",
+      "L'Union postale universelle",
+      "Le Bureau international des poids et mesures",
+      "La Société des Nations"
+     ],
+     "a": 0,
+     "e": "Le 17 mai 1865, vingt pays, pour la plupart européens, signent à Paris la convention créant l'Union télégraphique internationale, ancêtre de l'UIT.",
+     "ed": [
+      null,
+      "L'Union postale universelle est une organisation distincte, consacrée au courrier.",
+      "Le Bureau international des poids et mesures s'occupe des unités de mesure, pas des télégraphes.",
+      "La Société des Nations est une organisation politique postérieure, sans lien avec le télégraphe."
+     ],
+     "src": {
+      "t": "UIT – ITU is born (1865)",
+      "u": "https://www.itu.int/en/history/Pages/ITUBorn1865.aspx"
+     }
+    },
+    {
+     "id": "n20261216-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel lauréat a reçu le prix Nobel de la paix 2012 pour avoir contribué, depuis plus de six décennies, à la paix, à la réconciliation, à la démocratie et aux droits de l'homme en Europe ?",
+     "o": [
+      "Le Conseil de l'Europe",
+      "L'Organisation du traité de l'Atlantique Nord",
+      "L'Union européenne",
+      "L'Organisation pour la sécurité et la coopération en Europe"
+     ],
+     "a": 2,
+     "e": "Le prix Nobel de la paix 2012 a été attribué à l'Union européenne, qui a « for over six decades contributed to the advancement of peace and reconciliation, democracy and human rights in Europe ».",
+     "ed": [
+      "Le lauréat 2012 est l'Union européenne, pas le Conseil de l'Europe.",
+      "Le lauréat 2012 est l'Union européenne, pas l'OTAN.",
+      null,
+      "Le lauréat 2012 est l'Union européenne, pas l'OSCE."
+     ],
+     "src": {
+      "t": "NobelPrize.org – The Nobel Peace Prize 2012 : summary",
+      "u": "https://www.nobelprize.org/prizes/peace/2012/summary/"
+     }
+    },
+    {
+     "id": "n20261216-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "En janvier 2000, quel pays d'Amérique du Sud a remplacé sa monnaie, le sucre, par le dollar des États-Unis ?",
+     "o": [
+      "Le Pérou",
+      "L'Équateur",
+      "La Colombie",
+      "La Bolivie"
+     ],
+     "a": 1,
+     "e": "L'Équateur a mis en œuvre la dollarisation en janvier 2000 ; le sucre était sa monnaie depuis 1884.",
+     "ed": [
+      "La dollarisation de janvier 2000 concerne l'Équateur, pas le Pérou.",
+      null,
+      "La dollarisation de janvier 2000 concerne l'Équateur, pas la Colombie.",
+      "La dollarisation de janvier 2000 concerne l'Équateur, pas la Bolivie."
+     ],
+     "src": {
+      "t": "Federal Reserve Bank of Minneapolis (1er juin 2007) – Everything was a dollar",
+      "u": "https://www.minneapolisfed.org/article/2007/everything-was-a-dollar"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261216dc12",
+     "niv": "dc12",
+     "m": "dc",
+     "titre": "Les autres institutions constitutionnelles : CESEC, Médiateur de la République et Chambre nationale des Rois et Chefs traditionnels",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez situer dans la Constitution de 2016 le CESEC (Titre XI), le Médiateur de la République (Titre XII) et la Chambre nationale des Rois et Chefs traditionnels (Titre XIV), et dire pour chacun sa nature, ses missions et son mode de désignation.",
+      "= Vous saurez aussi comparer ces trois institutions dans une dissertation : ce qu'elles apportent à l'État de droit, et pourquoi aucune ne décide à la place des pouvoirs exécutif, législatif ou judiciaire.",
+      "## Ce que demande l'épreuve",
+      "En QCM, on vous demande un numéro de titre ou d'article, la durée d'un mandat, l'autorité qui nomme, ou la nature d'une institution (consultative, médiatrice, représentative). À l'écrit de droit constitutionnel, ces institutions servent à illustrer une question plus large : la place des organes consultatifs, l'indépendance d'une autorité, ou l'intégration de la tradition dans l'État moderne.",
+      "! Piège habituel : prêter un pouvoir de décision à ces institutions. Le CESEC donne des avis ; le Médiateur intercède à l'amiable ; la Chambre règle les conflits de façon non juridictionnelle. Aucune ne vote la loi ni ne rend de jugement.",
+      "## La méthode pas à pas (cas pratique ou question de cours)",
+      "- 1. Identifiez l'institution et son titre dans la Constitution.",
+      "- 2. Qualifiez sa nature avec le mot exact du texte : « avis », « intercesseur gracieux », « règlement non juridictionnel ».",
+      "- 3. Vérifiez qui la saisit ou qui la consulte, et si la consultation est obligatoire ou facultative.",
+      "- 4. Rappelez les garanties (mandat, incompatibilités, immunité) et le texte d'application : chaque titre renvoie à une loi organique.",
+      "- 5. Concluez : l'institution peut-elle agir dans le cas posé, et avec quel effet ?",
+      "> Méthode du jour, se tester aussi sur des questions de réflexion : Pooja Agarwal (Journal of Educational Psychology, 2019) a comparé des quiz de faits, des quiz « d'ordre supérieur » (appliquer, comparer, juger) et des quiz mêlant les deux. Les quiz de faits amélioraient le rappel des faits, mais pas les réponses de réflexion ; les quiz de réflexion amélioraient la réflexion ; le mélange des deux aidait les deux types d'épreuves. Conséquence pour vous : n'attendez pas de « tout savoir par cœur » pour vous exercer à raisonner. Dans cette leçon, chaque notion se termine par une question de faits ET une question de réflexion."
+     ],
+     "fond": [
+      "## Notion 1 : trois institutions hors des trois pouvoirs",
+      "Règle : la Constitution de 2016 consacre, à côté de l'exécutif, du Parlement et du pouvoir judiciaire, trois institutions particulières : le Conseil économique, social, environnemental et culturel (Titre XI, articles 163 et 164), le Médiateur de la République (Titre XII, articles 165 à 169) et la chefferie traditionnelle, représentée par la Chambre nationale des Rois et Chefs traditionnels (Titre XIV, articles 175 et 176). Point commun : chaque titre renvoie à une loi organique pour l'organisation détaillée (articles 164, 169 et 176).",
+      "Pourquoi les inscrire dans la Constitution ? Parce qu'une institution prévue par la Constitution ne peut pas être supprimée par une simple loi. Le constituant protège ainsi trois fonctions qu'il juge utiles : écouter la société, régler à l'amiable les différends avec l'administration, valoriser la tradition au service de la paix.",
+      "> Pour retenir : « 11 – 12 – 14 : Conseiller, Concilier, Coutume ». Titre XI, le CESEC conseille ; Titre XII, le Médiateur concilie ; Titre XIV, la Chambre porte la coutume.",
+      "~ Exemple résolu : un candidat cite « le Médiateur, prévu au Titre XIII ». Étape 1 : la formule du jour donne 12 pour « Concilier ». Étape 2 : le Titre XIII est celui des collectivités territoriales, placé entre le Médiateur et la chefferie. Conclusion : l'erreur se corrige en « Titre XII ».",
+      "## Notion 2 : le CESEC, conseiller sans décider",
+      "Règle : selon l'article 163, le CESEC donne son avis sur les projets de loi, d'ordonnances ou de décrets et sur les propositions de loi qui lui sont soumis. Les projets de loi de programme à caractère économique, social, environnemental et culturel lui sont soumis pour avis : ici, la consultation est obligatoire. Le Président de la République peut aussi le consulter sur tout problème de cette nature. Sa composition et son fonctionnement relèvent d'une loi organique (article 164) : la loi organique n° 2018-867 du 19 novembre 2018. Le 16 novembre 2021, le Conseil constitutionnel a estimé, dans son avis n° CI-2021-145, que le Président pouvait modifier certaines dispositions de cette loi par ordonnance, après habilitation du Parlement (article 106) ; la demande invoquait des difficultés de fonctionnement et le souhait de renouveler les membres.",
+      "Pourquoi un avis seulement ? Le CESEC fait entendre les forces économiques, sociales et culturelles avant la décision, mais la légitimité de décider appartient aux élus. Son avis éclaire ; il ne lie pas.",
+      "! Piège : « consultation obligatoire » ne veut pas dire « avis obligatoire à suivre ». Pour un projet de loi de programme, le CESEC doit être saisi, mais son avis ne s'impose ni au Gouvernement ni au Parlement.",
+      "? Question de faits : quel texte fixe la composition du CESEC ? || L'article 164 renvoie à une loi organique : c'est la loi organique n° 2018-867 du 19 novembre 2018. Ce n'est ni un décret ni une loi ordinaire, car la Constitution exige une loi organique.",
+      "? Question de réflexion : le Gouvernement prépare un projet de loi de programme sur la transformation du cacao et un décret fixant les horaires d'un service. Dans quel cas la saisine du CESEC est-elle exigée ? || Seulement pour le projet de loi de programme à caractère économique : l'article 163 dit qu'il « lui est soumis pour avis ». Pour le décret, le CESEC ne donne son avis que si on le lui soumet ; la consultation est alors facultative.",
+      "## Notion 3 : le Médiateur, une autorité indépendante qui concilie",
+      "Règle : l'article 165 fait du Médiateur de la République une autorité administrative indépendante investie d'une mission de service public ; il ne reçoit d'instruction d'aucune autorité et il est « l'intercesseur gracieux entre l'Administration et les administrés ». Il est nommé par le Président de la République pour six ans non renouvelables, après avis des présidents de l'Assemblée nationale et du Sénat (article 166). En cas de décès, de démission ou d'empêchement absolu constaté par le Conseil constitutionnel saisi par le Président, il est remplacé dans un délai de huit jours. Sa fonction est incompatible avec toute fonction politique, tout autre emploi public et toute activité professionnelle (article 167) ; il ne peut être poursuivi pour les opinions ou les actes émis dans ses fonctions (article 168). Une loi organique fixe ses attributions (article 169) : celle adoptée par l'Assemblée nationale le 10 février 2022 et par le Sénat le 7 mars 2022 a été déclarée conforme à la Constitution le 23 mars 2022 (décision n° CI-2022-001).",
+      "Pourquoi ces garanties ? Un médiateur qui pourrait être reconduit ou poursuivi chercherait à plaire. Le mandat unique, les incompatibilités et l'immunité lui permettent de dire à l'administration qu'elle a tort.",
+      "> Pour retenir : « 6 – 0 – 8 » : six ans, zéro renouvellement, huit jours pour le remplacer.",
+      "~ Exemple résolu, deux cas comparés : cas A, M. Yao conteste le refus de son permis de construire et veut obtenir l'annulation de la décision ; cas B, Mme Tanoh attend depuis un an la délivrance d'une attestation et souhaite seulement débloquer la situation. Étape 1 : le Médiateur est un intercesseur « gracieux », c'est-à-dire amiable. Étape 2 : l'annulation d'un acte relève du juge. Conclusion : le Médiateur est la bonne voie pour B ; pour A, seul le juge peut annuler, même si une démarche amiable reste possible.",
+      "? Question de réflexion : pourquoi l'expression « après avis » des présidents des chambres ne limite-t-elle pas vraiment le choix du Président de la République ? || Un avis se demande mais ne lie pas : le Président doit consulter les présidents de l'Assemblée nationale et du Sénat, puis il nomme librement. Ce serait différent avec « sur proposition » ou « avis conforme ». L'indépendance du Médiateur repose donc surtout sur le mandat unique, les incompatibilités et l'immunité.",
+      "## Notion 4 : la Chambre nationale des Rois et Chefs traditionnels",
+      "Règle : selon l'article 175, la chefferie traditionnelle est représentée par la Chambre nationale des Rois et Chefs traditionnels, institution qui regroupe tous les rois et chefs traditionnels de Côte d'Ivoire. Elle est chargée notamment de la valorisation des us et coutumes, de la promotion des idéaux de paix, de développement et de cohésion sociale, et du règlement non juridictionnel des conflits dans les villages et entre les communautés. La chefferie participe, dans les conditions fixées par une loi, à l'administration du territoire. L'article 176 renvoie à une loi organique pour la composition et le fonctionnement. Avant 2016, la Chambre existait déjà par la loi n° 2014-428 du 14 juillet 2014 portant statut des rois et chefs traditionnels, appliquée par le décret n° 2015-358 du 20 mai 2015 : tutelle du ministre chargé de l'Administration du territoire, Assemblée formée de membres désignés par leurs pairs à raison de deux par département, directoire de trente-cinq rois et chefs au mandat de six ans renouvelable, subvention annuelle de l'État ; les rois et chefs qui exercent un mandat électif ne peuvent pas en être membres.",
+      "Pourquoi constitutionnaliser la chefferie ? Les rois et chefs tirent leur autorité de la coutume, et non de l'élection. La Constitution met cette légitimité au service de la paix et de la cohésion sociale, tout en la tenant à l'écart du jugement, réservé aux tribunaux, et de la compétition électorale.",
+      "~ Exemple résolu : deux villages voisins se disputent la limite d'une forêt sacrée. Étape 1 : il s'agit d'un conflit entre communautés. Étape 2 : l'article 175 confie à la Chambre le règlement non juridictionnel de ce type de conflit. Étape 3 : « non juridictionnel » signifie qu'elle concilie sans rendre de jugement obligatoire. Conclusion : la Chambre peut réunir les parties et proposer un accord ; si l'accord échoue, le juge reste compétent.",
+      "! Piège : les membres de la Chambre ne sont pas élus au suffrage universel ; dans le décret de 2015, ils sont désignés par leurs pairs, par consensus.",
+      "? Question de faits : selon le décret de 2015, combien de membres chaque département désigne-t-il à l'Assemblée de la Chambre ? || Deux par département, désignés par leurs pairs (article 7 du décret n° 2015-358), et par consensus (article 8).",
+      "## Notion 5 : comparer pour disserter",
+      "Pour une dissertation, construisez un tableau à trois colonnes : nature (consultative, médiatrice, représentative), mode de désignation (loi organique, nomination présidentielle, désignation par les pairs) et effet de l'intervention (avis, recommandation amiable, conciliation). Le point commun est la fonction d'apaisement : ces institutions préparent, corrigent ou concilient, mais ne tranchent pas.",
+      "? Question de réflexion : sujet « Les institutions consultatives et de médiation sont-elles de simples ornements de la Constitution de 2016 ? ». Proposez deux idées pour la première partie et une limite pour la seconde. || Première partie, une utilité réelle : la consultation obligatoire du CESEC sur les lois de programme et l'indépendance garantie du Médiateur (mandat unique, immunité). Seconde partie, une limite : leurs avis ne lient pas, et leur organisation dépend de lois organiques modifiables, comme le montre l'avis de 2021 autorisant une modification par ordonnance de la loi sur le CESEC."
+     ],
+     "retenir": [
+      "CESEC : Titre XI (articles 163-164) ; Médiateur : Titre XII (165-169) ; chefferie traditionnelle : Titre XIV (175-176).",
+      "Les projets de loi de programme économiques, sociaux, environnementaux ou culturels doivent être soumis pour avis au CESEC ; cet avis ne lie pas.",
+      "La composition du CESEC relève de la loi organique n° 2018-867 du 19 novembre 2018.",
+      "Le Médiateur, autorité administrative indépendante, est l'intercesseur gracieux entre l'Administration et les administrés.",
+      "Médiateur : nommé par le Président de la République, après avis des présidents des deux chambres, pour six ans non renouvelables.",
+      "Empêchement absolu du Médiateur constaté par le Conseil constitutionnel : remplacement dans un délai de huit jours.",
+      "La Chambre nationale des Rois et Chefs traditionnels règle les conflits villageois et intercommunautaires de façon non juridictionnelle.",
+      "Statut des rois et chefs : loi n° 2014-428 du 14 juillet 2014 ; décret n° 2015-358 du 20 mai 2015 sur la Chambre."
+     ],
+     "exo": {
+      "tag": "niv-dc12",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Constitution de la Côte d'Ivoire de 2016, texte français (policinglaw.info) : Titres XI, XII et XIV",
+       "u": "https://www.policinglaw.info/assets/downloads/2016_Constitution_of_the_Ivory_Coast_(French_original).pdf"
+      },
+      {
+       "t": "Loi d'ici – Constitution ivoirienne, Titre XIV, chapitre premier : attributions de la Chambre nationale des Rois et Chefs traditionnels (art. 175)",
+       "u": "https://loidici.biz/?p=27"
+      },
+      {
+       "t": "Journal officiel n° 55 du 9 juillet 2015 (FAOLEX) – Décret n° 2015-358 du 20 mai 2015 portant organisation et fonctionnement de la Chambre nationale des rois et chefs traditionnels",
+       "u": "https://faolex.fao.org/docs/pdf/IVC166997.pdf"
+      },
+      {
+       "t": "Conseil constitutionnel – Avis n° CI-2021-145 du 16 novembre 2021 (loi organique n° 2018-867 sur le CESEC)",
+       "u": "https://www.conseil-constitutionnel.ci/sites/default/files/avis_ndeg_ci-2021-145_du_16.11.2021.pdf"
+      },
+      {
+       "t": "Conseil constitutionnel – Décision n° CI-2022-001 du 23 mars 2022 (loi organique sur le Médiateur de la République)",
+       "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_2022.001_du_23.03.2022_mediateur_de_la_republique.pdf"
+      },
+      {
+       "t": "KOACI (27 juillet 2020) – Chambre des rois et chefs traditionnels : le projet de loi organique adopté en commission au Sénat",
+       "u": "https://www.koaci.com/article/2020/07/27/cote-divoire/societe/cote-divoire-chambre-des-rois-et-chefs-traditionnels-le-mode-de-fonctionnement-et-les-attributions-desormais-encadres-et-precises-par-des-textes_143528.html"
+      },
+      {
+       "t": "Abidjan.net (APA, 22 janvier 2014) – Le Gouvernement adopte un projet de loi portant statut des rois et chefs traditionnels",
+       "u": "https://news.abidjan.net/articles/485232/le-gouvernement-ivoirien-adopte-la-creation-dune-chambre-nationale-des-rois-et-chefs-traditionnels"
+      },
+      {
+       "t": "RetrievalPractice.org – P. K. Agarwal, « Chicken, eggs, and Bloom's Taxonomy: Fact knowledge before higher order learning? » (2019)",
+       "u": "https://retrievalpractice.org/blooms"
+      },
+      {
+       "t": "The Learning Scientists (C. Nebel, 27 juin 2019) – Retrieval Practice and Bloom's Taxonomy",
+       "u": "https://www.learningscientists.org/blog/2019/6/27-1"
+      }
+     ]
+    },
+    {
+     "id": "L20261216pe12",
+     "niv": "pe12",
+     "m": "pes",
+     "titre": "Éducation, formation et capital humain : mesurer, diagnostiquer et discuter les politiques ivoiriennes",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir le capital humain, expliquer l'indice de capital humain de la Banque mondiale et calculer des années de scolarité ajustées sur l'apprentissage.",
+      "= Vous saurez aussi citer, avec leur année, les chiffres clés de l'école et de la formation professionnelle en Côte d'Ivoire, et bâtir une discussion « former plus ou former mieux ».",
+      "## Ce que demande l'épreuve",
+      "En PES, l'éducation se traite comme une politique publique : on vous demande si un investissement est efficace, s'il réduit les inégalités, s'il prépare à l'emploi. Le correcteur attend des définitions exactes, des chiffres datés et sourcés, et la distinction entre l'accès à l'école (combien d'enfants y vont) et la qualité (ce qu'ils y apprennent).",
+      "> Déjà tombé : contraction de texte du cycle moyen supérieur, septembre 2019 (entrée 2020) : un texte sur le capital humain opposant l'investissement dans les infrastructures à l'investissement dans l'éducation et la santé, à résumer en 200 mots.",
+      "! Piège habituel : prendre un taux brut de scolarisation supérieur à 100 % pour une erreur, ou confondre une hausse « en points » et une hausse « en pourcentage ».",
+      "## La méthode pas à pas",
+      "- 1. Définissez : capital humain, accès, achèvement, apprentissage.",
+      "- 2. Posez le diagnostic chiffré en trois étages : accès (taux de scolarisation), parcours (taux d'achèvement), apprentissages (PASEC, années ajustées).",
+      "- 3. Expliquez le mécanisme : santé et éducation augmentent la productivité future.",
+      "- 4. Présentez les instruments : école, formation professionnelle, financement par le FDFP.",
+      "- 5. Discutez les limites (qualité, insertion, financement) et concluez par des propositions.",
+      "> Méthode du jour, se tester aussi sur des questions de réflexion : Pooja Agarwal (Journal of Educational Psychology, 2019) a montré que les quiz de faits améliorent le rappel des faits mais pas les réponses de réflexion, alors que les quiz de réflexion (appliquer, juger) améliorent la réflexion, et qu'un mélange des deux profite aux deux. En PES, où l'on vous demande de discuter, entraînez-vous donc dès maintenant à interpréter les chiffres, sans attendre de les connaître parfaitement."
+     ],
+     "fond": [
+      "## Notion 1 : qu'est-ce que le capital humain ?",
+      "Règle : selon l'OCDE, le capital humain couvre « les connaissances, les qualifications, les compétences et les autres qualités d'un individu qui favorisent le bien-être personnel, social et économique ». La Banque mondiale y ajoute explicitement la santé : connaissances, compétences et santé permettent aux personnes de réaliser leur potentiel de membres productifs de la société. La théorie a reçu une impulsion décisive avec l'ouvrage de l'économiste Gary Becker, Human Capital, publié en 1964 ; Becker a reçu le prix Nobel d'économie en 1992.",
+      "Pourquoi parler de « capital » ? Comme une machine, les compétences s'accumulent grâce à des dépenses faites aujourd'hui (frais de scolarité, temps d'étude, soins) et rapportent plus tard sous forme de revenus et de productivité. L'éducation devient alors un investissement, et non une simple dépense de consommation.",
+      "> Pour retenir : « Savoir + Savoir-faire + Santé = capital humain ».",
+      "? Question de réflexion : un ministre dit « l'école coûte cher et ne rapporte rien à court terme ». Quelle réponse lui oppose la théorie du capital humain ? || Elle répond que la dépense d'éducation est un investissement : son coût est immédiat, mais son rendement arrive plus tard, sous forme de productivité et de revenus plus élevés. Juger l'école sur le court terme, c'est comme juger une plantation d'hévéa l'année où on la plante.",
+      "## Notion 2 : mesurer le capital humain, l'indice de la Banque mondiale",
+      "Règle : lancé en octobre 2018, l'indice de capital humain (ICH) mesure le capital humain qu'un enfant né aujourd'hui peut espérer atteindre à 18 ans. Il varie de 0 à 1 et a trois composantes : la survie, la scolarité et la santé. Un score de 0,70 signifie que l'enfant sera, adulte, productif à 70 % de ce qu'il serait avec une éducation complète et une pleine santé.",
+      "Pour la Côte d'Ivoire, l'indice 2020 vaut 0,38 (moyenne de l'Afrique subsaharienne : 0,40). Ses composantes : 92 enfants sur 100 survivent jusqu'à 5 ans ; un enfant qui commence l'école à 4 ans peut espérer 8,1 années de scolarité avant 18 ans ; les scores harmonisés aux tests valent 373, sur une échelle où 300 correspond au niveau minimal et 625 au niveau avancé ; 66 % des jeunes de 15 ans survivent jusqu'à 60 ans ; 78 enfants de moins de 5 ans sur 100 ne souffrent pas de retard de croissance.",
+      "~ Exemple résolu, les années de scolarité ajustées sur l'apprentissage : on corrige la durée de scolarité par la qualité des apprentissages. Étape 1 : rapport de qualité = 373 ÷ 625 ≈ 0,597. Étape 2 : 8,1 × 0,597 ≈ 4,8. Conclusion : sur 8,1 années passées à l'école, l'enfant n'en « apprend » qu'environ 4,8 ; c'est la valeur publiée par la Banque mondiale. Vérification : 4,8 est bien inférieur à 8,1, puisque 373 < 625.",
+      "! Piège : l'indice 0,38 ne veut pas dire que 38 % des enfants vont à l'école. Il signifie qu'un enfant né en Côte d'Ivoire sera, adulte, productif à 38 % de son potentiel en pleine santé et pleine éducation.",
+      "? Question de faits : quelles sont les trois composantes de l'indice de capital humain ? || La survie (jusqu'à 5 ans), la scolarité (durée et qualité, mesurée par les tests) et la santé (survie des adultes et absence de retard de croissance).",
+      "## Notion 3 : l'école ivoirienne, de l'accès aux apprentissages",
+      "Règle : trois indicateurs se complètent. Le taux brut de scolarisation (TBS) rapporte tous les élèves inscrits à la population d'âge officiel ; il peut dépasser 100 % car il compte les élèves en avance ou en retard. Le taux d'achèvement mesure la part qui termine le cycle. Les évaluations comme le PASEC mesurent ce que les élèves savent réellement.",
+      "Selon les statistiques 2024-2025 du ministère de l'Éducation nationale, le primaire compte 5 056 647 élèves ; son TBS atteint 109,53 % et son taux d'achèvement 85,67 % (84,74 % pour les garçons, 86,64 % pour les filles), avec un indice de parité de 1,02. Le préscolaire reste peu développé : TBS de 12,29 %. Côté apprentissages, la Banque mondiale estimait la pauvreté des apprentissages (enfants incapables de lire et comprendre un texte simple à 10 ans) à 80 % en 2019. Le PASEC 2024, publié le 22 octobre 2026, montre un progrès : en fin de primaire, la part d'élèves au-dessus du seuil de compétence passe de 40,4 % à 46 % en lecture et de 17,2 % à 23 % en mathématiques entre 2019 et 2024.",
+      "~ Exemple résolu, points ou pourcentage ? En lecture, le taux passe de 40,4 % à 46 %. Étape 1 : écart absolu = 46 − 40,4 = 5,6 points de pourcentage. Étape 2 : hausse relative = 5,6 ÷ 40,4 ≈ 0,139, soit environ 13,9 %. Conclusion : écrivez « +5,6 points », pas « +5,6 % ».",
+      "? Question de réflexion : un candidat affirme « avec un taux d'achèvement de 85,67 %, la qualité de l'école primaire est assurée ». Que lui répondez-vous ? || Il confond parcours et apprentissage. Achever le cycle ne garantit pas d'avoir appris : au PASEC 2024, seulement 46 % des élèves de fin de primaire dépassent le seuil de compétence en lecture et 23 % en mathématiques. L'accès progresse plus vite que la qualité.",
+      "## Notion 4 : la formation professionnelle et son financement",
+      "Règle : l'enseignement technique et la formation professionnelle (ETFP) comptent 68 établissements publics et 565 structures privées agréées. Les effectifs de la formation professionnelle sont passés de 52 579 en 2014-2015 à 82 865 en 2021-2022, soit une croissance annuelle moyenne de 6,7 % (2,7 % pour le secondaire technique). L'objectif pour 2030 est un taux d'insertion de 80 % des diplômés. Le Fonds de développement de la formation professionnelle (FDFP) finance la formation initiale et continue grâce à deux taxes payées par les employeurs du secteur privé : la taxe d'apprentissage (0,4 % de la masse salariale) et la taxe additionnelle à la formation professionnelle continue (1,2 %). En 2022-2023, 14 262 entreprises ont bénéficié de plans de formation agréés touchant 290 583 salariés.",
+      "Pourquoi une taxe affectée ? L'entreprise profite des compétences de ses salariés ; il est logique qu'elle participe à leur formation. La mutualisation permet aussi aux petites entreprises, qui ne peuvent pas financer seules un plan de formation, d'en bénéficier.",
+      "> Pour retenir : « 0,4 pour apprendre, 1,2 pour continuer » : taxe d'apprentissage 0,4 %, formation continue 1,2 %, soit 1,6 % de la masse salariale.",
+      "? Question d'application : une entreprise privée verse 300 millions de F CFA de salaires bruts dans l'année. Combien paie-t-elle au titre des deux taxes de formation ? || Taxe d'apprentissage : 300 × 0,4 % = 1,2 million. Formation continue : 300 × 1,2 % = 3,6 millions. Total : 4,8 millions de F CFA, soit 1,6 % de 300 millions. Vérification : 300 × 0,016 = 4,8.",
+      "## Notion 5 : bâtir la discussion",
+      "Thèse : investir dans l'éducation et la formation est la condition de la transformation de l'économie, car l'industrie et les services exigent des compétences. Antithèse : sans qualité ni débouchés, la scolarisation produit des diplômés sans emploi et l'investissement rapporte peu ; d'où l'importance des apprentissages de base, du préscolaire et de l'insertion. Synthèse : il faut former mieux autant que former plus, en associant les entreprises (FDFP) et en évaluant les résultats (PASEC, indice de capital humain)."
+     ],
+     "retenir": [
+      "OCDE : le capital humain couvre les connaissances, qualifications, compétences et qualités qui favorisent le bien-être personnel, social et économique.",
+      "Gary Becker publie Human Capital en 1964 et reçoit le prix Nobel d'économie en 1992.",
+      "L'indice de capital humain, lancé en 2018, va de 0 à 1 ; il combine survie, scolarité et santé.",
+      "Côte d'Ivoire, indice 2020 : 0,38 ; 8,1 années de scolarité attendues mais 4,8 années ajustées sur l'apprentissage.",
+      "Années ajustées = années attendues × (score aux tests ÷ 625).",
+      "Primaire 2024-2025 : TBS 109,53 %, taux d'achèvement 85,67 % ; préscolaire : TBS 12,29 %.",
+      "PASEC 2024 : 46 % des élèves au-dessus du seuil en lecture (40,4 % en 2019), 23 % en mathématiques (17,2 %).",
+      "FDFP : taxe d'apprentissage 0,4 % et taxe de formation continue 1,2 % de la masse salariale privée."
+     ],
+     "exo": {
+      "tag": "niv-pe12",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "OCDE, Les essentiels de l'OCDE : Le capital humain (2007), définition du capital humain",
+       "u": "https://www.oecd.org/education/le-capital-humain_9789264029118-fr"
+      },
+      {
+       "t": "Encyclopædia Universalis – « Le capital humain, une analyse théorique et empirique », Gary Stanley Becker (fiche de lecture)",
+       "u": "https://www.universalis.fr/encyclopedie/le-capital-humain-une-analyse-theorique-et-empirique/"
+      },
+      {
+       "t": "Banque mondiale – Le projet sur le capital humain : questions fréquentes (19 mars 2019)",
+       "u": "https://www.banquemondiale.org/fr/publication/human-capital/brief/the-human-capital-project-frequently-asked-questions"
+      },
+      {
+       "t": "Banque mondiale – Indice de capital humain 2020, fiche Côte d'Ivoire (HCI 2020, septembre 2020)",
+       "u": "https://thedocs.worldbank.org/en/doc/7c9b64c34a8833378194a026ebe4e247-0140022022/related/HCI-AM22-CIV.pdf"
+      },
+      {
+       "t": "Banque mondiale – Indicateurs complémentaires du capital humain, fiche Côte d'Ivoire",
+       "u": "https://thedocs.worldbank.org/en/doc/b38b8c83e9af81deb8418d66f6f853fe-0140012025/original/Cote-d-Ivoire.pdf"
+      },
+      {
+       "t": "MENA-DESPS – Statistiques scolaires de poche 2024-2025 (Côte d'Ivoire)",
+       "u": "https://www.mena-desps.org/static/docs/statistics/poche/poche_20242025.pdf"
+      },
+      {
+       "t": "AllAfrica (Fraternité Matin, 26 octobre 2026) – PASEC 2024 : la Côte d'Ivoire améliore les performances de ses élèves en lecture et en mathématiques",
+       "u": "https://fr.allafrica.com/stories/202610260689.html"
+      },
+      {
+       "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Enseignement technique et formation professionnelle",
+       "u": "https://economie-ivoirienne.ci/index.php/activites-sectorielles/enseignement-technique-et-formation-professionnelle.html"
+      },
+      {
+       "t": "KOACI (5 juillet 2024) – Capital humain : 14 262 entreprises bénéficient de plans de formation agréés (FDFP)",
+       "u": "https://www.koaci.com/index.php/article/2024/07/05/cote-divoire/economie/cote-divoire-developpement-du-capital-humain-14-262-entreprises-beneficient-de-plans-de-formation-agrees-touchant-290-583-salaries_179230.html"
+      },
+      {
+       "t": "RetrievalPractice.org – P. K. Agarwal, « Chicken, eggs, and Bloom's Taxonomy: Fact knowledge before higher order learning? » (2019)",
+       "u": "https://retrievalpractice.org/blooms"
+      },
+      {
+       "t": "The Learning Scientists (C. Nebel, 27 juin 2019) – Retrieval Practice and Bloom's Taxonomy",
+       "u": "https://www.learningscientists.org/blog/2019/6/27-1"
+      }
+     ]
+    },
+    {
+     "id": "L20261216so11",
+     "niv": "so11",
+     "m": "sog",
+     "titre": "Thèmes : mondialisation, numérique, culture — définitions, repères vérifiés et débats",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir la mondialisation, la fracture numérique et la diversité culturelle, et les illustrer par des chiffres exacts et datés (UIT 2025, données ivoiriennes, Convention de l'UNESCO de 2005).",
+      "= Vous saurez aussi construire une discussion nuancée : la mondialisation et le numérique rapprochent-ils les peuples ou creusent-ils les écarts ? menacent-ils les cultures ou les font-ils rayonner ?",
+      "## Ce que demande l'épreuve",
+      "En SOG, ces thèmes arrivent sous forme d'une assertion à commenter et à discuter. Le correcteur attend des termes définis, des exemples précis tirés de la Côte d'Ivoire, de l'Afrique et du monde, et une discussion qui évite les deux caricatures : « la mondialisation est un malheur » et « le numérique règle tout ».",
+      "> Déjà tombé : cycle moyen supérieur, 2009 : « La mondialisation accentuera la pauvreté des pays du tiers monde. » Quelles réflexions vous inspire cette opinion ? Et en PES, cycle moyen supérieur, septembre 2019 : le libre-échange prôné par la mondialisation est-il profitable à tous ?",
+      "! Piège habituel : présenter un nombre d'abonnements mobiles comme un nombre de personnes, ou confondre « 74 % des habitants de la planète » et « 74 % des Africains ».",
+      "## La méthode pas à pas",
+      "- 1. Définissez les mots clés de l'assertion en une phrase chacun.",
+      "- 2. Repérez la tension : rapprochement ou exclusion ? uniformisation ou diversité ?",
+      "- 3. Choisissez trois repères chiffrés et datés : un mondial (UIT), un ivoirien (ARTCI ou DGE), un juridique (loi de 2013 ou Convention de 2005).",
+      "- 4. Construisez le plan : les apports, les risques, puis les conditions d'une mondialisation maîtrisée.",
+      "- 5. Concluez par une réponse nette et une ouverture.",
+      "> Méthode du jour, se tester aussi sur des questions de réflexion : Pooja Agarwal (Journal of Educational Psychology, 2019) a observé que s'entraîner sur des questions de faits améliore le rappel des faits, mais pas les réponses de réflexion ; s'entraîner sur des questions de réflexion (appliquer, juger, comparer) améliore la réflexion ; un mélange des deux aide aux deux épreuves. Le SOG étant une épreuve de réflexion, chaque notion se termine ici par une question qui vous oblige à utiliser le chiffre dans un raisonnement."
+     ],
+     "fond": [
+      "## Notion 1 : définir la mondialisation",
+      "Règle : selon l'encyclopédie Larousse, la mondialisation consiste en l'extension du champ d'activité des agents économiques (entreprises, banques, Bourse), conduisant à la mise en place d'un marché mondial unifié. Le terme n'entre dans le vocabulaire courant qu'au début des années 1980, mais le phénomène est plus ancien : on parle d'une « première mondialisation » pour les années 1880-1914.",
+      "Pourquoi distinguer le mot et le phénomène ? Parce qu'une copie qui écrit « la mondialisation est née avec Internet » commet une erreur historique. Le numérique a accéléré un mouvement d'ouverture des échanges commencé bien avant lui.",
+      "> Pour retenir : « 1880-1914, la première ; 1980, le mot ; Internet, l'accélérateur ».",
+      "~ Exemple résolu : un candidat ouvre ainsi son introduction : « Phénomène récent né dans les années 2000, la mondialisation… ». Étape 1 : vérifier la date avec la leçon, le mot date du début des années 1980. Étape 2 : le phénomène remonte au moins à 1880-1914. Conclusion : remplacer par « Phénomène ancien, accéléré depuis les années 1980 par la libéralisation des échanges puis par le numérique, la mondialisation… ».",
+      "## Notion 2 : le numérique, accélérateur et fracture",
+      "Règle : selon l'Union internationale des télécommunications (UIT), 74 % de la population mondiale, soit environ 6 milliards de personnes, utilisent Internet en 2025 ; 2,2 milliards restent hors ligne. Les écarts sont forts : 85 % des urbains sont en ligne contre 58 % des ruraux ; 94 % dans les pays à revenu élevé contre 23 % dans les pays à faible revenu ; l'Afrique, en moyenne, n'atteint que 36 %. L'UIT parle d'universalité à partir de 95 %.",
+      "Pourquoi parler de fracture ? Parce que le numérique donne accès à l'information, aux services publics, à l'emploi et à la finance. Celui qui en est privé ne reste pas au même niveau : il recule par rapport aux autres.",
+      "~ Exemple résolu, comparer deux écarts : écart urbain-rural = 85 − 58 = 27 points ; écart entre pays riches et pays pauvres = 94 − 23 = 71 points. Conclusion : la fracture entre pays est bien plus profonde que celle entre villes et campagnes ; c'est un argument fort pour la partie « risques ».",
+      "? Question de réflexion : l'assertion « Internet a fait de la planète un village où chacun a sa place » résiste-t-elle aux chiffres de 2025 ? || Partiellement. Avec 74 % de la population en ligne, le rapprochement est réel. Mais 2,2 milliards de personnes restent exclues, et seuls 36 % des Africains et 23 % des habitants des pays à faible revenu sont connectés. Le « village » existe, mais tous n'y ont pas encore leur place.",
+      "## Notion 3 : la Côte d'Ivoire numérique",
+      "Règle : selon la Direction générale de l'Économie, le pays comptait en 2024 53 601 479 abonnements mobiles actifs (taux de pénétration de 172,2 %) et 29 171 602 abonnements à l'Internet mobile (93,7 %). Mais un abonnement n'est pas une personne : une même personne peut posséder plusieurs cartes SIM. L'enquête de l'ARTCI de 2023 indique que 41 % des personnes de 5 ans et plus utilisent Internet. Au 30 juin 2025, le rapport de l'ARTCI recense 26 521 575 comptes de mobile money. Côté sécurité, la Côte d'Ivoire s'est dotée en 2013 de trois lois : la loi n° 2013-451 du 19 juin 2013 relative à la lutte contre la cybercriminalité, la loi n° 2013-450 sur la protection des données à caractère personnel et la loi n° 2013-546 sur les transactions électroniques.",
+      "! Piège : un taux de pénétration de 172,2 % ne signifie pas que tous les Ivoiriens ont un téléphone ; il compte des cartes SIM. Le chiffre fiable pour les personnes est celui de l'enquête : 41 % d'utilisateurs d'Internet en 2023.",
+      "~ Exemple résolu, utiliser un chiffre sans le trahir : on veut illustrer l'inclusion financière par le numérique. Étape 1 : choisir le bon indicateur, 26,5 millions de comptes de mobile money au 30 juin 2025. Étape 2 : préciser qu'il s'agit de comptes, pas de personnes. Étape 3 : rédiger : « Au 30 juin 2025, l'ARTCI recensait plus de 26 millions de comptes de mobile money, signe d'une diffusion massive des services financiers numériques. »",
+      "? Question de faits : quelle loi ivoirienne de 2013 réprime la cybercriminalité ? || La loi n° 2013-451 du 19 juin 2013 relative à la lutte contre la cybercriminalité. Ne la confondez pas avec la loi n° 2013-450, qui protège les données personnelles.",
+      "## Notion 4 : la culture entre uniformisation et diversité",
+      "Règle : l'idée de « village global » ou « village planétaire » est développée par Marshall McLuhan dans La Galaxie Gutenberg (traduction française en 1967) : les médias électroniques rapprochent les hommes au point de faire du monde un village. Face au risque d'uniformisation culturelle, l'UNESCO a adopté à Paris, le 20 octobre 2005, la Convention sur la protection et la promotion de la diversité des expressions culturelles, par 148 voix contre 2 et 4 abstentions. Entrée en vigueur le 18 mars 2007, elle affirme le droit souverain des États d'adopter des politiques culturelles. La Côte d'Ivoire l'a ratifiée le 16 avril 2007 ; elle y est liée depuis le 16 juillet 2007.",
+      "Pourquoi une convention ? Si les biens culturels étaient des marchandises comme les autres, les industries les plus puissantes pourraient dominer tous les marchés. La Convention permet aux États de soutenir leur cinéma, leur musique ou leur édition.",
+      "> Pour retenir : « 2005 adoptée, 2007 en vigueur, 2007 ratifiée par la Côte d'Ivoire ».",
+      "? Question de réflexion : la mondialisation menace-t-elle forcément les cultures africaines ? Donnez un argument pour chaque camp. || Pour la menace : la domination des industries culturelles les plus puissantes peut marginaliser les productions locales, d'où la Convention de 2005. Contre : le numérique permet aussi aux artistes africains de diffuser leurs œuvres dans le monde entier sans intermédiaire. Conclusion possible : tout dépend des politiques culturelles, que la Convention autorise précisément.",
+      "## Notion 5 : bâtir la discussion",
+      "Plan type pour une assertion comme « La mondialisation numérique profite à tous » : I. Des gains réels (accès à l'information, mobile money, diffusion des cultures). II. Des gains inégalement partagés (2,2 milliards de personnes hors ligne, 36 % de connectés en Afrique, cybercriminalité, uniformisation). III. Les conditions d'une mondialisation maîtrisée (infrastructures, formation, cadre juridique de 2013, politiques culturelles légitimées par la Convention de 2005)."
+     ],
+     "retenir": [
+      "Larousse : la mondialisation est l'extension du champ d'activité des agents économiques vers un marché mondial unifié ; le mot se diffuse au début des années 1980.",
+      "On parle d'une « première mondialisation » pour les années 1880-1914.",
+      "UIT 2025 : 74 % de la population mondiale utilise Internet ; 2,2 milliards de personnes restent hors ligne.",
+      "UIT 2025 : 36 % d'internautes en Afrique, 23 % dans les pays à faible revenu, 94 % dans les pays à revenu élevé.",
+      "Un taux de pénétration mobile de 172,2 % compte des cartes SIM, pas des personnes.",
+      "Loi ivoirienne n° 2013-451 du 19 juin 2013 : lutte contre la cybercriminalité.",
+      "Convention de l'UNESCO sur la diversité des expressions culturelles : adoptée le 20 octobre 2005, en vigueur le 18 mars 2007.",
+      "La Côte d'Ivoire a ratifié la Convention de 2005 le 16 avril 2007."
+     ],
+     "exo": {
+      "tag": "niv-so11",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Larousse, Encyclopédie – « Mondialisation »",
+       "u": "https://www.larousse.fr/encyclopedie/divers/mondialisation/71051"
+      },
+      {
+       "t": "Encyclopædia Universalis – « La Galaxie Gutenberg », Marshall McLuhan (fiche de lecture)",
+       "u": "https://www.universalis.fr/encyclopedie/la-galaxie-gutenberg/"
+      },
+      {
+       "t": "UIT – Communiqué du 17 novembre 2025 : Facts and Figures 2025",
+       "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+      },
+      {
+       "t": "UIT – Facts and Figures 2025 : Internet use",
+       "u": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"
+      },
+      {
+       "t": "Direction générale de l'Économie (economie-ivoirienne.ci) – Télécommunications (mise à jour du 22/09/2025)",
+       "u": "https://economie-ivoirienne.ci/activites-sectorielles/telecommunication.html"
+      },
+      {
+       "t": "KOACI (11 septembre 2025) – Téléphonie mobile : 59 942 676 abonnés au 30 juin 2025 (rapport ARTCI du 2e trimestre 2025)",
+       "u": "https://www.koaci.com/article/2025/09/11/cote-divoire/societe/cote-divoire-telephonie-mobile-59942676-dabonnes-au-30-juin-2025-et-un-chiffre-daffaires-de-plus-de-257-milliards-ht_190072.html"
+      },
+      {
+       "t": "Conseil de l'Europe, Octopus – Côte d'Ivoire : politiques et législation en matière de cybercriminalité",
+       "u": "https://www.coe.int/fr/web/octopus/-/cote-ivoire"
+      },
+      {
+       "t": "Nations unies, Audiovisual Library of International Law – Convention sur la protection et la promotion de la diversité des expressions culturelles (note de H. Ruiz Fabri)",
+       "u": "https://legal.un.org/avl/ha/cppdce/cppdce.html"
+      },
+      {
+       "t": "OMPI, WIPO Lex – Parties à la Convention de l'UNESCO sur la diversité des expressions culturelles",
+       "u": "https://www.wipo.int/wipolex/fr/treaties/parties/285"
+      },
+      {
+       "t": "RetrievalPractice.org – P. K. Agarwal, « Chicken, eggs, and Bloom's Taxonomy: Fact knowledge before higher order learning? » (2019)",
+       "u": "https://retrievalpractice.org/blooms"
+      },
+      {
+       "t": "The Learning Scientists (C. Nebel, 27 juin 2019) – Retrieval Practice and Bloom's Taxonomy",
+       "u": "https://www.learningscientists.org/blog/2019/6/27-1"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "sog",
+     "src": "original",
+     "ref": "Entraînement · 16 déc. 2026",
+     "t": "« Le numérique abolit les distances, mais il creuse les écarts. » Commentez et discutez cette assertion.",
+     "plan": [
+      "Introduction : définir numérique et fracture ; repère : 74 % de la population mondiale en ligne en 2025 mais 2,2 milliards de personnes hors ligne (UIT) ; problématique : le numérique rapproche-t-il tout le monde, ou d'abord ceux qui sont déjà connectés ?",
+      "I. Des distances réellement abolies : A. Information, services et marchés à portée de téléphone. B. En Côte d'Ivoire, plus de 26 millions de comptes de mobile money au 30 juin 2025 (ARTCI).",
+      "II. Des écarts qui se creusent : A. 85 % des urbains contre 58 % des ruraux en ligne ; 36 % seulement en Afrique. B. Nouveaux risques : cybercriminalité (loi n° 2013-451), dépendance aux plateformes.",
+      "Conclusion : l'assertion est juste si rien n'est fait ; infrastructures, formation et cadre juridique décident si la connexion rapproche ou sépare. Ouverture : la diversité culturelle en ligne (Convention de l'UNESCO de 2005)."
+     ]
+    },
+    {
+     "e": "pes",
+     "src": "original",
+     "ref": "Entraînement · 16 déc. 2026",
+     "t": "Scolariser davantage suffit-il à renforcer le capital humain en Côte d'Ivoire ?",
+     "plan": [
+      "Introduction : définir capital humain (OCDE) et scolarisation ; repères : TBS du primaire 109,53 % et achèvement 85,67 % en 2024-2025, mais indice de capital humain de 0,38 (2020) ; problématique : l'accès suffit-il sans la qualité ?",
+      "I. Une scolarisation indispensable : A. L'éducation, investissement rentable (Becker, 1964). B. Des progrès d'accès réels au primaire, parité atteinte (indice 1,02).",
+      "II. Une condition non suffisante : A. Apprentissages faibles : 4,8 années ajustées sur 8,1 attendues ; 23 % au-dessus du seuil en mathématiques (PASEC 2024). B. Préscolaire limité (12,29 %), insertion et formation professionnelle à renforcer (FDFP, objectif de 80 % d'insertion en 2030).",
+      "Conclusion : scolariser est nécessaire, mais il faut surtout mieux former et mieux relier l'école à l'emploi ; ouverture sur la santé, autre pilier du capital humain."
+     ]
+    },
+    {
+     "e": "dc",
+     "src": "original",
+     "ref": "Entraînement · 16 déc. 2026",
+     "t": "Les institutions consultatives et de médiation dans la Constitution ivoirienne de 2016.",
+     "plan": [
+      "Introduction : situer le CESEC (Titre XI), le Médiateur (Titre XII) et la Chambre nationale des Rois et Chefs traditionnels (Titre XIV) ; problématique : quelle place pour des institutions qui éclairent ou concilient sans décider ?",
+      "I. Des institutions consacrées et protégées : A. Des missions constitutionnelles (avis, intercession gracieuse, règlement non juridictionnel). B. Des garanties : mandat unique de six ans et immunité du Médiateur, renvoi à des lois organiques.",
+      "II. Une influence encadrée : A. Des avis qui ne lient pas, même lorsque la consultation est obligatoire (lois de programme). B. Une organisation dépendante du législateur organique et de l'exécutif (avis du Conseil constitutionnel de 2021 sur le CESEC).",
+      "Conclusion : des contre-pouvoirs doux, utiles à l'État de droit et à la cohésion sociale ; ouverture sur leur rôle dans la prévention des conflits."
+     ]
+    }
+   ]
   }
  ]
 }
