@@ -38822,6 +38822,513 @@
       "t": "Federal Reserve Bank of Minneapolis (1er juin 2007) – Everything was a dollar",
       "u": "https://www.minneapolisfed.org/article/2007/everything-was-a-dollar"
      }
+    },
+    {
+     "id": "n20261216-mp03-13",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "Un centre d'état civil s'était fixé 500 actes de mariage transcrits dans l'année ; il en a transcrit 620. Quel est son taux de réalisation ?",
+     "o": [
+      "124 %",
+      "80,6 %",
+      "120 %",
+      "62 %"
+     ],
+     "a": 0,
+     "e": "Taux de réalisation = réalisé ÷ prévu × 100 = 620 ÷ 500 × 100 = 124 %. Un taux supérieur à 100 % signifie que l'objectif est dépassé.",
+     "ed": [
+      null,
+      "80,6 % correspond au calcul inversé (500 ÷ 620) : on a divisé le prévu par le réalisé.",
+      "120 % ne correspond à aucun calcul juste : 500 × 1,20 = 600, et non 620.",
+      "62 % confond le nombre réalisé (620) avec un pourcentage, sans le rapporter au prévu."
+     ],
+     "verif": "calcul",
+     "calc": "620/500*100"
+    },
+    {
+     "id": "n20261216-mp03-14",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "Une direction a reçu une dotation de 12 000 000 F et en a consommé 9 600 000 F au 31 décembre. Quel est son taux d'exécution budgétaire ?",
+     "o": [
+      "75 %",
+      "125 %",
+      "80 %",
+      "96 %"
+     ],
+     "a": 2,
+     "e": "Taux d'exécution = montant consommé ÷ montant alloué × 100 = 9 600 000 ÷ 12 000 000 × 100 = 80 %. Vérification : 80 % de 12 000 000 = 9 600 000.",
+     "ed": [
+      "75 % donnerait 9 000 000 F consommés, et non 9 600 000 F.",
+      "125 % résulte du calcul inversé (12 000 000 ÷ 9 600 000) ; on ne consomme pas plus que la dotation ici.",
+      null,
+      "96 % reprend les premiers chiffres de 9 600 000 sans faire la division par 12 000 000."
+     ],
+     "verif": "calcul",
+     "calc": "9600000/12000000*100"
+    },
+    {
+     "id": "n20261216-mp03-15",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "En février, les agents d'un service de recouvrement ignorent quels résultats on attend d'eux pour l'année : aucun objectif n'a été fixé. Quelle fonction du management est d'abord défaillante ?",
+     "o": [
+      "Contrôler",
+      "Planifier",
+      "Organiser",
+      "Diriger"
+     ],
+     "a": 1,
+     "e": "Planifier, c'est fixer des objectifs, choisir les moyens et arrêter un calendrier. C'est la fonction première : sans objectif, on ne peut ni organiser, ni diriger, ni contrôler.",
+     "ed": [
+      "On ne peut contrôler qu'en comparant les résultats à des objectifs ; ici, ces objectifs n'existent pas encore.",
+      null,
+      "Organiser consiste à répartir les tâches entre les postes ; le symptôme décrit est l'absence d'objectif, pas une mauvaise répartition.",
+      "Diriger consiste à animer et coordonner l'équipe vers des objectifs déjà fixés ; c'est leur absence qui pose problème."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-mp03-16",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "Dans une sous-préfecture, le chef ne réunit jamais son équipe ; chaque agent ignore ce que font les autres et deux d'entre eux préparent le même courrier. Que doit-il d'abord améliorer ?",
+     "o": [
+      "La planification, en fixant un budget",
+      "Le contrôle, en sanctionnant les agents",
+      "L'organigramme, en créant un nouveau service",
+      "La direction, en coordonnant et en faisant circuler l'information"
+     ],
+     "a": 3,
+     "e": "Diriger, c'est donner des instructions, motiver, coordonner et communiquer. L'absence de réunion et d'échanges est un défaut de coordination : une courte réunion régulière suffit souvent à y remédier.",
+     "ed": [
+      "Le budget ne règle pas le manque d'échanges entre agents qui travaillent ensemble.",
+      "Le contrôle n'est pas une sanction ; et ici les agents ne savent pas ce que font les autres, ce qui relève de la coordination.",
+      "Créer un service ajoute de la structure sans faire circuler l'information entre les agents existants.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-mp03-17",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "Le service A a dépensé 2 000 000 F pour traiter 400 dossiers ; le service B, 3 000 000 F pour 750 dossiers. Lequel est le plus efficient, et quel est son coût par dossier ?",
+     "o": [
+      "Le service A, avec 5 000 F par dossier",
+      "Le service A, car il a dépensé moins",
+      "Le service B, avec 4 000 F par dossier",
+      "Les deux, car ils ont traité tous leurs dossiers"
+     ],
+     "a": 2,
+     "e": "L'efficience rapporte le résultat aux moyens consommés : A coûte 2 000 000 ÷ 400 = 5 000 F par dossier, B coûte 3 000 000 ÷ 750 = 4 000 F. Le coût unitaire le plus bas est celui de B.",
+     "ed": [
+      "5 000 F est bien le coût de A, mais il est supérieur aux 4 000 F de B : A est moins efficient.",
+      "Dépenser moins au total ne suffit pas : il faut rapporter la dépense au nombre de dossiers traités.",
+      null,
+      "Traiter tous ses dossiers mesure l'efficacité ; l'efficience compare les coûts unitaires, qui diffèrent ici."
+     ],
+     "verif": "calcul",
+     "calc": "3000000/750"
+    },
+    {
+     "id": "n20261216-mp03-18",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "« Réduire sensiblement les délais de traitement des dossiers de pension. » Pourquoi cet objectif ne respecte-t-il pas la grille SMART ?",
+     "o": [
+      "Il porte sur une activité trop précise",
+      "Il n'est ni chiffré (mesurable) ni assorti d'une échéance (défini dans le temps)",
+      "Il ne concerne qu'un seul type de dossier",
+      "Il vise un résultat au lieu d'une activité"
+     ],
+     "a": 1,
+     "e": "Un objectif SMART est spécifique, mesurable, atteignable, réaliste et défini dans le temps. « Sensiblement » n'est pas une mesure et aucune date n'est fixée : on ne pourra donc pas le contrôler.",
+     "ed": [
+      "L'objectif n'est pas trop précis : il est au contraire trop vague.",
+      null,
+      "Viser un seul type de dossier le rend spécifique, ce qui est une qualité, pas un défaut.",
+      "Viser un résultat est justement ce qu'on attend d'un objectif ; décrire une activité serait l'erreur."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-mp03-19",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "Un service a atteint 100 % de son objectif annuel, mais en dépensant le double du budget prévu. Quel diagnostic est exact ?",
+     "o": [
+      "Il est efficace mais peu efficient",
+      "Il est efficient mais peu efficace",
+      "Il est à la fois efficace et efficient",
+      "Il n'est ni efficace ni efficient"
+     ],
+     "a": 0,
+     "e": "L'efficacité mesure l'atteinte de l'objectif (ici 100 %) ; l'efficience rapporte le résultat aux moyens consommés (ici le double du prévu). Moyen de retenir : efficacité = le but, efficience = le coût.",
+     "ed": [
+      null,
+      "C'est l'inverse : l'objectif est atteint (efficacité) mais les moyens sont mal employés (faible efficience).",
+      "Avoir dépensé le double du budget pour le même résultat exclut une bonne efficience.",
+      "L'objectif étant atteint à 100 %, le service est bien efficace."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-mp03-20",
+     "m": "mop",
+     "tag": "niv-mp03",
+     "q": "Lequel de ces énoncés est un objectif de résultat, et non une simple activité ?",
+     "o": [
+      "Organiser trois réunions avec les usagers",
+      "Acheter deux ordinateurs pour le guichet",
+      "Former les agents d'accueil à l'outil informatique",
+      "Porter de 60 % à 85 % la part des dossiers traités en moins de dix jours d'ici le 30 juin"
+     ],
+     "a": 3,
+     "e": "Un objectif décrit un résultat mesurable et daté ; une activité décrit un moyen. Réunions, achats et formations sont des moyens au service de l'objectif de délai.",
+     "ed": [
+      "Organiser des réunions est une activité : elle ne dit pas quel résultat est attendu.",
+      "Acheter du matériel est un moyen, pas un résultat pour l'usager.",
+      "Former les agents est une activité ; son effet sur le service reste à mesurer.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-13",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Notes de séance : « M. Diallo : moi je propose qu'on reporte la réunion au mois prochain. » Quelle transcription convient dans un procès-verbal ?",
+     "o": [
+      "M. Diallo dit qu'il faut reporter la réunion.",
+      "M. Diallo rejette la tenue de la réunion.",
+      "M. Diallo propose de reporter la réunion au mois suivant.",
+      "Je propose de reporter la réunion au mois prochain."
+     ],
+     "a": 2,
+     "e": "Au style indirect, le verbe introducteur traduit la position exacte : ici une proposition, donc « proposer ». Le présent et la troisième personne remplacent le « je » et le registre familier.",
+     "ed": [
+      "« Dire » est imprécis et « il faut » transforme une proposition en exigence.",
+      "« Rejeter » exprime une opposition : M. Diallo propose un report, il ne s'oppose pas à la réunion.",
+      null,
+      "Le « je » n'est admis que dans une intervention citée entre guillemets ; ici, il faut le style indirect."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-14",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Mme Koné déclare : « Il est hors de question d'augmenter les frais d'inscription. » Quel verbe introducteur rend fidèlement sa position ?",
+     "o": [
+      "Mme Koné s'oppose à l'augmentation des frais d'inscription.",
+      "Mme Koné suggère d'examiner l'augmentation des frais d'inscription.",
+      "Mme Koné s'inquiète de l'augmentation des frais d'inscription.",
+      "Mme Koné approuve l'augmentation des frais d'inscription."
+     ],
+     "a": 0,
+     "e": "« Hors de question » exprime un refus net : il faut un verbe d'opposition (s'opposer, contester, rejeter, s'élever contre). Une réserve ou une suggestion affaiblirait sa position.",
+     "ed": [
+      null,
+      "« Suggérer » exprime une opinion favorable à l'examen ; Mme Koné refuse catégoriquement.",
+      "« S'inquiéter de » marque une simple réserve, plus faible qu'un refus net.",
+      "« Approuver » dit le contraire de sa position : c'est un contresens."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-15",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Les chefs de service se réunissent pour préparer ensemble la journée portes ouvertes ; aucune décision n'est mise aux voix. Quel document rédiger ?",
+     "o": [
+      "Un procès-verbal signé par le président",
+      "Un rapport avec des propositions",
+      "Une décision administrative",
+      "Un compte rendu"
+     ],
+     "a": 3,
+     "e": "Une réunion de travail sans vote appelle un compte rendu : un document informatif qui résume les échanges et les suites à donner, sans approbation ultérieure.",
+     "ed": [
+      "Le procès-verbal relate officiellement la séance d'une instance qui délibère et vote ; ce n'est pas le cas ici.",
+      "Le rapport analyse une situation et propose des solutions à un supérieur ; on demande ici de relater une réunion.",
+      "Une décision crée des effets juridiques ; aucune n'a été prise par vote dans cette réunion.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-16",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Laquelle de ces phrases est à proscrire dans un procès-verbal ?",
+     "o": [
+      "Le trésorier présente l'état des cotisations.",
+      "Les débats, passionnants, se prolongent jusqu'à midi.",
+      "La proposition est adoptée à l'unanimité des membres présents.",
+      "La séance est levée à 12 h 15."
+     ],
+     "a": 1,
+     "e": "Le ton du procès-verbal est précis, objectif et neutre : « passionnants » est un jugement du rédacteur. Il suffit d'écrire que les débats se prolongent jusqu'à midi.",
+     "ed": [
+      "Phrase neutre, au présent, qui rapporte un fait : elle convient.",
+      null,
+      "La décision et le résultat du vote doivent justement figurer au procès-verbal.",
+      "L'heure de clôture est une mention obligatoire du procès-verbal."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-17",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Notes : « Le président a ouvert la séance à 9 h et a rappelé l'ordre du jour. » Comment l'écrire dans le procès-verbal ?",
+     "o": [
+      "Le président ouvrit la séance à 9 h et rappela l'ordre du jour.",
+      "Le président avait ouvert la séance à 9 h et avait rappelé l'ordre du jour.",
+      "Le président ouvre la séance à 9 h et rappelle l'ordre du jour.",
+      "Nous avons ouvert la séance à 9 h et rappelé l'ordre du jour."
+     ],
+     "a": 2,
+     "e": "Compte rendu et procès-verbal se rédigent de préférence au présent et à la forme impersonnelle : « ouvre », « rappelle ». Le présent rend la séance vivante et homogène.",
+     "ed": [
+      "Le passé simple n'est pas le temps recommandé pour un procès-verbal.",
+      "Le plus-que-parfait alourdit le texte et n'est pas le temps de référence.",
+      null,
+      "Le « nous » est exclu hors citation : le procès-verbal est impersonnel."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-18",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Laquelle de ces affirmations sur le compte rendu est FAUSSE ?",
+     "o": [
+      "Il résume les discussions et les décisions, sujet par sujet.",
+      "Il peut suivre un ordre thématique plutôt que chronologique.",
+      "Il porte au bas le nom de son rédacteur.",
+      "Il doit être approuvé par les participants lors de la réunion suivante."
+     ],
+     "a": 3,
+     "e": "C'est le procès-verbal qui est approuvé, généralement à la séance suivante. Le compte rendu, plus informatif que juridique, n'est pas soumis à l'approbation d'une réunion ultérieure.",
+     "ed": [
+      "C'est vrai : le compte rendu résume, un paragraphe par sujet.",
+      "C'est vrai : l'ordre thématique est permis, car le compte rendu n'a pas à suivre les échanges pas à pas.",
+      "C'est vrai : le compte rendu se termine par l'heure de fin et le nom du rédacteur.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-19",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Un procès-verbal mentionne la date, le lieu, l'ordre du jour et les décisions, mais ni le quorum ni l'heure de clôture. Quel est le risque ?",
+     "o": [
+      "Aucun, ces mentions sont facultatives",
+      "On ne peut plus vérifier que la séance s'est tenue régulièrement",
+      "Le document devient un compte rendu",
+      "Les décisions doivent être votées une seconde fois"
+     ],
+     "a": 1,
+     "e": "Le procès-verbal doit pouvoir prouver qu'une décision a été prise régulièrement. Sans le quorum ni l'heure de clôture, cette vérification devient impossible.",
+     "ed": [
+      "Le quorum (s'il est requis) et l'heure de clôture font partie des mentions du procès-verbal.",
+      null,
+      "La nature d'un document dépend de la réunion et de sa fonction, pas d'un oubli de mentions.",
+      "Rien n'impose un nouveau vote ; c'est la preuve de la régularité qui est fragilisée."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd04-20",
+     "m": "redac",
+     "tag": "niv-rd04",
+     "q": "Dans quel document le style télégraphique peut-il être admis ?",
+     "o": [
+      "Dans le compte rendu, lorsque le contenu s'y prête",
+      "Dans le procès-verbal, pour gagner du temps",
+      "Dans les décisions reproduites au procès-verbal",
+      "Dans aucun écrit administratif"
+     ],
+     "a": 0,
+     "e": "Le compte rendu, moins rigide, admet le style télégraphique quand le contenu s'y prête. Le procès-verbal, acte officiel, reproduit intégralement les décisions dans des phrases complètes.",
+     "ed": [
+      null,
+      "Le procès-verbal suit une présentation formelle : gagner du temps ne justifie pas des phrases tronquées.",
+      "Les décisions doivent être reproduites intégralement : c'est l'inverse du style télégraphique.",
+      "Faux : le compte rendu l'admet lorsque son contenu s'y prête."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-13",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Le préfet vous demande de « relater fidèlement le déroulement de la réunion des chefs de village, sans donner votre avis ». Quel document rédigez-vous ?",
+     "o": [
+      "Un rapport",
+      "Un compte rendu",
+      "Une note de synthèse",
+      "Une circulaire"
+     ],
+     "a": 1,
+     "e": "Relater sans prendre position, c'est le propre du compte rendu. Le rapport, lui, relate, analyse, juge et propose des solutions pour préparer une décision.",
+     "ed": [
+      "Le rapport impose de prendre position et de proposer ; or on vous interdit de donner votre avis.",
+      null,
+      "La note de synthèse condense un dossier de documents ; ici, il s'agit de relater une réunion.",
+      "La circulaire donne des instructions aux services ; elle ne relate pas une réunion."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-14",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Dans quelle partie d'un rapport placer la phrase : « Je recommande de recruter deux agents temporaires pendant la période des inscriptions » ?",
+     "o": [
+      "Le constat",
+      "L'analyse",
+      "Les propositions",
+      "L'introduction"
+     ],
+     "a": 2,
+     "e": "Recommander une mesure, c'est proposer : la phrase relève des propositions. Le constat décrit les faits et l'analyse en recherche les causes.",
+     "ed": [
+      "Le constat est objectif et factuel ; une recommandation n'est pas un fait.",
+      "L'analyse interprète les faits et remonte aux causes ; elle ne formule pas encore de mesure.",
+      null,
+      "L'introduction présente l'objet, l'origine, l'enjeu et annonce le plan ; elle ne détaille pas les mesures."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-15",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Introduction d'un rapport : « Le présent rapport porte sur les pannes du groupe électrogène. Elles perturbent fortement le service. » Que lui manque-t-il ?",
+     "o": [
+      "L'origine de la demande et l'annonce du contenu des parties",
+      "L'objet du rapport",
+      "L'enjeu du problème",
+      "La solution préconisée"
+     ],
+     "a": 0,
+     "e": "L'introduction présente l'objet, l'origine de la demande, l'enjeu, puis annonce le contenu de chaque partie. Ici l'objet (les pannes) et l'enjeu (la perturbation) figurent ; manquent l'origine et l'annonce du plan.",
+     "ed": [
+      null,
+      "L'objet est présent : les pannes du groupe électrogène.",
+      "L'enjeu est présent : les pannes perturbent le service.",
+      "La solution préconisée se trouve dans les propositions et la conclusion, pas dans l'introduction."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-16",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Laquelle de ces phrases n'a pas sa place dans le constat d'un rapport ?",
+     "o": [
+      "Douze usagers ont déposé une réclamation écrite en octobre.",
+      "Le guichet ouvre de 7 h 30 à 12 h.",
+      "Deux agents sur cinq sont en congé depuis le 2 novembre.",
+      "Les agents, visiblement démotivés, travaillent sans conviction."
+     ],
+     "a": 3,
+     "e": "Le constat décrit l'existant de façon objective et factuelle. « Visiblement démotivés » et « sans conviction » sont des jugements du rédacteur, invérifiables pour le décideur.",
+     "ed": [
+      "Fait daté et chiffré : il a sa place dans le constat.",
+      "Horaire en vigueur, vérifiable : c'est un fait.",
+      "Fait daté et chiffré sur l'effectif : il relève du constat.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-17",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Quel ordre des parties respecte le plan d'un rapport ?",
+     "o": [
+      "Introduction, propositions, constat, conclusion",
+      "Présentation, introduction, constat, analyse, propositions, conclusion",
+      "Constat, introduction, analyse, propositions",
+      "Présentation, propositions, analyse, constat, conclusion"
+     ],
+     "a": 1,
+     "e": "Le rapport part des faits pour aller vers la décision : présentation, introduction, constat, analyse, propositions, conclusion. Moyen de retenir : on voit (constat), on comprend (analyse), on agit (propositions).",
+     "ed": [
+      "Proposer avant d'avoir établi les faits prive les propositions de fondement.",
+      null,
+      "L'introduction ouvre toujours le développement : le constat ne peut pas la précéder.",
+      "C'est l'ordre inverse : les propositions découlent du constat et de l'analyse, elles ne les précèdent pas."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-18",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Votre rapport retient quatre mesures possibles. Comment les présenter ?",
+     "o": [
+      "Dans l'ordre où elles vous sont venues à l'esprit",
+      "Sans prendre parti, pour laisser le choix au supérieur",
+      "En les hiérarchisant et en mettant en avant la solution préconisée",
+      "En ne gardant que la moins coûteuse et en taisant les autres"
+     ],
+     "a": 2,
+     "e": "Les propositions sont hiérarchisées et la solution préconisée est mise en avant : l'auteur du rapport prend position pour faciliter la décision.",
+     "ed": [
+      "L'ordre d'apparition n'aide pas le décideur : il faut un classement argumenté.",
+      "Ne pas prendre parti ferait du rapport un simple compte rendu ; le rapporteur doit donner son avis.",
+      null,
+      "Taire des options prive le supérieur d'éléments de choix ; on les présente et on préconise l'une d'elles."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-19",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Un candidat expose ses trois propositions dès la première partie, avant tout constat. Quel est le défaut principal ?",
+     "o": [
+      "Le rapport sera trop court",
+      "Les propositions ne s'appuient sur aucun fait établi, que le décideur pourrait vérifier",
+      "Il aurait dû écrire au futur",
+      "Les propositions doivent figurer en annexe"
+     ],
+     "a": 1,
+     "e": "Le constat puis l'analyse fondent les propositions : sans faits établis ni causes identifiées, le décideur ne peut pas juger si les mesures répondent au problème.",
+     "ed": [
+      "La longueur n'est pas en cause : c'est l'ordre logique du raisonnement qui manque.",
+      null,
+      "Le temps des verbes ne corrige pas l'absence de constat préalable.",
+      "Les annexes reçoivent les tableaux et explications techniques, pas les propositions."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261216-rd05-20",
+     "m": "redac",
+     "tag": "niv-rd05",
+     "q": "Où le rédacteur d'un rapport exprime-t-il son avis personnel ?",
+     "o": [
+      "Dans l'analyse, les propositions et la conclusion, jamais dans le constat",
+      "Uniquement dans le constat",
+      "Dans l'en-tête, à côté de l'objet",
+      "Nulle part : le rapport est neutre comme un compte rendu"
+     ],
+     "a": 0,
+     "e": "Le constat reste objectif ; l'avis apparaît quand on interprète (analyse), quand on propose et quand on conclut en rappelant la solution préconisée.",
+     "ed": [
+      null,
+      "Le constat doit rester purement factuel : y glisser un avis empêche le décideur de distinguer faits et interprétations.",
+      "L'en-tête ne contient que des mentions de présentation : timbre, date, destinataire, objet.",
+      "Contrairement au compte rendu, l'auteur du rapport prend position et donne son avis."
+     ],
+     "verif": "methode"
     }
    ],
    "lessons": [
@@ -39138,6 +39645,115 @@
        "u": "https://www.learningscientists.org/blog/2019/6/27-1"
       }
      ]
+    },
+    {
+     "id": "L20261128an13",
+     "niv": "an13",
+     "m": "ang",
+     "titre": "Pronoms et propositions relatives",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez choisir sans hésiter entre who, whom, whose, which et that, et dire quand le pronom relatif peut disparaître.",
+      "= Vous saurez aussi employer les pronoms réfléchis (myself… themselves), les distinguer de each other et repérer la virgule qui interdit that.",
+      "## Ce que demande l'épreuve",
+      "En présélection d'anglais (barème +1 / 0 / −1), ce point arrive surtout en phrases à trous : « The manager ___ office was flooded called the plumber » ou « I painted the room ___ ». Les mauvaises options sont fabriquées à partir du français : who pour une chose (calque de « qui »), that juste après une virgule, whose confondu avec who's, ou un pronom répété (« the woman who she… »).",
+      "Les distracteurs reposent presque toujours sur quatre calques du français : « qui » traduit par who même pour une chose, « que » traduit par that juste après une virgule, « ce que » traduit par which ou that au lieu de what, et le pronom personnel répété après le relatif.",
+      "## La méthode, pas à pas",
+      "- 1. Regardez le mot placé juste avant le trou (l'antécédent) : est-ce une personne ou une chose ?",
+      "- 2. Regardez ce qui suit le trou : un verbe (le pronom est sujet), un sujet suivi d'un verbe (le pronom est complément), ou un nom sans article (c'est une possession : whose).",
+      "- 3. Cherchez une virgule avant le trou : si elle existe, la relative est explicative et that est exclu.",
+      "- 4. Une préposition juste avant le trou ? Alors whom pour une personne, which pour une chose ; jamais that ni who.",
+      "- 5. Pour un pronom réfléchi, vérifiez que le sujet et le complément désignent la même personne ; si l'action va de l'un à l'autre, c'est each other.",
+      "- 6. Barème : ces cinq tests tranchent presque toujours, donc répondez. Si deux options restent possibles après les tests, laissez la case vide : une erreur coûte un point.",
+      "~ Exemple : « The manager ___ office was flooded called the plumber. » Étape 1 : l'antécédent manager est une personne. Étape 2 : après le trou vient office, un nom sans article : c'est une possession (« dont le bureau »). Étape 3 : whose. Who et which laissent la phrase sans possesseur ; who's signifie who is.",
+      "> Méthode du jour, le double codage : associez chaque règle à une image que vous dessinez vous-même, ici un tableau à trois colonnes (sujet, complément, possession) et deux lignes (personne, chose). La théorie du double codage d'Allan Paivio (1971) avance que combiner une information verbale et une information visuelle aide à apprendre. Démarche en quatre temps : reliez le tableau au cours, expliquez-le sans notes, dessinez votre propre version, puis redessinez-le de mémoire sur une feuille blanche.",
+      "~ Exemple chronométré : « Everything ___ the minister said was recorded. » Test 1 : l'antécédent everything est une chose. Test 2 : après le trou vient un sujet (the minister) puis un verbe : le pronom est complément. Test 3 : après everything, all ou nothing, l'anglais préfère that (ou aucun pronom). Réponse : that. What est exclu, car l'antécédent everything est déjà exprimé.",
+      "> Barème en pratique : sur dix phrases à trous, une réponse sûre rapporte +1, une case vide 0, une erreur −1. Si vous hésitez encore entre deux options après les tests, deviner vous fait espérer en moyenne 0 point pour un risque réel : laissez vide et passez à la suivante."
+     ],
+     "fond": [
+      "## Notion 1 : who, which, that – personne ou chose",
+      "Règle : who remplace une personne, which remplace une chose, et that peut remplacer les deux, mais seulement dans une relative sans virgule (relative déterminative).",
+      "Pourquoi ? Le français dit « qui » pour tout. L'anglais, lui, sépare l'humain (who) du non-humain (which). That est un relatif « passe-partout », plus neutre, réservé aux relatives qui servent à identifier.",
+      "Tableau à recopier (double codage) : personne → sujet who / complément who(m) / possession whose ; chose → sujet which / complément which / possession whose ; that → sujet ou complément, sans possession.",
+      "~ Exemple résolu : complétez « The nurse ___ treated my mother works in Bouaké. » Étape 1 : nurse est une personne. Étape 2 : après le trou vient un verbe (treated) : le pronom est sujet. Étape 3 : who (that est aussi possible). Traduction : « L'infirmière qui a soigné ma mère travaille à Bouaké. »",
+      "! Piège : « The road who leads to the market » est fautif : road est une chose, il faut which ou that. Autre piège : ne répétez jamais le sujet après le relatif ; « The nurse who she treated my mother » contient un « she » en trop.",
+      "> Pour retenir : « WHO pour un « who » (quelqu'un), WHICH pour un « which thing » (quelque chose) ; THAT pour les deux, jamais après une virgule. »",
+      "? Complétez avec who ou which : « The bridge ___ was built last year is already crowded » ; « The engineer ___ designed it is from Korhogo. » || Bridge est une chose et le pronom est sujet (il précède le verbe was built) : which (ou that). Engineer est une personne, pronom sujet devant designed : who (ou that).",
+      "## Notion 2 : whose (possession) et whom (complément)",
+      "Règle 1 : whose exprime la possession, comme « dont le, dont la ». Il se place directement devant le nom possédé, sans article, et s'emploie pour une personne comme pour une chose.",
+      "Règle 2 : whom est la forme complément de who. Il est soutenu ; aujourd'hui on emploie le plus souvent who. Mais juste après une préposition, seul whom est possible pour une personne (with whom, to whom) ; pour une chose, on dit with which, to which.",
+      "Règle 3 : si l'on veut employer who ou that, la préposition part à la fin : « the colleague (who) I work with », « the uncle that I inherited the money from ».",
+      "Pourquoi ? Whom garde une ancienne marque de complément, comme « him » à côté de « he ». Une préposition appelle toujours une forme complément : on dit « with him », donc « with whom ».",
+      "~ Exemple résolu : complétez « The candidate to ___ the jury spoke was nervous. » Étape 1 : une préposition (to) précède le trou. Étape 2 : candidate est une personne. Étape 3 : whom. Version courante équivalente : « The candidate (who) the jury spoke to was nervous. »",
+      "! Piège : whose et who's se prononcent pareil. Who's est la contraction de who is ou who has ; whose est le relatif de possession. Test : remplacez par « who is » ; si la phrase n'a plus de sens, écrivez whose.",
+      "> Pour retenir : « Préposition devant → whom (personne) ou which (chose). Nom juste derrière → whose. »",
+      "? Complétez : « The village ___ chief welcomed us is near Odienné » puis « The colleague with ___ I share my office is on leave. » || Dans la première phrase, chief suit le trou sans article : c'est une possession (« dont le chef »), donc whose. Dans la seconde, la préposition with précède le trou et colleague est une personne : whom. Who et that sont impossibles juste après with.",
+      "## Notion 3 : relative déterminative ou explicative (la virgule décide)",
+      "Règle : une relative déterminative identifie la personne ou la chose ; sans elle, on ne sait pas de qui on parle. Elle n'a pas de virgule, accepte that, et son pronom peut être omis quand il est complément. Une relative explicative ajoute seulement une information ; elle est encadrée de virgules, commence par who, which, whose, when ou where, jamais par that, et son pronom ne peut pas être omis.",
+      "Pourquoi ? La virgule signale une parenthèse : on pourrait retirer la relative sans perdre l'identité de la personne. That, mot d'identification, n'a donc rien à y faire.",
+      "~ Exemple résolu : complétez « My father, ___ is 70, still grows cocoa. » Étape 1 : une virgule précède le trou : relative explicative. Étape 2 : father est une personne, pronom sujet. Étape 3 : who ; that est exclu à cause de la virgule.",
+      "~ Exemple résolu : peut-on supprimer le pronom dans « The report that you wrote is excellent » ? Étape 1 : après that vient you, un sujet : that est complément de wrote. Étape 2 : pas de virgule. Étape 3 : oui, « The report you wrote is excellent ». En revanche, dans « The man who phoned is my uncle », who est sujet : on ne peut pas le supprimer.",
+      "Cas utile : après une virgule, which peut reprendre toute la proposition qui précède : « The bus left on time, which was a relief » (« ce qui fut un soulagement »).",
+      "! Piège : « Abidjan, that is my home town, … » est fautif : après la virgule, il faut which.",
+      "> Pour retenir : « Virgule = parenthèse : ni that, ni pronom supprimé. »",
+      "? Dans laquelle de ces phrases peut-on supprimer le relatif ? a) « The girl who sings in the choir is my niece. » b) « The book that I borrowed is in my bag. » c) « My aunt, whom you met, is a judge. » || Seulement b). En a), who est sujet (il précède sings). En c), la relative est entre virgules : le pronom ne peut jamais disparaître. En b), that est complément de borrowed (le sujet est I) et il n'y a pas de virgule : « The book I borrowed is in my bag ».",
+      "## Notion 4 : les pronoms réfléchis et each other",
+      "Règle : les huit pronoms réfléchis sont myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. On les emploie quand le sujet et le complément sont la même personne (« I cut myself »), pour insister (« I locked it myself », « je l'ai fermée moi-même »), et après by pour dire « tout seul » (« by himself »).",
+      "Pourquoi ? -self marque le retour de l'action sur le sujet ; au pluriel, -self devient -selves, comme shelf devient shelves.",
+      "Règle 2 : each other exprime la réciprocité : chacun agit sur l'autre, pas sur soi-même.",
+      "~ Exemple résolu : « The two ministers congratulated ___ after the vote. » Étape 1 : qui félicite qui ? Chaque ministre félicite l'autre. Étape 2 : l'action va de l'un à l'autre : réciprocité. Étape 3 : each other. Avec themselves, chacun se serait félicité lui-même.",
+      "! Piège : les formes « hisself », « theirselves » ou « ourselfs » ne figurent pas dans la liste : elles sont fautives. Ne confondez pas non plus « by herself » (toute seule) et « for herself » (pour elle-même).",
+      "> Pour retenir : « -self au singulier, -selves au pluriel ; by myself = tout seul ; each other = l'un l'autre. »",
+      "? Complétez : « She prepared the whole budget by ___ » et « After the match, the two captains thanked ___. » || Première phrase : by + réfléchi signifie « toute seule » ; le sujet est she : herself. Seconde phrase : chaque capitaine remercie l'autre, c'est une action réciproque : each other.",
+      "## Notion 5 : what, where, when – les relatifs qui piègent les francophones",
+      "Règle 1 : what signifie « ce que » ou « ce qui » et ne s'emploie que lorsqu'il n'y a pas d'antécédent dans la phrase. « I understand what you mean » : « je comprends ce que tu veux dire ». Dès qu'un nom ou un pronom précède (the thing, everything, all), on emploie that ou which, jamais what.",
+      "Règle 2 : après all, everything, something, nothing, anything, après « the only » et après un superlatif, l'anglais préfère that à which : « the best decision that we took ».",
+      "Règle 3 : where remplace « où » pour un lieu (« the town where I was born », équivalent à « in which ») ; when remplace « où » pour un moment (« the year when the bridge opened »).",
+      "Pourquoi ? Le français dit « ce que » en deux mots : l'antécédent « ce » y est visible. L'anglais le fond dans what. Ajouter un antécédent devant what, c'est donc dire deux fois « ce ».",
+      "~ Exemple résolu : complétez « ___ surprised the jury was her calm. » Étape 1 : cherchez l'antécédent : il n'y a aucun nom avant le trou. Étape 2 : le sens est « ce qui a surpris le jury ». Étape 3 : what. Which et that exigent un antécédent ; who désigne une personne.",
+      "~ Exemple résolu : complétez « This is the office ___ the passports are issued. » Étape 1 : office est un lieu. Étape 2 : après le trou vient une phrase complète (the passports are issued) : il ne manque ni sujet ni complément, il manque un complément de lieu. Étape 3 : where (ou in which). Which seul laisserait la phrase sans préposition.",
+      "! Piège : « the thing what I need » et « all what he said » sont fautifs. Écrivez « the thing (that) I need » et « all (that) he said ». Autre piège : « the day where » se rencontre à l'oral, mais pour un moment la forme à choisir au QCM est when.",
+      "> Pour retenir : « Pas d'antécédent → what. Un lieu → where. Un moment → when. Après all, everything, nothing ou un superlatif → that. »",
+      "? Complétez : « Tell me ___ you need » puis « Tell me everything ___ you need. » || Première phrase : aucun antécédent avant le trou, le sens est « ce dont tu as besoin » : what. Seconde phrase : everything est l'antécédent ; what ferait doublon : that (ou aucun pronom, puisqu'il est complément de need).",
+      "? Complétez : « I still remember the morning ___ the results were posted » et « This is the hall ___ the written exams take place. » || Morning désigne un moment et la suite est une phrase complète : when (ou on which). Hall désigne un lieu et la suite est complète : where (ou in which).",
+      "## Auto-test final : mélangez les cas",
+      "Au concours, les phrases à trous arrivent dans le désordre : alternez donc les types d'exercices au lieu de les enchaîner par blocs, pour vous entraîner à reconnaître d'abord quelle règle s'applique. Faites l'exercice suivant sans relire le cours, puis vérifiez.",
+      "? Choisissez la bonne forme dans chaque phrase : a) « The lawyer ___ advice we followed won the case. » b) « The documents, ___ were signed yesterday, are in the safe. » c) « He is the only candidate ___ passed all the tests. » d) « The judges consulted ___ before giving the verdict » (chacun a consulté l'autre). || a) whose : advice suit le trou sans article, c'est une possession (« dont nous avons suivi le conseil »). b) which : virgule, donc relative explicative, that interdit ; documents est une chose. c) that (who est accepté) : après « the only », that est préféré. d) each other : l'action va de l'un à l'autre, c'est la réciprocité."
+     ],
+     "retenir": [
+      "Who remplace une personne, which une chose ; that remplace les deux, mais seulement dans une relative sans virgule.",
+      "Whose exprime la possession (« dont le ») et se place devant un nom sans article : the man whose car was stolen.",
+      "Après une préposition, on emploie whom pour une personne et which pour une chose, jamais that ni who.",
+      "Une relative entre virgules (explicative) n'accepte jamais that, et son pronom ne peut pas être omis.",
+      "On ne peut omettre le pronom relatif que s'il est complément : the report (that) you wrote.",
+      "What signifie « ce que / ce qui » et s'emploie sans antécédent ; après all, everything, nothing ou un superlatif, on emploie that.",
+      "Réfléchis : myself, yourself, himself, herself, itself, ourselves, yourselves, themselves ; by + réfléchi signifie « tout seul ».",
+      "Each other marque une action réciproque (l'un l'autre) ; themselves, une action tournée vers soi-même."
+     ],
+     "exo": {
+      "tag": "niv-an13",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "British Council, LearnEnglish – Relative pronouns and relative clauses",
+       "u": "https://learnenglish.britishcouncil.org/comment/145434"
+      },
+      {
+       "t": "British Council, LearnEnglish – Relative clauses: non-defining relative clauses",
+       "u": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses"
+      },
+      {
+       "t": "British Council, LearnEnglish – Reflexive pronouns",
+       "u": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reflexive-pronouns"
+      },
+      {
+       "t": "Durrington Research School – Teaching effective revision strategies: dual coding",
+       "u": "https://researchschool.org.uk/durrington/news/using-research-evidence-to-teach-effective-revision-strategies-dual-coding"
+      }
+     ],
+     "verif": "regle",
+     "rev": 2
     }
    ],
    "sujets": [
