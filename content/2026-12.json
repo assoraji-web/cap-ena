@@ -39854,6 +39854,1936 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "questions": [
+    {
+     "id": "n20261217-pe13-01",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Depuis quelle date la Couverture maladie universelle est-elle effective en Côte d'Ivoire ?",
+     "o": [
+      "24 mars 2014",
+      "1er octobre 2019",
+      "25 janvier 2017",
+      "1er janvier 2021"
+     ],
+     "a": 1,
+     "e": "La loi date du 24 mars 2014, mais la CMU est effective depuis le 1er octobre 2019. Formule de la leçon : « 2014 la loi, 2019 la vie ».",
+     "ed": [
+      "C'est la date de la loi n° 2014-131, qui institue la CMU sans la rendre effective.",
+      null,
+      "C'est la date des décrets n° 2017-46 et 2017-47, textes d'application.",
+      "Cette date ne correspond à aucune étape de la CMU ; l'effectivité date du 1er octobre 2019."
+     ],
+     "src": {
+      "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+     }
+    },
+    {
+     "id": "n20261217-pe13-02",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Quel organisme est chargé de gérer la Couverture maladie universelle ?",
+     "o": [
+      "La Banque centrale (BCEAO)",
+      "Le ministère de l'Économie, directement",
+      "Les mutuelles privées de chaque région",
+      "L'IPS-CNAM (Caisse nationale d'assurance maladie)"
+     ],
+     "a": 3,
+     "e": "La gestion de la CMU est confiée à l'IPS-CNAM, créée par le décret n° 2014-395 du 25 juin 2014.",
+     "ed": [
+      "La BCEAO est la banque centrale de l'UEMOA ; elle ne gère aucun régime d'assurance maladie.",
+      "Le ministère n'est pas le gestionnaire : la loi a confié la gestion à un organisme dédié, l'IPS-CNAM.",
+      "Les mutuelles privées ne gèrent pas le régime obligatoire ; c'est l'IPS-CNAM.",
+      null
+     ],
+     "src": {
+      "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+     }
+    },
+    {
+     "id": "n20261217-pe13-03",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Ce qui caractérise le Régime d'assistance médicale (RAM) de la CMU, c'est que :",
+     "o": [
+      "l'État paie les cotisations à la place des bénéficiaires",
+      "les bénéficiaires paient une cotisation majorée",
+      "il est réservé aux agents de l'État",
+      "il supprime tout délai de carence pour les salariés"
+     ],
+     "a": 0,
+     "e": "Le RAM est non contributif : il vise les personnes économiquement faibles ou démunies, et l'État se substitue à elles pour payer les cotisations.",
+     "ed": [
+      null,
+      "C'est l'inverse : au RAM, le bénéficiaire ne cotise pas du tout.",
+      "Les agents de l'État cotisent au RGB, régime contributif ; le RAM vise les personnes démunies.",
+      "Le RAM ne concerne pas les salariés, qui relèvent du RGB ; il n'a rien à voir avec le délai de carence."
+     ],
+     "src": {
+      "t": "Fraternité Matin (4 avril 2022) – Couverture maladie universelle : les acquis d'un programme ambitieux",
+      "u": "https://www.fratmat.info/article/219680/societe/couverture-maladie-universelle-les-acquis-dun-programme-ambitieux"
+     }
+    },
+    {
+     "id": "n20261217-pe13-04",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Quel texte a créé l'organisme gestionnaire de la CMU ?",
+     "o": [
+      "La loi n° 2014-131 du 24 mars 2014",
+      "Le décret n° 2017-46 du 25 janvier 2017",
+      "Le décret n° 2014-395 du 25 juin 2014",
+      "La loi n° 2016-886 du 8 novembre 2016"
+     ],
+     "a": 2,
+     "e": "L'IPS-CNAM a été créée par le décret n° 2014-395 du 25 juin 2014 ; la loi de mars 2014 institue la CMU elle-même.",
+     "ed": [
+      "Cette loi institue la CMU ; l'organisme gestionnaire est créé par un décret distinct.",
+      "Ce décret organise l'assujettissement et l'immatriculation au RGB ; il ne crée pas la CNAM.",
+      null,
+      "La loi n° 2016-886 est la Constitution de 2016, sans rapport avec la création de la CNAM."
+     ],
+     "src": {
+      "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+     }
+    },
+    {
+     "id": "n20261217-pe13-05",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Quel est le montant de la cotisation au Régime général de base de la CMU ?",
+     "o": [
+      "500 FCFA par ménage et par mois",
+      "1 000 FCFA par ménage et par mois",
+      "1 000 FCFA par personne et par mois",
+      "2 000 FCFA par personne et par mois"
+     ],
+     "a": 2,
+     "e": "Le RGB est financé par les cotisations des assurés, à raison de 1 000 FCFA par personne et par mois : chaque membre du ménage compte.",
+     "ed": [
+      "Ni le montant ni l'unité ne sont bons : c'est 1 000 FCFA par personne.",
+      "Le montant est juste, mais l'unité est fausse : la cotisation est due par personne, pas par ménage.",
+      null,
+      "Le montant est le double du montant réel, 1 000 FCFA."
+     ],
+     "src": {
+      "t": "Fraternité Matin (4 avril 2022) – Couverture maladie universelle : les acquis d'un programme ambitieux",
+      "u": "https://www.fratmat.info/article/219680/societe/couverture-maladie-universelle-les-acquis-dun-programme-ambitieux"
+     }
+    },
+    {
+     "id": "n20261217-pe13-06",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Que désigne le « ticket modérateur » dans la CMU ?",
+     "o": [
+      "La part du tarif d'un acte couvert qui reste à la charge de l'assuré",
+      "La cotisation mensuelle de l'assuré",
+      "Le délai entre l'adhésion et l'ouverture des droits",
+      "La carte biométrique remise à l'assuré"
+     ],
+     "a": 0,
+     "e": "Le ticket modérateur est la part laissée à l'assuré : à la CMU, il paie 30 % du tarif des actes couverts, la CNAM prenant en charge 70 %.",
+     "ed": [
+      null,
+      "La cotisation (1 000 FCFA par mois) finance le régime ; le ticket modérateur est payé au moment des soins.",
+      "Ce délai s'appelle le délai de carence (trois mois pour un national).",
+      "La carte prouve l'affiliation ; ce n'est pas une part de tarif."
+     ],
+     "src": {
+      "t": "Fraternité Matin (4 avril 2022) – Couverture maladie universelle : les acquis d'un programme ambitieux",
+      "u": "https://www.fratmat.info/article/219680/societe/couverture-maladie-universelle-les-acquis-dun-programme-ambitieux"
+     }
+    },
+    {
+     "id": "n20261217-pe13-07",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Une radiographie couverte par la CMU est tarifée 12 000 FCFA. Combien l'assuré paie-t-il ?",
+     "o": [
+      "8 400 FCFA",
+      "1 200 FCFA",
+      "12 000 FCFA",
+      "3 600 FCFA"
+     ],
+     "a": 3,
+     "e": "L'assuré paie 30 % : 12 000 × 0,30 = 3 600 FCFA ; la CNAM paie les 70 % restants, soit 8 400 FCFA.",
+     "ed": [
+      "8 400 FCFA est la part de la CNAM (70 %), pas celle de l'assuré.",
+      "1 200 FCFA correspondrait à 10 %, pas à 30 %.",
+      "L'assuré ne paie pas tout : la CNAM prend en charge 70 % des actes couverts.",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "12000*30/100",
+     "src": {
+      "t": "Fraternité Matin (4 avril 2022) – Couverture maladie universelle : les acquis d'un programme ambitieux",
+      "u": "https://www.fratmat.info/article/219680/societe/couverture-maladie-universelle-les-acquis-dun-programme-ambitieux"
+     }
+    },
+    {
+     "id": "n20261217-pe13-08",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Une famille de quatre personnes est assurée au RGB. Combien verse-t-elle en cotisations sur une année ?",
+     "o": [
+      "12 000 FCFA",
+      "48 000 FCFA",
+      "4 000 FCFA",
+      "24 000 FCFA"
+     ],
+     "a": 1,
+     "e": "4 personnes × 1 000 FCFA × 12 mois = 48 000 FCFA : la cotisation est due par personne et par mois.",
+     "ed": [
+      "12 000 FCFA est la cotisation annuelle d'une seule personne : on a oublié de multiplier par quatre.",
+      null,
+      "4 000 FCFA est la cotisation d'un seul mois pour la famille.",
+      "24 000 FCFA correspond à six mois ou à deux personnes, pas à quatre personnes sur un an."
+     ],
+     "verif": "calcul",
+     "calc": "4*1000*12",
+     "src": {
+      "t": "Fraternité Matin (4 avril 2022) – Couverture maladie universelle : les acquis d'un programme ambitieux",
+      "u": "https://www.fratmat.info/article/219680/societe/couverture-maladie-universelle-les-acquis-dun-programme-ambitieux"
+     }
+    },
+    {
+     "id": "n20261217-pe13-09",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Quel délai de carence s'applique à un assuré de nationalité étrangère avant l'ouverture de ses droits ?",
+     "o": [
+      "Six mois",
+      "Trois mois",
+      "Un mois",
+      "Douze mois"
+     ],
+     "a": 0,
+     "e": "Le décret n° 2017-47 fixe le délai de carence à trois mois pour les nationaux et à six mois pour les étrangers.",
+     "ed": [
+      null,
+      "Trois mois est le délai applicable aux nationaux, pas aux étrangers.",
+      "Aucun délai d'un mois n'est prévu par le décret.",
+      "Le décret ne prévoit pas douze mois ; c'est six mois pour un étranger."
+     ],
+     "src": {
+      "t": "OMS (CPCD) – Journal officiel du 8 juin 2017 : décrets n° 2017-46 et n° 2017-47 du 25 janvier 2017 (CMU)",
+      "u": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CIV_Cote-d-Ivoire_Decret-No-2017-46-definissant-les-conditions-et-les-modalites-de-lassujetissement-affiliation-immatriculation_2017.pdf"
+     }
+    },
+    {
+     "id": "n20261217-pe13-10",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Selon le décret n° 2017-46, dans quel délai l'employeur doit-il demander l'immatriculation d'un salarié nouvellement embauché ?",
+     "o": [
+      "Un mois",
+      "Trois mois",
+      "Huit jours",
+      "Quinze jours"
+     ],
+     "a": 2,
+     "e": "L'employeur doit demander l'immatriculation dans les huit jours de la première embauche ; il est aussi le collecteur des cotisations.",
+     "ed": [
+      "Le décret ne prévoit pas un mois mais huit jours.",
+      "Trois mois est le délai de carence d'un assuré national, pas le délai d'immatriculation.",
+      null,
+      "Quinze jours est le délai laissé aux employeurs déjà installés lors de l'entrée en vigueur du décret, pas pour une nouvelle embauche."
+     ],
+     "src": {
+      "t": "OMS (CPCD) – Journal officiel du 8 juin 2017 : décrets n° 2017-46 et n° 2017-47 du 25 janvier 2017 (CMU)",
+      "u": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CIV_Cote-d-Ivoire_Decret-No-2017-46-definissant-les-conditions-et-les-modalites-de-lassujetissement-affiliation-immatriculation_2017.pdf"
+     }
+    },
+    {
+     "id": "n20261217-pe13-11",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Dans une copie de PES, quelle est la meilleure justification économique du caractère obligatoire de la CMU ?",
+     "o": [
+      "L'obligation supprime toute dépense de santé des ménages",
+      "Sans obligation, seules les personnes les plus exposées au risque adhéreraient, ce qui déséquilibrerait le régime",
+      "L'obligation permet de fermer les hôpitaux publics",
+      "L'obligation dispense l'État de tout financement"
+     ],
+     "a": 1,
+     "e": "Une adhésion libre attirerait surtout les personnes à risque élevé : les dépenses dépasseraient les recettes. L'obligation constitue un groupe large où les bien-portants financent les malades.",
+     "ed": [
+      "Faux : l'assuré continue de payer sa cotisation et le ticket modérateur de 30 %.",
+      null,
+      "La CMU s'appuie au contraire sur les établissements de santé, publics notamment.",
+      "L'État reste financeur, en particulier des cotisations du RAM pour les plus démunis."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261217-pe13-12",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Un étudiant inscrit à l'université relève de quel régime de la CMU ?",
+     "o": [
+      "Du RAM, parce qu'il n'a pas de salaire",
+      "D'aucun régime avant son premier emploi",
+      "D'une assurance privée obligatoire",
+      "Du RGB, car le décret n° 2017-46 range les étudiants parmi les assujettis"
+     ],
+     "a": 3,
+     "e": "Le décret n° 2017-46 énumère les assujettis obligatoires au RGB, parmi lesquels les étudiants et les élèves ; le RAM est réservé aux personnes économiquement faibles.",
+     "ed": [
+      "Ne pas avoir de salaire ne suffit pas : le RAM vise les personnes identifiées comme économiquement faibles ou démunies.",
+      "La CMU couvre tous les résidents ; l'étudiant n'attend pas son premier emploi.",
+      "La CMU est un régime public obligatoire, pas une assurance privée.",
+      null
+     ],
+     "src": {
+      "t": "OMS (CPCD) – Journal officiel du 8 juin 2017 : décrets n° 2017-46 et n° 2017-47 du 25 janvier 2017 (CMU)",
+      "u": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CIV_Cote-d-Ivoire_Decret-No-2017-46-definissant-les-conditions-et-les-modalites-de-lassujetissement-affiliation-immatriculation_2017.pdf"
+     }
+    },
+    {
+     "id": "n20261217-pe13-13",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Architecture et calendrier de la CMU : laquelle de ces affirmations est FAUSSE ?",
+     "o": [
+      "Elle concerne les personnes résidant en Côte d'Ivoire",
+      "Elle comprend un régime contributif et un régime non contributif",
+      "Elle est gérée par l'IPS-CNAM",
+      "Elle est devenue effective dès l'adoption de la loi en 2014"
+     ],
+     "a": 3,
+     "e": "C'est faux : la loi date du 24 mars 2014, mais la CMU n'est effective que depuis le 1er octobre 2019. Les trois autres affirmations sont exactes.",
+     "ed": [
+      "C'est exact : la loi crée un système obligatoire pour les résidents.",
+      "C'est exact : le RGB est contributif, le RAM non contributif.",
+      "C'est exact : l'IPS-CNAM, créée en juin 2014, gère la CMU.",
+      null
+     ],
+     "src": {
+      "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+     }
+    },
+    {
+     "id": "n20261217-pe13-14",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Combien de personnes étaient enrôlées à la CMU au 31 juillet 2025 ?",
+     "o": [
+      "Un peu plus de 20,2 millions",
+      "Environ 3,2 millions",
+      "Environ 8,6 millions",
+      "Un peu plus de 29 millions"
+     ],
+     "a": 0,
+     "e": "Au 31 juillet 2025, 20 263 001 personnes étaient enrôlées ; 8 616 935 cartes avaient été distribuées.",
+     "ed": [
+      null,
+      "Environ 3,2 millions est le chiffre de fin 2021, pas de juillet 2025.",
+      "8,6 millions est le nombre de cartes distribuées, pas de personnes enrôlées.",
+      "Ce chiffre ne figure dans aucune source ; il dépasse le nombre réel d'enrôlés."
+     ],
+     "src": {
+      "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+     }
+    },
+    {
+     "id": "n20261217-pe13-15",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Un candidat écrit : « Au 31 juillet 2025, 8 616 935 personnes étaient enrôlées à la CMU. » Quelle est l'erreur ?",
+     "o": [
+      "Le chiffre est celui de fin 2021",
+      "La CMU ne fonctionnait pas encore en 2025",
+      "Ce chiffre est celui des cartes distribuées, pas des personnes enrôlées",
+      "Le chiffre concerne uniquement le RAM"
+     ],
+     "a": 2,
+     "e": "À cette date, 8 616 935 est le nombre de cartes distribuées ; les enrôlés étaient 20 263 001. Règle de la leçon : dites toujours ce que mesure le chiffre.",
+     "ed": [
+      "Fin 2021, on comptait près de 3,2 millions d'enrôlés, pas 8,6 millions.",
+      "La CMU est effective depuis le 1er octobre 2019.",
+      null,
+      "Ce chiffre porte sur l'ensemble des cartes distribuées, pas sur le seul RAM."
+     ],
+     "src": {
+      "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+     }
+    },
+    {
+     "id": "n20261217-pe13-16",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Les établissements offrant des prestations CMU sont passés de 725 en octobre 2019 à 2 437 fin juillet 2025. Dans la grille « Accès – Argent – Offre », que mesure ce chiffre ?",
+     "o": [
+      "L'Argent : le montant des cotisations encaissées",
+      "L'Offre : la disponibilité de lieux de soins",
+      "L'Accès : le nombre de personnes inscrites",
+      "Aucun des trois : c'est un indicateur de mortalité"
+     ],
+     "a": 1,
+     "e": "Le nombre d'établissements mesure l'offre de soins accessible aux assurés : une carte ne sert que s'il existe un centre proche.",
+     "ed": [
+      "Le chiffre compte des établissements, pas des francs CFA encaissés.",
+      null,
+      "L'accès se mesure par les enrôlés et les cartes, pas par le nombre d'établissements.",
+      "Un nombre d'établissements ne dit rien directement de la mortalité."
+     ],
+     "src": {
+      "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+      "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+     }
+    },
+    {
+     "id": "n20261217-pe13-17",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "En avril 2001, à Abuja, les chefs d'État et de gouvernement africains se sont engagés à consacrer à la santé au moins :",
+     "o": [
+      "15 % de leurs budgets nationaux",
+      "5 % de leur PIB",
+      "25 % de leurs budgets nationaux",
+      "10 % de leurs recettes fiscales"
+     ],
+     "a": 0,
+     "e": "L'engagement d'Abuja (avril 2001) consiste à allouer au moins 15 % des budgets nationaux au secteur de la santé.",
+     "ed": [
+      null,
+      "L'objectif d'Abuja se mesure en part du budget de l'État, pas en part du PIB.",
+      "Le seuil est de 15 %, pas de 25 %.",
+      "L'objectif porte sur le budget national, et le taux est de 15 %."
+     ],
+     "src": {
+      "t": "CEA-ONU (2011) – 10 ans après l'engagement d'Abuja d'allouer 15 % des budgets nationaux à la santé",
+      "u": "https://archive.uneca.org/sites/default/files/uploaded-documents/CoM/cfm2011/com2011_informationnote10years-after-theabujacommitment_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261217-pe13-18",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Selon la Commission économique pour l'Afrique (2011), combien d'États membres de l'Union africaine avaient alors honoré l'engagement d'Abuja ?",
+     "o": [
+      "La totalité des 53",
+      "Une trentaine",
+      "La moitié environ",
+      "Seulement 6 sur 53"
+     ],
+     "a": 3,
+     "e": "En 2011, seuls 6 des 53 États membres de l'Union africaine avaient honoré l'engagement d'Abuja : un argument pour discuter le financement public de la santé.",
+     "ed": [
+      "C'est l'inverse : la grande majorité des États n'atteignait pas l'objectif.",
+      "Le document de la CEA donne 6 États, loin d'une trentaine.",
+      "La moitié représenterait plus de 26 États ; le chiffre réel est 6.",
+      null
+     ],
+     "src": {
+      "t": "CEA-ONU (2011) – 10 ans après l'engagement d'Abuja d'allouer 15 % des budgets nationaux à la santé",
+      "u": "https://archive.uneca.org/sites/default/files/uploaded-documents/CoM/cfm2011/com2011_informationnote10years-after-theabujacommitment_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261217-pe13-19",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Un employeur n'a pas immatriculé son salarié à la CMU. Selon le décret n° 2017-46, qui doit la totalité des cotisations dues par le salarié ?",
+     "o": [
+      "Le salarié lui-même",
+      "L'employeur défaillant, seul",
+      "L'État, au titre du RAM",
+      "Personne : la CNAM les abandonne"
+     ],
+     "a": 1,
+     "e": "Le décret prévoit que l'employeur défaillant reste seul débiteur de la totalité des cotisations dues par le salarié : c'est une sanction de sa négligence.",
+     "ed": [
+      "Le salarié n'est pas responsable de la défaillance de son employeur, qui doit l'affilier.",
+      null,
+      "Le RAM vise les personnes démunies, pas les salariés d'un employeur défaillant.",
+      "Les cotisations restent dues : le décret désigne l'employeur comme débiteur."
+     ],
+     "src": {
+      "t": "OMS (CPCD) – Journal officiel du 8 juin 2017 : décrets n° 2017-46 et n° 2017-47 du 25 janvier 2017 (CMU)",
+      "u": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CIV_Cote-d-Ivoire_Decret-No-2017-46-definissant-les-conditions-et-les-modalites-de-lassujetissement-affiliation-immatriculation_2017.pdf"
+     }
+    },
+    {
+     "id": "n20261217-pe13-20",
+     "m": "pes",
+     "tag": "niv-pe13",
+     "q": "Une hospitalisation couverte par la CMU coûte 85 000 FCFA. Quelle somme la CNAM prend-elle en charge ?",
+     "o": [
+      "25 500 FCFA",
+      "85 000 FCFA",
+      "59 500 FCFA",
+      "60 000 FCFA"
+     ],
+     "a": 2,
+     "e": "La CNAM paie 70 % : 85 000 × 0,70 = 59 500 FCFA ; l'assuré règle les 30 % restants, soit 25 500 FCFA.",
+     "ed": [
+      "25 500 FCFA est la part de l'assuré (30 %), pas celle de la CNAM.",
+      "La CNAM ne paie pas tout : l'assuré garde un ticket modérateur de 30 %.",
+      null,
+      "60 000 FCFA est un arrondi : le calcul exact donne 59 500 FCFA."
+     ],
+     "verif": "calcul",
+     "calc": "85000*70/100",
+     "src": {
+      "t": "Fraternité Matin (4 avril 2022) – Couverture maladie universelle : les acquis d'un programme ambitieux",
+      "u": "https://www.fratmat.info/article/219680/societe/couverture-maladie-universelle-les-acquis-dun-programme-ambitieux"
+     }
+    },
+    {
+     "id": "n20261217-dc13-01",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Selon la Constitution de 2016, à qui appartient l'initiative de la révision constitutionnelle ?",
+     "o": [
+      "Au seul Président de la République",
+      "Au Conseil constitutionnel et au Gouvernement",
+      "Concurremment au Président de la République et aux membres du Parlement",
+      "Aux citoyens, par voie de pétition"
+     ],
+     "a": 2,
+     "e": "L'article 177 dispose que l'initiative de la révision appartient concurremment au Président de la République et aux membres du Parlement.",
+     "ed": [
+      "Le Président partage l'initiative avec les membres du Parlement : il n'en a pas le monopole.",
+      "Le Conseil constitutionnel contrôle la révision, il n'en prend pas l'initiative.",
+      null,
+      "La Constitution ne prévoit pas d'initiative populaire de révision."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-02",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Pour qu'un projet de révision soit pris en considération, quel vote du Congrès est exigé ?",
+     "o": [
+      "La majorité absolue des membres du Congrès",
+      "Les deux tiers des membres présents",
+      "Les trois cinquièmes des suffrages exprimés",
+      "La majorité relative des votants"
+     ],
+     "a": 0,
+     "e": "Selon l'article 177, le projet ou la proposition n'est pris en considération que s'il est voté à la majorité absolue des membres du Congrès.",
+     "ed": [
+      null,
+      "Les deux tiers (des membres effectivement en fonction) concernent l'adoption définitive sans référendum, pas la prise en considération.",
+      "Les trois cinquièmes des suffrages exprimés sont la règle française de l'article 89, pas la règle ivoirienne.",
+      "Une majorité relative ne suffit pas : il faut la majorité absolue des membres."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-03",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Lorsqu'une révision est soumise au référendum, à quelle condition est-elle approuvée ?",
+     "o": [
+      "Les deux tiers des électeurs inscrits",
+      "Les trois cinquièmes des suffrages exprimés",
+      "La majorité des électeurs inscrits",
+      "La majorité absolue des suffrages exprimés"
+     ],
+     "a": 3,
+     "e": "L'article 177 prévoit que la révision est définitive après approbation par référendum à la majorité absolue des suffrages exprimés.",
+     "ed": [
+      "Le seuil des deux tiers concerne la voie parlementaire, et il se calcule sur les membres du Congrès, pas sur les électeurs.",
+      "Les trois cinquièmes sont la majorité du Congrès français, sans rapport avec le référendum ivoirien.",
+      "Le calcul se fait sur les suffrages exprimés, pas sur les inscrits.",
+      null
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-04",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Laquelle de ces matières ne peut faire l'objet d'aucune révision selon l'article 178 ?",
+     "o": [
+      "La durée du mandat présidentiel",
+      "La laïcité de l'État",
+      "Le nombre de sessions parlementaires",
+      "Le droit d'amendement"
+     ],
+     "a": 1,
+     "e": "L'article 178 protège deux matières : la forme républicaine du Gouvernement et la laïcité de l'État. Formule : « 2 + 1 ».",
+     "ed": [
+      "L'article 178 ne protège pas la durée du mandat ; elle relève des règles révisables.",
+      null,
+      "Le nombre de sessions a justement été modifié par la révision de 2023 (article 94 nouveau).",
+      "Le droit d'amendement a été modifié en 2023 (article 107 nouveau) : il n'est donc pas intangible."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-05",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Dans quelle circonstance aucune procédure de révision ne peut être engagée ou poursuivie ?",
+     "o": [
+      "Pendant une campagne électorale",
+      "Lorsqu'il est porté atteinte à l'intégrité du territoire",
+      "Pendant la session budgétaire du Parlement",
+      "Lorsque le Premier ministre a démissionné"
+     ],
+     "a": 1,
+     "e": "L'article 178 interdit d'engager ou de poursuivre une révision lorsqu'il est porté atteinte à l'intégrité du territoire.",
+     "ed": [
+      "L'article 178 ne mentionne pas les campagnes électorales.",
+      null,
+      "Aucune règle de l'article 178 ne vise la session budgétaire.",
+      "La démission du Premier ministre n'est pas une circonstance visée par l'article 178."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-06",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Qui négocie et ratifie les traités et accords internationaux selon la Constitution de 2016 ?",
+     "o": [
+      "Le ministre des Affaires étrangères",
+      "Le Parlement réuni en Congrès",
+      "Le Premier ministre",
+      "Le Président de la République"
+     ],
+     "a": 3,
+     "e": "L'article 119 dispose que le Président de la République négocie et ratifie les traités et les accords internationaux.",
+     "ed": [
+      "L'article 119 attribue cette compétence au Président, pas au ministre.",
+      "Le Parlement peut autoriser la ratification par une loi (article 120), mais il ne ratifie pas.",
+      "L'article 119 ne confie pas cette compétence au Premier ministre.",
+      null
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-07",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Lequel de ces engagements ne peut être ratifié qu'à la suite d'une loi ?",
+     "o": [
+      "Un traité créant une organisation internationale",
+      "Un accord culturel qui ne modifie aucune loi interne",
+      "Une déclaration commune de deux ministres",
+      "Un accord non soumis à ratification"
+     ],
+     "a": 0,
+     "e": "L'article 120 vise les traités de paix, ceux relatifs à la création d'organisations internationales et ceux qui modifient les lois internes : ils exigent une loi préalable.",
+     "ed": [
+      null,
+      "Un accord qui ne modifie aucune loi, sans être un traité de paix ni créer d'organisation, n'entre pas dans la liste de l'article 120.",
+      "Une déclaration commune n'est pas un traité soumis à ratification.",
+      "Par définition, un accord non soumis à ratification n'exige pas de loi de ratification."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-08",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Le Conseil constitutionnel déclare qu'un traité contient une clause contraire à la Constitution. Quelle est la conséquence ?",
+     "o": [
+      "Le traité est ratifié, la clause étant simplement écartée",
+      "Le traité devient inférieur aux lois",
+      "L'autorisation de ratifier ne peut intervenir qu'après la révision de la Constitution",
+      "Le Président ratifie par ordonnance"
+     ],
+     "a": 2,
+     "e": "Selon l'article 122, en cas de clause contraire à la Constitution, l'autorisation de ratifier ne peut intervenir qu'après la révision de la Constitution.",
+     "ed": [
+      "La Constitution ne prévoit pas d'écarter la clause : il faut d'abord réviser.",
+      "La hiérarchie n'est pas modifiée ; c'est la ratification qui est bloquée.",
+      null,
+      "Aucune ordonnance ne permet de contourner l'article 122."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-09",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Laquelle de ces autorités ne figure PAS parmi celles qui peuvent saisir le Conseil constitutionnel au titre de l'article 122 ?",
+     "o": [
+      "Le Président de la République",
+      "Le président du Sénat",
+      "Un dixième des députés",
+      "Le président du Conseil économique, social, environnemental et culturel"
+     ],
+     "a": 3,
+     "e": "L'article 122 vise le Président de la République, le président de l'Assemblée nationale, le président du Sénat et un dixième des députés ou des sénateurs ; le président du CESEC n'en fait pas partie.",
+     "ed": [
+      "Le Président de la République figure bien dans l'article 122.",
+      "Le président du Sénat figure bien dans l'article 122.",
+      "Un dixième des députés peut saisir le Conseil constitutionnel selon l'article 122.",
+      null
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-10",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Un accord ratifié et publié en 2018 et une loi votée en 2025 se contredisent ; l'autre État applique l'accord. Lequel l'emporte ?",
+     "o": [
+      "La loi, car elle est plus récente",
+      "L'accord, car il a une autorité supérieure à celle des lois",
+      "Aucun : les deux textes s'annulent",
+      "Celui que le juge estime le plus favorable aux citoyens"
+     ],
+     "a": 1,
+     "e": "L'article 123 donne aux traités régulièrement ratifiés et publiés une autorité supérieure à celle des lois, sous réserve de réciprocité : la date de la loi ne compte pas.",
+     "ed": [
+      "La règle « la loi récente l'emporte » vaut entre deux lois, pas entre une loi et un traité.",
+      null,
+      "La Constitution organise une hiérarchie ; elle ne prévoit pas d'annulation réciproque.",
+      "Le critère est hiérarchique, pas la faveur supposée pour les citoyens."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-11",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Un accord bilatéral ratifié n'est plus appliqué par l'autre État depuis des années. Quelle condition de l'article 123 fait alors défaut ?",
+     "o": [
+      "La réciprocité, c'est-à-dire l'application par l'autre partie",
+      "La publication au Journal officiel",
+      "La signature du Premier ministre",
+      "L'avis du Conseil économique, social, environnemental et culturel"
+     ],
+     "a": 0,
+     "e": "L'article 123 subordonne la supériorité du traité sur la loi à son application par l'autre partie : c'est la condition de réciprocité.",
+     "ed": [
+      null,
+      "La publication est une autre condition ; l'énoncé décrit un défaut d'application par l'autre État.",
+      "L'article 123 n'exige aucune signature du Premier ministre.",
+      "L'avis du CESEC n'est pas une condition de l'autorité des traités."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-12",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Quel article permet de conclure avec d'autres États africains des accords d'intégration comprenant un abandon partiel de souveraineté ?",
+     "o": [
+      "L'article 119",
+      "L'article 178",
+      "L'article 124",
+      "L'article 177"
+     ],
+     "a": 2,
+     "e": "L'article 124 permet des accords d'association ou d'intégration avec d'autres États africains comprenant un abandon partiel de souveraineté, en vue de réaliser l'unité africaine.",
+     "ed": [
+      "L'article 119 donne au Président le pouvoir de négocier et de ratifier les traités.",
+      "L'article 178 fixe les limites de la révision constitutionnelle.",
+      null,
+      "L'article 177 organise la procédure de révision."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-13",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Quelle loi constitutionnelle a révisé la Constitution de 2016 en mars 2020 ?",
+     "o": [
+      "La loi n° 2016-886",
+      "La loi n° 2020-886",
+      "La loi n° 2020-348",
+      "La loi n° 2014-131"
+     ],
+     "a": 2,
+     "e": "La révision de 2020 est la loi constitutionnelle n° 2020-348 du 19 mars 2020, qui modifie la loi n° 2016-886 du 8 novembre 2016 portant Constitution.",
+     "ed": [
+      "La loi n° 2016-886 est la Constitution elle-même, pas la loi qui l'a révisée.",
+      "Ce numéro mélange l'année 2020 et le numéro de la loi de 2016.",
+      null,
+      "La loi n° 2014-131 institue la Couverture maladie universelle."
+     ],
+     "src": {
+      "t": "Primature – Promulgation de la loi constitutionnelle n° 2020-348 du 19 mars 2020",
+      "u": "https://www.primature.ci/docs/15855453691584687138Promulgation-de-la-loi-constitutionnelle-numero-2020-348-du-19-mars-2020.pdf"
+     }
+    },
+    {
+     "id": "n20261217-dc13-14",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Quel a été le résultat du vote final du Congrès sur la révision du 17 mars 2020 ?",
+     "o": [
+      "301 pour, 35 contre, 4 abstentions",
+      "246 pour, 2 contre, sur 248 votants",
+      "255 pour, sur 350 membres, au vote final",
+      "Une approbation par référendum"
+     ],
+     "a": 1,
+     "e": "Selon la décision n° CI-2020-002, le vote final a réuni 248 votants : 246 pour, 2 contre, aucune abstention.",
+     "ed": [
+      "Ce résultat est celui de la révision adoptée le 25 juillet 2023.",
+      null,
+      "255 voix pour est le chiffre de la prise en considération, pas du vote final.",
+      "En 2020, la révision a été adoptée par le Congrès, sans référendum."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel – Décision n° CI-2020-002 du 19 mars 2020 relative à la loi de révision de la Constitution",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_2020-002_du_19.03.2020_revision_constitution_2016_expedition.pdf"
+     }
+    },
+    {
+     "id": "n20261217-dc13-15",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Quel organe a déclaré la révision constitutionnelle de 2023 conforme à la Constitution, et à quelle date ?",
+     "o": [
+      "La Cour suprême, le 25 juillet 2023",
+      "Le Congrès, le 18 juillet 2023",
+      "Le Sénat, le 1er août 2023",
+      "Le Conseil constitutionnel, le 4 août 2023"
+     ],
+     "a": 3,
+     "e": "Par sa décision n° CI-2023-007 du 4 août 2023, le Conseil constitutionnel a déclaré conforme la révision adoptée par le Congrès le 25 juillet 2023.",
+     "ed": [
+      "Le 25 juillet 2023 est la date de l'adoption par le Congrès ; le contrôle revient au Conseil constitutionnel.",
+      "Le 18 juillet 2023, le Congrès a pris le projet en considération ; il ne contrôle pas sa conformité.",
+      "Le 1er août 2023 est la date de la saisine du Conseil constitutionnel par le Président.",
+      null
+     ],
+     "src": {
+      "t": "Conseil constitutionnel – Décision n° CI-2023-007 du 4 août 2023 (loi de révision adoptée par le Congrès le 25 juillet 2023)",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_2023.007_du_04.08.2023.pdf"
+     }
+    },
+    {
+     "id": "n20261217-dc13-16",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Laquelle de ces innovations résulte de la révision adoptée par le Congrès en juillet 2023 ?",
+     "o": [
+      "Deux sessions ordinaires du Parlement par an",
+      "La suppression du Sénat",
+      "L'élection du Président au suffrage indirect",
+      "Le remplacement du Conseil constitutionnel par une Cour constitutionnelle"
+     ],
+     "a": 0,
+     "e": "Le nouvel article 94 dispose que, chaque année, le Parlement se réunit de plein droit en deux sessions ordinaires.",
+     "ed": [
+      null,
+      "Le Sénat existe toujours : la décision de 2023 compte ses membres parmi les 352 membres du Congrès.",
+      "La révision de 2023 ne touche pas au mode d'élection du Président.",
+      "C'est le Conseil constitutionnel lui-même qui a contrôlé cette révision le 4 août 2023."
+     ],
+     "src": {
+      "t": "Fraternité Matin (25 juillet 2023) – Révision de la Constitution : ce qui change",
+      "u": "https://www.fratmat.info/article/230941/politique/revision-de-la-constitution-ce-qui-change"
+     }
+    },
+    {
+     "id": "n20261217-dc13-17",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Un élu affirme que, depuis la révision de 2023, le Président de la République peut amender les textes de loi. A-t-il raison ?",
+     "o": [
+      "Non, seuls les députés ont le droit d'amendement",
+      "Oui, l'article 107 nouveau reconnaît le droit d'amendement au Président et aux membres du Parlement",
+      "Non, ce droit appartient au seul Sénat",
+      "Oui, mais uniquement pour les révisions constitutionnelles"
+     ],
+     "a": 1,
+     "e": "L'article 107 nouveau dispose : « Le Président de la République et les membres du Parlement ont le droit d'amendement. »",
+     "ed": [
+      "Le droit d'amendement appartient aux membres du Parlement (députés et sénateurs) et au Président.",
+      null,
+      "Les députés ont aussi ce droit : il n'est pas réservé au Sénat.",
+      "Le texte ne limite pas ce droit aux révisions constitutionnelles."
+     ],
+     "src": {
+      "t": "Fraternité Matin (25 juillet 2023) – Révision de la Constitution : ce qui change",
+      "u": "https://www.fratmat.info/article/230941/politique/revision-de-la-constitution-ce-qui-change"
+     }
+    },
+    {
+     "id": "n20261217-dc13-18",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Le Congrès compte 352 membres en fonction ; un projet de révision recueille 200 voix pour, par la voie parlementaire. Que peut-on conclure ?",
+     "o": [
+      "Il est pris en considération et définitivement adopté",
+      "Il n'est ni pris en considération ni adopté",
+      "Il est adopté mais pas pris en considération",
+      "Il atteint la majorité absolue, mais pas les deux tiers exigés pour l'adoption"
+     ],
+     "a": 3,
+     "e": "Majorité absolue de 352 : au moins 177 voix, atteinte avec 200. Deux tiers de 352 : environ 234,7, non atteints. Le projet ne peut donc pas être adopté par le Congrès.",
+     "ed": [
+      "200 voix restent sous le seuil des deux tiers (environ 234,7) exigé pour l'adoption.",
+      "200 voix dépassent la majorité absolue de 352 (au moins 177).",
+      "L'adoption exige un seuil plus élevé que la prise en considération : l'inverse est impossible ici.",
+      null
+     ],
+     "verif": "methode",
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-19",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Limites de la révision en France et en Côte d'Ivoire : laquelle de ces affirmations est FAUSSE ?",
+     "o": [
+      "En France, la forme républicaine du Gouvernement ne peut faire l'objet d'une révision",
+      "En Côte d'Ivoire, la forme républicaine et la laïcité sont intangibles",
+      "En Côte d'Ivoire, la laïcité peut être révisée si le peuple l'approuve par référendum",
+      "En Côte d'Ivoire, le Président peut soumettre la révision au seul Parlement"
+     ],
+     "a": 2,
+     "e": "C'est faux : l'article 178 interdit toute révision de la laïcité, quelle que soit la voie, y compris le référendum.",
+     "ed": [
+      "C'est exact : l'article 89 de la Constitution française le prévoit.",
+      "C'est exact : l'article 178 protège ces deux matières.",
+      null,
+      "C'est exact : l'article 177 permet cette voie, avec la majorité des deux tiers du Congrès."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc13-20",
+     "m": "dc",
+     "tag": "niv-dc13",
+     "q": "Pourquoi dit-on que la Constitution ivoirienne de 2016 est « rigide » ?",
+     "o": [
+      "Parce que sa révision exige une procédure plus exigeante que celle d'une loi ordinaire",
+      "Parce qu'elle ne peut jamais être modifiée",
+      "Parce qu'elle est écrite",
+      "Parce qu'aucun traité ne peut lui être contraire"
+     ],
+     "a": 0,
+     "e": "Une Constitution rigide se révise selon une procédure renforcée (article 177 : référendum ou deux tiers du Congrès), plus lourde que le vote d'une loi.",
+     "ed": [
+      null,
+      "Elle a été révisée en 2020 et en 2023 : rigide ne veut pas dire intouchable.",
+      "Une Constitution écrite peut être souple ; la rigidité dépend de la procédure de révision.",
+      "La rigidité concerne la révision ; le cas du traité contraire est réglé par l'article 122."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261217-dc14-01",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Quel critère juridique distingue le régime présidentiel du régime parlementaire ?",
+     "o": [
+      "La popularité du chef de l'État",
+      "Le nombre de partis politiques",
+      "L'existence d'une Constitution écrite",
+      "L'absence de responsabilité du Gouvernement devant l'assemblée et de droit de dissolution"
+     ],
+     "a": 3,
+     "e": "En régime présidentiel, l'assemblée ne peut pas renverser le Gouvernement et l'exécutif ne peut pas dissoudre l'assemblée : c'est le tableau « R – D » de la leçon.",
+     "ed": [
+      "La popularité est un fait politique, pas un critère juridique de classement.",
+      "Le nombre de partis influence la vie politique, mais ne définit pas le régime.",
+      "Le Royaume-Uni, régime parlementaire, n'a pas de constitution codifiée et les États-Unis en ont une : ce n'est pas le critère.",
+      null
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261217-dc14-02",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "De quels éléments le Parlement du Royaume-Uni est-il composé ?",
+     "o": [
+      "La Chambre des communes et le Sénat",
+      "La Chambre des communes, la Chambre des lords et le monarque",
+      "La Chambre des lords et la Cour suprême",
+      "La seule Chambre des communes"
+     ],
+     "a": 1,
+     "e": "Le Parlement britannique a trois éléments : la Chambre des communes, la Chambre des lords et le monarque. Formule : « 3 – 650 – 5 ».",
+     "ed": [
+      "Le Royaume-Uni n'a pas de Sénat : la seconde chambre est la Chambre des lords.",
+      null,
+      "La Cour suprême est une juridiction, distincte du Parlement depuis 2009.",
+      "Le Parlement comprend aussi la Chambre des lords et le monarque."
+     ],
+     "src": {
+      "t": "UK Parliament – How the UK Parliament works (fiche, juin 2022)",
+      "u": "https://webtest.parliament.uk/globalassets/documents/commons-information-office/leaflets/how_the_uk_parliament_works_june22.pdf"
+     }
+    },
+    {
+     "id": "n20261217-dc14-03",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "En combien de circonscriptions le Royaume-Uni est-il divisé pour l'élection de la Chambre des communes ?",
+     "o": [
+      "650",
+      "577",
+      "348",
+      "500"
+     ],
+     "a": 0,
+     "e": "Le Royaume-Uni est divisé en 650 circonscriptions, chacune représentée par un député à la Chambre des communes.",
+     "ed": [
+      null,
+      "577 est le nombre maximal de députés de l'Assemblée nationale française.",
+      "348 est le nombre maximal de sénateurs français.",
+      "500 n'est pas le chiffre donné par le Parlement britannique, qui compte 650 circonscriptions."
+     ],
+     "src": {
+      "t": "UK Parliament – Elections and voting",
+      "u": "https://www.parliament.uk/about/how/elections-and-voting/"
+     }
+    },
+    {
+     "id": "n20261217-dc14-04",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Comment qualifie-t-on le plus exactement la Constitution du Royaume-Uni ?",
+     "o": [
+      "Entièrement orale, sans aucun texte",
+      "Codifiée dans un document unique adopté en 1689",
+      "Non codifiée : jamais réunie en un document unique, mais largement écrite dans des textes différents",
+      "Copiée sur la Constitution américaine"
+     ],
+     "a": 2,
+     "e": "La Constitution britannique n'a jamais été codifiée en un document unique, mais elle est en grande partie écrite : grandes lois, conventions, décisions de justice, traités.",
+     "ed": [
+      "Elle repose largement sur des textes écrits (Bill of Rights, Parliament Acts, Human Rights Act).",
+      "Le Bill of Rights de 1689 n'est qu'une des grandes lois constitutionnelles, pas un code complet.",
+      null,
+      "Elle est le fruit d'une évolution propre au Royaume-Uni, sans document unique comparable au texte américain."
+     ],
+     "src": {
+      "t": "UCL Constitution Unit – What is the UK constitution?",
+      "u": "https://www.ucl.ac.uk/social-historical-sciences/constitution-unit/constitution-unit-publications/constitution-unit-explainers/what-uk-constitution"
+     }
+    },
+    {
+     "id": "n20261217-dc14-05",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Quelle loi britannique a abrogé le Fixed-term Parliaments Act 2011 ?",
+     "o": [
+      "Le Dissolution and Calling of Parliament Act 2022",
+      "Le Constitutional Reform Act 2005",
+      "Le Human Rights Act 1998",
+      "Le Parliament Act 1949"
+     ],
+     "a": 0,
+     "e": "La section 1 du Dissolution and Calling of Parliament Act 2022 dispose que le Fixed-term Parliaments Act 2011 est abrogé.",
+     "ed": [
+      null,
+      "La loi de 2005 a prévu la création de la Cour suprême ; elle est antérieure à la loi de 2011.",
+      "Le Human Rights Act date de 1998, avant la loi de 2011 qu'il ne pouvait donc pas abroger.",
+      "Le Parliament Act de 1949 est bien antérieur à 2011 : il ne pouvait pas abroger la loi de 2011."
+     ],
+     "src": {
+      "t": "legislation.gov.uk – Dissolution and Calling of Parliament Act 2022",
+      "u": "https://www.legislation.gov.uk/ukpga/2022/11/enacted"
+     }
+    },
+    {
+     "id": "n20261217-dc14-06",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Selon la loi britannique de 2022, quand un Parlement est-il dissous de plein droit ?",
+     "o": [
+      "Au bout de quatre ans",
+      "Dès que le Premier ministre démissionne",
+      "À la fin de chaque session annuelle",
+      "Au début du jour du cinquième anniversaire de sa première réunion"
+     ],
+     "a": 3,
+     "e": "La section 4 du Dissolution and Calling of Parliament Act 2022 prévoit la dissolution automatique au début du jour du cinquième anniversaire de la première réunion du Parlement.",
+     "ed": [
+      "La loi fixe cinq ans, pas quatre.",
+      "La démission d'un Premier ministre n'entraîne pas de dissolution automatique.",
+      "Une session n'est pas une législature : la dissolution automatique intervient au bout de cinq ans.",
+      null
+     ],
+     "src": {
+      "t": "legislation.gov.uk – Dissolution and Calling of Parliament Act 2022",
+      "u": "https://www.legislation.gov.uk/ukpga/2022/11/enacted"
+     }
+    },
+    {
+     "id": "n20261217-dc14-07",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Depuis quelle date la Cour suprême du Royaume-Uni fonctionne-t-elle ?",
+     "o": [
+      "Depuis 1689",
+      "Depuis le 1er octobre 2009",
+      "Depuis 1998",
+      "Depuis le 24 mars 2022"
+     ],
+     "a": 1,
+     "e": "La Cour suprême fonctionne depuis le 1er octobre 2009 ; son existence légale découle de la partie 3 du Constitutional Reform Act 2005.",
+     "ed": [
+      "1689 est l'année du Bill of Rights, pas de la Cour suprême.",
+      null,
+      "1998 est l'année du Human Rights Act.",
+      "Le 24 mars 2022 est la date du Dissolution and Calling of Parliament Act."
+     ],
+     "src": {
+      "t": "The Supreme Court (UK) – History",
+      "u": "https://supremecourt.uk/about/history.html"
+     }
+    },
+    {
+     "id": "n20261217-dc14-08",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Tous les combien les membres de la Chambre des représentants des États-Unis sont-ils choisis ?",
+     "o": [
+      "Tous les six ans",
+      "Tous les quatre ans",
+      "Tous les deux ans",
+      "Tous les cinq ans"
+     ],
+     "a": 2,
+     "e": "L'article I, section 2, prévoit des membres choisis tous les deux ans par le peuple des États. Formule : « 2 – 4 – 6 ».",
+     "ed": [
+      "Six ans est la durée du mandat des sénateurs.",
+      "Quatre ans est la durée du mandat présidentiel.",
+      null,
+      "Cinq ans est la durée du mandat présidentiel français, pas celle des représentants américains."
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-09",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Combien de sénateurs chaque État fédéré envoie-t-il au Sénat des États-Unis ?",
+     "o": [
+      "Un seul",
+      "Deux",
+      "Un nombre proportionnel à sa population",
+      "Trois"
+     ],
+     "a": 1,
+     "e": "L'article I, section 3, et le XVIIe amendement disposent que le Sénat est composé de deux sénateurs pour chaque État : tous les États y sont égaux.",
+     "ed": [
+      "La Constitution prévoit deux sénateurs par État, pas un.",
+      null,
+      "La représentation proportionnelle à la population vaut pour la Chambre des représentants, pas pour le Sénat.",
+      "La Constitution prévoit deux sénateurs, pas trois."
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-10",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Depuis le XVIIe amendement (1913), comment les sénateurs américains sont-ils désignés ?",
+     "o": [
+      "Ils sont élus pour six ans par le peuple de leur État",
+      "Ils sont choisis par la législature de chaque État",
+      "Ils sont nommés par le Président",
+      "Ils sont élus par la Chambre des représentants"
+     ],
+     "a": 0,
+     "e": "Le XVIIe amendement (1913) prévoit que les sénateurs sont élus pour six ans par le peuple de leur État.",
+     "ed": [
+      null,
+      "C'était la règle initiale de 1787 (article I, section 3), remplacée par le XVIIe amendement.",
+      "Le Président nomme notamment les juges et les ambassadeurs, pas les sénateurs.",
+      "La Chambre des représentants n'élit pas les sénateurs."
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-11",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Qui préside le Sénat des États-Unis, et dans quel cas vote-t-il ?",
+     "o": [
+      "Le Président des États-Unis, à chaque vote",
+      "Le président de la Cour suprême, jamais",
+      "Le sénateur le plus âgé, à chaque vote",
+      "Le Vice-Président, seulement en cas d'égal partage des voix"
+     ],
+     "a": 3,
+     "e": "Selon l'article I, section 3, le Vice-Président est président du Sénat, mais il n'a pas le droit de vote, sauf en cas d'égal partage des voix.",
+     "ed": [
+      "Le Président des États-Unis ne siège pas au Sénat : séparation stricte des pouvoirs.",
+      "La Constitution ne confie pas la présidence du Sénat au président de la Cour suprême.",
+      "La Constitution confie cette présidence au Vice-Président, pas au doyen d'âge.",
+      null
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-12",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Dans la procédure d'impeachment américaine, quelle répartition des rôles est exacte ?",
+     "o": [
+      "Le Sénat accuse, la Cour suprême juge",
+      "La Chambre des représentants accuse et juge",
+      "La Chambre des représentants accuse, le Sénat juge",
+      "Le Président accuse, le Congrès juge"
+     ],
+     "a": 2,
+     "e": "La Chambre des représentants détient seule le pouvoir de mise en accusation, et le Sénat a seul le pouvoir de juger (article I, sections 2 et 3).",
+     "ed": [
+      "C'est l'inverse pour l'accusation ; et le Sénat, pas la Cour suprême, juge.",
+      "La Chambre accuse mais ne juge pas : le jugement appartient au Sénat.",
+      null,
+      "Le Président ne peut pas mettre en accusation ; c'est un pouvoir exclusif de la Chambre."
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-13",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Quelle majorité faut-il pour passer outre un veto du Président des États-Unis ?",
+     "o": [
+      "Les deux tiers des voix dans chacune des deux chambres",
+      "La majorité absolue du seul Sénat",
+      "Les trois quarts des États fédérés",
+      "Les trois cinquièmes du Congrès réuni"
+     ],
+     "a": 0,
+     "e": "Selon l'article I, section 7, le texte frappé de veto doit être revoté aux deux tiers dans la chambre d'origine, puis aux deux tiers dans l'autre chambre.",
+     "ed": [
+      null,
+      "Les deux chambres doivent revoter, chacune aux deux tiers.",
+      "Les trois quarts des États interviennent pour ratifier un amendement (article V), pas pour surmonter un veto.",
+      "Les trois cinquièmes sont la majorité du Congrès français pour une révision."
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-14",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Selon l'article V de la Constitution américaine, qui ratifie un amendement proposé par le Congrès ?",
+     "o": [
+      "Le peuple, par référendum national",
+      "La Cour suprême",
+      "Le Sénat seul, aux deux tiers",
+      "Les législatures (ou conventions) des trois quarts des États"
+     ],
+     "a": 3,
+     "e": "L'amendement est proposé par les deux tiers des deux chambres et ratifié par les législatures, ou des conventions, des trois quarts des États.",
+     "ed": [
+      "L'article V ne prévoit pas de référendum national.",
+      "La Cour suprême juge ; elle ne ratifie pas les amendements.",
+      "Les deux tiers des deux chambres proposent l'amendement ; ils ne le ratifient pas.",
+      null
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-15",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Quel âge minimum la Constitution américaine exige-t-elle pour être élu Président ?",
+     "o": [
+      "Vingt-cinq ans",
+      "Trente-cinq ans",
+      "Trente ans",
+      "Quarante ans"
+     ],
+     "a": 1,
+     "e": "L'article II, section 1, exige trente-cinq ans révolus. Formule : « 25 – 30 – 35 » pour représentant, sénateur, Président.",
+     "ed": [
+      "Vingt-cinq ans est l'âge minimum d'un représentant.",
+      null,
+      "Trente ans est l'âge minimum d'un sénateur.",
+      "La Constitution fixe trente-cinq ans, pas quarante."
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-dc14-16",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "En France, combien de mandats présidentiels consécutifs une même personne peut-elle exercer au plus ?",
+     "o": [
+      "Un seul",
+      "Trois",
+      "Deux",
+      "Aucune limite n'est prévue"
+     ],
+     "a": 2,
+     "e": "L'article 6 de la Constitution de 1958 dispose que nul ne peut exercer plus de deux mandats consécutifs ; le mandat dure cinq ans.",
+     "ed": [
+      "Le Président peut être réélu une fois : la limite est de deux mandats consécutifs.",
+      "L'article 6 limite à deux mandats consécutifs, pas trois.",
+      null,
+      "L'article 6 prévoit bien une limite de deux mandats consécutifs."
+     ],
+     "src": {
+      "t": "Élysée – Constitution of 4 October 1958 (texte anglais officiel)",
+      "u": "https://www.elysee.fr/en/french-presidency/constitution-of-4-october-1958"
+     }
+    },
+    {
+     "id": "n20261217-dc14-17",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "En France, une motion de censure n'est recevable que si elle est signée par :",
+     "o": [
+      "la majorité des députés",
+      "un tiers des sénateurs",
+      "le Président de l'Assemblée nationale",
+      "un dixième au moins des membres de l'Assemblée nationale"
+     ],
+     "a": 3,
+     "e": "L'article 49 alinéa 2 exige la signature d'un dixième au moins des membres de l'Assemblée nationale. Formule : « 1/10 – 48 h – majorité des membres ».",
+     "ed": [
+      "La majorité des membres est exigée pour adopter la motion, pas pour la déposer.",
+      "Les sénateurs ne peuvent pas renverser le Gouvernement par une motion de censure.",
+      "La Constitution exige un dixième des députés, pas la signature du président de l'Assemblée.",
+      null
+     ],
+     "src": {
+      "t": "Conseil constitutionnel (France) – Constitution du 4 octobre 1958, texte consolidé au 13/04/2023",
+      "u": "https://oos.cloudgouv-eu-west-1.outscale.com/ccqpc-drupal-prd/file/2023-04/Constitution-du-4-octobre-1958_0.pdf"
+     }
+    },
+    {
+     "id": "n20261217-dc14-18",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Les 577 sièges de l'Assemblée nationale française sont pourvus. Combien de signatures faut-il au minimum pour déposer une motion de censure ?",
+     "o": [
+      "58",
+      "57",
+      "289",
+      "192"
+     ],
+     "a": 0,
+     "e": "Un dixième de 577 = 57,7 ; on ne peut pas signer avec une fraction de député, il faut donc au moins 58 signatures (article 49 alinéa 2).",
+     "ed": [
+      null,
+      "57 signatures font moins d'un dixième (57 < 57,7).",
+      "289 est le nombre de voix nécessaire pour adopter la motion (majorité des membres), pas pour la déposer.",
+      "192 correspondrait à un tiers environ, seuil que la Constitution ne prévoit pas."
+     ],
+     "verif": "methode",
+     "src": {
+      "t": "Conseil constitutionnel (France) – Constitution du 4 octobre 1958, texte consolidé au 13/04/2023",
+      "u": "https://oos.cloudgouv-eu-west-1.outscale.com/ccqpc-drupal-prd/file/2023-04/Constitution-du-4-octobre-1958_0.pdf"
+     }
+    },
+    {
+     "id": "n20261217-dc14-19",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "En France, sur quels textes le Premier ministre peut-il engager la responsabilité du Gouvernement au titre de l'article 49, alinéa 3 ?",
+     "o": [
+      "Sur tous les textes, sans limite",
+      "Uniquement sur les révisions constitutionnelles",
+      "Sur les projets de loi de finances ou de financement de la sécurité sociale, et sur un autre texte par session",
+      "Sur aucun texte : cet alinéa a été abrogé"
+     ],
+     "a": 2,
+     "e": "L'article 49 alinéa 3 vise les projets de loi de finances ou de financement de la sécurité sociale, plus un autre projet ou proposition de loi par session.",
+     "ed": [
+      "Hors lois de finances et de financement de la sécurité sociale, le recours est limité à un texte par session.",
+      "Les révisions suivent l'article 89 ; l'article 49 alinéa 3 ne les vise pas.",
+      null,
+      "L'alinéa figure toujours dans le texte consolidé de 2023."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel (France) – Constitution du 4 octobre 1958, texte consolidé au 13/04/2023",
+      "u": "https://oos.cloudgouv-eu-west-1.outscale.com/ccqpc-drupal-prd/file/2023-04/Constitution-du-4-octobre-1958_0.pdf"
+     }
+    },
+    {
+     "id": "n20261217-dc14-20",
+     "m": "dc",
+     "tag": "niv-dc14",
+     "q": "Quelle majorité faut-il au Congrès français pour approuver une révision constitutionnelle sans référendum ?",
+     "o": [
+      "Les deux tiers des membres du Congrès",
+      "Les trois cinquièmes des suffrages exprimés",
+      "La majorité absolue des membres",
+      "Les trois quarts des suffrages exprimés"
+     ],
+     "a": 1,
+     "e": "L'article 89 prévoit que le projet soumis au Congrès n'est approuvé que s'il réunit la majorité des trois cinquièmes des suffrages exprimés.",
+     "ed": [
+      "Les deux tiers des membres du Congrès sont la règle ivoirienne (article 177), pas la règle française.",
+      null,
+      "La majorité absolue des membres ne suffit pas : il faut les trois cinquièmes des suffrages exprimés.",
+      "Les trois quarts sont la proportion des États américains pour ratifier un amendement."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel (France) – Constitution du 4 octobre 1958, texte consolidé au 13/04/2023",
+      "u": "https://oos.cloudgouv-eu-west-1.outscale.com/ccqpc-drupal-prd/file/2023-04/Constitution-du-4-octobre-1958_0.pdf"
+     }
+    },
+    {
+     "id": "n20261217-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "La Constitution ivoirienne permet de reconnaître la juridiction de la Cour pénale internationale. À quelle date le traité créant cette Cour a-t-il été signé ?",
+     "o": [
+      "Le 10 décembre 1948",
+      "Le 26 juin 1945",
+      "Le 17 juillet 1998",
+      "Le 25 mai 1963"
+     ],
+     "a": 2,
+     "e": "L'article 121 de la Constitution de 2016 renvoie au traité de la Cour pénale internationale signé le 17 juillet 1998.",
+     "ed": [
+      "Cette date ne correspond pas à la signature du traité de la CPI, qui date du 17 juillet 1998.",
+      "Cette date est bien antérieure au traité de la CPI, signé le 17 juillet 1998.",
+      null,
+      "Ce n'est pas la date du traité de la CPI, signé le 17 juillet 1998."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261217-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel texte la Constitution des États-Unis a-t-elle remplacé le 4 mars 1789 ?",
+     "o": [
+      "Les Articles de la Confédération",
+      "La Déclaration d'indépendance",
+      "Le Bill of Rights anglais",
+      "La Déclaration des droits de l'homme et du citoyen"
+     ],
+     "a": 0,
+     "e": "Le 4 mars 1789, la Constitution des États-Unis de 1787 a remplacé les Articles de la Confédération.",
+     "ed": [
+      null,
+      "La Déclaration d'indépendance proclame l'indépendance ; elle n'organisait pas les institutions et n'a pas été remplacée.",
+      "Le Bill of Rights de 1689 est une loi anglaise, non un texte américain remplacé en 1789.",
+      "La Déclaration de 1789 est un texte français."
+     ],
+     "src": {
+      "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+      "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+     }
+    },
+    {
+     "id": "n20261217-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon l'article 24 de la Constitution française de 1958, quel est le nombre maximal de sénateurs ?",
+     "o": [
+      "577",
+      "348",
+      "300",
+      "650"
+     ],
+     "a": 1,
+     "e": "L'article 24 fixe à 348 le nombre maximal de sénateurs, élus au suffrage indirect, et à 577 celui des députés.",
+     "ed": [
+      "577 est le nombre maximal de députés de l'Assemblée nationale.",
+      null,
+      "300 ne correspond à aucun plafond fixé par l'article 24.",
+      "650 est le nombre de circonscriptions de la Chambre des communes britannique."
+     ],
+     "src": {
+      "t": "Élysée – Constitution of 4 October 1958 (texte anglais officiel)",
+      "u": "https://www.elysee.fr/en/french-presidency/constitution-of-4-october-1958"
+     }
+    },
+    {
+     "id": "n20261217-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Lequel de ces textes compte parmi les grandes lois constitutionnelles du Royaume-Uni ?",
+     "o": [
+      "Le Code civil de 1804",
+      "La Loi fondamentale de 1949",
+      "La Constitution de 1787",
+      "Le Bill of Rights de 1689"
+     ],
+     "a": 3,
+     "e": "La Constitution Unit (UCL) cite le Bill of Rights de 1689 parmi les grandes lois constitutionnelles britanniques, avec les Parliament Acts de 1911 et 1949.",
+     "ed": [
+      "Le Code civil de 1804 est un texte français.",
+      "La Loi fondamentale de 1949 est la constitution de l'Allemagne.",
+      "La Constitution de 1787 est celle des États-Unis.",
+      null
+     ],
+     "src": {
+      "t": "UCL Constitution Unit – What is the UK constitution?",
+      "u": "https://www.ucl.ac.uk/social-historical-sciences/constitution-unit/constitution-unit-publications/constitution-unit-explainers/what-uk-constitution"
+     }
+    },
+    {
+     "id": "n20261217-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "D'après Africa Renewal (ONU, 2020), combien de pays africains avaient atteint en 2018 l'objectif d'Abuja de 15 % du budget consacré à la santé ?",
+     "o": [
+      "Vingt",
+      "La totalité",
+      "Deux",
+      "Trente"
+     ],
+     "a": 2,
+     "e": "Africa Renewal indique qu'en 2018 seuls deux pays ont atteint l'objectif d'Abuja (avril 2001) de consacrer 15 % du budget public à la santé.",
+     "ed": [
+      "L'article indique que moins de cinq pays l'atteignent chaque année ; vingt est très loin du compte.",
+      "La grande majorité des pays n'atteignait pas l'objectif.",
+      null,
+      "Trente pays est sans rapport avec le chiffre donné, deux pays."
+     ],
+     "src": {
+      "t": "Africa Renewal (ONU, 13 octobre 2020) – Public financing for health in Africa: 15% of an elephant is not 15% of a chicken",
+      "u": "https://africarenewal.un.org/en/magazine/public-financing-health-africa-15-elephant-not-15-chicken"
+     }
+    },
+    {
+     "id": "n20261217-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel texte britannique la Constitution Unit (UCL) cite-t-elle pour illustrer la dévolution du pouvoir législatif ?",
+     "o": [
+      "Le Scotland Act",
+      "Le Bill of Rights de 1689",
+      "Le Fixed-term Parliaments Act 2011",
+      "Le Dissolution and Calling of Parliament Act 2022"
+     ],
+     "a": 0,
+     "e": "La Constitution Unit cite le Scotland Act comme exemple de dévolution : le Parlement de Westminster confie une partie du pouvoir législatif à une assemblée écossaise.",
+     "ed": [
+      null,
+      "Le Bill of Rights de 1689 est cité parmi les grandes lois constitutionnelles, pas comme exemple de dévolution.",
+      "La loi de 2011 portait sur la durée des législatures, pas sur la dévolution.",
+      "La loi de 2022 porte sur la dissolution du Parlement, pas sur la dévolution."
+     ],
+     "src": {
+      "t": "UCL Constitution Unit – What is the UK constitution?",
+      "u": "https://www.ucl.ac.uk/social-historical-sciences/constitution-unit/constitution-unit-publications/constitution-unit-explainers/what-uk-constitution"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261217pe13",
+     "niv": "pe13",
+     "m": "pes",
+     "titre": "Santé et protection sociale : la CMU et le financement de la santé",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez expliquer pourquoi la santé se finance collectivement, distinguer logique d'assurance et logique d'assistance, et présenter l'architecture de la Couverture maladie universelle (CMU) : loi, régimes, gestionnaire, cotisation, prise en charge.",
+      "= Vous saurez aussi bâtir une argumentation de PES sur le financement de la santé, réussites et limites, avec des repères chiffrés vérifiés et datés.",
+      "## Ce que demande l'épreuve",
+      "En PES, la santé arrive rarement seule : le sujet croise l'emploi informel, la pauvreté et le budget de l'État (« La CMU peut-elle réussir dans une économie dominée par l'informel ? »). Le correcteur attend des concepts définis (mutualisation, assurance, assistance, ticket modérateur), une problématique et des chiffres datés. En QCM de culture générale, on peut vous demander la loi, les régimes ou les sigles.",
+      "! Piège habituel : confondre les étapes. La loi date de 2014, mais la CMU n'est effective que depuis le 1er octobre 2019. Écrire « la CMU fonctionne depuis 2014 » est une erreur de fait.",
+      "## La méthode pas à pas (devoir de PES sur la santé)",
+      "- 1. Définissez : protection sociale, risque maladie, CMU.",
+      "- 2. Posez le problème économique : la maladie est imprévisible et coûteuse pour un ménage, mais prévisible pour un grand groupe.",
+      "- 3. Présentez l'outil : un régime contributif (RGB) et un régime non contributif (RAM), gérés par l'IPS-CNAM.",
+      "- 4. Évaluez avec des chiffres datés : personnes enrôlées, cartes distribuées, établissements offrant les prestations.",
+      "- 5. Discutez les limites avec la grille « Accès – Argent – Offre » et proposez des pistes.",
+      "> Méthode du jour, fabriquer ses propres questions d'examen : Ebersbach, Feierabend et Barzagar Nazari (Applied Cognitive Psychology, 2020) ont fait réviser un cours à 82 étudiants de l'université de Kassel de trois façons : relire, répondre à des questions, ou rédiger soi-même des questions. Une semaine plus tard, à un examen surprise, les deux groupes actifs ont dépassé le groupe « relecture » (un peu moins de 45 %) d'environ 11 points, sans différence entre eux : inventer les questions du jury est aussi efficace que s'interroger. Ici, à la fin de chaque notion, la ligne « Vos deux questions » vous demande d'écrire une question de faits et une question de réflexion avant de continuer."
+     ],
+     "fond": [
+      "## Notion 1 : pourquoi la santé se finance collectivement",
+      "Règle : la maladie est un risque. Pour un ménage, elle est imprévisible et peut coûter plusieurs mois de revenus. Pour un grand groupe, en revanche, le nombre de malades d'une année est assez prévisible. La mutualisation consiste à faire payer à chacun une petite somme régulière pour couvrir les dépenses de ceux qui tombent malades.",
+      "Pourquoi c'est efficace : les petites cotisations de tous remplacent la grosse dépense imprévue de quelques-uns. Le ménage échange une incertitude ruineuse contre une dépense faible et connue d'avance.",
+      "~ Exemple résolu : une coopérative de 400 planteurs de Daloa estime que, chaque année, 40 membres auront besoin de soins de 30 000 FCFA en moyenne. Étape 1 : dépense attendue = 40 × 30 000 = 1 200 000 FCFA. Étape 2 : répartie entre 400 membres, 1 200 000 ÷ 400 = 3 000 FCFA par membre et par an. Étape 3 : interprétation : sans mutualisation, 40 planteurs paient 30 000 FCFA chacun ; avec elle, chacun paie 3 000 FCFA, dix fois moins que la facture redoutée.",
+      "! Piège : la mutualisation ne supprime pas la dépense, elle la répartit. Écrire « l'assurance rend les soins gratuits » est faux : quelqu'un paie toujours, l'assuré, l'employeur ou l'État.",
+      "> Pour retenir : « Le risque est lourd pour un seul, léger pour tous. »",
+      "- Vos deux questions : (faits) qu'est-ce que la mutualisation ? (réflexion) pourquoi un groupe trop petit mutualise-t-il mal le risque ?",
+      "## Notion 2 : assurance ou assistance, deux logiques",
+      "Règle : un régime contributif (logique d'assurance) ouvre des droits en échange de cotisations. Un régime non contributif (logique d'assistance) protège des personnes sans exiger qu'elles cotisent : la collectivité paie pour elles. La CMU combine les deux : le Régime général de base (RGB), contributif, et le Régime d'assistance médicale (RAM), non contributif, destiné aux personnes économiquement faibles ou démunies, pour lesquelles l'État paie les cotisations.",
+      "Pourquoi combiner : une assurance pure exclut ceux qui ne peuvent pas cotiser ; une assistance pure pèse lourdement sur le budget et ne mobilise pas ceux qui peuvent payer. Le mélange vise l'universalité.",
+      "> Pour retenir : RGB = « je cotise, je suis couvert » ; RAM = « l'État cotise pour moi, je suis couvert ».",
+      "? Classez chaque personne : (a) une enseignante du public ; (b) une veuve sans revenu identifiée comme indigente ; (c) un étudiant. || (a) RGB : agente publique, elle relève du régime contributif et sa cotisation est prélevée à la source. (b) RAM : personne économiquement faible, l'État paie à sa place. (c) RGB : le décret n° 2017-46 range les étudiants parmi les assujettis au régime général de base. Méthode : demandez-vous d'abord « qui paie la cotisation ? ».",
+      "- Vos deux questions : (faits) quel régime est non contributif ? (réflexion) pourquoi une assurance pure ne peut-elle pas être universelle ?",
+      "## Notion 3 : l'architecture juridique de la CMU",
+      "Règle : la CMU est instituée par la loi n° 2014-131 du 24 mars 2014 : c'est un système national obligatoire de couverture du risque maladie pour les personnes résidant en Côte d'Ivoire. Sa gestion est confiée à l'IPS-CNAM (Caisse nationale d'assurance maladie), créée par le décret n° 2014-395 du 25 juin 2014. Le décret n° 2017-46 du 25 janvier 2017 organise l'assujettissement, l'affiliation et l'immatriculation au RGB : l'employeur affilie son salarié, demande son immatriculation dans les huit jours de la première embauche et collecte les cotisations. La CMU est effective depuis le 1er octobre 2019.",
+      "Pourquoi l'obligation : si l'adhésion était libre, les personnes en bonne santé s'abstiendraient et seules les plus exposées cotiseraient ; les dépenses dépasseraient vite les recettes. L'obligation garantit un groupe large et équilibré.",
+      "> Pour retenir : « 2014 la loi, 2019 la vie » : loi du 24 mars 2014, effectivité le 1er octobre 2019.",
+      "~ Exemple résolu, corriger une copie : « La CNAM a été créée par la loi de 2014. » Étape 1 : la loi n° 2014-131 institue la CMU. Étape 2 : l'organisme gestionnaire est créé par un décret, le n° 2014-395 du 25 juin 2014. Correction : « La loi n° 2014-131 institue la CMU ; sa gestion est confiée à l'IPS-CNAM, créée par décret le 25 juin 2014. »",
+      "? Une entreprise de transport d'Abidjan embauche un chauffeur. Dans quel délai doit-elle demander son immatriculation, et que risque-t-elle si elle ne le fait pas ? || Le décret n° 2017-46 impose de demander l'immatriculation dans les huit jours de la première embauche. L'employeur défaillant reste seul débiteur de la totalité des cotisations dues par le salarié : sa négligence lui fait payer aussi la part du salarié.",
+      "## Notion 4 : cotisation et prise en charge",
+      "Règle : le RGB est financé par les cotisations des assurés, à raison de 1 000 FCFA par personne et par mois. Pour les actes couverts, l'assuré paie 30 % du tarif et la CNAM prend en charge 70 %. La part laissée à l'assuré s'appelle le ticket modérateur. Les droits s'ouvrent après un délai de carence de trois mois pour les nationaux et de six mois pour les étrangers (décret n° 2017-47 du 25 janvier 2017).",
+      "Pourquoi un ticket modérateur : si les soins étaient entièrement gratuits pour le patient, certains consommeraient plus que nécessaire (les économistes parlent d'aléa moral). Une petite part à la charge de l'assuré responsabilise sans fermer l'accès. Le délai de carence évite qu'on adhère seulement au moment où l'on tombe malade.",
+      "~ Exemple résolu : une consultation couverte est tarifée 5 000 FCFA. Étape 1 : part de l'assuré = 30 % × 5 000 = 1 500 FCFA. Étape 2 : part de la CNAM = 5 000 − 1 500 = 3 500 FCFA. Vérification : 3 500 ÷ 5 000 = 0,70, soit bien 70 %.",
+      "> Pour retenir : « 1 000 – 30 – 70 – 3 » : 1 000 FCFA par mois, 30 % pour l'assuré, 70 % pour la CNAM, 3 mois de carence pour un national.",
+      "? Un ménage de six personnes est assuré au RGB. Combien paie-t-il de cotisations par an ? || 6 personnes × 1 000 FCFA × 12 mois = 72 000 FCFA. Piège : la cotisation est due par personne, pas par ménage ; oublier de multiplier par six donne 12 000 FCFA, réponse fausse.",
+      "## Notion 5 : le bilan chiffré et le débat",
+      "Règle : un bilan se chiffre et se date. Fin 2021, près de 3,2 millions de personnes étaient enrôlées. Au 31 juillet 2025, 20 263 001 personnes étaient enrôlées et 8 616 935 cartes distribuées ; les établissements offrant des prestations CMU sont passés de 725 en octobre 2019 à 2 437 fin juillet 2025. Pour le RAM, le ciblage des ménages indigents, commencé en 2017, visait 2,5 millions de bénéficiaires en 2025.",
+      "Pourquoi ces chiffres comptent : ils montrent un enrôlement massif, mais aussi l'écart entre personnes enrôlées et cartes distribuées. Être inscrit ne suffit pas : il faut la carte et un centre proche pour se soigner.",
+      "> Pour retenir : la grille « Accès – Argent – Offre ». Accès : qui est inscrit et qui a sa carte ? Argent : qui cotise réellement ? Offre : y a-t-il assez de lieux de soins ?",
+      "! Piège : comparer un nombre d'enrôlés et un nombre de cartes comme s'il s'agissait de la même chose. Dites toujours ce que mesure le chiffre et à quelle date.",
+      "Repère africain pour l'introduction : en avril 2001, à Abuja, les chefs d'État et de gouvernement africains se sont engagés à allouer au moins 15 % de leurs budgets nationaux à la santé ; en 2011, seuls 6 des 53 États membres de l'Union africaine avaient honoré cet engagement.",
+      "? Rédigez l'idée directrice d'une sous-partie « Les limites de la CMU » en utilisant la grille. || Exemple : « L'universalité juridique n'est pas encore une universalité réelle : au 31 juillet 2025, 20,3 millions de personnes étaient enrôlées, mais 8,6 millions de cartes seulement avaient été distribuées. Et hors du salariat, aucun employeur ne prélève la cotisation à la source : son paiement dépend de la démarche de chacun. » On relie un chiffre daté (Accès) à un mécanisme (Argent)."
+     ],
+     "retenir": [
+      "La CMU est instituée par la loi n° 2014-131 du 24 mars 2014 et effective depuis le 1er octobre 2019.",
+      "La CMU comprend le RGB, régime contributif, et le RAM, régime non contributif pour les personnes économiquement faibles.",
+      "Au RAM, l'État paie les cotisations à la place des personnes démunies.",
+      "La CMU est gérée par l'IPS-CNAM, créée par le décret n° 2014-395 du 25 juin 2014.",
+      "La cotisation au RGB est de 1 000 FCFA par personne et par mois.",
+      "Pour un acte couvert, l'assuré paie 30 % du tarif (ticket modérateur) et la CNAM 70 %.",
+      "Le délai de carence est de trois mois pour un national et de six mois pour un étranger.",
+      "À Abuja, en avril 2001, les États africains se sont engagés à consacrer au moins 15 % de leur budget à la santé."
+     ],
+     "exo": {
+      "tag": "niv-pe13",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Portail de l'économie ivoirienne – Couverture maladie universelle (mise à jour du 23/09/2025)",
+       "u": "https://economie-ivoirienne.ci/activites-sectorielles/couverture-maladie-universelle.html"
+      },
+      {
+       "t": "Fraternité Matin (4 avril 2022) – Couverture maladie universelle : les acquis d'un programme ambitieux",
+       "u": "https://www.fratmat.info/article/219680/societe/couverture-maladie-universelle-les-acquis-dun-programme-ambitieux"
+      },
+      {
+       "t": "KOACI (7 février 2022) – CMU : 2,5 millions de personnes vont bénéficier du Régime d'assistance médicale",
+       "u": "https://www.koaci.com/index.php/article/2022/02/07/cote-divoire/politique/cote-divoire-couverture-maladie-universelle-25-millions-de-personnes-vont-beneficier-du-regime-dassistance-medicale_157451.html"
+      },
+      {
+       "t": "OMS (CPCD) – Journal officiel du 8 juin 2017 : décrets n° 2017-46 et n° 2017-47 du 25 janvier 2017 (CMU)",
+       "u": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CIV_Cote-d-Ivoire_Decret-No-2017-46-definissant-les-conditions-et-les-modalites-de-lassujetissement-affiliation-immatriculation_2017.pdf"
+      },
+      {
+       "t": "OMS (CPCD) – Loi n° 2014-131 instituant la couverture maladie universelle",
+       "u": "https://extranet.who.int/cpcd/health-legislation/loi-ndeg2014-131-instituant-la-couverture-maladie-universelle"
+      },
+      {
+       "t": "CEA-ONU (2011) – 10 ans après l'engagement d'Abuja d'allouer 15 % des budgets nationaux à la santé",
+       "u": "https://archive.uneca.org/sites/default/files/uploaded-documents/CoM/cfm2011/com2011_informationnote10years-after-theabujacommitment_fr.pdf"
+      },
+      {
+       "t": "BPS Research Digest (10 mars 2020) – These two revision strategies can prepare you for an exam much better than just restudying",
+       "u": "https://bps.org.uk/research-digest/these-two-revision-strategies-can-prepare-you-exam-much-better-just-restudying-your"
+      },
+      {
+       "t": "Université de Kassel (KOBRA) – Ebersbach, Feierabend, Barzagar Nazari (2020), Comparing the effects of generating questions, testing, and restudying, Applied Cognitive Psychology",
+       "u": "https://kobra.bibliothek.uni-kassel.de/handle/123456789/11565"
+      }
+     ]
+    },
+    {
+     "id": "L20261217dc13",
+     "niv": "dc13",
+     "m": "dc",
+     "titre": "Révision de la Constitution et traités internationaux : procédures, limites et autorité",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez décrire, étape par étape, la procédure de révision de la Constitution de 2016 (Titre XV, articles 177 et 178) et le régime des traités (Titre VI, articles 119 à 123) : qui agit, avec quelle majorité, sous quel contrôle.",
+      "= Vous saurez aussi illustrer une dissertation avec les révisions de 2020 et de 2023, et résoudre un cas pratique de conflit entre un traité, une loi et la Constitution.",
+      "## Ce que demande l'épreuve",
+      "À l'écrit, deux familles de sujets : la rigidité de la Constitution (« Peut-on tout réviser ? ») et la place du droit international dans l'ordre interne (« Le traité est-il au-dessus de la loi ? »). En QCM, on vous demande une majorité, un numéro d'article ou l'autorité qui ratifie.",
+      "! Piège habituel : confondre les deux votes du Congrès. La prise en considération exige la majorité absolue des membres du Congrès ; l'adoption sans référendum exige les deux tiers des membres du Congrès effectivement en fonction.",
+      "## La méthode pas à pas (cas pratique)",
+      "- 1. Qualifiez le texte : révision constitutionnelle, traité, loi autorisant la ratification ?",
+      "- 2. Identifiez qui a l'initiative ou la compétence (article 177 pour la révision, article 119 pour les traités).",
+      "- 3. Vérifiez la procédure et la majorité exigée à chaque étape.",
+      "- 4. Vérifiez les limites : matières intangibles et circonstance interdite (article 178), clause contraire à la Constitution (article 122).",
+      "- 5. Concluez sur la validité du texte et sur sa place dans la hiérarchie des normes (article 123).",
+      "> Méthode du jour, fabriquer ses propres questions d'examen : Ebersbach, Feierabend et Barzagar Nazari (Applied Cognitive Psychology, 2020) ont fait réviser un cours à 82 étudiants de l'université de Kassel de trois façons : relire, répondre à des questions, ou rédiger soi-même des questions. Une semaine plus tard, à un examen surprise, les deux groupes actifs ont dépassé le groupe « relecture » (un peu moins de 45 %) d'environ 11 points, sans différence entre eux : inventer les questions du jury est aussi efficace que s'interroger. Pour cette leçon, à la fin de chaque notion, rédigez une question de QCM à quatre propositions dont trois pièges plausibles : chercher le bon piège oblige à repérer la règle exacte."
+     ],
+     "fond": [
+      "## Notion 1 : une Constitution rigide, et pourquoi",
+      "Règle : une Constitution est dite rigide quand on ne peut la modifier que selon une procédure plus exigeante que celle d'une loi ordinaire. La Constitution ivoirienne de 2016 est rigide : sa révision obéit au Titre XV (articles 177 et 178).",
+      "Pourquoi : la Constitution fixe les règles du jeu politique. Si une majorité de passage pouvait la changer comme une loi, elle pourrait réécrire les règles à son seul profit. La rigidité oblige à réunir un large accord : le peuple par référendum, ou une majorité qualifiée de parlementaires.",
+      "> Pour retenir : « La loi se vote, la Constitution se mérite » : plus la norme est haute, plus la procédure est lourde.",
+      "~ Exemple résolu : un candidat écrit qu'une révision peut être adoptée à la majorité simple des députés présents. Étape 1 : la majorité simple est la règle des lois ordinaires. Étape 2 : l'article 177 exige soit un référendum, soit les deux tiers des membres du Congrès effectivement en fonction. Conclusion : l'affirmation nie la rigidité de la Constitution ; elle est fausse.",
+      "## Notion 2 : la procédure de révision, étape par étape (article 177)",
+      "Règle : 1) l'initiative appartient concurremment au Président de la République et aux membres du Parlement ; 2) le texte est déposé devant l'une des chambres et examiné selon la procédure de l'article 109 ; 3) pour être pris en considération, il doit être voté à la majorité absolue des membres du Congrès (Assemblée nationale et Sénat réunis) ; 4) la révision devient définitive après approbation par référendum à la majorité absolue des suffrages exprimés, sauf si le Président décide de la soumettre au seul Parlement : elle doit alors réunir les deux tiers des membres du Congrès effectivement en fonction ; 5) le Président la promulgue et elle est publiée au Journal officiel.",
+      "Pourquoi deux voies : le référendum donne la parole au peuple souverain ; la voie parlementaire est plus rapide, mais elle est compensée par une majorité très élevée.",
+      "> Pour retenir : « I – D – P – A – P » : Initiative, Dépôt, Prise en considération (majorité absolue), Adoption (référendum ou deux tiers), Promulgation.",
+      "~ Exemple résolu, la révision de 2020 : le Congrès a pris le projet en considération par 255 voix pour, sur 350 membres. Le 17 mars 2020, il l'a adopté : 248 votants, 246 pour, 2 contre. Saisi par le Président, le Conseil constitutionnel l'a déclaré conforme le 19 mars 2020 (décision n° CI-2020-002), et il a été promulgué le même jour : c'est la loi constitutionnelle n° 2020-348 du 19 mars 2020.",
+      "? Le Congrès compte 352 membres en fonction. Un projet de révision recueille 200 voix pour, et le Président a choisi la voie parlementaire. Le projet est-il pris en considération ? Est-il adopté ? || Majorité absolue de 352 : plus de 176, donc au moins 177 voix ; avec 200 voix, le projet peut être pris en considération. Deux tiers de 352 : environ 234,7 ; avec 200 voix, il n'est pas adopté par la voie parlementaire. Démarche : calculez chaque seuil séparément, sans les confondre.",
+      "## Notion 3 : les limites du pouvoir de révision (article 178)",
+      "Règle : la forme républicaine du Gouvernement et la laïcité de l'État ne peuvent faire l'objet d'aucune révision. De plus, aucune procédure de révision ne peut être engagée ou poursuivie lorsqu'il est porté atteinte à l'intégrité du territoire.",
+      "Pourquoi : les matières intangibles protègent l'identité de l'État ; une simple révision ne peut ni rétablir une monarchie ni instituer une religion d'État. L'interdiction liée au territoire évite de réviser sous la pression d'une occupation ou d'une rébellion.",
+      "> Pour retenir : « 2 + 1 » : deux matières intangibles (République, laïcité) et une circonstance interdite (territoire atteint).",
+      "! Piège de comparaison : en France, l'article 89 de la Constitution de 1958 protège seulement « la forme républicaine du Gouvernement » ; la Côte d'Ivoire y ajoute la laïcité.",
+      "? Une proposition de révision vise à faire d'une religion la religion officielle de l'État. Peut-elle aboutir, même par référendum ? || Non. L'article 178 interdit de réviser la laïcité de l'État, quelle que soit la voie choisie, référendum ou Congrès. En 2020, le Conseil constitutionnel a vérifié ces conditions avant de déclarer la révision conforme.",
+      "## Notion 4 : négocier, ratifier, contrôler les traités (articles 119 à 122)",
+      "Règle : le Président de la République négocie et ratifie les traités et accords internationaux (article 119). Les traités de paix, les traités ou accords relatifs à la création d'organisations internationales et ceux qui modifient les lois internes ne peuvent être ratifiés qu'à la suite d'une loi (article 120). Si le Conseil constitutionnel, saisi par le Président, le président de l'Assemblée nationale, le président du Sénat ou un dixième des députés ou des sénateurs, déclare qu'un traité contient une clause contraire à la Constitution, l'autorisation de le ratifier ne peut intervenir qu'après révision de la Constitution (article 122).",
+      "Pourquoi : un traité qui modifie les lois touche au domaine du législateur, il est logique que les représentants du peuple l'autorisent. Et la Constitution reste la norme suprême dans l'ordre interne : on ne s'engage pas contre elle sans la modifier d'abord.",
+      "> Pour retenir : « 119 négocie, 120 autorise, 122 contrôle, 123 classe ».",
+      "~ Exemple résolu : la Côte d'Ivoire veut adhérer à une nouvelle organisation sous-régionale. Étape 1 : le traité crée une organisation internationale, il entre donc dans l'article 120. Étape 2 : une loi doit autoriser la ratification. Étape 3 : si le Conseil constitutionnel juge une clause contraire à la Constitution, il faut réviser la Constitution avant l'autorisation (article 122). Étape 4 : une fois ratifié et publié, le traité l'emporte sur les lois (article 123).",
+      "## Notion 5 : l'autorité des traités et l'intégration africaine (articles 123 et 124)",
+      "Règle : les traités ou accords régulièrement ratifiés ont, dès leur publication, une autorité supérieure à celle des lois, sous réserve de leur application par l'autre partie (article 123). L'article 124 permet de conclure avec d'autres États africains des accords d'association ou d'intégration comprenant un abandon partiel de souveraineté, en vue de réaliser l'unité africaine.",
+      "Pourquoi la réciprocité : un État n'accepte de se lier que si son partenaire se lie aussi. Pourquoi l'abandon partiel de souveraineté : l'intégration régionale exige de confier certaines compétences à des organes communs.",
+      "> Pour retenir : un escalier à trois marches, « C – T – L » : Constitution, puis Traités ratifiés et publiés, puis Lois.",
+      "? Une loi votée en 2024 contredit un accord bilatéral ratifié et publié en 2015, que l'autre État applique loyalement. Lequel l'emporte ? || L'accord. Selon l'article 123, un traité régulièrement ratifié et publié a une autorité supérieure à celle des lois, même postérieures : ce n'est pas la date qui compte, mais la place dans la hiérarchie. La condition de réciprocité est remplie puisque l'autre État applique l'accord.",
+      "Deuxième exemple à citer : le 25 juillet 2023, le Congrès a adopté une nouvelle révision (301 voix pour, 35 contre, 4 abstentions, sur 340 présents), déclarée conforme par le Conseil constitutionnel le 4 août 2023 (décision n° CI-2023-007). Elle prévoit notamment deux sessions ordinaires du Parlement par an (article 94 nouveau) et reconnaît le droit d'amendement au Président de la République et aux membres du Parlement (article 107 nouveau)."
+     ],
+     "retenir": [
+      "L'initiative de la révision appartient concurremment au Président de la République et aux membres du Parlement (article 177).",
+      "Un projet de révision est pris en considération s'il est voté à la majorité absolue des membres du Congrès.",
+      "Sans référendum, la révision exige les deux tiers des membres du Congrès effectivement en fonction.",
+      "Par référendum, la révision est approuvée à la majorité absolue des suffrages exprimés.",
+      "Forme républicaine et laïcité ne peuvent être révisées ; aucune révision si l'intégrité du territoire est atteinte (article 178).",
+      "Le Président négocie et ratifie les traités ; traités de paix, d'organisations internationales ou modifiant les lois exigent une loi.",
+      "Un traité contenant une clause contraire à la Constitution ne peut être ratifié qu'après révision de la Constitution (article 122).",
+      "Ratifié et publié, un traité a une autorité supérieure aux lois, sous réserve de réciprocité (article 123)."
+     ],
+     "exo": {
+      "tag": "niv-dc13",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "Conseil constitutionnel – Décision n° CI-2020-002 du 19 mars 2020 relative à la loi de révision de la Constitution",
+       "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_2020-002_du_19.03.2020_revision_constitution_2016_expedition.pdf"
+      },
+      {
+       "t": "Primature – Promulgation de la loi constitutionnelle n° 2020-348 du 19 mars 2020",
+       "u": "https://www.primature.ci/docs/15855453691584687138Promulgation-de-la-loi-constitutionnelle-numero-2020-348-du-19-mars-2020.pdf"
+      },
+      {
+       "t": "Conseil constitutionnel – Décision n° CI-2023-007 du 4 août 2023 (loi de révision adoptée par le Congrès le 25 juillet 2023)",
+       "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_2023.007_du_04.08.2023.pdf"
+      },
+      {
+       "t": "Fraternité Matin (25 juillet 2023) – Révision de la Constitution : ce qui change",
+       "u": "https://www.fratmat.info/article/230941/politique/revision-de-la-constitution-ce-qui-change"
+      },
+      {
+       "t": "Conseil constitutionnel (France) – Constitution du 4 octobre 1958, texte consolidé au 13/04/2023",
+       "u": "https://oos.cloudgouv-eu-west-1.outscale.com/ccqpc-drupal-prd/file/2023-04/Constitution-du-4-octobre-1958_0.pdf"
+      },
+      {
+       "t": "BPS Research Digest (10 mars 2020) – These two revision strategies can prepare you for an exam much better than just restudying",
+       "u": "https://bps.org.uk/research-digest/these-two-revision-strategies-can-prepare-you-exam-much-better-just-restudying-your"
+      },
+      {
+       "t": "Université de Kassel (KOBRA) – Ebersbach, Feierabend, Barzagar Nazari (2020), Comparing the effects of generating questions, testing, and restudying, Applied Cognitive Psychology",
+       "u": "https://kobra.bibliothek.uni-kassel.de/handle/123456789/11565"
+      }
+     ]
+    },
+    {
+     "id": "L20261217dc14",
+     "niv": "dc14",
+     "m": "dc",
+     "titre": "Les grands régimes étrangers : Royaume-Uni, États-Unis, France",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez classer un régime politique (parlementaire, présidentiel, semi-présidentiel) à l'aide de deux critères, et décrire, textes à l'appui, les institutions du Royaume-Uni, des États-Unis et de la France.",
+      "= Vous saurez aussi utiliser ces trois modèles comme points de comparaison avec la Constitution ivoirienne de 2016 dans une dissertation.",
+      "## Ce que demande l'épreuve",
+      "À l'écrit, les régimes étrangers servent de comparaison : « La séparation des pouvoirs est-elle mieux garantie en régime présidentiel ? ». En QCM : durée d'un mandat, majorité requise, nombre de sièges, nom d'une procédure (impeachment, motion de censure, article 49 alinéa 3).",
+      "! Piège habituel : croire que le régime présidentiel est « celui où le Président est le plus puissant ». Le critère est juridique : en régime présidentiel, l'exécutif ne peut pas dissoudre l'assemblée et l'assemblée ne peut pas renverser le Gouvernement.",
+      "## La méthode pas à pas (classer un régime)",
+      "- 1. Question R : le Gouvernement est-il politiquement responsable devant le Parlement, c'est-à-dire peut-il être renversé par un vote ?",
+      "- 2. Question D : l'exécutif peut-il dissoudre l'assemblée ?",
+      "- 3. Deux « oui » : régime parlementaire (séparation souple, collaboration des pouvoirs). Deux « non » : régime présidentiel (séparation stricte).",
+      "- 4. Si, dans un régime parlementaire, le chef de l'État est élu au suffrage universel direct et dispose de pouvoirs propres, on parle de régime semi-présidentiel.",
+      "- 5. Appuyez chaque affirmation sur un article ou un texte précis.",
+      "> Méthode du jour, fabriquer ses propres questions d'examen : Ebersbach, Feierabend et Barzagar Nazari (Applied Cognitive Psychology, 2020) ont fait réviser un cours à 82 étudiants de l'université de Kassel de trois façons : relire, répondre à des questions, ou rédiger soi-même des questions. Une semaine plus tard, à un examen surprise, les deux groupes actifs ont dépassé le groupe « relecture » (un peu moins de 45 %) d'environ 11 points, sans différence entre eux : inventer les questions du jury est aussi efficace que s'interroger. Pour cette leçon, à la fin de chaque notion, écrivez une question qui compare deux pays (« Qui peut renverser le Gouvernement en France ? Et aux États-Unis ? ») et répondez-y le lendemain sans regarder."
+     ],
+     "fond": [
+      "## Notion 1 : deux critères pour classer les régimes",
+      "Règle : on classe un régime d'après les moyens d'action réciproques de l'exécutif et du législatif. R : le Gouvernement peut-il être renversé par l'assemblée ? D : l'exécutif peut-il dissoudre l'assemblée ? R et D réunis : régime parlementaire. Ni R ni D : régime présidentiel.",
+      "Pourquoi ces deux critères : ce sont les « armes » de chaque pouvoir contre l'autre. Si chacun peut menacer l'autre, les pouvoirs sont obligés de collaborer ; si aucun ne le peut, chacun reste dans son domaine pendant toute la durée de son mandat.",
+      "> Pour retenir : tableau « R – D ». R + D = parlementaire ; ni R ni D = présidentiel ; R + D + chef de l'État élu par le peuple avec des pouvoirs propres = semi-présidentiel.",
+      "~ Exemple résolu, l'État imaginaire du Kossoland : le Président, élu pour cinq ans, ne peut pas dissoudre l'Assemblée, et l'Assemblée ne peut voter aucune motion contre les ministres. Étape 1 : R ? non. Étape 2 : D ? non. Conclusion : régime présidentiel, même si ce Président a peu de pouvoirs.",
+      "## Notion 2 : le Royaume-Uni, berceau du régime parlementaire",
+      "Règle : le Parlement britannique comprend trois éléments : la Chambre des communes, la Chambre des lords et le monarque. Les Communes sont élues : le pays est divisé en 650 circonscriptions, chacune représentée par un député, et les élections générales ont lieu au moins tous les cinq ans. Les lords sont pour la plupart nommés à vie. Les Lords ne peuvent pas modifier les décisions des Communes qui lèvent l'impôt ou engagent la dépense publique ; pour les autres textes, ils peuvent seulement retarder une mesure, jusqu'à un an. Le parti qui a le plus de députés forme le Gouvernement et son chef devient Premier ministre.",
+      "La Constitution britannique n'a jamais été codifiée en un document unique, mais elle est en grande partie écrite, dans des textes différents : grandes lois (Bill of Rights de 1689, Parliament Acts de 1911 et 1949, Human Rights Act de 1998), conventions, décisions de justice et traités. Exemples de conventions : le monarque agit sur l'avis de ses ministres et nomme Premier ministre la personne la plus à même d'obtenir la confiance des Communes. Le principe central est la souveraineté du Parlement. La Cour suprême fonctionne depuis le 1er octobre 2009, en application du Constitutional Reform Act 2005.",
+      "Pourquoi des conventions : le régime britannique est né d'une longue évolution historique ; beaucoup de règles se sont imposées par la pratique avant d'être écrites.",
+      "> Pour retenir : « 3 – 650 – 5 » : trois éléments (Communes, Lords, monarque), 650 circonscriptions, élections au moins tous les 5 ans.",
+      "! Piège : « non codifiée » ne veut pas dire « non écrite ». La Constitution Unit de l'University College London juge l'expression « non écrite » inexacte : les règles existent, mais dans plusieurs documents.",
+      "? Le Fixed-term Parliaments Act 2011 est-il toujours en vigueur ? || Non. Le Dissolution and Calling of Parliament Act 2022 (24 mars 2022) l'a abrogé et a rétabli les prérogatives de dissolution « comme si » la loi de 2011 n'avait jamais existé. Un Parlement est désormais dissous de plein droit au début du jour du cinquième anniversaire de sa première réunion.",
+      "## Notion 3 : les États-Unis, le régime présidentiel",
+      "Règle : la Constitution de 1787 a remplacé les Articles de la Confédération le 4 mars 1789. Le Congrès comprend la Chambre des représentants, dont les membres sont choisis tous les deux ans, et le Sénat, composé de deux sénateurs par État, élus pour six ans par le peuple de leur État depuis le XVIIe amendement (1913), renouvelé par tiers tous les deux ans. Le Vice-Président préside le Sénat mais ne vote qu'en cas d'égal partage des voix. Le Président est élu pour quatre ans et il est commandant en chef de l'armée. Âges minimaux : 25 ans pour un représentant, 30 ans pour un sénateur, 35 ans pour le Président.",
+      "Pourquoi des « freins et contrepoids » : la séparation est stricte (ni R ni D), donc chaque pouvoir reçoit des moyens d'en freiner un autre. Le Président peut opposer son veto à une loi ; le Congrès le surmonte par un vote des deux tiers dans chaque chambre. Les traités exigent l'approbation des deux tiers des sénateurs présents ; les juges de la Cour suprême sont nommés avec l'avis et le consentement du Sénat et restent en fonction « aussi longtemps qu'ils en seront dignes ». La Chambre des représentants a seule le pouvoir de mise en accusation (impeachment) ; le Sénat juge, et la condamnation exige les deux tiers des membres présents.",
+      "> Pour retenir : « 2 – 4 – 6 » pour les mandats (représentants, Président, sénateurs) et « 25 – 30 – 35 » pour les âges, dans le même ordre.",
+      "~ Exemple résolu, un veto : le Congrès vote une loi et le Président y oppose son veto. Étape 1 : le texte revient devant la chambre où il a été déposé. Étape 2 : il faut les deux tiers des voix dans cette chambre, puis dans l'autre. Étape 3 : si une chambre ne réunit que 64 % des voix, le veto est maintenu, car 64 % est inférieur aux deux tiers (environ 66,7 %).",
+      "? Un Président américain est soupçonné de corruption. Qui l'accuse, qui le juge, et avec quelle majorité peut-il être destitué ? || La Chambre des représentants détient seule le pouvoir de mise en accusation. Le Sénat juge, et nul ne peut être condamné sans les deux tiers des membres présents. L'article II prévoit la destitution pour trahison, corruption ou autres crimes et délits majeurs. Ce n'est pas une responsabilité politique : on ne renverse pas le Président pour désaccord.",
+      "## Notion 4 : la France, un régime parlementaire à présidence forte",
+      "Règle : sous la Constitution du 4 octobre 1958, le Président est élu pour cinq ans au suffrage universel direct, sans pouvoir exercer plus de deux mandats consécutifs (article 6). Il nomme le Premier ministre (article 8). Le Gouvernement détermine et conduit la politique de la Nation et il est responsable devant le Parlement (article 20). Le Parlement comprend l'Assemblée nationale (577 députés au plus, élus au suffrage direct) et le Sénat (348 sénateurs au plus, élus au suffrage indirect). L'Assemblée peut renverser le Gouvernement par une motion de censure (article 49) ; le Président peut dissoudre l'Assemblée après consultation du Premier ministre et des présidents des assemblées, les élections ayant lieu vingt à quarante jours plus tard, et sans nouvelle dissolution dans l'année qui suit (article 12).",
+      "Pourquoi « semi-présidentiel » : R et D existent, comme dans un régime parlementaire ; mais le chef de l'État est élu par le peuple et dispose de pouvoirs importants, comme la dissolution ou les pouvoirs exceptionnels de l'article 16.",
+      "> Pour retenir, la motion de censure : « 1/10 – 48 h – majorité des membres ». Signée par un dixième au moins des députés, votée 48 heures au moins après son dépôt, adoptée à la majorité des membres composant l'Assemblée.",
+      "~ Exemple résolu, l'article 49 alinéa 3 : le Premier ministre peut engager la responsabilité du Gouvernement sur le vote d'un projet de loi de finances ou de financement de la sécurité sociale. Il peut aussi recourir à cette procédure pour un seul autre projet ou proposition de loi par session. Si la motion est adoptée, le Premier ministre remet la démission du Gouvernement au Président (article 50).",
+      "? Les 577 sièges de l'Assemblée nationale sont pourvus. Combien de députés doivent au minimum signer une motion de censure, et combien de voix faut-il pour l'adopter ? || Un dixième de 577 = 57,7 : il faut au moins 58 signatures, car on ne peut pas signer avec 0,7 député. Majorité des membres composant l'Assemblée : plus de la moitié de 577 (288,5), donc au moins 289 voix. Les abstentions ne comptent pas comme des voix pour la motion.",
+      "## Notion 5 : comparer avec la Côte d'Ivoire (la révision constitutionnelle)",
+      "Règle : la comparaison la plus sûre porte sur la révision. Côte d'Ivoire : référendum à la majorité absolue des suffrages exprimés, ou deux tiers des membres du Congrès effectivement en fonction (article 177). France : texte voté en termes identiques par les deux assemblées, puis référendum, ou Congrès à la majorité des trois cinquièmes des suffrages exprimés (article 89). États-Unis : amendement proposé par les deux tiers des deux chambres et ratifié par les législatures des trois quarts des États (article V).",
+      "Pourquoi c'est utile : la comparaison montre trois façons d'exiger un large accord, par le peuple, par une majorité qualifiée de parlementaires, ou par les États fédérés.",
+      "> Pour retenir : « CI 2/3 – FR 3/5 – US 3/4 des États ».",
+      "? Classez la France, les États-Unis et la Côte d'Ivoire, pour la voie parlementaire de révision, selon la proportion de voix exigée dans l'assemblée nationale réunie, et dites où est la différence de nature américaine. || France : trois cinquièmes (60 %) des suffrages exprimés du Congrès. Côte d'Ivoire : deux tiers (environ 66,7 %) des membres du Congrès en fonction, seuil plus élevé et calculé sur les membres, pas sur les votants. États-Unis : deux tiers de chaque chambre pour proposer, mais la ratification appartient aux trois quarts des États : c'est la marque du fédéralisme."
+     ],
+     "retenir": [
+      "Régime parlementaire : Gouvernement responsable devant le Parlement et droit de dissolution ; régime présidentiel : ni l'un ni l'autre.",
+      "Le Parlement britannique comprend la Chambre des communes, la Chambre des lords et le monarque.",
+      "La Constitution britannique n'a jamais été codifiée en un document unique : lois, conventions, décisions de justice et traités.",
+      "Aux États-Unis, les représentants sont élus pour 2 ans, le Président pour 4 ans, les sénateurs pour 6 ans.",
+      "Impeachment : la Chambre des représentants accuse ; le Sénat juge et condamne aux deux tiers des membres présents.",
+      "En France, le Président est élu pour cinq ans au suffrage universel direct, deux mandats consécutifs au plus.",
+      "Motion de censure française : signée par un dixième des députés, adoptée à la majorité des membres composant l'Assemblée.",
+      "Révision sans référendum : deux tiers du Congrès en Côte d'Ivoire, trois cinquièmes des suffrages exprimés en France."
+     ],
+     "exo": {
+      "tag": "niv-dc14",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "UK Parliament – How the UK Parliament works (fiche, juin 2022)",
+       "u": "https://webtest.parliament.uk/globalassets/documents/commons-information-office/leaflets/how_the_uk_parliament_works_june22.pdf"
+      },
+      {
+       "t": "UK Parliament – Elections and voting",
+       "u": "https://www.parliament.uk/about/how/elections-and-voting/"
+      },
+      {
+       "t": "UCL Constitution Unit – What is the UK constitution?",
+       "u": "https://www.ucl.ac.uk/social-historical-sciences/constitution-unit/constitution-unit-publications/constitution-unit-explainers/what-uk-constitution"
+      },
+      {
+       "t": "The Supreme Court (UK) – History",
+       "u": "https://supremecourt.uk/about/history.html"
+      },
+      {
+       "t": "legislation.gov.uk – Dissolution and Calling of Parliament Act 2022",
+       "u": "https://www.legislation.gov.uk/ukpga/2022/11/enacted"
+      },
+      {
+       "t": "Université Laval (CEFAN) – Constitution des États-Unis de 1787 et amendements, texte français",
+       "u": "https://axl.cefan.ulaval.ca/amnord/USA-Constitution1787.htm"
+      },
+      {
+       "t": "Conseil constitutionnel (France) – Constitution du 4 octobre 1958, texte consolidé au 13/04/2023",
+       "u": "https://oos.cloudgouv-eu-west-1.outscale.com/ccqpc-drupal-prd/file/2023-04/Constitution-du-4-octobre-1958_0.pdf"
+      },
+      {
+       "t": "Élysée – Constitution of 4 October 1958 (texte anglais officiel)",
+       "u": "https://www.elysee.fr/en/french-presidency/constitution-of-4-october-1958"
+      },
+      {
+       "t": "Digithèque MJP – Constitution de la Côte d'Ivoire de 2016, version consolidée après la loi de révision n° 2020-348 (Titres VI, VII, XV)",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "BPS Research Digest (10 mars 2020) – These two revision strategies can prepare you for an exam much better than just restudying",
+       "u": "https://bps.org.uk/research-digest/these-two-revision-strategies-can-prepare-you-exam-much-better-just-restudying-your"
+      },
+      {
+       "t": "Université de Kassel (KOBRA) – Ebersbach, Feierabend, Barzagar Nazari (2020), Comparing the effects of generating questions, testing, and restudying, Applied Cognitive Psychology",
+       "u": "https://kobra.bibliothek.uni-kassel.de/handle/123456789/11565"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "pes",
+     "src": "original",
+     "ref": "Entraînement · 17 déc. 2026",
+     "t": "La Couverture maladie universelle peut-elle être réellement universelle dans une économie où domine l'emploi informel ?",
+     "plan": [
+      "Introduction : définir CMU (loi n° 2014-131 du 24 mars 2014, effective le 1er octobre 2019) et universalité ; repère : 20 263 001 enrôlés mais 8 616 935 cartes distribuées au 31 juillet 2025 ; problématique : l'obligation juridique suffit-elle sans moyens de recouvrement et d'offre ?",
+      "I. Une architecture pensée pour l'universalité : A. Deux régimes, RGB contributif (1 000 FCFA par personne et par mois) et RAM financé par l'État. B. Une montée en charge réelle : de 725 à 2 437 établissements entre octobre 2019 et juillet 2025.",
+      "II. Des obstacles propres à l'informel : A. Pas d'employeur collecteur, donc un paiement qui dépend de chacun. B. Accès effectif (cartes, ticket modérateur de 30 %) et financement public (engagement d'Abuja de 15 %, honoré par 6 États sur 53 en 2011).",
+      "Conclusion : universelle en droit, la CMU le devient en fait si le recouvrement s'adapte aux revenus irréguliers et si l'offre suit ; ouverture : le lien avec l'inclusion financière par le mobile money."
+     ]
+    },
+    {
+     "e": "dc",
+     "src": "original",
+     "ref": "Entraînement · 17 déc. 2026",
+     "t": "« Une Constitution rigide protège mieux la démocratie qu'une Constitution souple. » Commentez et discutez cette assertion à la lumière de la Constitution ivoirienne de 2016.",
+     "plan": [
+      "Introduction : définir rigidité et souplesse ; repère : article 177 (référendum ou deux tiers du Congrès) ; révisions de 2020 et 2023 ; problématique : la difficulté de réviser garantit-elle la démocratie ou peut-elle la figer ?",
+      "I. La rigidité, garantie démocratique : A. Elle protège les règles du jeu contre une majorité de passage (majorité absolue pour la prise en considération, deux tiers pour l'adoption). B. Elle sanctuarise l'essentiel : forme républicaine et laïcité (article 178), contrôle du Conseil constitutionnel (décisions de 2020 et 2023).",
+      "II. Une protection relative : A. La voie parlementaire permet de réviser sans le peuple dès lors qu'une large majorité existe. B. Le Royaume-Uni, à constitution non codifiée, reste une démocratie : la culture politique compte autant que la procédure.",
+      "Conclusion : la rigidité est une condition utile mais non suffisante ; ouverture : le référendum comme meilleure garantie de légitimité."
+     ]
+    }
+   ]
   }
  ]
 }
