@@ -42537,6 +42537,1329 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "questions": [
+    {
+     "id": "n20261218-pe14-01",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Selon les résultats définitifs du RGPH 2021, quelle est la population de la Côte d'Ivoire ?",
+     "o": [
+      "29 389 150 habitants",
+      "25 000 000 habitants",
+      "28 096 651 habitants",
+      "31 500 000 habitants"
+     ],
+     "a": 0,
+     "e": "Les résultats définitifs du RGPH 2021, présentés en juillet 2022, donnent 29 389 150 habitants.",
+     "ed": [
+      null,
+      "Ce chiffre ne correspond pas au RGPH 2021, qui a recensé 29 389 150 habitants.",
+      "C'était le résultat préliminaire du RGPH 2021, corrigé ensuite par les résultats définitifs.",
+      "Ce chiffre n'est pas celui du recensement : il dépasse la population recensée en 2021."
+     ],
+     "src": {
+      "t": "Abidjan.net (13 juillet 2022) – Résultats globaux définitifs du RGPH 2021 : 29 389 150 habitants",
+      "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+     }
+    },
+    {
+     "id": "n20261218-pe14-02",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Quel est le taux d'urbanisation de la Côte d'Ivoire au RGPH 2021 ?",
+     "o": [
+      "47,5 %",
+      "36 %",
+      "52,5 %",
+      "32,0 %"
+     ],
+     "a": 2,
+     "e": "15 428 957 personnes vivent en milieu urbain, soit 52,5 % de la population (RGPH 2021).",
+     "ed": [
+      "47,5 % est la part de la population rurale, pas urbaine.",
+      "36 % est la part de la population urbaine qui vit dans la ville d'Abidjan.",
+      null,
+      "32,0 % était le taux d'urbanisation de 1975, selon ONU-Habitat."
+     ],
+     "src": {
+      "t": "Abidjan.net (13 juillet 2022) – Résultats globaux définitifs du RGPH 2021 : 29 389 150 habitants",
+      "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+     }
+    },
+    {
+     "id": "n20261218-pe14-03",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Que mesure le taux d'urbanisation ?",
+     "o": [
+      "La vitesse de croissance des villes en un an",
+      "La part de la population totale qui vit en milieu urbain",
+      "Le nombre de villes de plus de 100 000 habitants",
+      "La densité de population des villes"
+     ],
+     "a": 1,
+     "e": "Le taux d'urbanisation = population urbaine ÷ population totale × 100 : c'est un niveau (une part) à une date donnée.",
+     "ed": [
+      "Une vitesse est un taux de croissance, pas le taux d'urbanisation, qui est une part.",
+      null,
+      "Ce nombre de villes est un autre indicateur de l'urbanisation, pas le taux lui-même.",
+      "La densité rapporte des habitants à une surface (hab./km²), pas à la population totale."
+     ],
+     "src": {
+      "t": "Abidjan.net (13 juillet 2022) – Résultats globaux définitifs du RGPH 2021 : 29 389 150 habitants",
+      "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+     }
+    },
+    {
+     "id": "n20261218-pe14-04",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Selon ONU-Habitat, combien de villes ivoiriennes comptaient plus de 100 000 habitants en 2021 ?",
+     "o": [
+      "8",
+      "12",
+      "25",
+      "17"
+     ],
+     "a": 3,
+     "e": "ONU-Habitat indique que ces villes sont passées de 8 en 1998 à 17 en 2021 : l'urbanisation se diffuse hors d'Abidjan.",
+     "ed": [
+      "8 était le nombre de 1998, pas celui de 2021.",
+      "12 ne correspond à aucun des deux repères donnés (8 en 1998, 17 en 2021).",
+      "25 est trop élevé : le chiffre de 2021 est 17.",
+      null
+     ],
+     "src": {
+      "t": "ONU-Habitat (2023) – Présentation du programme pays Côte d'Ivoire",
+      "u": "https://unhabitat.org/sites/default/files/2023/07/presentation_programme_cote_d_ivoire_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe14-05",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Quelle est la longueur de la ligne 1 du métro d'Abidjan ?",
+     "o": [
+      "20 km",
+      "37 km",
+      "18 km",
+      "56 km"
+     ],
+     "a": 1,
+     "e": "La ligne 1 mesure 37 km et compte 18 stations, d'Anyama centre à Port-Bouët Aéroport (Fraternité Matin, 2023).",
+     "ed": [
+      "20 km est la longueur du BRT Yopougon-Bingerville.",
+      null,
+      "18 est le nombre de stations, pas une longueur en kilomètres.",
+      "56 km dépasse la longueur annoncée, qui est de 37 km."
+     ],
+     "src": {
+      "t": "Fraternité Matin (8 septembre 2023) – Métro d'Abidjan : le tracé exact de la ligne 1",
+      "u": "https://www.fratmat.info/article/232506/economie/transport-ferroviaire/metro-dabidjan-le-trace-exact-de-la-ligne-1"
+     }
+    },
+    {
+     "id": "n20261218-pe14-06",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Quelles sont les deux extrémités du BRT financé par le Programme de mobilité urbaine d'Abidjan ?",
+     "o": [
+      "Anyama et Port-Bouët",
+      "Abobo et Marcory",
+      "Adjamé et Grand-Bassam",
+      "Yopougon et Bingerville"
+     ],
+     "a": 3,
+     "e": "Le BRT relie Yopougon à Bingerville sur 20 km, sur une voie séparée de la circulation (Banque mondiale, 2019).",
+     "ed": [
+      "Anyama et Port-Bouët sont les terminus de la ligne 1 du métro, pas du BRT.",
+      "Abobo et Marcory sont traversées par le métro, pas les extrémités du BRT.",
+      "Grand-Bassam n'est pas une extrémité du BRT, qui finit à Bingerville.",
+      null
+     ],
+     "src": {
+      "t": "Banque mondiale (27 juin 2019) – World Bank approves $300 million to boost urban mass transit in Abidjan",
+      "u": "https://www.worldbank.org/en/news/press-release/2019/06/27/cote-divoire-world-bank-approves-300-million-to-boost-urban-mass-transit-in-abidjan"
+     }
+    },
+    {
+     "id": "n20261218-pe14-07",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Un pont d'Abidjan est saturé : chaque voiture supplémentaire retarde toutes les autres sans payer ce retard. Comment les économistes appellent-ils ce phénomène ?",
+     "o": [
+      "Une économie d'échelle",
+      "Une externalité négative",
+      "Un monopole naturel",
+      "Une économie d'agglomération"
+     ],
+     "a": 1,
+     "e": "Une externalité est un effet indirect sur autrui non reflété dans le prix ; ici le retard imposé aux autres est un coût non payé (FMI).",
+     "ed": [
+      "L'économie d'échelle est une baisse du coût unitaire quand la production augmente, sans rapport avec le retard imposé aux autres.",
+      null,
+      "Un monopole naturel est un marché où une seule entreprise produit au moindre coût ; ce n'est pas le cas ici.",
+      "L'économie d'agglomération est un avantage de la concentration, alors qu'il s'agit ici d'un coût."
+     ],
+     "src": {
+      "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+      "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+     }
+    },
+    {
+     "id": "n20261218-pe14-08",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Selon le FMI, que se passe-t-il quand une activité crée une externalité négative et que seuls les coûts privés sont pris en compte ?",
+     "o": [
+      "On produit trop de cette activité",
+      "On produit trop peu de cette activité",
+      "Le prix reflète exactement le coût social",
+      "L'activité disparaît d'elle-même"
+     ],
+     "a": 0,
+     "e": "Le coût social dépasse alors le coût privé : l'activité est surproduite, car personne ne paie le dommage infligé aux autres.",
+     "ed": [
+      null,
+      "La sous-production caractérise les externalités positives, comme la recherche, pas les négatives.",
+      "C'est justement l'inverse : avec une externalité, le prix ne reflète pas tout le coût social.",
+      "Rien ne fait disparaître l'activité : au contraire, elle est trop pratiquée."
+     ],
+     "src": {
+      "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+      "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+     }
+    },
+    {
+     "id": "n20261218-pe14-09",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Une ménagère de Yopougon gagne 75 000 FCFA par mois et dépense 15 000 FCFA de transport par mois. Quelle part de son revenu le transport représente-t-il ?",
+     "o": [
+      "15 %",
+      "25 %",
+      "5 %",
+      "20 %"
+     ],
+     "a": 3,
+     "e": "Part = dépense ÷ revenu × 100 = 15 000 ÷ 75 000 × 100 = 20 % ; on compare deux montants de la même période.",
+     "ed": [
+      "15 % confond le montant de la dépense (15 000) avec un pourcentage.",
+      "25 % reviendrait à diviser 75 000 par 300 000 ; le bon calcul donne 20 %.",
+      "5 % inverse le calcul (75 000 ÷ 15 000 = 5) sans le convertir en part.",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "15000/75000*100"
+    },
+    {
+     "id": "n20261218-pe14-10",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Un employé dépense 800 FCFA de transport par jour, 25 jours par mois, pour un revenu mensuel de 100 000 FCFA. Quelle part de son revenu va au transport ?",
+     "o": [
+      "8 %",
+      "32 %",
+      "25 %",
+      "20 %"
+     ],
+     "a": 3,
+     "e": "Dépense mensuelle = 800 × 25 = 20 000 FCFA ; part = 20 000 ÷ 100 000 × 100 = 20 %.",
+     "ed": [
+      "8 % oublie de multiplier la dépense journalière par 25 jours.",
+      "32 % ne correspond à aucun calcul correct sur ces données.",
+      "25 % confond le nombre de jours avec un pourcentage.",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "800*25/100000*100"
+    },
+    {
+     "id": "n20261218-pe14-11",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "RGPH 2021 : 15 428 957 urbains et 13 960 193 ruraux. Quelle est la population totale ?",
+     "o": [
+      "29 389 150",
+      "28 389 150",
+      "29 289 150",
+      "1 468 764"
+     ],
+     "a": 0,
+     "e": "15 428 957 + 13 960 193 = 29 389 150 : la somme des urbains et des ruraux redonne la population totale du RGPH 2021.",
+     "ed": [
+      null,
+      "Erreur de retenue : il manque un million par rapport à la somme exacte.",
+      "Erreur de retenue sur les centaines de milliers : la somme exacte est 29 389 150.",
+      "Ce nombre est la différence entre urbains et ruraux, pas leur somme."
+     ],
+     "verif": "calcul",
+     "calc": "15428957+13960193"
+    },
+    {
+     "id": "n20261218-pe14-12",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Une population urbaine croît de 3,5 % par an. Avec la « règle de 70 », en combien d'années environ double-t-elle ?",
+     "o": [
+      "10 ans",
+      "35 ans",
+      "20 ans",
+      "70 ans"
+     ],
+     "a": 2,
+     "e": "Règle de 70 : temps de doublement ≈ 70 ÷ taux annuel en % = 70 ÷ 3,5 = 20 ans.",
+     "ed": [
+      "10 ans correspondrait à un taux de 7 % par an.",
+      "35 ans correspondrait à un taux de 2 % par an.",
+      null,
+      "70 ans correspondrait à une croissance de 1 % par an."
+     ],
+     "verif": "calcul",
+     "calc": "70/3.5"
+    },
+    {
+     "id": "n20261218-pe14-13",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Selon l'étude citée par la Banque mondiale en 2019, quelle part de leurs revenus les ménages les plus pauvres d'Abidjan consacrent-ils au transport ?",
+     "o": [
+      "Moins de 5 %",
+      "Environ 10 %",
+      "Plus de 60 %",
+      "De 20 à 30 %"
+     ],
+     "a": 3,
+     "e": "La Banque mondiale cite une étude de février 2019 : 20 à 30 % des revenus des ménages les plus pauvres vont au transport.",
+     "ed": [
+      "Moins de 5 % sous-estime fortement la charge relevée par l'étude.",
+      "Environ 10 % est inférieur à la fourchette de 20 à 30 % relevée.",
+      "Plus de 60 % exagère : l'étude donne une fourchette de 20 à 30 %.",
+      null
+     ],
+     "src": {
+      "t": "Banque mondiale (27 juin 2019) – World Bank approves $300 million to boost urban mass transit in Abidjan",
+      "u": "https://www.worldbank.org/en/news/press-release/2019/06/27/cote-divoire-world-bank-approves-300-million-to-boost-urban-mass-transit-in-abidjan"
+     }
+    },
+    {
+     "id": "n20261218-pe14-14",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Quel type de bus le BRT Yopougon-Bingerville doit-il utiliser selon l'étude d'impact du ministère des Transports ?",
+     "o": [
+      "Des bus 100 % électriques",
+      "Des bus hybrides gaz-électricité",
+      "Des bus à gazole classiques",
+      "Des minibus de type gbaka"
+     ],
+     "a": 0,
+     "e": "Le résumé de l'étude d'impact environnemental et social (PMUA, 2023) prévoit des bus « 100 % électriques ».",
+     "ed": [
+      null,
+      "Il n'est pas question d'hybride : les bus sont entièrement électriques.",
+      "L'étude prévoit l'électrique, pas le gazole.",
+      "Les gbakas sont des minibus artisanaux, pas les bus du BRT."
+     ],
+     "src": {
+      "t": "Ministère des Transports – PMUA, résumé exécutif de l'EIES du BRT Yopougon-Bingerville (2023)",
+      "u": "https://transports.gouv.ci/sites/default/files/pmua-resume_executif_eies_brt_yopougon_bingerville_2023_2.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe14-15",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Urbanisation en Côte d'Ivoire : laquelle de ces affirmations est FAUSSE ?",
+     "o": [
+      "La ville d'Abidjan concentre 36 % de la population urbaine (RGPH 2021).",
+      "Le taux d'urbanisation était de 32,0 % en 1975.",
+      "Moins de la moitié des Ivoiriens vivaient en ville en 2021.",
+      "Le métro compte 18 stations."
+     ],
+     "a": 2,
+     "e": "En 2021, 52,5 % de la population vivait en milieu urbain : plus de la moitié, et non moins de la moitié.",
+     "ed": [
+      "Cette affirmation est exacte : 36 % de la population urbaine vit dans la ville d'Abidjan (RGPH 2021).",
+      "Exact selon ONU-Habitat : 32,0 % en 1975.",
+      null,
+      "Exact : la ligne 1 compte 18 stations."
+     ],
+     "src": {
+      "t": "Abidjan.net (13 juillet 2022) – Résultats globaux définitifs du RGPH 2021 : 29 389 150 habitants",
+      "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+     }
+    },
+    {
+     "id": "n20261218-pe14-16",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Un candidat écrit : « Le taux d'urbanisation de 52,5 % montre que les villes grossissent de 52,5 % par an. » Quelle est l'erreur ?",
+     "o": [
+      "Il confond un niveau (une part) et une vitesse (un taux de croissance)",
+      "Le bon chiffre est 47,5 %",
+      "Le taux d'urbanisation ne s'exprime jamais en pourcentage",
+      "Il aurait dû parler de densité"
+     ],
+     "a": 0,
+     "e": "Le taux d'urbanisation mesure la part de la population urbaine à une date ; la croissance annuelle est un autre indicateur (2,9 % par an pour la population totale entre 1998 et 2021).",
+     "ed": [
+      null,
+      "47,5 % est la part rurale : le chiffre de 52,5 % est juste, c'est son interprétation qui est fausse.",
+      "Faux : c'est précisément un pourcentage de la population totale.",
+      "La densité (hab./km²) n'a rien à voir avec l'erreur commise."
+     ],
+     "src": {
+      "t": "Abidjan.net (13 juillet 2022) – Résultats globaux définitifs du RGPH 2021 : 29 389 150 habitants",
+      "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+     }
+    },
+    {
+     "id": "n20261218-pe14-17",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Pourquoi un BRT circulant sur une voie entièrement séparée échappe-t-il largement à la congestion ?",
+     "o": [
+      "Parce que ses bus sont électriques",
+      "Parce que son billet est gratuit",
+      "Parce qu'il ne subit pas le ralentissement causé par les autres véhicules",
+      "Parce qu'il ne circule qu'en dehors des heures de pointe"
+     ],
+     "a": 2,
+     "e": "La congestion est une externalité entre véhicules qui partagent la même voie ; en site propre, le bus n'en subit pas les effets, d'où des temps de parcours prévisibles.",
+     "ed": [
+      "La motorisation électrique réduit la pollution, pas l'exposition aux embouteillages.",
+      "Aucune source ne dit que le billet sera gratuit, et la gratuité n'empêche pas les embouteillages.",
+      null,
+      "Faux : un BRT est conçu pour les heures de pointe, quand la demande est forte."
+     ],
+     "src": {
+      "t": "Banque mondiale (27 juin 2019) – World Bank approves $300 million to boost urban mass transit in Abidjan",
+      "u": "https://www.worldbank.org/en/news/press-release/2019/06/27/cote-divoire-world-bank-approves-300-million-to-boost-urban-mass-transit-in-abidjan"
+     }
+    },
+    {
+     "id": "n20261218-pe14-18",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Un logement très bon marché est situé en lointaine périphérie, à 2 heures du lieu de travail. Quel raisonnement de PES s'applique ?",
+     "o": [
+      "Le ménage fait forcément une bonne affaire",
+      "L'économie sur le loyer peut être absorbée par le coût et le temps de transport",
+      "Le transport n'a aucun lien avec le logement",
+      "La périphérie est toujours mieux équipée que le centre"
+     ],
+     "a": 1,
+     "e": "Logement et transport sont liés : la grille « Prix – Lien – Délai » oblige à intégrer le coût du trajet ; ONU-Habitat signale des périphéries sous-équipées.",
+     "ed": [
+      "Ce n'est pas forcément vrai : le coût et le temps de transport peuvent annuler l'économie de loyer.",
+      null,
+      "C'est justement l'inverse : plus le logement est loin, plus le transport pèse.",
+      "ONU-Habitat décrit au contraire des quartiers périphériques sous-équipés."
+     ],
+     "src": {
+      "t": "ONU-Habitat (2023) – Présentation du programme pays Côte d'Ivoire",
+      "u": "https://unhabitat.org/sites/default/files/2023/07/presentation_programme_cote_d_ivoire_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe14-19",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "En juin 2019, quel montant la Banque mondiale a-t-elle approuvé pour le projet de mobilité urbaine d'Abidjan ?",
+     "o": [
+      "300 millions de dollars",
+      "30 millions de dollars",
+      "3 milliards de dollars",
+      "540 millions d'euros"
+     ],
+     "a": 0,
+     "e": "Le 27 juin 2019, la Banque mondiale a approuvé un crédit de 300 millions de dollars pour ce projet, dont le BRT de 20 km.",
+     "ed": [
+      null,
+      "30 millions est dix fois trop faible.",
+      "3 milliards est dix fois trop élevé.",
+      "La Banque mondiale a approuvé un montant en dollars, de 300 millions, pas 540 millions d'euros."
+     ],
+     "src": {
+      "t": "Banque mondiale (27 juin 2019) – World Bank approves $300 million to boost urban mass transit in Abidjan",
+      "u": "https://www.worldbank.org/en/news/press-release/2019/06/27/cote-divoire-world-bank-approves-300-million-to-boost-urban-mass-transit-in-abidjan"
+     }
+    },
+    {
+     "id": "n20261218-pe14-20",
+     "m": "pes",
+     "tag": "niv-pe14",
+     "q": "Lequel de ces éléments n'est PAS une économie d'agglomération ?",
+     "o": [
+      "Un marché du travail plus large",
+      "Des fournisseurs et des clients proches",
+      "Des embouteillages plus longs",
+      "Une circulation plus rapide des idées"
+     ],
+     "a": 2,
+     "e": "Les économies d'agglomération sont des avantages de la concentration ; les embouteillages en sont au contraire un coût (externalité de congestion).",
+     "ed": [
+      "C'est bien un avantage de la concentration : plus d'emplois et de candidats.",
+      "C'est bien un avantage : la proximité réduit les coûts d'échange.",
+      null,
+      "C'est bien un avantage : la proximité favorise la diffusion des idées."
+     ],
+     "verif": "methode"
+    },
+    {
+     "id": "n20261218-pe15-01",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Selon le GIEC, comment définit-on l'atténuation du changement climatique ?",
+     "o": [
+      "Une démarche d'ajustement aux conséquences du climat",
+      "Une intervention humaine visant à réduire les sources ou à renforcer les puits de gaz à effet de serre",
+      "L'indemnisation des pays touchés par des catastrophes",
+      "La mesure des températures moyennes"
+     ],
+     "a": 1,
+     "e": "Le glossaire du GIEC définit l'atténuation comme une intervention humaine visant à réduire les sources ou à renforcer les puits de gaz à effet de serre.",
+     "ed": [
+      "C'est la définition de l'adaptation, pas de l'atténuation.",
+      null,
+      "L'indemnisation relève des pertes et préjudices, pas de l'atténuation.",
+      "Mesurer les températures relève de l'observation, pas d'une politique d'atténuation."
+     ],
+     "src": {
+      "t": "GIEC – Glossaire du cinquième Rapport de synthèse (version française)",
+      "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe15-02",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Selon le GIEC, qu'est-ce que l'adaptation ?",
+     "o": [
+      "La réduction des émissions de CO2",
+      "Le reboisement massif",
+      "La taxation du carbone",
+      "Une démarche d'ajustement au climat actuel ou attendu et à ses conséquences"
+     ],
+     "a": 3,
+     "e": "Le GIEC définit l'adaptation comme une démarche d'ajustement au climat actuel ou attendu, ainsi qu'à ses conséquences.",
+     "ed": [
+      "Réduire les émissions, c'est de l'atténuation.",
+      "Le reboisement renforce surtout un puits de carbone : il relève au moins en partie de l'atténuation.",
+      "La taxe carbone vise à réduire les émissions : c'est un outil d'atténuation.",
+      null
+     ],
+     "src": {
+      "t": "GIEC – Glossaire du cinquième Rapport de synthèse (version française)",
+      "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe15-03",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Construire un ouvrage contre l'érosion côtière à Grand-Lahou relève de :",
+     "o": [
+      "L'adaptation",
+      "L'atténuation",
+      "La compensation carbone",
+      "La transition énergétique"
+     ],
+     "a": 0,
+     "e": "On agit sur une conséquence (l'avancée de la mer), pas sur la cause : c'est de l'adaptation. Moyen mnémotechnique : « Atténuer la cause, adapter la vie ».",
+     "ed": [
+      null,
+      "L'ouvrage ne réduit aucune émission : ce n'est pas de l'atténuation.",
+      "La compensation carbone consiste à financer des réductions d'émissions ailleurs ; ce n'est pas le cas.",
+      "La transition énergétique concerne la production d'énergie, pas la protection du littoral."
+     ],
+     "src": {
+      "t": "Fraternité Matin (9 juin 2026) – Érosion côtière : la Côte d'Ivoire accélère la lutte avec la construction d'infrastructures majeures",
+      "u": "https://www.fratmat.info/article/2642443/economie/erosion-cotiere-la-cote-divoire-accelere-la-lutte-avec-la-construction-dinfrastructures-majeures"
+     }
+    },
+    {
+     "id": "n20261218-pe15-04",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Quelle mesure relève le plus nettement de l'atténuation ?",
+     "o": [
+      "Surélever les habitations en zone inondable",
+      "Remplacer une centrale thermique par une centrale solaire",
+      "Construire des digues",
+      "Créer des variétés de cacao résistantes à la sécheresse"
+     ],
+     "a": 1,
+     "e": "Remplacer une électricité émettrice par une électricité solaire réduit une source de gaz à effet de serre : c'est la définition de l'atténuation selon le GIEC.",
+     "ed": [
+      "Surélever les maisons protège d'une conséquence : c'est de l'adaptation.",
+      null,
+      "Une digue protège contre la mer : c'est de l'adaptation.",
+      "Des variétés résistantes s'ajustent au climat : c'est de l'adaptation."
+     ],
+     "src": {
+      "t": "GIEC – Glossaire du cinquième Rapport de synthèse (version française)",
+      "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe15-05",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Selon le FMI, que proposait Pigou face à une externalité négative ?",
+     "o": [
+      "Interdire toute production polluante",
+      "Laisser les parties négocier librement",
+      "Taxer le pollueur d'un montant égal au dommage causé aux autres",
+      "Nationaliser les entreprises polluantes"
+     ],
+     "a": 2,
+     "e": "Pigou proposait de taxer le pollueur d'un montant équivalent au dommage causé aux autres, et de subventionner les externalités positives.",
+     "ed": [
+      "L'interdiction relève des normes, pas de la proposition de Pigou.",
+      "La négociation entre parties est l'approche de Coase.",
+      null,
+      "La nationalisation n'est pas la solution proposée par Pigou."
+     ],
+     "src": {
+      "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+      "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+     }
+    },
+    {
+     "id": "n20261218-pe15-06",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Quelle condition la solution de Coase exige-t-elle pour corriger une externalité ?",
+     "o": [
+      "Une taxe fixée par l'État",
+      "L'absence totale de négociation",
+      "Une subvention aux pollueurs",
+      "Des droits de propriété bien définis et des coûts de transaction faibles"
+     ],
+     "a": 3,
+     "e": "Le FMI rappelle que la négociation de Coase (1960) suppose des droits de propriété clairs, des coûts de transaction faibles et une information partagée.",
+     "ed": [
+      "La taxe est la solution de Pigou, pas celle de Coase.",
+      "C'est l'inverse : la solution de Coase repose sur la négociation.",
+      "Coase ne propose pas de subventionner les pollueurs.",
+      null
+     ],
+     "src": {
+      "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+      "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+     }
+    },
+    {
+     "id": "n20261218-pe15-07",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Une scierie cause un dommage de 2 500 FCFA par mètre cube produit. Avec une taxe de Pigou, combien paie-t-elle pour 400 m³ ?",
+     "o": [
+      "2 500 FCFA",
+      "100 000 FCFA",
+      "1 000 000 FCFA",
+      "10 000 000 FCFA"
+     ],
+     "a": 2,
+     "e": "La taxe pigouvienne égale le dommage unitaire : 2 500 × 400 = 1 000 000 FCFA, ce qui fait entrer le dommage dans les coûts de l'entreprise.",
+     "ed": [
+      "2 500 FCFA est la taxe par mètre cube, pas pour 400 m³.",
+      "100 000 FCFA oublie un facteur 10 dans la multiplication.",
+      null,
+      "10 000 000 FCFA est dix fois trop élevé."
+     ],
+     "verif": "calcul",
+     "calc": "2500*400"
+    },
+    {
+     "id": "n20261218-pe15-08",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Selon le rapport national sur l'ODD 15 (2022), quelle était la surface forestière de la Côte d'Ivoire en 2021 ?",
+     "o": [
+      "7,9 millions d'hectares",
+      "5,09 millions d'hectares",
+      "16 millions d'hectares",
+      "2,97 millions d'hectares"
+     ],
+     "a": 3,
+     "e": "Le couvert forestier est passé de 7,9 millions d'hectares en 1990 à 2,97 millions en 2021, soit 9 % du territoire.",
+     "ed": [
+      "7,9 millions d'hectares est le chiffre de 1990.",
+      "Environ 5,09 millions d'hectares est le chiffre de 2000.",
+      "16 millions d'hectares n'est pas un chiffre donné par ce rapport.",
+      null
+     ],
+     "src": {
+      "t": "Nations unies Côte d'Ivoire – Rapport thématique sur la mise en œuvre de l'ODD 15 (2022)",
+      "u": "https://cotedivoire.un.org/sites/default/files/2022-12/Rapport_Thematique_Mise%20en%20oeuvre_ODD%2015_2022.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe15-09",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Forêt : 7 850 850 ha en 1990 et 2 972 830 ha en 2021. Quelle surface a été perdue ?",
+     "o": [
+      "4 878 020 ha",
+      "5 878 020 ha",
+      "4 978 020 ha",
+      "10 823 680 ha"
+     ],
+     "a": 0,
+     "e": "7 850 850 − 2 972 830 = 4 878 020 ha, soit environ 62 % de la forêt de 1990.",
+     "ed": [
+      null,
+      "Erreur d'un million dans la soustraction.",
+      "Erreur de retenue sur les centaines de milliers.",
+      "Ce nombre est la somme des deux surfaces, pas leur différence."
+     ],
+     "verif": "calcul",
+     "calc": "7850850-2972830"
+    },
+    {
+     "id": "n20261218-pe15-10",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Quel objectif fixe la Politique de préservation, de réhabilitation et d'extension des forêts adoptée en mai 2018 ?",
+     "o": [
+      "La fin des exportations de bois en 2020",
+      "Une couverture forestière de 50 % en 2025",
+      "L'arrêt total de la culture du cacao",
+      "Une couverture forestière d'au moins 20 % en 2030"
+     ],
+     "a": 3,
+     "e": "Selon le rapport ODD 15, cette politique vise à porter le taux de couverture forestière à au moins 20 % en 2030, contre 9 % en 2021.",
+     "ed": [
+      "Aucune fin des exportations de bois en 2020 n'est prévue par cette politique.",
+      "50 % était à peu près la couverture de 1960, pas l'objectif fixé.",
+      "La politique ne prévoit pas l'arrêt du cacao, mais une cacaoculture sans déforestation.",
+      null
+     ],
+     "src": {
+      "t": "Nations unies Côte d'Ivoire – Rapport thématique sur la mise en œuvre de l'ODD 15 (2022)",
+      "u": "https://cotedivoire.un.org/sites/default/files/2022-12/Rapport_Thematique_Mise%20en%20oeuvre_ODD%2015_2022.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe15-11",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Quelle activité le rapport national sur l'ODD 15 désigne-t-il comme la cause principale de la déforestation en Côte d'Ivoire ?",
+     "o": [
+      "L'urbanisation",
+      "La culture du cacao",
+      "Les feux de brousse",
+      "L'exploitation minière industrielle"
+     ],
+     "a": 1,
+     "e": "Le rapport cite l'élimination de la déforestation de la chaîne d'approvisionnement du cacao, « cause principale de la déforestation en Côte d'Ivoire ».",
+     "ed": [
+      "L'urbanisation non maîtrisée est citée parmi les causes, mais pas comme la principale.",
+      null,
+      "Les feux sont une cause citée, mais pas la principale.",
+      "Le rapport cite l'orpaillage clandestin, pas l'exploitation minière industrielle comme cause principale."
+     ],
+     "src": {
+      "t": "Nations unies Côte d'Ivoire – Rapport thématique sur la mise en œuvre de l'ODD 15 (2022)",
+      "u": "https://cotedivoire.un.org/sites/default/files/2022-12/Rapport_Thematique_Mise%20en%20oeuvre_ODD%2015_2022.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe15-12",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Quand le nouveau Code forestier ivoirien a-t-il été promulgué ?",
+     "o": [
+      "En mai 2018",
+      "Le 1er janvier 2015",
+      "Le 23 juillet 2019",
+      "Le 7 août 1960"
+     ],
+     "a": 2,
+     "e": "Le rapport ODD 15 indique qu'un nouveau Code forestier a été promulgué le 23 juillet 2019.",
+     "ed": [
+      "Mai 2018 est la date de la politique forestière, pas du Code.",
+      "Le 1er janvier 2015 ne correspond pas à ce Code.",
+      null,
+      "Le 7 août 1960 est la date de l'indépendance."
+     ],
+     "src": {
+      "t": "Nations unies Côte d'Ivoire – Rapport thématique sur la mise en œuvre de l'ODD 15 (2022)",
+      "u": "https://cotedivoire.un.org/sites/default/files/2022-12/Rapport_Thematique_Mise%20en%20oeuvre_ODD%2015_2022.pdf"
+     }
+    },
+    {
+     "id": "n20261218-pe15-13",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Dans sa CDN révisée présentée en octobre 2022, de combien la Côte d'Ivoire s'engage-t-elle à réduire ses émissions d'ici 2030 ?",
+     "o": [
+      "28 %",
+      "45 %",
+      "30,41 %",
+      "70 %"
+     ],
+     "a": 2,
+     "e": "Le ministre de l'Environnement a annoncé en octobre 2022 une réduction de 30,41 % des émissions de gaz à effet de serre d'ici 2030.",
+     "ed": [
+      "28 % était l'objectif de la première CDN de 2015.",
+      "45 % est l'objectif de part des renouvelables dans le mix électrique.",
+      null,
+      "70 % est l'objectif de réduction de la déforestation par rapport à 2015."
+     ],
+     "src": {
+      "t": "Abidjan.net/AIP (14 octobre 2022) – La Côte d'Ivoire s'engage à réduire ses émissions de gaz à effet de serre de 30,41 % d'ici à 2030",
+      "u": "https://news.abidjan.net/articles/713460/la-cote-divoire-sengage-a-reduire-ses-emissions-de-gaz-a-effet-de-serre-de-3041-dici-a-2030-ministre"
+     }
+    },
+    {
+     "id": "n20261218-pe15-14",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Selon la CDN révisée de 2022, quelle part du mix électrique les énergies renouvelables doivent-elles atteindre en 2030 ?",
+     "o": [
+      "20 %",
+      "30,41 %",
+      "100 %",
+      "45 %"
+     ],
+     "a": 3,
+     "e": "La CDN de 2022 vise 45 % d'énergies renouvelables dans le mix électrique d'ici 2030 (« 30,41 – 45 – 70 »).",
+     "ed": [
+      "20 % est l'objectif de couverture forestière, pas de renouvelables.",
+      "30,41 % est l'objectif de réduction des émissions.",
+      "Aucun objectif de 100 % n'est annoncé pour 2030.",
+      null
+     ],
+     "src": {
+      "t": "Abidjan.net/AIP (14 octobre 2022) – La Côte d'Ivoire s'engage à réduire ses émissions de gaz à effet de serre de 30,41 % d'ici à 2030",
+      "u": "https://news.abidjan.net/articles/713460/la-cote-divoire-sengage-a-reduire-ses-emissions-de-gaz-a-effet-de-serre-de-3041-dici-a-2030-ministre"
+     }
+    },
+    {
+     "id": "n20261218-pe15-15",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Selon le PNUD (données CAIT 2020), quelle part des émissions mondiales de gaz à effet de serre la Côte d'Ivoire représente-t-elle ?",
+     "o": [
+      "12 %",
+      "0,12 %",
+      "1,2 %",
+      "5,3 %"
+     ],
+     "a": 1,
+     "e": "Le PNUD indique 0,12 % des émissions mondiales : la Côte d'Ivoire émet peu, ce qui renforce le poids de l'adaptation dans ses priorités.",
+     "ed": [
+      "12 % serait cent fois plus que le chiffre du PNUD.",
+      null,
+      "1,2 % est dix fois trop élevé.",
+      "5,3 % est le coût de la dégradation côtière rapporté au PIB de quatre pays en 2017."
+     ],
+     "src": {
+      "t": "PNUD, Climate Promise – Côte d'Ivoire",
+      "u": "https://climatepromise.undp.org/fr/what-we-do/where-we-work/cote-divoire"
+     }
+    },
+    {
+     "id": "n20261218-pe15-16",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Quelle est la longueur du littoral ivoirien selon Fraternité Matin (juin 2026) ?",
+     "o": [
+      "566 km",
+      "1 200 km",
+      "320 km",
+      "23 000 km"
+     ],
+     "a": 0,
+     "e": "L'article indique 566 km de côtes et un espace maritime de plus de 23 000 km² ; près de 60 % du littoral est affecté par l'érosion.",
+     "ed": [
+      null,
+      "1 200 km est plus du double de la longueur réelle.",
+      "320 km est trop court : le littoral mesure 566 km.",
+      "23 000 est la surface de l'espace maritime en km², pas une longueur de côtes."
+     ],
+     "src": {
+      "t": "Fraternité Matin (9 juin 2026) – Érosion côtière : la Côte d'Ivoire accélère la lutte avec la construction d'infrastructures majeures",
+      "u": "https://www.fratmat.info/article/2642443/economie/erosion-cotiere-la-cote-divoire-accelere-la-lutte-avec-la-construction-dinfrastructures-majeures"
+     }
+    },
+    {
+     "id": "n20261218-pe15-17",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Selon la Banque mondiale, la dégradation du littoral a coûté environ 3,8 milliards de dollars en 2017. À quel périmètre ce chiffre s'applique-t-il ?",
+     "o": [
+      "À la seule Côte d'Ivoire",
+      "À toute l'Afrique",
+      "Au Bénin, à la Côte d'Ivoire, au Sénégal et au Togo ensemble",
+      "Aux seuls pays de l'UEMOA"
+     ],
+     "a": 2,
+     "e": "L'étude de 2019 chiffre ce coût à environ 3,8 milliards de dollars, soit 5,3 % du PIB cumulé de quatre pays : Bénin, Côte d'Ivoire, Sénégal et Togo.",
+     "ed": [
+      "Piège classique : le chiffre porte sur quatre pays, pas sur la seule Côte d'Ivoire.",
+      "L'étude ne couvre pas toute l'Afrique, mais quatre pays.",
+      null,
+      "L'étude ne porte pas sur une organisation régionale, mais sur quatre pays nommés : Bénin, Côte d'Ivoire, Sénégal et Togo."
+     ],
+     "src": {
+      "t": "Banque mondiale (14 mars 2019) – West Africa's Coast: Losing Over $3.8 Billion a Year to Erosion, Flooding and Pollution",
+      "u": "https://www.worldbank.org/en/region/afr/publication/west-africas-coast-losing-over-38-billion-a-year-to-erosion-flooding-and-pollution"
+     }
+    },
+    {
+     "id": "n20261218-pe15-18",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Forêt, climat et externalités : laquelle de ces affirmations est FAUSSE ?",
+     "o": [
+      "La forêt couvrait près de 50 % du territoire en 1960.",
+      "Les pertes forestières ont ralenti entre 1990-2000 et 2015-2021.",
+      "La taxe de Pigou vise d'abord à financer le budget de l'État.",
+      "La CDN est le plan climat présenté au titre de l'Accord de Paris."
+     ],
+     "a": 2,
+     "e": "La taxe de Pigou vise à faire payer au pollueur le dommage qu'il cause, pour corriger son comportement ; la recette n'est pas son but premier.",
+     "ed": [
+      "Exact : le rapport ODD 15 indique près de 50 % en 1960.",
+      "Exact : de 275 000 ha par an à 71 600 ha par an.",
+      null,
+      "Exact : chaque pays soumet sa CDN au titre de l'Accord de Paris."
+     ],
+     "src": {
+      "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+      "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+     }
+    },
+    {
+     "id": "n20261218-pe15-19",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Pourquoi la négociation à la Coase fonctionne-t-elle mal contre la pollution de l'air d'Abidjan ?",
+     "o": [
+      "Parce que la pollution de l'air n'est pas une externalité",
+      "Parce que les victimes et les pollueurs sont trop nombreux et dispersés pour négocier",
+      "Parce que Coase interdit toute taxe",
+      "Parce que l'air est un bien privé"
+     ],
+     "a": 1,
+     "e": "Coase suppose des coûts de transaction faibles et des droits clairs ; avec des milliers de parties dispersées, la négociation devient impossible, d'où le recours à la taxe ou à la norme.",
+     "ed": [
+      "La pollution de l'air est l'exemple même d'une externalité négative.",
+      null,
+      "Coase n'interdit pas la taxe : il décrit une autre voie, la négociation.",
+      "L'air n'appartient à personne : c'est justement ce qui rend les droits de propriété flous."
+     ],
+     "src": {
+      "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+      "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+     }
+    },
+    {
+     "id": "n20261218-pe15-20",
+     "m": "pes",
+     "tag": "niv-pe15",
+     "q": "Un candidat écrit : « Planter une forêt est uniquement une mesure d'adaptation. » Quelle correction est juste ?",
+     "o": [
+      "C'est exact, la forêt ne joue aucun rôle sur les émissions",
+      "C'est uniquement de l'atténuation, jamais de l'adaptation",
+      "La forêt n'a aucun lien avec le climat",
+      "Reboiser renforce un puits de carbone, donc relève aussi de l'atténuation"
+     ],
+     "a": 3,
+     "e": "Le GIEC range le renforcement des puits de gaz à effet de serre dans l'atténuation ; le reboisement protège aussi les sols : il relève des deux.",
+     "ed": [
+      "Faux : une forêt absorbe du carbone, c'est un puits.",
+      "Trop catégorique : le reboisement protège aussi les sols et l'eau, ce qui relève de l'adaptation.",
+      "Faux : la forêt absorbe le carbone et régule le climat local.",
+      null
+     ],
+     "src": {
+      "t": "GIEC – Glossaire du cinquième Rapport de synthèse (version française)",
+      "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261218-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quelle convention internationale porte le nom d'une baie japonaise victime d'une pollution industrielle au mercure dans les années 1950 et 1960 ?",
+     "o": [
+      "La Convention de Bâle",
+      "La Convention de Minamata",
+      "Le Protocole de Kyoto",
+      "La Convention de Ramsar"
+     ],
+     "a": 1,
+     "e": "Selon le PNUE, la Convention de Minamata, adoptée en 2013 et entrée en vigueur le 16 août 2017, porte le nom de cette baie japonaise.",
+     "ed": [
+      "La Convention de Bâle porte sur les déchets dangereux, pas sur le mercure, et ne doit pas son nom à une baie japonaise.",
+      null,
+      "Le Protocole de Kyoto porte sur les gaz à effet de serre, pas sur le mercure.",
+      "La Convention de Ramsar porte sur les zones humides, pas sur le mercure."
+     ],
+     "src": {
+      "t": "PNUE – La Convention de Minamata sur le mercure : trois années de protection",
+      "u": "https://www.unep.org/fr/actualites-et-recits/recit/la-convention-de-minamata-sur-le-mercure-trois-annees-de-protection-de"
+     }
+    },
+    {
+     "id": "n20261218-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quand la Convention de Minamata sur le mercure est-elle entrée en vigueur ?",
+     "o": [
+      "Le 5 mai 1992",
+      "Le 18 mars 2015",
+      "Le 16 août 2017",
+      "Le 20 octobre 2016"
+     ],
+     "a": 2,
+     "e": "Le PNUE indique que la Convention de Minamata, adoptée en 2013, est entrée en vigueur le 16 août 2017.",
+     "ed": [
+      "Le 5 mai 1992 est la date d'entrée en vigueur de la Convention de Bâle.",
+      "Le 18 mars 2015 est la date d'adoption du Cadre de Sendai.",
+      null,
+      "Le 20 octobre 2016 est la date d'adoption du Nouveau Programme pour les villes à Quito."
+     ],
+     "src": {
+      "t": "PNUE – La Convention de Minamata sur le mercure : trois années de protection",
+      "u": "https://www.unep.org/fr/actualites-et-recits/recit/la-convention-de-minamata-sur-le-mercure-trois-annees-de-protection-de"
+     }
+    },
+    {
+     "id": "n20261218-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "La Convention de Bâle, adoptée le 22 mars 1989, porte sur :",
+     "o": [
+      "La lutte contre la désertification",
+      "La protection de la couche d'ozone",
+      "Le commerce des espèces menacées",
+      "Le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination"
+     ],
+     "a": 3,
+     "e": "Selon son secrétariat, la Convention de Bâle vise à protéger la santé humaine et l'environnement contre les effets des déchets dangereux et de leurs mouvements transfrontières ; elle est en vigueur depuis le 5 mai 1992.",
+     "ed": [
+      "La Convention de Bâle ne traite pas de la désertification, mais des déchets dangereux.",
+      "La Convention de Bâle ne traite pas de la couche d'ozone, mais des déchets dangereux.",
+      "La Convention de Bâle ne traite pas du commerce des espèces, mais des déchets dangereux.",
+      null
+     ],
+     "src": {
+      "t": "Secrétariat de la Convention de Bâle – Overview (historique)",
+      "u": "https://www.basel.int/TheConvention/Overview/History/Overview/tabid/3405/Default.aspx"
+     }
+    },
+    {
+     "id": "n20261218-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville s'est tenue la conférence Habitat III, qui a adopté en octobre 2016 le Nouveau Programme pour les villes ?",
+     "o": [
+      "Nairobi",
+      "Istanbul",
+      "Vancouver",
+      "Quito"
+     ],
+     "a": 3,
+     "e": "ONU Info rapporte que Habitat III s'est achevée le 20 octobre 2016 à Quito (Équateur), avec l'adoption d'un « Nouvel agenda urbain ».",
+     "ed": [
+      "Habitat III ne s'est pas tenue à Nairobi, mais à Quito, en Équateur.",
+      "Istanbul a accueilli Habitat II en 1996.",
+      "Vancouver a accueilli la première conférence Habitat en 1976.",
+      null
+     ],
+     "src": {
+      "t": "ONU Info (20 octobre 2016) – Habitat III : l'ONU adopte un « Nouvel agenda urbain » à Quito",
+      "u": "https://news.un.org/fr/story/2016/10/346222"
+     }
+    },
+    {
+     "id": "n20261218-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Le Nouveau Programme pour les villes (2016) se réfère notamment à quel objectif de développement durable ?",
+     "o": [
+      "L'ODD 13, sur le climat",
+      "L'ODD 11, sur des villes ouvertes à tous, sûres, résilientes et durables",
+      "L'ODD 4, sur l'éducation",
+      "L'ODD 15, sur la vie terrestre"
+     ],
+     "a": 1,
+     "e": "Le texte cite « notamment l'objectif 11 », qui vise des villes et établissements humains ouverts à tous, sûrs, résilients et durables.",
+     "ed": [
+      "L'ODD 13 porte sur le climat ; le texte vise d'abord l'ODD 11.",
+      null,
+      "L'ODD 4 porte sur l'éducation, pas sur les villes.",
+      "L'ODD 15 porte sur les écosystèmes terrestres, pas sur les villes."
+     ],
+     "src": {
+      "t": "Nations unies – Nouveau Programme pour les villes (Habitat III, 2016)",
+      "u": "https://www.un.org/sites/un2.un.org/files/nouveau_programme_pour_les_villes_2016.pdf"
+     }
+    },
+    {
+     "id": "n20261218-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Le Cadre de Sendai pour la réduction des risques de catastrophe, adopté le 18 mars 2015, couvre quelle période et combien d'objectifs mondiaux ?",
+     "o": [
+      "2015-2030, sept objectifs mondiaux",
+      "2000-2015, huit objectifs",
+      "2015-2030, dix-sept objectifs",
+      "2020-2050, quatre objectifs"
+     ],
+     "a": 0,
+     "e": "Selon l'UNDRR, le Cadre de Sendai définit sept objectifs mondiaux et quatre priorités à atteindre entre 2015 et 2030.",
+     "ed": [
+      null,
+      "La période de Sendai est 2015-2030, et il compte sept objectifs mondiaux, pas huit.",
+      "Dix-sept est le nombre des ODD, pas des objectifs de Sendai.",
+      "Quatre est le nombre des priorités de Sendai, et la période est 2015-2030."
+     ],
+     "src": {
+      "t": "UNDRR – Qu'est-ce que le Cadre de Sendai pour la réduction des risques de catastrophe ?",
+      "u": "https://www.undrr.org/fr/node/77271"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261218pe14",
+     "niv": "pe14",
+     "m": "pes",
+     "titre": "Urbanisation, logement et transports : la ville, moteur ou fardeau ?",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir l'urbanisation et le taux d'urbanisation, les calculer et les dater à partir du recensement de 2021 (RGPH 2021), et expliquer pourquoi la ville crée à la fois de la richesse et des coûts.",
+      "= Vous saurez aussi analyser le logement et les transports comme des politiques publiques : constat chiffré, mécanisme économique (externalité de congestion), réponses (métro, BRT, logement) et limites, pour bâtir un devoir de PES.",
+      "## Ce que demande l'épreuve",
+      "En PES, la ville arrive rarement seule : le sujet la croise avec l'emploi des jeunes, l'informel, l'environnement ou la dette (« L'urbanisation rapide est-elle une chance pour le développement de la Côte d'Ivoire ? »). Le correcteur attend des concepts définis, une problématique et des chiffres datés et sourcés. En QCM de culture générale, on peut vous demander le taux d'urbanisation, la population totale ou le tracé du métro.",
+      "! Piège habituel : confondre « population urbaine » et « population d'Abidjan », ou « taux d'urbanisation » (une part, en %) et « croissance urbaine » (une vitesse). Dites toujours ce que mesure le chiffre, et à quelle date.",
+      "## La méthode pas à pas (devoir de PES sur la ville)",
+      "- 1. Définissez : urbanisation, taux d'urbanisation, logement décent, mobilité urbaine.",
+      "- 2. Posez le paradoxe : la ville concentre les emplois et la productivité, mais aussi la congestion, les quartiers précaires et les coûts de transport.",
+      "- 3. Chiffrez le constat avec deux ou trois repères sûrs (RGPH 2021, études de la Banque mondiale), toujours datés.",
+      "- 4. Expliquez le mécanisme économique (avantages de la concentration, externalité de congestion) avant de juger les politiques.",
+      "- 5. Évaluez les réponses (métro, BRT, programmes de logement) avec la grille « Prix – Lien – Délai » et proposez des pistes.",
+      "> Méthode du jour, l'estompage du concret (en anglais « concreteness fading ») : chaque notion part d'une scène concrète que vous connaissez, passe par un schéma ou un tableau, puis seulement arrive au concept abstrait. Dans leur revue systématique (Educational Psychology Review, 2014), Fyfe, McNeil, Son et leurs collègues recommandent de commencer par du concret puis d'estomper progressivement et explicitement vers l'abstrait : le concret donne un sens aux symboles, l'abstrait permet de transférer la notion à d'autres cas. Fyfe et Nathan (2018) décrivent la progression en trois temps : action concrète, image, représentation abstraite. Ici, chaque notion suit les repères « Concret → Schéma → Concept ». Pour réviser, refaites le chemin à l'envers : partez du concept et retrouvez seul l'image puis l'exemple."
+     ],
+     "fond": [
+      "## Notion 1 : mesurer l'urbanisation",
+      "Concret : en 2021, sur 100 habitants de la Côte d'Ivoire, un peu plus de 52 vivent en ville, à Abidjan, Bouaké, Daloa, Korhogo ou San-Pédro.",
+      "Schéma : population urbaine ÷ population totale × 100 = taux d'urbanisation.",
+      "Concept : l'urbanisation est le processus par lequel une part croissante de la population vit dans les villes. Le taux d'urbanisation en mesure le niveau à une date donnée. Selon les résultats définitifs du RGPH 2021, la Côte d'Ivoire compte 29 389 150 habitants, dont 15 428 957 en milieu urbain (52,5 %) et 13 960 193 en milieu rural (47,5 %).",
+      "Pourquoi c'est utile : ce taux permet de comparer les dates et les pays. Selon ONU-Habitat, il est passé de 32,0 % en 1975 à 52,5 % en 2021 : depuis le dernier recensement, la majorité des habitants du pays est urbaine.",
+      "~ Exemple résolu : vérifier un chiffre avant de l'écrire. Étape 1 : additionnez urbains et ruraux : 15 428 957 + 13 960 193 = 29 389 150, soit exactement la population totale. Étape 2 : calculez la part urbaine : 15 428 957 ÷ 29 389 150 ≈ 0,525, soit 52,5 %. Étape 3 : rédigez : « En 2021, 52,5 % de la population vivait en ville (RGPH 2021). »",
+      "! Piège : « 52,5 % » est un niveau, pas une vitesse. La croissance démographique moyenne du pays a été de 2,9 % par an entre 1998 et 2021 : ce chiffre mesure un rythme, pas une part.",
+      "> Pour retenir : « 52,5 en 2021, 32 en 1975 » ; et 29 389 150 habitants au RGPH 2021.",
+      "? Selon ONU-Habitat, le nombre de villes de plus de 100 000 habitants est passé de 8 en 1998 à 17 en 2021. Comment exploiter ce chiffre dans une copie ? || Il montre que l'urbanisation ne concerne pas seulement Abidjan : de nouvelles villes moyennes émergent. Phrase type : « Le nombre de villes de plus de 100 000 habitants a plus que doublé, de 8 en 1998 à 17 en 2021 (ONU-Habitat) : l'urbanisation se diffuse sur tout le territoire. » On relie le chiffre à une idée, jamais l'inverse.",
+      "## Notion 2 : pourquoi la ville attire, et pourquoi elle coûte",
+      "Concret : un jeune diplômé de Bondoukou s'installe à Abidjan. Il y trouve plus d'entreprises, plus d'offres d'emploi et plus de clients, mais il passe des heures dans les embouteillages et paie cher un logement.",
+      "Schéma : concentration → avantages (emplois, marchés, services) / coûts (congestion, loyers, pollution).",
+      "Concept : la concentration des entreprises et des travailleurs procure des avantages, que les économistes appellent économies d'agglomération : un marché du travail plus large, des fournisseurs et des clients proches, des idées qui circulent. Mais elle crée aussi des coûts. Selon le RGPH 2021, la ville d'Abidjan concentre à elle seule 36 % de la population urbaine ; ONU-Habitat prévoit qu'Abidjan pourrait dépasser 10 millions d'habitants d'ici 2040.",
+      "Pourquoi le débat existe : tant que les avantages dépassent les coûts, la ville attire. Si les équipements (routes, logements, eau, assainissement) ne suivent pas, les coûts finissent par réduire le bénéfice de la concentration. ONU-Habitat décrit ainsi des quartiers périphériques de plus en plus nombreux et sous-équipés.",
+      "> Pour retenir : la ville est une « balance » : plateau gauche, emplois et marchés ; plateau droit, embouteillages, loyers et quartiers précaires. Le rôle de la politique publique est d'alléger le plateau droit.",
+      "## Notion 3 : la congestion, une externalité négative",
+      "Concret : à 7 heures, chaque voiture qui s'engage sur un pont d'Abidjan ralentit un peu toutes les autres. Son conducteur paie son carburant, mais pas le temps qu'il fait perdre aux autres.",
+      "Schéma : coût privé (carburant, temps du conducteur) < coût social (coût privé + retard imposé aux autres).",
+      "Concept : une externalité est un effet indirect d'une activité sur d'autres personnes, qui n'est pas reflété dans le prix. Le FMI (T. Helbling) explique qu'avec une externalité négative, le coût social dépasse le coût privé, ce qui conduit à « trop » produire quand seuls les coûts privés sont pris en compte. La congestion en est une illustration : chacun circule davantage que ce qui serait optimal pour tous.",
+      "Le coût est élevé pour les ménages. Selon une étude citée par la Banque mondiale en 2019, les ménages les plus pauvres d'Abidjan consacrent 20 à 30 % de leurs revenus au transport et passent 200 minutes par jour à se déplacer ou à attendre un transport ; l'agglomération compte environ 10 millions de déplacements par jour.",
+      "~ Exemple résolu : calculer une part du budget. Une vendeuse d'Abobo gagne 80 000 FCFA par mois et dépense 1 000 FCFA par jour de transport, 22 jours par mois. Étape 1 : dépense mensuelle = 1 000 × 22 = 22 000 FCFA. Étape 2 : part du revenu = 22 000 ÷ 80 000 = 0,275, soit 27,5 %. Étape 3 : interprétation : elle se situe dans la fourchette de 20 à 30 % relevée pour les ménages pauvres.",
+      "? Un employé gagne 120 000 FCFA par mois et dépense 900 FCFA de transport par jour ouvré, 20 jours par mois. Quelle part de son revenu va au transport ? || Dépense = 900 × 20 = 18 000 FCFA ; part = 18 000 ÷ 120 000 = 0,15, soit 15 %. Méthode : on ramène toujours la dépense et le revenu à la même période (le mois) avant de diviser.",
+      "! Piège : une externalité n'est pas une simple « nuisance ». Le mot désigne un coût (ou un avantage) qui échappe au prix. Le FMI cite aussi des externalités positives, comme la recherche : elles conduisent à produire trop peu.",
+      "## Notion 4 : les réponses de transport de masse",
+      "Concret : un ouvrier qui habite Anyama et travaille à Port-Bouët devra un jour pouvoir traverser l'agglomération sans dépendre des embouteillages.",
+      "Schéma : deux « colonnes vertébrales » : le métro (nord-sud) et le BRT (est-ouest), reliées aux gbakas et woro-woro.",
+      "Concept : un transport de masse transporte beaucoup de voyageurs sur une voie qui lui est réservée, ce qui le soustrait à la congestion. La ligne 1 du métro d'Abidjan mesure 37 km et compte 18 stations, d'Anyama centre à Port-Bouët Aéroport, en traversant Anyama, Abobo, Adjamé, Plateau, Treichville, Marcory et Port-Bouët (Fraternité Matin, 2023). Le BRT (Bus Rapid Transit, bus à haut niveau de service) relie Yopougon à Bingerville sur 20 km, sur une voie entièrement séparée de la circulation, avec des bus 100 % électriques. En juin 2019, la Banque mondiale a approuvé un crédit de 300 millions de dollars pour ce projet de mobilité urbaine ; elle annonçait alors un trajet Yopougon-Plateau en 20 minutes et Yopougon-Bingerville en 45 minutes.",
+      "Pourquoi une voie réservée : sur une voie séparée, le bus ou le train ne subit pas l'externalité de congestion ; sa vitesse devient prévisible, ce qui attire les usagers.",
+      "> Pour retenir : « Métro 37-18, BRT 20 » : 37 km et 18 stations pour la ligne 1 du métro ; 20 km pour le BRT Yopougon-Bingerville.",
+      "? Rédigez l'idée directrice d'une sous-partie « Une réponse ambitieuse mais exigeante ». || Exemple : « Le métro (37 km, 18 stations) et le BRT (20 km en site propre) visent à soustraire les déplacements à la congestion ; leur succès dépendra du prix du billet, de leur raccordement aux transports artisanaux et du respect des délais. » On relie un fait chiffré à la grille « Prix – Lien – Délai ».",
+      "## Notion 5 : le logement et le débat",
+      "Concret : une famille de cinq personnes, la taille moyenne d'un ménage ivoirien (5,2 personnes selon le RGPH 2021), cherche un logement décent près de son lieu de travail.",
+      "Schéma : prix du logement ↔ distance au travail ↔ coût du transport.",
+      "Concept : logement et transport sont liés. Un logement bon marché en lointaine périphérie oblige à payer plus de transport ; un logement proche du centre coûte plus cher. ONU-Habitat signale un déficit en logement et l'extension de quartiers périphériques sous-équipés. Une politique du logement efficace se pense donc avec la politique des transports.",
+      "> Pour retenir : grille d'évaluation « Prix – Lien – Délai » : le service est-il abordable ? Est-il relié au reste du réseau et aux logements ? Arrive-t-il à temps ?",
+      "? Trouvez un argument « pour » et un argument « contre » l'idée que l'urbanisation est une chance. || Pour : la concentration crée des économies d'agglomération (emplois, marchés, services), et la Banque mondiale estimait en 2019 que le BRT rendrait 600 000 emplois supplémentaires accessibles en moins d'une heure. Contre : sans équipements, la congestion et les quartiers sous-équipés absorbent une part du gain ; les ménages pauvres consacrent déjà 20 à 30 % de leurs revenus au transport. Conclusion type : l'urbanisation est une chance si elle est planifiée."
+     ],
+     "retenir": [
+      "Au RGPH 2021, la Côte d'Ivoire compte 29 389 150 habitants, dont 52,5 % en milieu urbain.",
+      "Taux d'urbanisation = population urbaine ÷ population totale × 100 ; c'est un niveau, pas une vitesse.",
+      "Selon ONU-Habitat, le taux d'urbanisation est passé de 32,0 % en 1975 à 52,5 % en 2021.",
+      "Une externalité est un effet indirect d'une activité sur autrui, non reflété dans le prix ; la congestion en est une négative.",
+      "Les ménages les plus pauvres d'Abidjan consacrent 20 à 30 % de leurs revenus au transport (étude citée par la Banque mondiale, 2019).",
+      "La ligne 1 du métro d'Abidjan mesure 37 km et compte 18 stations, d'Anyama à Port-Bouët.",
+      "Le BRT relie Yopougon à Bingerville sur 20 km en site propre, avec des bus 100 % électriques.",
+      "Grille d'évaluation d'un projet urbain : Prix (abordable ?), Lien (relié au réseau ?), Délai (livré à temps ?)."
+     ],
+     "exo": {
+      "tag": "niv-pe14",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Abidjan.net (13 juillet 2022) – Résultats globaux définitifs du RGPH 2021 : 29 389 150 habitants",
+       "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+      },
+      {
+       "t": "ONU-Habitat (2023) – Présentation du programme pays Côte d'Ivoire",
+       "u": "https://unhabitat.org/sites/default/files/2023/07/presentation_programme_cote_d_ivoire_fr.pdf"
+      },
+      {
+       "t": "Banque mondiale (27 juin 2019) – World Bank approves $300 million to boost urban mass transit in Abidjan",
+       "u": "https://www.worldbank.org/en/news/press-release/2019/06/27/cote-divoire-world-bank-approves-300-million-to-boost-urban-mass-transit-in-abidjan"
+      },
+      {
+       "t": "Fraternité Matin (8 septembre 2023) – Métro d'Abidjan : le tracé exact de la ligne 1",
+       "u": "https://www.fratmat.info/article/232506/economie/transport-ferroviaire/metro-dabidjan-le-trace-exact-de-la-ligne-1"
+      },
+      {
+       "t": "Ministère des Transports – PMUA, résumé exécutif de l'EIES du BRT Yopougon-Bingerville (2023)",
+       "u": "https://transports.gouv.ci/sites/default/files/pmua-resume_executif_eies_brt_yopougon_bingerville_2023_2.pdf"
+      },
+      {
+       "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+       "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+      },
+      {
+       "t": "Fyfe, McNeil, Son et al. (2014), « Concreteness Fading in Mathematics and Science Instruction: a Systematic Review », Educational Psychology Review, 26, 9-25",
+       "u": "https://www.doi.org/10.1007/S10648-014-9249-3"
+      },
+      {
+       "t": "Indiana University ScholarWorks – Fyfe et Nathan (2018), « Making \"concreteness fading\" more concrete as a theory of instruction for promoting transfer », Educational Review",
+       "u": "https://scholarworks.iu.edu/dspace/items/f1ea5994-0d9f-4215-abec-152a03149277"
+      }
+     ]
+    },
+    {
+     "id": "L20261218pe15",
+     "niv": "pe15",
+     "m": "pes",
+     "titre": "Environnement, climat et transition : économie verte et adaptation",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez distinguer atténuation et adaptation, expliquer pourquoi la pollution est une défaillance du marché (externalité) et quels outils la corrigent (taxe de Pigou, négociation de Coase, normes).",
+      "= Vous saurez aussi chiffrer et dater les enjeux ivoiriens : recul de la forêt, engagement climatique (CDN), érosion du littoral, pour construire un devoir de PES équilibré entre croissance et environnement.",
+      "## Ce que demande l'épreuve",
+      "Le sujet type oppose ou concilie développement et environnement (« La transition écologique est-elle un frein ou une chance pour une économie agricole comme celle de la Côte d'Ivoire ? »). Le correcteur attend des concepts économiques (externalité, bien public, coût social), des faits ivoiriens datés et une discussion qui ne soit ni catastrophiste ni naïve. Les sigles (GIEC, CDN, REDD+) et les dates reviennent aussi en culture générale.",
+      "! Piège habituel : confondre atténuation (réduire les causes : les émissions) et adaptation (s'ajuster aux conséquences : sécheresse, montée de la mer). Planter une mangrove peut relever des deux ; une digue de protection côtière relève de l'adaptation.",
+      "## La méthode pas à pas (devoir de PES sur l'environnement)",
+      "- 1. Définissez avec précision : atténuation, adaptation, externalité, transition.",
+      "- 2. Montrez le mécanisme : le marché ne fait pas payer le dommage écologique, d'où une surexploitation.",
+      "- 3. Chiffrez la situation ivoirienne avec des données datées et sourcées (forêt, littoral, émissions).",
+      "- 4. Présentez les outils (taxe, négociation, normes, financement) et les engagements de l'État.",
+      "- 5. Discutez : coût de la transition pour un pays qui émet peu, besoin de financement, opportunités (emplois verts, cacao durable).",
+      "> Méthode du jour, l'estompage du concret (en anglais « concreteness fading ») : chaque notion part d'une scène concrète que vous connaissez, passe par un schéma ou un tableau, puis seulement arrive au concept abstrait. Dans leur revue systématique (Educational Psychology Review, 2014), Fyfe, McNeil, Son et leurs collègues recommandent de commencer par du concret puis d'estomper progressivement et explicitement vers l'abstrait : le concret donne un sens aux symboles, l'abstrait permet de transférer la notion à d'autres cas. Fyfe et Nathan (2018) décrivent la progression en trois temps : action concrète, image, représentation abstraite. Ici, chaque notion suit les repères « Concret → Schéma → Concept ». Pour réviser, refaites le chemin à l'envers : partez du concept et retrouvez seul l'image puis l'exemple."
+     ],
+     "fond": [
+      "## Notion 1 : atténuation et adaptation",
+      "Concret : à Grand-Lahou, la mer avance sur le village ; à Abidjan, les embouteillages rejettent des gaz. Deux problèmes différents, deux réponses différentes.",
+      "Schéma : causes (émissions) → atténuer ; conséquences (érosion, sécheresse) → s'adapter.",
+      "Concept : le GIEC définit l'atténuation comme une « intervention humaine visant à réduire les sources ou à renforcer les puits de gaz à effet de serre », et l'adaptation comme une « démarche d'ajustement au climat actuel ou attendu, ainsi qu'à ses conséquences ». Un puits est ce qui absorbe le carbone, comme une forêt.",
+      "Pourquoi distinguer : un pays qui émet peu a surtout besoin de s'adapter, alors que les grands émetteurs doivent d'abord atténuer. Selon le PNUD, la Côte d'Ivoire représentait 0,12 % des émissions mondiales de gaz à effet de serre (données CAIT 2020).",
+      "~ Exemple résolu, classer trois mesures. (a) Installer des centrales solaires : on remplace une électricité émettrice, donc atténuation. (b) Construire un épi contre l'érosion à Grand-Lahou : on se protège d'une conséquence, donc adaptation. (c) Reboiser : on renforce un puits de carbone (atténuation) et on protège les sols (adaptation) ; la mesure relève des deux. Méthode : demandez-vous « agit-on sur la cause ou sur la conséquence ? ».",
+      "> Pour retenir : « Atténuer la cause, adapter la vie. »",
+      "## Notion 2 : la pollution, une externalité à corriger",
+      "Concret : une usine rejette ses déchets dans une lagune. Elle ne paie pas le poisson perdu par les pêcheurs : son prix de vente ignore ce dommage.",
+      "Schéma : coût social = coût privé + dommage subi par les autres. Tant que le dommage n'est pas payé, on produit trop.",
+      "Concept : le FMI (T. Helbling) rappelle que la pollution est l'exemple type d'externalité négative. Trois familles de solutions : la proposition de Pigou, qui consiste à taxer le pollueur d'un montant égal au dommage causé aux autres (et à subventionner les externalités positives) ; la négociation entre les parties décrite par Ronald Coase en 1960, qui suppose des droits de propriété bien définis et des coûts de transaction faibles ; enfin les normes et réglementations.",
+      "~ Exemple résolu, une taxe de Pigou. Une briqueterie cause un dommage estimé à 4 000 FCFA par tonne de briques (fumées). Étape 1 : la taxe pigouvienne est égale au dommage, soit 4 000 FCFA par tonne. Étape 2 : pour 250 tonnes, l'entreprise paie 250 × 4 000 = 1 000 000 FCFA. Étape 3 : interprétation : le dommage entre dans ses coûts ; elle a intérêt à produire moins ou à investir dans un four moins polluant.",
+      "? Pourquoi la solution de Coase fonctionne-t-elle mal pour la pollution de l'air d'une grande ville ? || Parce qu'elle exige une négociation entre les parties, des droits de propriété clairs et des coûts de transaction faibles. Avec des centaines de milliers de victimes et de pollueurs dispersés, la négociation est impossible ; la taxe ou la norme est alors plus adaptée.",
+      "! Piège : la taxe de Pigou ne vise pas d'abord à remplir les caisses de l'État ; elle vise à faire payer le dommage pour modifier les comportements.",
+      "> Pour retenir : « Pigou taxe, Coase négocie, la norme interdit. »",
+      "## Notion 3 : la forêt ivoirienne, un capital qui a fondu",
+      "Concret : un planteur défriche une parcelle de forêt pour y planter du cacao ; multipliez ce geste par des milliers de planteurs pendant trente ans.",
+      "Schéma : 7,85 millions d'ha (1990) → 5,09 (2000) → 3,40 (2015) → 2,97 (2021).",
+      "Concept : selon le rapport national sur l'ODD 15 (2022), le couvert forestier est passé de 7,9 millions d'hectares en 1990 à 2,97 millions en 2021, soit 9 % du territoire, contre près de 50 % en 1960. Les pertes ont ralenti : en moyenne 275 000 ha par an entre 1990 et 2000, 71 600 ha par an entre 2015 et 2021. Causes citées : extension des exploitations agricoles (le cacao étant désigné comme cause principale), exploitation forestière illicite, bois-énergie, feux, orpaillage clandestin, urbanisation non maîtrisée.",
+      "Réponses : la Politique de préservation, de réhabilitation et d'extension des forêts, adoptée en mai 2018, vise un taux de couverture forestière d'au moins 20 % en 2030 ; un nouveau Code forestier a été promulgué le 23 juillet 2019.",
+      "~ Exemple résolu, calculer une perte. Étape 1 : surface perdue entre 1990 et 2021 = 7 850 850 − 2 972 830 = 4 878 020 ha (tableau du rapport ODD 15). Étape 2 : en proportion : 4 878 020 ÷ 7 850 850 ≈ 0,62, soit environ 62 % de la forêt de 1990 disparue. Étape 3 : phrase de copie : « En trois décennies, la Côte d'Ivoire a perdu près des deux tiers de sa forêt de 1990. »",
+      "? À partir du tableau du rapport (5 094 435 ha en 2000 et 3 401 131 ha en 2015), calculez la surface perdue entre ces deux dates. || 5 094 435 − 3 401 131 = 1 693 304 ha perdus en 15 ans. Divisé par 15, cela fait environ 113 000 ha par an : le rythme a ralenti par rapport aux années 1990 (275 000 ha par an), sans s'arrêter.",
+      "> Pour retenir : « De 50 % à 9 %, objectif 20 % » : la forêt couvrait près de la moitié du pays en 1960, 9 % en 2021, et l'objectif est 20 % en 2030.",
+      "## Notion 4 : l'engagement climatique et le littoral",
+      "Concret : la Côte d'Ivoire compte 566 km de côtes ; selon le ministre de l'Environnement cité par Fraternité Matin (juin 2026), près de 60 % du littoral est affecté par l'érosion et plus de 62 % des mangroves ont disparu.",
+      "Schéma : engagement (CDN) → atténuation (énergie, forêt) + adaptation (littoral).",
+      "Concept : une CDN (contribution déterminée au niveau national) est le plan climat que chaque pays soumet au titre de l'Accord de Paris. Dans sa CDN révisée présentée en octobre 2022, la Côte d'Ivoire s'est engagée à réduire ses émissions de 30,41 % d'ici 2030 (contre 28 % dans sa première CDN), à porter les énergies renouvelables à 45 % du mix électrique et à réduire la déforestation de 70 % par rapport à 2015. Selon le PNUD, une troisième CDN a été soumise en octobre 2025. Côté adaptation, une étude de la Banque mondiale (2019) a estimé qu'en 2017, inondations, érosion et pollution du littoral avaient coûté environ 3,8 milliards de dollars, soit 5,3 % du PIB cumulé du Bénin, de la Côte d'Ivoire, du Sénégal et du Togo.",
+      "Pourquoi le financement est central : l'adaptation protège des biens et des vies mais ne rapporte pas directement de recettes ; d'où le recours aux partenaires, comme le programme « Côte d'Ivoire Bleue », doté de 378 millions de dollars selon Fraternité Matin.",
+      "! Piège : le chiffre de 3,8 milliards de dollars concerne quatre pays ensemble, pas la seule Côte d'Ivoire. Lisez toujours le périmètre d'un chiffre.",
+      "> Pour retenir : « 30,41 – 45 – 70 » : −30,41 % d'émissions, 45 % de renouvelables dans l'électricité, −70 % de déforestation, horizon 2030 (CDN de 2022).",
+      "? Rédigez une phrase d'introduction qui pose le problème « croissance contre environnement » en Côte d'Ivoire. || Exemple : « Portée par l'essor du cacao, désigné comme cause principale de la déforestation, la Côte d'Ivoire a vu sa forêt passer de 7,9 millions d'hectares en 1990 à 2,97 millions en 2021 : sa prospérité agricole s'est en partie bâtie sur son capital naturel. Peut-elle désormais croître sans l'épuiser ? » On part d'un fait daté pour formuler une question."
+     ],
+     "retenir": [
+      "Atténuation : réduire les sources ou renforcer les puits de gaz à effet de serre ; adaptation : s'ajuster au climat et à ses conséquences.",
+      "Une pollution est une externalité négative : son dommage n'est pas compris dans le prix, d'où une production excessive.",
+      "La taxe de Pigou fait payer au pollueur un montant égal au dommage causé aux autres.",
+      "Coase (1960) : la négociation entre parties corrige une externalité si les droits sont clairs et les coûts de transaction faibles.",
+      "Le couvert forestier ivoirien est passé de 7,9 millions d'hectares en 1990 à 2,97 millions en 2021, soit 9 % du territoire.",
+      "La politique forestière de 2018 vise au moins 20 % de couverture forestière en 2030 ; le Code forestier date du 23 juillet 2019.",
+      "CDN de 2022 : −30,41 % d'émissions et 45 % de renouvelables dans le mix électrique d'ici 2030.",
+      "La Côte d'Ivoire compte 566 km de côtes, dont près de 60 % sont affectés par l'érosion."
+     ],
+     "exo": {
+      "tag": "niv-pe15",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "GIEC – Glossaire du cinquième Rapport de synthèse (version française)",
+       "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+      },
+      {
+       "t": "FMI, Finance & Development – T. Helbling (2017), « Externalities: Prices Do Not Capture All Costs »",
+       "u": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.md"
+      },
+      {
+       "t": "Nations unies Côte d'Ivoire – Rapport thématique sur la mise en œuvre de l'ODD 15 (2022)",
+       "u": "https://cotedivoire.un.org/sites/default/files/2022-12/Rapport_Thematique_Mise%20en%20oeuvre_ODD%2015_2022.pdf"
+      },
+      {
+       "t": "Abidjan.net/AIP (14 octobre 2022) – La Côte d'Ivoire s'engage à réduire ses émissions de gaz à effet de serre de 30,41 % d'ici à 2030",
+       "u": "https://news.abidjan.net/articles/713460/la-cote-divoire-sengage-a-reduire-ses-emissions-de-gaz-a-effet-de-serre-de-3041-dici-a-2030-ministre"
+      },
+      {
+       "t": "PNUD, Climate Promise – Côte d'Ivoire",
+       "u": "https://climatepromise.undp.org/fr/what-we-do/where-we-work/cote-divoire"
+      },
+      {
+       "t": "Banque mondiale (14 mars 2019) – West Africa's Coast: Losing Over $3.8 Billion a Year to Erosion, Flooding and Pollution",
+       "u": "https://www.worldbank.org/en/region/afr/publication/west-africas-coast-losing-over-38-billion-a-year-to-erosion-flooding-and-pollution"
+      },
+      {
+       "t": "Fraternité Matin (9 juin 2026) – Érosion côtière : la Côte d'Ivoire accélère la lutte avec la construction d'infrastructures majeures",
+       "u": "https://www.fratmat.info/article/2642443/economie/erosion-cotiere-la-cote-divoire-accelere-la-lutte-avec-la-construction-dinfrastructures-majeures"
+      },
+      {
+       "t": "Fyfe, McNeil, Son et al. (2014), « Concreteness Fading in Mathematics and Science Instruction: a Systematic Review », Educational Psychology Review, 26, 9-25",
+       "u": "https://www.doi.org/10.1007/S10648-014-9249-3"
+      },
+      {
+       "t": "Indiana University ScholarWorks – Fyfe et Nathan (2018), « Making \"concreteness fading\" more concrete as a theory of instruction for promoting transfer », Educational Review",
+       "u": "https://scholarworks.iu.edu/dspace/items/f1ea5994-0d9f-4215-abec-152a03149277"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "pes",
+     "src": "original",
+     "ref": "Entraînement · 18 déc. 2026",
+     "t": "« La croissance des villes ivoiriennes est plus rapide que celle de leurs équipements. » Analysez cette affirmation et proposez des politiques publiques adaptées.",
+     "plan": [
+      "Introduction : définir urbanisation et équipements urbains ; repères : 52,5 % d'urbains au RGPH 2021 contre 32,0 % en 1975, 17 villes de plus de 100 000 habitants contre 8 en 1998 (ONU-Habitat) ; problématique : comment faire de la concentration urbaine un gain plutôt qu'un coût ?",
+      "I. Une affirmation largement fondée : A. Une croissance urbaine rapide et diffuse (Abidjan, 36 % de la population urbaine ; villes moyennes). B. Des coûts visibles : congestion (externalité), 20 à 30 % du revenu des ménages pauvres consacrés au transport, périphéries sous-équipées.",
+      "II. Des réponses à la hauteur, sous conditions : A. Le transport de masse en site propre (métro 37 km, BRT 20 km électrique) et le logement pensé avec le transport. B. La grille « Prix – Lien – Délai » : tarif abordable, raccordement aux gbakas et woro-woro, respect des calendriers, rôle des villes moyennes.",
+      "Conclusion : la ville est une chance si elle est planifiée ; ouverture : l'adaptation des villes côtières au changement climatique (érosion, inondations)."
+     ]
+    }
+   ]
   }
  ]
 }
