@@ -43933,6 +43933,1385 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "questions": [
+    {
+     "id": "n20261219-pe16-01",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Combien d'objectifs et de cibles comptaient les objectifs du Millénaire pour le développement (OMD) fixés en 2000 ?",
+     "o": [
+      "17 objectifs et 169 cibles",
+      "8 objectifs et 21 cibles",
+      "10 objectifs et 50 cibles",
+      "5 objectifs et 12 cibles"
+     ],
+     "a": 1,
+     "e": "ONU Info rappelle que les 17 ODD et leurs 169 cibles ont une portée plus large que les 8 OMD et leurs 21 cibles, lancés en 2000. Moyen mnémotechnique : « 8-21-2000 ».",
+     "ed": [
+      "Ce sont les chiffres des ODD adoptés en 2015, pas des OMD.",
+      null,
+      "Ni 10 objectifs ni 50 cibles : les OMD en comptaient 8 et 21.",
+      "5 correspond aux « 5 P » des ODD, pas au nombre d'OMD."
+     ],
+     "src": {
+      "t": "ONU Info (25 sept. 2015) – Adoption du Programme de développement durable à l'horizon 2030",
+      "u": "https://news.un.org/fr/story/2015/09/319422"
+     }
+    },
+    {
+     "id": "n20261219-pe16-02",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Sur quelle période les ODD s'appliquent-ils officiellement ?",
+     "o": [
+      "Du 1er janvier 2000 au 31 décembre 2015",
+      "Du 25 septembre 2015 au 25 septembre 2025",
+      "Du 1er janvier 2016 au 31 décembre 2030",
+      "Du 1er janvier 2020 au 31 décembre 2063"
+     ],
+     "a": 2,
+     "e": "Selon la FAQ des Nations Unies sur le Sommet de 2015, les ODD courent du 1er janvier 2016 au 31 décembre 2030, d'où leur nom de Programme à l'horizon 2030.",
+     "ed": [
+      "2000-2015 est la période des OMD, qui ont précédé les ODD.",
+      "Le 25 septembre 2015 est la date d'adoption, et le programme va jusqu'en 2030, pas 2025.",
+      null,
+      "2063 renvoie à l'Agenda 2063 de l'Union africaine, pas aux ODD."
+     ],
+     "src": {
+      "t": "Nations Unies – Questions fréquentes, Sommet sur le développement durable (2015)",
+      "u": "https://www.un.org/sustainabledevelopment/fr/wp-content/uploads/sites/4/2015/08/FAQs_Sustainable_Development_Summit-French.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe16-03",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Quelle différence de champ distingue les ODD des OMD ?",
+     "o": [
+      "Les ODD s'appliquent au monde entier, pays développés comme en développement",
+      "Les ODD ne concernent que l'Afrique subsaharienne",
+      "Les ODD sont juridiquement contraignants, contrairement aux OMD",
+      "Les ODD ne portent que sur l'environnement"
+     ],
+     "a": 0,
+     "e": "La FAQ de l'ONU indique que les OMD ciblaient les pays en développement, alors que les ODD s'appliquent au monde entier : c'est le principe d'universalité.",
+     "ed": [
+      null,
+      "Faux : les ODD sont universels, ils ne visent pas une seule région.",
+      "La FAQ ne présente pas les ODD comme un traité contraignant ; la différence soulignée est l'universalité.",
+      "Les ODD couvrent aussi la pauvreté, l'éducation, la paix (les 5 P), pas seulement l'environnement."
+     ],
+     "src": {
+      "t": "Nations Unies – Questions fréquentes, Sommet sur le développement durable (2015)",
+      "u": "https://www.un.org/sustainabledevelopment/fr/wp-content/uploads/sites/4/2015/08/FAQs_Sustainable_Development_Summit-French.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe16-04",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Lequel de ces mots ne fait PAS partie des « 5 P » par lesquels l'ONU résume le Programme 2030 ?",
+     "o": [
+      "Planète",
+      "Prospérité",
+      "Partenariat",
+      "Productivité"
+     ],
+     "a": 3,
+     "e": "Les 5 P sont : peuples, planète, prospérité, paix et partenariat (FAQ des Nations Unies, 2015). « Productivité » n'en fait pas partie.",
+     "ed": [
+      "La planète est bien l'un des 5 P.",
+      "La prospérité est bien l'un des 5 P.",
+      "Le partenariat est bien l'un des 5 P.",
+      null
+     ],
+     "src": {
+      "t": "Nations Unies – Questions fréquentes, Sommet sur le développement durable (2015)",
+      "u": "https://www.un.org/sustainabledevelopment/fr/wp-content/uploads/sites/4/2015/08/FAQs_Sustainable_Development_Summit-French.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe16-05",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Quelle promesse le Programme de développement durable à l'horizon 2030 formule-t-il dès son préambule ?",
+     "o": [
+      "Doubler l'aide publique au développement",
+      "Ne laisser personne de côté",
+      "Supprimer toute dette des pays pauvres",
+      "Atteindre la croissance zéro"
+     ],
+     "a": 1,
+     "e": "Le texte adopté en 2015 déclare : « Nous promettons de ne laisser personne de côté dans cette formidable quête collective ». C'est le fil rouge des 17 ODD.",
+     "ed": [
+      "Le préambule ne promet pas de doubler l'aide ; ce chiffre est inventé.",
+      null,
+      "L'annulation générale des dettes n'est pas la promesse centrale du texte.",
+      "Les ODD visent une croissance soutenable, pas la croissance zéro."
+     ],
+     "src": {
+      "t": "Nations Unies – Transformer notre monde : le Programme de développement durable à l'horizon 2030 (texte)",
+      "u": "https://financing.desa.un.org/sites/default/files/2020-03/N1526987.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe16-06",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Dans le modèle de Harrod-Domar, un pays épargne et investit 12 % de son PIB ; son ICOR (coefficient marginal de capital) vaut 3. Quel taux de croissance obtient-il ?",
+     "o": [
+      "36 %",
+      "9 %",
+      "15 %",
+      "4 %"
+     ],
+     "a": 3,
+     "e": "Croissance = taux d'épargne ÷ ICOR = 12 ÷ 3 = 4 %. C'est l'exemple donné par le cours de Middlebury College ; retenez « g = s ÷ ICOR ».",
+     "ed": [
+      "36 résulte d'une multiplication (12 × 3) ; il faut diviser.",
+      "9 résulte d'une soustraction (12 − 3), qui n'a pas de sens ici.",
+      "15 résulte d'une addition (12 + 3) ; la formule est une division.",
+      null
+     ],
+     "src": {
+      "t": "Middlebury College, Economics 428 – Harrod-Domar Model",
+      "u": "https://sites.middlebury.edu/econ0428/?p=334"
+     },
+     "verif": "calcul",
+     "calc": "12/3"
+    },
+    {
+     "id": "n20261219-pe16-07",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Un pays investit 30 % de son PIB avec un ICOR de 5. Selon Harrod-Domar, quelle croissance peut-il attendre ?",
+     "o": [
+      "6 %",
+      "150 %",
+      "25 %",
+      "35 %"
+     ],
+     "a": 0,
+     "e": "Croissance = investissement ÷ ICOR = 30 ÷ 5 = 6 %. Un ICOR élevé (investissement peu efficace) réduit la croissance obtenue pour un même effort.",
+     "ed": [
+      null,
+      "150 vient de 30 × 5 : on a multiplié au lieu de diviser.",
+      "25 vient de 30 − 5 : la formule n'est pas une soustraction.",
+      "35 vient de 30 + 5 : la formule n'est pas une addition."
+     ],
+     "verif": "calcul",
+     "calc": "30/5"
+    },
+    {
+     "id": "n20261219-pe16-08",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Avec un ICOR de 4, quel taux d'investissement faut-il pour atteindre 7,2 % de croissance, l'objectif moyen du PND 2026-2030 ?",
+     "o": [
+      "1,8 % du PIB",
+      "28,8 % du PIB",
+      "11,2 % du PIB",
+      "3,2 % du PIB"
+     ],
+     "a": 1,
+     "e": "On inverse g = s ÷ ICOR : s = g × ICOR = 7,2 × 4 = 28,8 % du PIB. C'est un calcul d'école qui montre pourquoi le plan prévoit de hausser fortement l'investissement.",
+     "ed": [
+      "1,8 vient de 7,2 ÷ 4 : on a divisé au lieu de multiplier.",
+      null,
+      "11,2 vient de 7,2 + 4 : la formule inversée est une multiplication.",
+      "3,2 vient de 7,2 − 4, sans fondement dans la formule."
+     ],
+     "verif": "calcul",
+     "calc": "7.2*4"
+    },
+    {
+     "id": "n20261219-pe16-09",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Le PIB croît de 7 % et la population de 2,5 %. Quelle est, approximativement, la croissance du PIB par habitant ?",
+     "o": [
+      "9,5 %",
+      "2,8 %",
+      "4,5 %",
+      "17,5 %"
+     ],
+     "a": 2,
+     "e": "Le cours de Middlebury rappelle que la croissance par habitant est à peu près la croissance du PIB moins celle de la population : 7 − 2,5 = 4,5 %.",
+     "ed": [
+      "9,5 additionne les deux taux, alors que la croissance démographique se retranche.",
+      "2,8 vient de 7 ÷ 2,5, une division sans signification ici.",
+      null,
+      "17,5 vient de 7 × 2,5, une multiplication sans signification ici."
+     ],
+     "src": {
+      "t": "Middlebury College, Economics 428 – Harrod-Domar Model",
+      "u": "https://sites.middlebury.edu/econ0428/?p=334"
+     },
+     "verif": "calcul",
+     "calc": "7-2.5"
+    },
+    {
+     "id": "n20261219-pe16-10",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Selon la note de synthèse du PND 2021-2025, le PIB par habitant est passé de 1 220 dollars en 2011 à 2 286,8 dollars en 2020. De combien a-t-il augmenté ?",
+     "o": [
+      "3 506,8 dollars",
+      "1 066,8 dollars",
+      "1 874 dollars",
+      "866,8 dollars"
+     ],
+     "a": 1,
+     "e": "Augmentation = 2 286,8 − 1 220 = 1 066,8 dollars, soit une hausse d'environ 87 % en neuf ans (2 286,8 ÷ 1 220 ≈ 1,87).",
+     "ed": [
+      "3 506,8 est la somme des deux valeurs, pas leur écart.",
+      null,
+      "1,874 est le rapport entre les deux valeurs, pas une hausse en dollars.",
+      "866,8 résulte d'une erreur de soustraction : l'écart exact est 1 066,8."
+     ],
+     "src": {
+      "t": "CEPICI – Note de synthèse du PND 2021-2025",
+      "u": "https://cepici.gouv.ci/public/frontend/assets/document/strategie/2.4.NotedeSyntheseduPND2021-2025_VF7.pdf"
+     },
+     "verif": "calcul",
+     "calc": "2286.8-1220"
+    },
+    {
+     "id": "n20261219-pe16-11",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "La pauvreté passe de 48,9 % (2008) à 39,4 % (2018), selon la note de synthèse du PND 2021-2025. Quelle formulation est exacte ?",
+     "o": [
+      "La pauvreté a baissé de 9,5 points de pourcentage",
+      "La pauvreté a baissé de 39,4 %",
+      "La pauvreté a baissé de 88,3 points",
+      "La pauvreté a baissé de 48,9 points"
+     ],
+     "a": 0,
+     "e": "48,9 − 39,4 = 9,5 points de pourcentage. En valeur relative, cela fait environ 19 % de baisse : ne confondez jamais points et pourcentage.",
+     "ed": [
+      null,
+      "39,4 % est le niveau atteint en 2018, pas l'ampleur de la baisse.",
+      "88,3 est la somme des deux taux, qui n'a aucun sens ici.",
+      "48,9 est le niveau de départ, pas la variation."
+     ],
+     "src": {
+      "t": "CEPICI – Note de synthèse du PND 2021-2025",
+      "u": "https://cepici.gouv.ci/public/frontend/assets/document/strategie/2.4.NotedeSyntheseduPND2021-2025_VF7.pdf"
+     },
+     "verif": "calcul",
+     "calc": "48.9-39.4"
+    },
+    {
+     "id": "n20261219-pe16-12",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Quelle part du coût du PND 2026-2030 doit être financée par le secteur public ?",
+     "o": [
+      "70,2 %",
+      "50 %",
+      "29,8 %",
+      "7,2 %"
+     ],
+     "a": 2,
+     "e": "Le PND 2026-2030 est financé à 70,2 % par le secteur privé et à 29,8 % par le secteur public (Fraternité Matin, février 2026). Les deux parts font 100 %.",
+     "ed": [
+      "70,2 % est la part attendue du secteur privé, pas du public.",
+      "Le partage n'est pas égal : le privé porte plus des deux tiers.",
+      null,
+      "7,2 % est l'objectif de croissance, pas une part du financement."
+     ],
+     "src": {
+      "t": "Fraternité Matin (4 févr. 2026) – Les grandes orientations du PND 2026-2030",
+      "u": "https://www.fratmat.info/article/2639817/economie/developpement-de-la-cote-divoire-les-grandes-orientations-du-pnd-2026-2030"
+     }
+    },
+    {
+     "id": "n20261219-pe16-13",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Le PND 2026-2030 prévoit de porter le taux d'investissement de 25,4 % du PIB en 2026 à 34,5 % en 2030. De combien de points augmente-t-il ?",
+     "o": [
+      "59,9 points",
+      "9,1 points",
+      "35,8 points",
+      "1,4 point"
+     ],
+     "a": 1,
+     "e": "34,5 − 25,4 = 9,1 points de PIB. C'est cet effort d'investissement qui, selon le raisonnement de Harrod-Domar, doit porter la croissance vers 7,2 %.",
+     "ed": [
+      "59,9 est la somme des deux taux, pas leur écart.",
+      null,
+      "35,8 résulte d'une erreur de calcul sans lien avec les données.",
+      "1,4 est le rapport approximatif 34,5 ÷ 25,4, pas une variation en points."
+     ],
+     "src": {
+      "t": "Fraternité Matin (4 févr. 2026) – Les grandes orientations du PND 2026-2030",
+      "u": "https://www.fratmat.info/article/2639817/economie/developpement-de-la-cote-divoire-les-grandes-orientations-du-pnd-2026-2030"
+     },
+     "verif": "calcul",
+     "calc": "34.5-25.4"
+    },
+    {
+     "id": "n20261219-pe16-14",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Quel taux de croissance moyen le PND 2021-2025 projetait-il, contre 5,9 % réalisés sur 2016-2020 ?",
+     "o": [
+      "7,65 %",
+      "5,9 %",
+      "10 %",
+      "3,5 %"
+     ],
+     "a": 0,
+     "e": "Koaci (2 décembre 2021) indique que le PND 2021-2025 projetait une croissance moyenne de 7,65 % sur 2021-2025, contre 5,9 % sur 2016-2020.",
+     "ed": [
+      null,
+      "5,9 % est le rythme de la période précédente (2016-2020), pas l'objectif du plan.",
+      "Le plan ne visait pas 10 % ; ce chiffre est inventé.",
+      "3,5 % est bien inférieur à l'objectif annoncé de 7,65 %."
+     ],
+     "src": {
+      "t": "Koaci (2 déc. 2021) – Le PND 2021-2025 projette une croissance moyenne de 7,65 %",
+      "u": "https://www.koaci.com/index.php/article/2021/12/02/cote-divoire/economie/cote-divoire-le-pnd-2021-2025-projette-une-croissance-economique-moyenne-de-765-contre-59-sur-la-periode-2016-2020_155882.html"
+     }
+    },
+    {
+     "id": "n20261219-pe16-15",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Quelle ambition le PND 2026-2030 fixe-t-il à la Côte d'Ivoire pour 2030 ?",
+     "o": [
+      "Sortir du groupe des pays les moins avancés",
+      "Rejoindre le groupe des pays à revenu intermédiaire de la tranche supérieure",
+      "Devenir un pays à revenu élevé",
+      "Adhérer à l'OCDE"
+     ],
+     "a": 1,
+     "e": "Selon Fraternité Matin, le plan vise à intégrer le groupe des pays à revenu intermédiaire de la tranche supérieure à l'horizon 2030.",
+     "ed": [
+      "L'objectif affiché n'est pas la sortie des PMA mais l'accès à la tranche supérieure des revenus intermédiaires.",
+      null,
+      "Le revenu élevé n'est pas l'objectif 2030 du plan.",
+      "L'adhésion à l'OCDE ne figure pas parmi les objectifs annoncés du PND."
+     ],
+     "src": {
+      "t": "Fraternité Matin (4 févr. 2026) – Les grandes orientations du PND 2026-2030",
+      "u": "https://www.fratmat.info/article/2639817/economie/developpement-de-la-cote-divoire-les-grandes-orientations-du-pnd-2026-2030"
+     }
+    },
+    {
+     "id": "n20261219-pe16-16",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Combien de piliers stratégiques structurent le PND 2026-2030 ?",
+     "o": [
+      "Quatre",
+      "Dix-sept",
+      "Six",
+      "Huit"
+     ],
+     "a": 2,
+     "e": "Le plan repose sur six piliers : sécurité, agriculture, investissement privé, capital humain, infrastructures stratégiques et bonne gouvernance (Économie ivoirienne).",
+     "ed": [
+      "Quatre est trop peu : le plan compte six piliers.",
+      "Dix-sept est le nombre d'ODD, pas de piliers du PND.",
+      null,
+      "Huit est le nombre d'OMD, pas de piliers du PND."
+     ],
+     "src": {
+      "t": "Économie ivoirienne – PND 2026-2030 : la Côte d'Ivoire ambitionne de mobiliser plus de 114 000 milliards FCFA",
+      "u": "https://economie-ivoirienne.ci/index.php/actualites/pnd-2026-2030-la-cote-divoire-ambitionne-mobiliser-plus-de-114-000-milliards-fcfa-pour"
+     }
+    },
+    {
+     "id": "n20261219-pe16-17",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "À la veille de la conférence de Séville (juin 2025), à combien l'ONU estimait-elle le déficit annuel de financement du développement mondial ?",
+     "o": [
+      "4 000 milliards de dollars",
+      "40 milliards de dollars",
+      "400 millions de dollars",
+      "114 838 milliards de dollars"
+     ],
+     "a": 0,
+     "e": "ONU Info (28 juin 2025) indique un déficit estimé à 4 000 milliards de dollars par an : c'est l'enjeu central de la 4e conférence sur le financement du développement.",
+     "ed": [
+      null,
+      "40 milliards est cent fois trop faible.",
+      "400 millions est sans rapport avec l'ordre de grandeur annoncé.",
+      "114 838 milliards (de FCFA) est le coût du PND ivoirien, pas le déficit mondial."
+     ],
+     "src": {
+      "t": "ONU Info (28 juin 2025) – Séville : un futur accord sur le financement du développement, sans les États-Unis",
+      "u": "https://news.un.org/fr/story/2025/06/1156881"
+     }
+    },
+    {
+     "id": "n20261219-pe16-18",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Quel nom porte le document adopté à la 4e conférence internationale sur le financement du développement (2025) ?",
+     "o": [
+      "Le Consensus de Monterrey",
+      "La Déclaration de Doha",
+      "Le Programme d'action d'Addis-Abeba",
+      "L'Engagement de Séville"
+     ],
+     "a": 3,
+     "e": "ONU Info (3 juillet 2025) présente l'Engagement de Séville comme le document final de la 4e conférence. Les trois autres sont ceux de 2002, 2008 et 2015 (« M-D-A-S »).",
+     "ed": [
+      "Le Consensus de Monterrey date de la conférence de 2002.",
+      "La Déclaration de Doha date de la conférence de suivi de 2008.",
+      "Le Programme d'action d'Addis-Abeba date de 2015.",
+      null
+     ],
+     "src": {
+      "t": "ONU Info (3 juil. 2025) – Clôture de la 4e Conférence sur le financement du développement à Séville",
+      "u": "https://news.un.org/fr/story/2025/07/1157056"
+     }
+    },
+    {
+     "id": "n20261219-pe16-19",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Selon ONU Info, à quoi le futur accord de Séville engage-t-il notamment les États ?",
+     "o": [
+      "À supprimer tout impôt sur les sociétés",
+      "À améliorer leur ratio recettes fiscales/PIB et renforcer la soutenabilité de leur dette",
+      "À créer une monnaie mondiale unique",
+      "À renoncer à tout emprunt extérieur"
+     ],
+     "a": 1,
+     "e": "L'accord engage les États à améliorer leur ratio recettes fiscales/PIB et à renforcer la soutenabilité de leurs dettes publiques : mobiliser l'impôt national et maîtriser la dette.",
+     "ed": [
+      "C'est l'inverse : l'accord insiste sur la hausse des recettes fiscales.",
+      null,
+      "Aucune monnaie mondiale n'est prévue par l'accord.",
+      "L'accord vise la soutenabilité de la dette, pas l'interdiction d'emprunter."
+     ],
+     "src": {
+      "t": "ONU Info (28 juin 2025) – Séville : un futur accord sur le financement du développement, sans les États-Unis",
+      "u": "https://news.un.org/fr/story/2025/06/1156881"
+     }
+    },
+    {
+     "id": "n20261219-pe16-20",
+     "m": "pes",
+     "tag": "niv-pe16",
+     "q": "Un candidat écrit : « Le PND 2026-2030 sera financé aux trois quarts par le budget de l'État. » Quelle est l'erreur ?",
+     "o": [
+      "Aucune : l'État finance 70,2 % du plan",
+      "Le plan est financé entièrement par l'aide extérieure",
+      "L'erreur porte sur la durée : le plan couvre dix ans",
+      "70,2 % viennent du secteur privé ; le public n'en porte que 29,8 %"
+     ],
+     "a": 3,
+     "e": "Économie ivoirienne précise le partage : 70,2 % de financement privé, 29,8 % public. Confondre coût du plan et budget de l'État est le piège classique.",
+     "ed": [
+      "C'est faux : 70,2 % est la part du privé, pas de l'État.",
+      "Le financement repose surtout sur le privé, pas sur la seule aide extérieure.",
+      "Le plan couvre 2026-2030, soit cinq ans ; et ce n'est pas l'erreur de la phrase.",
+      null
+     ],
+     "src": {
+      "t": "Économie ivoirienne – PND 2026-2030 : la Côte d'Ivoire ambitionne de mobiliser plus de 114 000 milliards FCFA",
+      "u": "https://economie-ivoirienne.ci/index.php/actualites/pnd-2026-2030-la-cote-divoire-ambitionne-mobiliser-plus-de-114-000-milliards-fcfa-pour"
+     }
+    },
+    {
+     "id": "n20261219-pe17-01",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Comment Schumpeter désigne-t-il l'acteur fondamental de la croissance économique ?",
+     "o": [
+      "Le rentier",
+      "Le planificateur",
+      "L'entrepreneur innovateur",
+      "Le consommateur"
+     ],
+     "a": 2,
+     "e": "Faciléco rappelle que, pour Schumpeter, l'« entrepreneur innovateur », qui aime le risque et recherche un monopole temporaire, est l'acteur fondamental de la croissance.",
+     "ed": [
+      "Le rentier vit d'un revenu acquis ; il n'innove pas.",
+      "Schumpeter met au centre l'entrepreneur, pas l'État planificateur.",
+      null,
+      "Le consommateur profite des innovations mais n'en est pas le moteur chez Schumpeter."
+     ],
+     "src": {
+      "t": "Ministère de l'Économie, Faciléco – Joseph Schumpeter",
+      "u": "https://www.economie.gouv.fr/facileco/joseph-schumpeter"
+     }
+    },
+    {
+     "id": "n20261219-pe17-02",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Selon la présentation de Faciléco, comment le nouveau apparaît-il dans la destruction créatrice ?",
+     "o": [
+      "Il sort de l'ancien en le perfectionnant lentement",
+      "Il naît à côté de l'ancien et lui fait concurrence",
+      "Il est imposé par l'État",
+      "Il remplace l'ancien sans aucune perte d'emplois"
+     ],
+     "a": 1,
+     "e": "Schumpeter écrit que le nouveau ne sort pas de l'ancien, mais à côté de l'ancien, et lui fait concurrence jusqu'à lui nuire : c'est la destruction créatrice.",
+     "ed": [
+      "C'est justement ce que Schumpeter récuse : le nouveau ne sort pas de l'ancien.",
+      null,
+      "Chez Schumpeter, l'innovation vient de l'entrepreneur, pas de l'État.",
+      "La destruction créatrice détruit des entreprises et des emplois, d'où son nom."
+     ],
+     "src": {
+      "t": "Ministère de l'Économie, Faciléco – Joseph Schumpeter",
+      "u": "https://www.economie.gouv.fr/facileco/joseph-schumpeter"
+     }
+    },
+    {
+     "id": "n20261219-pe17-03",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Laquelle de ces catégories ne figure PAS parmi les formes d'innovation que Faciléco attribue à Schumpeter ?",
+     "o": [
+      "L'innovation de produits",
+      "L'innovation de procédés",
+      "L'innovation de débouchés",
+      "L'innovation de subventions"
+     ],
+     "a": 3,
+     "e": "Faciléco cite des innovations de produits, de procédés, de modes de production, de débouchés et de matières premières. Les « subventions » n'en font pas partie.",
+     "ed": [
+      "Les produits nouveaux sont bien une forme d'innovation chez Schumpeter.",
+      "Les procédés nouveaux sont bien une forme d'innovation.",
+      "Les débouchés nouveaux (nouveaux marchés) sont bien une forme d'innovation.",
+      null
+     ],
+     "src": {
+      "t": "Ministère de l'Économie, Faciléco – Joseph Schumpeter",
+      "u": "https://www.economie.gouv.fr/facileco/joseph-schumpeter"
+     }
+    },
+    {
+     "id": "n20261219-pe17-04",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Quelles réponses publiques la recension du FMI (2021) retient-elle du livre d'Aghion, Antonin et Bunel sur la destruction créatrice ?",
+     "o": [
+      "Interdire les innovations qui détruisent des emplois",
+      "Protéger les brevets, assurer les perdants et mener des politiques actives du marché du travail",
+      "Nationaliser les entreprises innovantes",
+      "Fermer les frontières aux technologies étrangères"
+     ],
+     "a": 1,
+     "e": "La recension de Finances et Développement retient trois pistes : protéger les brevets, assurer les perdants et mener des politiques « actives » du marché du travail.",
+     "ed": [
+      "Les auteurs veulent accompagner la destruction créatrice, pas l'interdire.",
+      null,
+      "La nationalisation n'est pas une recommandation du livre selon la recension.",
+      "Le protectionnisme technologique n'est pas évoqué comme réponse."
+     ],
+     "src": {
+      "t": "FMI, Finances et Développement (mars 2021) – Recension de « Le Pouvoir de la destruction créatrice »",
+      "u": "https://imf.org/fr/Publications/fandd/issues/2021/03/book-review-power-of-creative-destruction-aghion-antonin-bunel"
+     }
+    },
+    {
+     "id": "n20261219-pe17-05",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Selon la note n° 26 du Conseil d'analyse économique (2015), quand une activité présente-t-elle des effets de réseau ?",
+     "o": [
+      "Quand son prix baisse avec le temps",
+      "Quand elle utilise Internet",
+      "Quand la valeur de son produit ou service croît avec le nombre de ses utilisateurs",
+      "Quand elle emploie beaucoup de salariés"
+     ],
+     "a": 2,
+     "e": "Le CAE définit l'effet de réseau ainsi : la valeur (ou l'utilité) du produit ou du service croît avec le nombre de ses utilisateurs.",
+     "ed": [
+      "La baisse de prix dans le temps n'est pas la définition de l'effet de réseau.",
+      "Utiliser Internet ne suffit pas : c'est la valeur liée au nombre d'utilisateurs qui compte.",
+      null,
+      "Le nombre de salariés n'a pas de rapport avec l'effet de réseau."
+     ],
+     "src": {
+      "t": "Conseil d'analyse économique, note n° 26 (oct. 2015) – Économie numérique",
+      "u": "https://cae-eco.fr/static/pdf/cae-note026.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe17-06",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Des clients adoptent un service de paiement mobile parce que beaucoup de commerçants l'acceptent, et inversement. De quoi s'agit-il ?",
+     "o": [
+      "D'un effet de réseau indirect, propre à un marché biface",
+      "D'un effet de réseau direct entre utilisateurs du même type",
+      "D'économies d'échelle dans la production",
+      "D'une destruction créatrice"
+     ],
+     "a": 0,
+     "e": "Le CAE explique que les effets indirects apparaissent quand plusieurs catégories d'utilisateurs interagissent via une plateforme (marché biface) : ici clients et commerçants.",
+     "ed": [
+      null,
+      "L'effet direct relie des utilisateurs du même type ; ici, ce sont deux catégories différentes.",
+      "Les économies d'échelle concernent le coût de production, pas l'utilité liée aux autres utilisateurs.",
+      "La destruction créatrice décrit le remplacement de l'ancien par le nouveau, pas ce mécanisme."
+     ],
+     "src": {
+      "t": "Conseil d'analyse économique, note n° 26 (oct. 2015) – Économie numérique",
+      "u": "https://cae-eco.fr/static/pdf/cae-note026.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe17-07",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Lors du séminaire de la DG Trésor du 22 juin 2016, quel phénomène a été associé aux effets de réseau des plateformes ?",
+     "o": [
+      "La baisse automatique des prix",
+      "Des effets de spirale de type « winner takes all »",
+      "La disparition des données",
+      "La gratuité obligatoire"
+     ],
+     "a": 1,
+     "e": "Selon le compte rendu, les effets de réseau engendrent des effets de spirale (« winner takes all ») : le plus gros attire toujours plus d'utilisateurs.",
+     "ed": [
+      "Le séminaire ne décrit pas une baisse automatique des prix.",
+      null,
+      "Les données y sont au contraire jugées très importantes.",
+      "La gratuité n'est pas présentée comme une conséquence obligatoire."
+     ],
+     "src": {
+      "t": "DG Trésor – Séminaire du 22 juin 2016 : la concurrence des plateformes du numérique",
+      "u": "https://www.tresor.economie.gouv.fr/Articles/8c0a9f11-ebc9-4b37-bae7-32b4c96f97c5/files/3002865e-82f9-404d-bd7d-25847de2eaff"
+     }
+    },
+    {
+     "id": "n20261219-pe17-08",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Au 30 juin 2025, d'après l'ARTCI, combien de comptes de mobile money MTN et Moov réunissaient-ils (7 990 791 et 2 314 128) ?",
+     "o": [
+      "5 676 663",
+      "16 216 656",
+      "10 304 919",
+      "26 521 575"
+     ],
+     "a": 2,
+     "e": "7 990 791 + 2 314 128 = 10 304 919 comptes. Avec les 16 216 656 d'Orange Money, on retrouve le total de 26 521 575 rapporté par Koaci.",
+     "ed": [
+      "5 676 663 est la différence entre les deux nombres, pas leur somme.",
+      "16 216 656 est le nombre de comptes d'Orange Money seul.",
+      null,
+      "26 521 575 est le total des trois opérateurs, Orange compris."
+     ],
+     "src": {
+      "t": "Koaci (11 sept. 2025) – Téléphonie mobile : 59 942 676 abonnés au 30 juin 2025 (données ARTCI)",
+      "u": "https://www.koaci.com/article/2025/09/11/cote-divoire/societe/cote-divoire-telephonie-mobile-59942676-dabonnes-au-30-juin-2025-et-un-chiffre-daffaires-de-plus-de-257-milliards-ht_190072.html"
+     },
+     "verif": "calcul",
+     "calc": "7990791+2314128"
+    },
+    {
+     "id": "n20261219-pe17-09",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Quel indicateur de la BCEAO mesure la part des adultes ayant un compte dans les banques, les services postaux, les caisses nationales d'épargne et le Trésor ?",
+     "o": [
+      "Le taux global d'utilisation des services financiers (TGUSF)",
+      "Le taux de bancarisation élargi (TBE)",
+      "Le taux d'activité des comptes",
+      "Le taux de bancarisation strict (TBS)"
+     ],
+     "a": 3,
+     "e": "Le rapport 2024 de la BCEAO définit ainsi le TBS. Le TBE y ajoute la microfinance, et le TGUSF ajoute encore la monnaie électronique (« 25 – 47 – 74 »).",
+     "ed": [
+      "Le TGUSF inclut aussi la microfinance et la monnaie électronique.",
+      "Le TBE ajoute les comptes de microfinance au TBS.",
+      "Le taux d'activité concerne l'usage des comptes de monnaie électronique, pas la bancarisation.",
+      null
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur la situation de l'inclusion financière dans l'UEMOA en 2024",
+      "u": "https://www.bceao.int/fr/publications/rapport-annuel-sur-la-situation-de-linclusion-financiere-dans-luemoa-2024"
+     }
+    },
+    {
+     "id": "n20261219-pe17-10",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Qu'ajoute le TGUSF (taux d'inclusion financière) au taux de bancarisation élargi ?",
+     "o": [
+      "Les comptes ouverts à l'étranger",
+      "L'utilisation des services de monnaie électronique",
+      "Les crédits informels entre particuliers",
+      "Les comptes des entreprises"
+     ],
+     "a": 1,
+     "e": "Selon la BCEAO, le TGUSF prend en compte, outre le TBE, le niveau d'utilisation des services de monnaie électronique.",
+     "ed": [
+      "Les comptes à l'étranger ne sont pas l'ajout défini par la BCEAO.",
+      null,
+      "Le crédit informel (tontines entre particuliers) n'est pas compté dans cet indicateur.",
+      "L'indicateur porte sur les adultes, pas sur les comptes des entreprises."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur la situation de l'inclusion financière dans l'UEMOA en 2024",
+      "u": "https://www.bceao.int/fr/publications/rapport-annuel-sur-la-situation-de-linclusion-financiere-dans-luemoa-2024"
+     }
+    },
+    {
+     "id": "n20261219-pe17-11",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Quel était le taux d'inclusion financière (TGUSF) de l'UEMOA en 2024 ?",
+     "o": [
+      "25,2 %",
+      "47,4 %",
+      "73,6 %",
+      "88,7 %"
+     ],
+     "a": 2,
+     "e": "La BCEAO indique un TGUSF de 73,6 % en 2024, contre 72,3 % en 2023. Repère : « 25 – 47 – 74 » pour TBS, TBE et TGUSF.",
+     "ed": [
+      "25,2 % est le taux de bancarisation strict (TBS) de 2024.",
+      "47,4 % est le taux de bancarisation élargi (TBE) de 2024.",
+      null,
+      "88,7 % est le taux de la Côte d'Ivoire en 2025 selon la presse, pas celui de l'Union en 2024."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur la situation de l'inclusion financière dans l'UEMOA en 2024",
+      "u": "https://www.bceao.int/fr/publications/rapport-annuel-sur-la-situation-de-linclusion-financiere-dans-luemoa-2024"
+     }
+    },
+    {
+     "id": "n20261219-pe17-12",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "En 2024, le TBE de l'UEMOA était de 47,4 % et son TGUSF de 73,6 %. Quel est l'écart entre les deux ?",
+     "o": [
+      "121 points",
+      "26,2 points",
+      "1,55 point",
+      "47,4 points"
+     ],
+     "a": 1,
+     "e": "73,6 − 47,4 = 26,2 points : c'est l'ordre de grandeur de ce qu'ajoute l'utilisation de la monnaie électronique à l'inclusion financière.",
+     "ed": [
+      "121 est la somme des deux taux, pas leur écart.",
+      null,
+      "1,55 est le rapport approximatif entre les deux taux, pas un écart en points.",
+      "47,4 est le TBE lui-même, pas l'écart."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur la situation de l'inclusion financière dans l'UEMOA en 2024",
+      "u": "https://www.bceao.int/fr/publications/rapport-annuel-sur-la-situation-de-linclusion-financiere-dans-luemoa-2024"
+     },
+     "verif": "calcul",
+     "calc": "73.6-47.4"
+    },
+    {
+     "id": "n20261219-pe17-13",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Un candidat écrit : « Trois adultes de l'UEMOA sur quatre ont un compte bancaire (2024). » Pourquoi est-ce faux ?",
+     "o": [
+      "Parce que le chiffre exact est de 100 %",
+      "Parce que les comptes bancaires ont disparu",
+      "Parce que 73,6 % inclut la microfinance et la monnaie électronique ; le TBS n'est que de 25,2 %",
+      "Parce que l'UEMOA ne publie aucun indicateur"
+     ],
+     "a": 2,
+     "e": "Le taux de 73,6 % est le TGUSF. Le compte bancaire au sens strict (TBS) ne concerne que 25,2 % des adultes en 2024, soit environ un sur quatre.",
+     "ed": [
+      "Aucun indicateur de la BCEAO n'atteint 100 %.",
+      "Les comptes bancaires existent toujours : le TBS est de 25,2 %.",
+      null,
+      "La BCEAO publie au contraire un rapport annuel sur l'inclusion financière."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur la situation de l'inclusion financière dans l'UEMOA en 2024",
+      "u": "https://www.bceao.int/fr/publications/rapport-annuel-sur-la-situation-de-linclusion-financiere-dans-luemoa-2024"
+     }
+    },
+    {
+     "id": "n20261219-pe17-14",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Quel était le taux de bancarisation strict (TBS) de l'UEMOA en 2024 ?",
+     "o": [
+      "25,2 %",
+      "73,6 %",
+      "57,2 %",
+      "30,9 %"
+     ],
+     "a": 0,
+     "e": "La BCEAO indique que le TBS est passé de 25,6 % en 2023 à 25,2 % en 2024 : environ un adulte sur quatre a un compte au sens strict.",
+     "ed": [
+      null,
+      "73,6 % est le taux d'inclusion financière (TGUSF).",
+      "57,2 % est la contribution de la monnaie électronique au taux d'inclusion.",
+      "30,9 % est le taux d'activité des comptes de monnaie électronique."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur la situation de l'inclusion financière dans l'UEMOA en 2024",
+      "u": "https://www.bceao.int/fr/publications/rapport-annuel-sur-la-situation-de-linclusion-financiere-dans-luemoa-2024"
+     }
+    },
+    {
+     "id": "n20261219-pe17-15",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Quand Orange a-t-il annoncé le lancement commercial d'Orange Money en Côte d'Ivoire ?",
+     "o": [
+      "En décembre 2008",
+      "En janvier 2000",
+      "En juin 2015",
+      "En septembre 2025"
+     ],
+     "a": 0,
+     "e": "Le communiqué du 4 décembre 2008 annonce « aujourd'hui » le lancement commercial d'Orange Money en Côte d'Ivoire, premier pays du groupe à en bénéficier.",
+     "ed": [
+      null,
+      "En 2000, le service n'existait pas ; il est lancé en 2008.",
+      "En 2015, Orange lance le service « Bank to Wallet », pas Orange Money.",
+      "Septembre 2025 renvoie au lancement du système de paiement instantané rapporté par la presse."
+     ],
+     "src": {
+      "t": "BNP Paribas (4 déc. 2008) – Orange lance, avec BNP Paribas, Orange Money en Côte d'Ivoire",
+      "u": "https://group.bnpparibas/communique-de-presse/orange-lance-partenariat-bnp-paribas-orange-money-cote-ivoire-premier-service-paiement-transfert-argent-telephone-mobile-afrique-ouest"
+     }
+    },
+    {
+     "id": "n20261219-pe17-16",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Dans le dispositif Orange Money lancé en Côte d'Ivoire en 2008, quel était le rôle de la BICICI, filiale de BNP Paribas ?",
+     "o": [
+      "Fournir le réseau téléphonique",
+      "Émettre et garantir la monnaie électronique",
+      "Fixer le taux directeur",
+      "Contrôler les opérateurs de télécommunications"
+     ],
+     "a": 1,
+     "e": "Selon le communiqué de BNP Paribas, la BICICI était chargée de l'émission et de la garantie de la monnaie électronique ; Orange fournissait la plateforme et le marketing.",
+     "ed": [
+      "Le réseau et la plateforme relevaient d'Orange, pas de la banque.",
+      null,
+      "Le taux directeur est fixé par la BCEAO, pas par une banque commerciale.",
+      "Le contrôle des télécommunications n'était pas le rôle de la BICICI dans ce dispositif."
+     ],
+     "src": {
+      "t": "BNP Paribas (4 déc. 2008) – Orange lance, avec BNP Paribas, Orange Money en Côte d'Ivoire",
+      "u": "https://group.bnpparibas/communique-de-presse/orange-lance-partenariat-bnp-paribas-orange-money-cote-ivoire-premier-service-paiement-transfert-argent-telephone-mobile-afrique-ouest"
+     }
+    },
+    {
+     "id": "n20261219-pe17-17",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Combien de comptes de monnaie électronique étaient ouverts dans l'UEMOA en 2024, selon la BCEAO ?",
+     "o": [
+      "26,5 millions",
+      "76,9 millions",
+      "99 millions",
+      "248 millions"
+     ],
+     "a": 3,
+     "e": "Le rapport 2024 de la BCEAO sur les services financiers numériques recense 248 millions de comptes ouverts, contre 209 millions en 2023.",
+     "ed": [
+      "26,5 millions est le nombre de comptes de mobile money en Côte d'Ivoire selon l'ARTCI (juin 2025).",
+      "76,9 millions est le nombre de comptes actifs, pas de comptes ouverts.",
+      "99 millions est le nombre de comptes ouverts en Côte d'Ivoire seule.",
+      null
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur les services financiers numériques dans l'UEMOA, 2024 (janv. 2026)",
+      "u": "https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe17-18",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "En 2024, quel était le taux d'activité des comptes de monnaie électronique dans l'UEMOA ?",
+     "o": [
+      "30,9 %",
+      "73,6 %",
+      "100 %",
+      "40,07 %"
+     ],
+     "a": 0,
+     "e": "La BCEAO indique 76,9 millions de comptes actifs sur 248 millions, soit un taux d'activité de 30,9 % : moins d'un compte sur trois sert chaque trimestre.",
+     "ed": [
+      null,
+      "73,6 % est le taux d'inclusion financière, pas le taux d'activité.",
+      "Beaucoup de comptes ouverts sont inactifs : le taux est loin de 100 %.",
+      "40,07 % est la part de la Côte d'Ivoire dans les comptes ouverts de l'Union."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur les services financiers numériques dans l'UEMOA, 2024 (janv. 2026)",
+      "u": "https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf"
+     }
+    },
+    {
+     "id": "n20261219-pe17-19",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Le nombre de comptes de monnaie électronique de l'UEMOA passe de 209 millions (2023) à 248 millions (2024). De combien de millions augmente-t-il ?",
+     "o": [
+      "457 millions",
+      "39 millions",
+      "19 millions",
+      "248 millions"
+     ],
+     "a": 1,
+     "e": "248 − 209 = 39 millions de comptes en plus, soit une progression d'environ 19 % (39 ÷ 209), comme l'indique la BCEAO.",
+     "ed": [
+      "457 est la somme des deux nombres, pas l'augmentation.",
+      null,
+      "19 est le taux de progression en pourcentage, pas l'augmentation en millions.",
+      "248 millions est le niveau atteint, pas la hausse."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur les services financiers numériques dans l'UEMOA, 2024 (janv. 2026)",
+      "u": "https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf"
+     },
+     "verif": "calcul",
+     "calc": "248-209"
+    },
+    {
+     "id": "n20261219-pe17-20",
+     "m": "pes",
+     "tag": "niv-pe17",
+     "q": "Quelle part des comptes de monnaie électronique ouverts dans l'UEMOA la Côte d'Ivoire détenait-elle en 2024 ?",
+     "o": [
+      "10 %",
+      "25,2 %",
+      "40,07 %",
+      "88,7 %"
+     ],
+     "a": 2,
+     "e": "Avec 99 millions de comptes ouverts, la Côte d'Ivoire représente 40,07 % des comptes de l'Union selon le rapport 2024 de la BCEAO.",
+     "ed": [
+      "10 % sous-estime fortement le poids ivoirien.",
+      "25,2 % est le taux de bancarisation strict de l'UEMOA.",
+      null,
+      "88,7 % est le taux d'inclusion financière ivoirien de 2025 selon la presse, pas une part des comptes."
+     ],
+     "src": {
+      "t": "BCEAO – Rapport annuel sur les services financiers numériques dans l'UEMOA, 2024 (janv. 2026)",
+      "u": "https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf"
+     }
+    },
+    {
+     "id": "n20261219-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville s'est tenue, en 2002, la Conférence internationale sur le financement du développement dont est issu un « Consensus » ?",
+     "o": [
+      "Doha",
+      "Monterrey",
+      "Addis-Abeba",
+      "Séville"
+     ],
+     "a": 1,
+     "e": "La première conférence internationale sur le financement du développement s'est tenue en 2002 à Monterrey (Mexique) : elle a donné le Consensus de Monterrey.",
+     "ed": [
+      "Doha a accueilli la conférence de suivi de 2008.",
+      null,
+      "Addis-Abeba a accueilli la troisième conférence, en 2015.",
+      "Séville a accueilli la quatrième conférence, en 2025."
+     ],
+     "src": {
+      "t": "ONU DESA – Historique du financement du développement",
+      "u": "https://financing.desa.un.org/fr/about/history-financing-development"
+     }
+    },
+    {
+     "id": "n20261219-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Où s'est tenue, en 2008, la conférence de suivi chargée d'examiner la mise en œuvre du Consensus de Monterrey ?",
+     "o": [
+      "À Doha (Qatar)",
+      "À Johannesburg (Afrique du Sud)",
+      "À Rio de Janeiro (Brésil)",
+      "À Genève (Suisse)"
+     ],
+     "a": 0,
+     "e": "L'ONU DESA situe à Doha (Qatar) la conférence internationale de suivi sur le financement du développement de 2008, qui a adopté la Déclaration de Doha.",
+     "ed": [
+      null,
+      "Johannesburg n'a pas accueilli la conférence de suivi de 2008, tenue à Doha.",
+      "Rio de Janeiro n'a pas accueilli la conférence de suivi de 2008, tenue à Doha.",
+      "Genève n'a pas accueilli cette conférence de suivi."
+     ],
+     "src": {
+      "t": "ONU DESA – Historique du financement du développement",
+      "u": "https://financing.desa.un.org/fr/about/history-financing-development"
+     }
+    },
+    {
+     "id": "n20261219-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Du 30 juin au 3 juillet 2025, quelle ville a accueilli la 4e conférence internationale sur le financement du développement ?",
+     "o": [
+      "Madrid",
+      "Lisbonne",
+      "Séville",
+      "Barcelone"
+     ],
+     "a": 2,
+     "e": "ONU Info (28 juin 2025) annonce le sommet de Séville, en Espagne, du 30 juin au 3 juillet 2025 ; il a adopté l'Engagement de Séville.",
+     "ed": [
+      "Madrid est la capitale espagnole, mais la conférence s'est tenue à Séville.",
+      "Lisbonne est au Portugal et n'a pas accueilli cette conférence.",
+      null,
+      "Barcelone n'a pas accueilli cette conférence."
+     ],
+     "src": {
+      "t": "ONU Info (28 juin 2025) – Séville : un futur accord sur le financement du développement, sans les États-Unis",
+      "u": "https://news.un.org/fr/story/2025/06/1156881"
+     }
+    },
+    {
+     "id": "n20261219-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel pays a choisi de se retirer des négociations sur le document final de la conférence de Séville, en juin 2025 ?",
+     "o": [
+      "La Chine",
+      "Les États-Unis",
+      "Le Brésil",
+      "La Norvège"
+     ],
+     "a": 1,
+     "e": "Selon ONU Info (28 juin 2025), les États-Unis ont choisi de se retirer des négociations et rejeté l'appel à tripler la capacité de prêt des banques multilatérales.",
+     "ed": [
+      "La Chine n'est pas citée comme s'étant retirée.",
+      null,
+      "Le Brésil a au contraire porté des initiatives fiscales à Séville avec l'Espagne.",
+      "La Norvège faisait partie des pays facilitateurs des négociations."
+     ],
+     "src": {
+      "t": "ONU Info (28 juin 2025) – Séville : un futur accord sur le financement du développement, sans les États-Unis",
+      "u": "https://news.un.org/fr/story/2025/06/1156881"
+     }
+    },
+    {
+     "id": "n20261219-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Où et quand le traité instituant l'Union du Maghreb arabe (UMA) a-t-il été signé ?",
+     "o": [
+      "À Tunis, en 1964",
+      "À Alger, le 1er novembre 1954",
+      "À Marrakech, le 17 février 1989",
+      "À Rabat, le 25 mai 1963"
+     ],
+     "a": 2,
+     "e": "Selon l'Union africaine, le traité instituant l'UMA a été signé le 17 février 1989 à Marrakech par les chefs d'État des cinq pays.",
+     "ed": [
+      "En 1964, à Tunis, une conférence des ministres de l'Économie crée un comité consultatif, pas l'UMA.",
+      "Alger et 1954 sont sans rapport avec le traité de l'UMA, signé à Marrakech en 1989.",
+      null,
+      "Rabat et 1963 sont sans rapport avec le traité de l'UMA, signé à Marrakech en 1989."
+     ],
+     "src": {
+      "t": "Union africaine – Union du Maghreb arabe (UMA)",
+      "u": "https://www.au.int/pt/recs/uma"
+     }
+    },
+    {
+     "id": "n20261219-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon Orange (septembre 2018), dans combien de pays le service Orange Money, lancé en Côte d'Ivoire en 2008, était-il disponible ?",
+     "o": [
+      "17",
+      "5",
+      "40",
+      "54"
+     ],
+     "a": 0,
+     "e": "Le communiqué d'Orange du 27 septembre 2018 indique que le service compte 40 millions de clients et qu'il est disponible dans 17 pays.",
+     "ed": [
+      null,
+      "5 sous-estime nettement la présence du service.",
+      "40 est le nombre de clients en millions, pas le nombre de pays.",
+      "54 est le nombre approximatif de pays africains, pas la couverture d'Orange Money."
+     ],
+     "src": {
+      "t": "Orange (27 sept. 2018) – Orange Money celebrates a decade of financial innovation",
+      "u": "https://newsroom.orange.com/orange-money-celebrates-a-decade-of-financial-innovation?lang=eng"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261219pe16",
+     "niv": "pe16",
+     "m": "pes",
+     "titre": "Développement : PND 2026-2030 et ODD — planifier et financer le développement",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez expliquer à quoi sert un plan national de développement, citer les chiffres clés du PND 2026-2030 et les replacer dans la suite des plans ivoiriens depuis 2012.",
+      "= Vous saurez aussi relier croissance et investissement (raisonnement de Harrod-Domar), distinguer OMD et ODD, et situer les grandes conférences sur le financement du développement, de Monterrey à Séville.",
+      "## Ce que demande l'épreuve",
+      "Un sujet de PES sur le développement demande rarement une récitation. Il pose une question de jugement : « Un plan de développement peut-il réussir sans le secteur privé ? », « Les ODD sont-ils finançables ? ». Le correcteur attend trois choses : des notions définies (plan, investissement, financement), des chiffres ivoiriens datés et sourcés, et une discussion équilibrée. Les sigles et les dates (ODD, Addis-Abeba, Séville) reviennent aussi en culture générale.",
+      "! Piège habituel : confondre le coût total d'un plan et le budget de l'État. Le PND 2026-2030 coûte 114 838,5 milliards de FCFA, mais 70,2 % doivent venir du secteur privé.",
+      "## La méthode pas à pas (avec ses étiquettes)",
+      "- 1. [Définir] Donnez le sens précis des mots du sujet : plan, développement, financement.",
+      "- 2. [Situer] Replacez le plan dans sa suite : 2012-2015, 2016-2020, 2021-2025, 2026-2030.",
+      "- 3. [Chiffrer] Citez trois chiffres sourcés au plus par paragraphe, avec leur date.",
+      "- 4. [Expliquer le mécanisme] Montrez comment l'investissement produit la croissance, et à quelles conditions.",
+      "- 5. [Discuter] Opposez les atouts du plan (cap, coordination, signal aux investisseurs) et ses risques (prévisions optimistes, dépendance au privé, dette).",
+      "> Méthode du jour, les étiquettes de sous-buts : chaque étape d'un exemple résolu porte une étiquette entre crochets qui dit à quoi elle sert ([Repérer], [Calculer], [Interpréter]…). Margulieux et Catrambone (Learning and Instruction, 2016) ont montré que les apprenants qui recevaient ces étiquettes dans le cours et dans les exemples résolvaient mieux des problèmes nouveaux ; selon leur synthèse, Catrambone (1998) avait observé que l'avantage tenait encore une semaine plus tard et sur des problèmes différents des exemples. Une étiquette vous apprend la démarche, pas seulement la réponse. Pour réviser : cachez l'exemple, écrivez d'abord la liste des étiquettes de mémoire, puis remplissez chaque étape."
+     ],
+     "fond": [
+      "## Notion 1 : pourquoi un plan ? La suite des PND ivoiriens",
+      "Un plan national de développement est un document qui fixe, pour plusieurs années, des objectifs chiffrés, des priorités et les moyens de les financer. Fraternité Matin le présente comme le « document de référence » de l'action publique. Pourquoi en faire un ? Parce que l'État, les entreprises et les bailleurs ont besoin d'un cap commun pour coordonner leurs investissements.",
+      "Depuis 2012, la Côte d'Ivoire enchaîne les plans. Selon la note de synthèse du PND 2021-2025, le PND 2012-2015 visait « la stabilisation puis la relance de l'économie » ; le PND 2016-2020 devait consolider ces acquis et accélérer la marche vers l'émergence. Le PND 2021-2025 projetait une croissance moyenne de 7,65 %, contre 5,9 % sur 2016-2020, pour des investissements estimés à 59 000 milliards de FCFA. Le PND 2026-2030 est donc le quatrième plan de la série.",
+      "~ Exemple résolu, lire un bilan. [Repérer] La note de synthèse indique un PIB par habitant de 1 220 dollars en 2011 et de 2 286,8 dollars en 2020. [Calculer] 2 286,8 − 1 220 = 1 066,8 dollars de plus ; 2 286,8 ÷ 1 220 ≈ 1,87, soit une hausse d'environ 87 %. [Interpréter] En neuf ans, le revenu moyen a presque doublé : c'est l'argument central des défenseurs de la planification depuis 2012.",
+      "? La même note indique un taux de pauvreté de 48,9 % en 2008 et de 39,4 % en 2018. Quelle phrase de copie est exacte : « la pauvreté a baissé de 9,5 % » ou « la pauvreté a baissé de 9,5 points » ? || La seconde. 48,9 − 39,4 = 9,5 points de pourcentage. En valeur relative, la baisse est de 9,5 ÷ 48,9 ≈ 19 %. Confondre points et pourcentage est une faute de raisonnement que le correcteur sanctionne.",
+      "> Pour retenir : « Relancer, consolider, transformer, accélérer » : 2012, 2016, 2021, 2026.",
+      "## Notion 2 : le PND 2026-2030 en chiffres",
+      "Adopté en Conseil des ministres le 4 février 2026, le PND 2026-2030 a été voté à l'unanimité par l'Assemblée nationale le 14 avril 2026 (203 députés). Son coût est de 114 838,5 milliards de FCFA, financés à 70,2 % par le secteur privé et à 29,8 % par le secteur public. Il vise une croissance annuelle moyenne de 7,2 % et un taux d'investissement qui passerait de 25,4 % du PIB en 2026 à 34,5 % en 2030. Son ambition : faire entrer la Côte d'Ivoire dans le groupe des pays à revenu intermédiaire de la tranche supérieure à l'horizon 2030.",
+      "Il repose sur six piliers, présentés ainsi par le site Économie ivoirienne : consolidation de la sécurité, modernisation de l'agriculture, promotion de l'investissement privé, développement du capital humain, infrastructures stratégiques et bonne gouvernance.",
+      "~ Exemple résolu, convertir une part en montant. [Repérer] Coût total : 114 838,5 milliards ; part privée : 70,2 %. [Calculer] 114 838,5 × 0,702 ≈ 80 617 milliards de FCFA attendus du privé. [Interpréter] Plus des deux tiers de l'effort dépendent de décisions d'entreprises que l'État ne commande pas : il doit les attirer par le climat des affaires.",
+      "? Comparez l'enveloppe du PND 2026-2030 à celle du plan précédent (59 000 milliards). || 114 838,5 ÷ 59 000 ≈ 1,95. L'enveloppe a presque doublé, ce que relève aussi Financial Afrik (« près du double »). Phrase de copie : « Le PND 2026-2030 mobilise près de deux fois plus que le plan précédent. »",
+      "! Piège : 7,2 % est un objectif, pas un résultat. Économie ivoirienne précise qu'il est supérieur aux projections de la Banque mondiale jusqu'en 2027 : c'est un argument pour la discussion.",
+      "> Pour retenir : « 114 – 70 – 7 – 6 » : 114 838,5 milliards, 70,2 % de privé, 7,2 % de croissance, 6 piliers.",
+      "## Notion 3 : de l'investissement à la croissance, le raisonnement de Harrod-Domar",
+      "Le modèle de Harrod-Domar relie la croissance à l'investissement : la croissance du PIB est égale au taux d'épargne divisé par l'ICOR (coefficient marginal de capital). L'ICOR mesure combien de capital supplémentaire il faut pour produire une unité de PIB en plus. Selon le cours de Middlebury College, il tourne autour de 3 dans la plupart des pays. Pourquoi ce modèle compte : il a longtemps servi à calculer l'investissement nécessaire pour atteindre une croissance visée.",
+      "~ Exemple résolu. [Repérer] Taux d'épargne investi : 12 % du PIB ; ICOR : 3. [Calculer] 12 ÷ 3 = 4 % de croissance. [Interpréter] Pour croître plus vite, il faut soit investir davantage, soit investir mieux (un ICOR plus bas).",
+      "? Avec un ICOR de 4, quel taux d'investissement faut-il pour obtenir 7,2 % de croissance ? || On inverse la formule : investissement = croissance × ICOR = 7,2 × 4 = 28,8 % du PIB. C'est un calcul d'école, pas un chiffre officiel du PND ; il montre pourquoi le plan prévoit de porter l'investissement vers 34,5 % du PIB.",
+      "Le même cours rappelle que la croissance du PIB par habitant est à peu près égale à la croissance du PIB moins la croissance de la population : 7 % de croissance avec 2,5 % de population en plus donnent environ 4,5 % par habitant.",
+      "! Limite : le cours de l'université de Limoges souligne que, dans ce modèle, la croissance est « foncièrement instable » : l'équilibre n'existe que si la population croît exactement au rythme s/v. Le modèle ignore aussi la productivité : investir sans efficacité ne garantit rien.",
+      "> Pour retenir : « g = s ÷ ICOR » : la croissance, c'est l'investissement divisé par son coût en capital.",
+      "## Notion 4 : des OMD aux ODD",
+      "Les 8 objectifs du Millénaire pour le développement (OMD), avec 21 cibles, ont été adoptés en 2000 avec 2015 pour année cible ; ils visaient les pays en développement. Le 25 septembre 2015, les 193 États membres de l'ONU ont adopté à l'unanimité le Programme de développement durable à l'horizon 2030 : 17 objectifs de développement durable (ODD) et 169 cibles, applicables du 1er janvier 2016 au 31 décembre 2030, et cette fois au monde entier. Les Nations Unies les résument en cinq « P » : peuples, planète, prospérité, paix et partenariat. Le texte promet de « ne laisser personne de côté ».",
+      "Pourquoi l'universalité : les problèmes visés (climat, inégalités, emploi) ne s'arrêtent pas aux frontières des pays pauvres.",
+      "~ Exemple résolu, cas contrastés. [Repérer] Un pays riche doit-il rendre compte de ses inégalités ? [Comparer] Sous les OMD, non : ils visaient les pays en développement. Sous les ODD, oui : ils s'appliquent aux pays développés comme en développement. [Conclure] Le passage aux ODD fait du développement une responsabilité commune.",
+      "> Pour retenir : « 8-21-2000, 17-169-2015 » et les 5 P : Peuples, Planète, Prospérité, Paix, Partenariat.",
+      "## Notion 5 : financer le développement, de Monterrey à Séville",
+      "Les Nations Unies organisent des conférences sur le financement du développement : Monterrey (Mexique) en 2002, Doha (Qatar) en 2008, Addis-Abeba en juillet 2015, puis Séville, du 30 juin au 3 juillet 2025. À la veille de Séville, l'ONU estimait le déficit de financement du développement mondial à 4 000 milliards de dollars par an. Le document adopté, l'Engagement de Séville, demande notamment aux États d'améliorer leur ratio recettes fiscales/PIB et de renforcer la soutenabilité de leur dette ; les États-Unis s'étaient retirés des négociations.",
+      "Lien avec la Côte d'Ivoire : un PND financé à 70,2 % par le privé illustre la même idée que Séville. L'aide publique ne suffit pas ; il faut mobiliser l'impôt national et l'investissement privé.",
+      "? Proposez un plan en deux parties pour le sujet : « Un plan de développement peut-il réussir sans le secteur privé ? » || I. L'État fixe le cap et finance ce que le privé ne finance pas (sécurité, capital humain, infrastructures : piliers du PND). II. Mais sans le privé, l'objectif est hors d'atteinte : 70,2 % du financement attendu, d'où l'importance du climat des affaires et de la discipline budgétaire demandée à Séville. Conclusion : plan et marché sont complémentaires.",
+      "> Pour retenir : « M-D-A-S » : Monterrey 2002, Doha 2008, Addis-Abeba 2015, Séville 2025."
+     ],
+     "retenir": [
+      "Le PND 2026-2030 coûte 114 838,5 milliards de FCFA, financés à 70,2 % par le privé et à 29,8 % par le public.",
+      "Le PND 2026-2030 vise 7,2 % de croissance annuelle moyenne et un investissement porté de 25,4 % du PIB (2026) à 34,5 % (2030).",
+      "Depuis 2012, quatre PND se succèdent : relancer (2012-2015), consolider (2016-2020), transformer (2021-2025), accélérer (2026-2030).",
+      "Harrod-Domar : croissance = taux d'investissement ÷ ICOR ; 12 % investis avec un ICOR de 3 donnent 4 % de croissance.",
+      "OMD : 8 objectifs et 21 cibles (2000-2015), pour les pays en développement ; ODD : 17 objectifs et 169 cibles (2016-2030), universels.",
+      "Les ODD ont été adoptés le 25 septembre 2015 à l'unanimité des 193 États membres de l'ONU.",
+      "Conférences sur le financement du développement : Monterrey 2002, Doha 2008, Addis-Abeba 2015, Séville 2025 (déficit estimé à 4 000 milliards de dollars par an)."
+     ],
+     "exo": {
+      "tag": "niv-pe16",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Fraternité Matin (4 févr. 2026) – Les grandes orientations du PND 2026-2030",
+       "u": "https://www.fratmat.info/article/2639817/economie/developpement-de-la-cote-divoire-les-grandes-orientations-du-pnd-2026-2030"
+      },
+      {
+       "t": "Économie ivoirienne – PND 2026-2030 : la Côte d'Ivoire ambitionne de mobiliser plus de 114 000 milliards FCFA",
+       "u": "https://economie-ivoirienne.ci/index.php/actualites/pnd-2026-2030-la-cote-divoire-ambitionne-mobiliser-plus-de-114-000-milliards-fcfa-pour"
+      },
+      {
+       "t": "Koaci (14 avr. 2026) – Le PND 2026-2030 adopté à l'unanimité par le Parlement",
+       "u": "https://www.koaci.com/article/2026/04/14/cote-divoire/politique/cote-divoire-le-pnd-2026-2030dun-cout-de-114000-milliards-fcfa-adopte-a-lunanimite-par-le-parlement-cap-sur-une-transformation-acceleree_195834.html"
+      },
+      {
+       "t": "Financial Afrik (23 mai 2026) – Côte d'Ivoire : un PND de 209 milliards de dollars",
+       "u": "https://www.financialafrik.com/2026/05/23/cote-divoire-un-pnd-de-209-milliards-de-dollars-pour-accelerer-la-transformation-de-leconomie-dici-2030/"
+      },
+      {
+       "t": "CEPICI – Note de synthèse du PND 2021-2025",
+       "u": "https://cepici.gouv.ci/public/frontend/assets/document/strategie/2.4.NotedeSyntheseduPND2021-2025_VF7.pdf"
+      },
+      {
+       "t": "Koaci (2 déc. 2021) – Le PND 2021-2025 projette une croissance moyenne de 7,65 %",
+       "u": "https://www.koaci.com/index.php/article/2021/12/02/cote-divoire/economie/cote-divoire-le-pnd-2021-2025-projette-une-croissance-economique-moyenne-de-765-contre-59-sur-la-periode-2016-2020_155882.html"
+      },
+      {
+       "t": "Middlebury College, Economics 428 – Harrod-Domar Model",
+       "u": "https://sites.middlebury.edu/econ0428/?p=334"
+      },
+      {
+       "t": "Université de Limoges, F. Pigalle – Cours de croissance : Harrod et Domar",
+       "u": "https://www.unilim.fr/pages_perso/francois.pigalle/Croissance/cours/HARROD%20et%20DOMAR%202017.pdf"
+      },
+      {
+       "t": "ONU Info (25 sept. 2015) – Adoption du Programme de développement durable à l'horizon 2030",
+       "u": "https://news.un.org/fr/story/2015/09/319422"
+      },
+      {
+       "t": "Nations Unies – Questions fréquentes, Sommet sur le développement durable (2015)",
+       "u": "https://www.un.org/sustainabledevelopment/fr/wp-content/uploads/sites/4/2015/08/FAQs_Sustainable_Development_Summit-French.pdf"
+      },
+      {
+       "t": "Nations Unies – Transformer notre monde : le Programme de développement durable à l'horizon 2030 (texte)",
+       "u": "https://financing.desa.un.org/sites/default/files/2020-03/N1526987.pdf"
+      },
+      {
+       "t": "ONU DESA – Historique du financement du développement",
+       "u": "https://financing.desa.un.org/fr/about/history-financing-development"
+      },
+      {
+       "t": "ONU Info (28 juin 2025) – Séville : un futur accord sur le financement du développement, sans les États-Unis",
+       "u": "https://news.un.org/fr/story/2025/06/1156881"
+      },
+      {
+       "t": "ONU Info (3 juil. 2025) – Clôture de la 4e Conférence sur le financement du développement à Séville",
+       "u": "https://news.un.org/fr/story/2025/07/1157056"
+      },
+      {
+       "t": "Margulieux et Catrambone (2016), Learning and Instruction – Subgoal labels in expository text and worked examples",
+       "u": "https://scholarworks.gsu.edu/ltd_facpub/4"
+      },
+      {
+       "t": "Margulieux et Catrambone (2016), Cognitive Science Society – Subgoal learning and self-explanation",
+       "u": "https://escholarship.org/content/qt35z8842x/qt35z8842x.pdf"
+      }
+     ]
+    },
+    {
+     "id": "L20261219pe17",
+     "niv": "pe17",
+     "m": "pes",
+     "titre": "Numérique et innovation : économie numérique, mobile money et inclusion financière",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez expliquer l'innovation selon Schumpeter (destruction créatrice), ce qu'est un effet de réseau et pourquoi les plateformes numériques tendent à se concentrer.",
+      "= Vous saurez aussi lire les indicateurs d'inclusion financière de la BCEAO (TBS, TBE, TGUSF), chiffrer le poids de la monnaie électronique dans l'UEMOA et en Côte d'Ivoire, et discuter les limites du « tout numérique ».",
+      "## Ce que demande l'épreuve",
+      "Le numérique revient sous deux formes : un sujet de PES (« Le mobile money est-il un levier de développement ? ») et des questions de culture générale sur les chiffres et les dates. Le correcteur attend des concepts économiques (innovation, effet de réseau, inclusion financière), des données de la BCEAO ou de l'ARTCI citées avec leur date et leur périmètre, et une discussion : le numérique inclut, mais il concentre et il exclut aussi.",
+      "! Piège habituel : prendre un nombre de comptes pour un nombre de personnes. Une même personne peut détenir plusieurs comptes, et beaucoup de comptes ouverts ne servent pas.",
+      "## La méthode pas à pas (avec ses étiquettes)",
+      "- 1. [Définir] Innovation, économie numérique, inclusion financière : une phrase chacune.",
+      "- 2. [Mesurer] Choisissez le bon indicateur et dites ce qu'il compte (comptes ouverts, comptes actifs, adultes inclus).",
+      "- 3. [Expliquer] Mobilisez un mécanisme : destruction créatrice, effets de réseau, baisse du coût des transactions.",
+      "- 4. [Nuancer] Comptes inactifs, concentration du marché, emplois détruits.",
+      "- 5. [Proposer] Interopérabilité, concurrence, accompagnement des perdants.",
+      "> Rappel de la méthode du jour, les étiquettes de sous-buts (Margulieux et Catrambone, 2016) : dans chaque exemple résolu, lisez d'abord les étiquettes entre crochets ; elles forment la démarche que vous réappliquerez à n'importe quel chiffre le jour de l'épreuve. Avant de relire, récitez-les dans l'ordre : Repérer, Calculer, Interpréter."
+     ],
+     "fond": [
+      "## Notion 1 : l'innovation selon Schumpeter, la destruction créatrice",
+      "Joseph Schumpeter (1883-1950) fait de l'innovation « le moteur du système ». Son acteur central est l'« entrepreneur innovateur », qui aime le risque et recherche un monopole temporaire. Faciléco distingue, d'après lui, des innovations de produits, de procédés, de modes de production, de débouchés et de matières premières. Le mécanisme est la destruction créatrice : « le nouveau ne sort pas de l'ancien, mais à côté de l'ancien », et lui fait concurrence jusqu'à l'évincer.",
+      "Pourquoi c'est utile en PES : ce concept explique à la fois les gains (nouveaux produits, productivité) et les pertes (entreprises et emplois détruits). Dans « Le Pouvoir de la destruction créatrice » (2021), Philippe Aghion, Céline Antonin et Simon Bunel prolongent cette tradition ; la recension du FMI retient trois réponses publiques : protéger les brevets, assurer les perdants, mener des politiques actives du marché du travail.",
+      "~ Exemple résolu, classer une innovation. [Repérer] Le transfert d'argent par téléphone remplace l'envoi d'espèces par un intermédiaire. [Classer] C'est une innovation de produit (un service nouveau) qui ouvre aussi un débouché nouveau (des clients sans compte bancaire). [Interpréter] Il naît « à côté de l'ancien » et le concurrence : les circuits traditionnels de transfert perdent des clients. C'est la destruction créatrice.",
+      "> Pour retenir : « Schumpeter : l'entrepreneur innove, le nouveau pousse l'ancien. »",
+      "## Notion 2 : effets de réseau et plateformes",
+      "Le Conseil d'analyse économique (note n° 26, 2015) définit ainsi l'effet de réseau : une activité en présente un « si la valeur (ou l'utilité) du produit ou du service qu'elle offre croît avec le nombre de ses utilisateurs ». L'effet est direct quand chaque utilisateur profite de la présence d'utilisateurs du même type (le téléphone : plus il y a d'abonnés, plus on peut joindre de monde). Il est indirect sur une plateforme qui met en relation plusieurs catégories d'acteurs : on parle alors de marché biface ou multiface.",
+      "Conséquence : lors d'un séminaire de la DG Trésor (2016), il a été souligné que ces effets engendrent des « effets de spirale » (« winner takes all ») : le plus gros attire encore plus d'utilisateurs.",
+      "~ Exemple résolu, lire une concentration. [Repérer] Selon les données de l'ARTCI rapportées par Koaci, la Côte d'Ivoire comptait 26 521 575 comptes de mobile money au 30 juin 2025, dont 16 216 656 chez Orange Money. [Calculer] 16 216 656 ÷ 26 521 575 ≈ 0,61, soit environ 61 % des comptes. [Interpréter] Le premier entré (Orange Money, lancé en 2008) garde une large avance : c'est l'effet de spirale décrit plus haut.",
+      "? Un commerçant d'Abengourou accepte le paiement mobile parce que beaucoup de clients l'utilisent, et les clients l'utilisent parce que beaucoup de commerçants l'acceptent. Effet direct ou indirect ? || Indirect : deux catégories d'utilisateurs (clients et commerçants) se renforcent mutuellement à travers une plateforme. C'est la définition du marché biface ; l'effet direct relie des utilisateurs du même type.",
+      "> Pour retenir : « Direct : mes semblables ; indirect : l'autre face. »",
+      "## Notion 3 : mesurer l'inclusion financière",
+      "La BCEAO utilise trois taux emboîtés, calculés sur la population adulte. Le taux de bancarisation strict (TBS) compte les adultes détenant un compte dans les banques, les services postaux, les caisses nationales d'épargne et le Trésor. Le taux de bancarisation élargi (TBE) y ajoute les comptes en microfinance. Le taux global d'utilisation des services financiers (TGUSF), ou taux d'inclusion financière, ajoute encore l'utilisation de la monnaie électronique.",
+      "En 2024, dans l'UEMOA : TBS 25,2 %, TBE 47,4 %, TGUSF 73,6 % (72,3 % en 2023). La BCEAO note que les services de monnaie électronique sont les « principaux vecteurs de l'inclusion financière » : son rapport sur les services financiers numériques chiffre la contribution du secteur à 57,2 % du taux de 73,6 %. Selon la presse (AllAfrica, novembre 2026), le taux de l'Union a atteint 76,1 % en 2025 et celui de la Côte d'Ivoire 88,7 %.",
+      "~ Exemple résolu. [Repérer] TBE 2024 : 47,4 % ; TGUSF 2024 : 73,6 %. [Calculer] 73,6 − 47,4 = 26,2 points. [Interpréter] Sans l'utilisation de la monnaie électronique, l'indicateur s'arrêterait au TBE : l'écart de 26,2 points donne l'ordre de grandeur de ce qu'apporte le téléphone à l'inclusion.",
+      "? Un candidat écrit : « Trois Ouest-Africains sur quatre ont un compte bancaire. » Corrigez. || Faux : 73,6 % est le TGUSF, qui inclut la microfinance et la monnaie électronique. Le compte bancaire au sens strict (TBS) ne concerne que 25,2 % des adultes en 2024, soit environ un sur quatre.",
+      "> Pour retenir : « 25 – 47 – 74 » : banque, plus microfinance, plus téléphone (UEMOA 2024).",
+      "## Notion 4 : le mobile money, comment ça marche et combien ça pèse",
+      "Le 4 décembre 2008, Orange annonce le lancement commercial d'Orange Money en Côte d'Ivoire, premier pays du groupe à en bénéficier. La BICICI, filiale de BNP Paribas, assure « l'émission et la garantie de la monnaie électronique » ; Orange fournit la plateforme. Dépôt, retrait, transfert entre particuliers, achat de crédit, paiement de factures : tout se fait sans compte bancaire. Dix ans plus tard, Orange revendiquait 40 millions de clients dans 17 pays.",
+      "Dans l'UEMOA, la BCEAO recense 248 millions de comptes de monnaie électronique ouverts en 2024 (209 millions en 2023), dont 99 millions en Côte d'Ivoire (40,07 % de l'Union), 11 milliards de transactions pour 160 415 milliards de FCFA, et 69 initiatives d'émission. Mais seuls 76,9 millions de comptes ont servi au cours des 90 derniers jours : le taux d'activité n'est que de 30,9 %.",
+      "! Piège : ne mélangez pas les sources. La BCEAO compte 99 millions de comptes ouverts en Côte d'Ivoire (2024), tous émetteurs ; l'ARTCI compte 26,5 millions de comptes de mobile money chez les trois opérateurs (juin 2025). Citez toujours la source, la date et ce qui est compté.",
+      "~ Exemple résolu, utiliser un taux d'activité. [Repérer] 248 millions de comptes ouverts, taux d'activité de 30,9 %. [Interpréter] Moins d'un compte sur trois est actif : le nombre de comptes surestime l'usage réel. [Rédiger] « L'UEMOA compte 248 millions de comptes de monnaie électronique, mais moins d'un sur trois est utilisé chaque trimestre (BCEAO, 2024). »",
+      "? Pourquoi l'interopérabilité (pouvoir payer d'un émetteur à un autre) est-elle une réponse économique aux effets de réseau ? || Parce qu'elle permet à chaque utilisateur de profiter du réseau de tous, et non du seul réseau de son opérateur : l'effet de spirale au profit du plus gros s'atténue et la concurrence porte sur la qualité et le prix. La BCEAO indique qu'une phase pilote du système de paiement instantané interopérable a été lancée en 2024, avec une opérationnalisation complète attendue en 2025.",
+      "> Pour retenir : « 2008, 248, 30,9 » : lancement d'Orange Money, millions de comptes UEMOA (2024), taux d'activité."
+     ],
+     "retenir": [
+      "Schumpeter : l'entrepreneur innovateur est le moteur de la croissance ; la destruction créatrice remplace l'ancien par le nouveau.",
+      "Effet de réseau (CAE, 2015) : la valeur d'un service croît avec le nombre de ses utilisateurs ; il est direct ou indirect (marché biface).",
+      "BCEAO : TBS (banques, poste, caisses d'épargne, Trésor) < TBE (+ microfinance) < TGUSF (+ monnaie électronique).",
+      "UEMOA 2024 : TBS 25,2 %, TBE 47,4 %, taux d'inclusion financière (TGUSF) 73,6 %.",
+      "Orange Money a été lancé en Côte d'Ivoire en décembre 2008, avec la BICICI (BNP Paribas) comme émetteur de la monnaie électronique.",
+      "UEMOA 2024 : 248 millions de comptes de monnaie électronique ouverts, dont 99 millions en Côte d'Ivoire ; taux d'activité 30,9 %.",
+      "Un nombre de comptes n'est pas un nombre de personnes : citer la source, la date et le périmètre."
+     ],
+     "exo": {
+      "tag": "niv-pe17",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Ministère de l'Économie, Faciléco – Joseph Schumpeter",
+       "u": "https://www.economie.gouv.fr/facileco/joseph-schumpeter"
+      },
+      {
+       "t": "FMI, Finances et Développement (mars 2021) – Recension de « Le Pouvoir de la destruction créatrice »",
+       "u": "https://imf.org/fr/Publications/fandd/issues/2021/03/book-review-power-of-creative-destruction-aghion-antonin-bunel"
+      },
+      {
+       "t": "Conseil d'analyse économique, note n° 26 (oct. 2015) – Économie numérique",
+       "u": "https://cae-eco.fr/static/pdf/cae-note026.pdf"
+      },
+      {
+       "t": "DG Trésor – Séminaire du 22 juin 2016 : la concurrence des plateformes du numérique",
+       "u": "https://www.tresor.economie.gouv.fr/Articles/8c0a9f11-ebc9-4b37-bae7-32b4c96f97c5/files/3002865e-82f9-404d-bd7d-25847de2eaff"
+      },
+      {
+       "t": "BCEAO – Rapport annuel sur la situation de l'inclusion financière dans l'UEMOA en 2024",
+       "u": "https://www.bceao.int/fr/publications/rapport-annuel-sur-la-situation-de-linclusion-financiere-dans-luemoa-2024"
+      },
+      {
+       "t": "BCEAO – Rapport annuel sur les services financiers numériques dans l'UEMOA, 2024 (janv. 2026)",
+       "u": "https://www.bceao.int/sites/default/files/2026-03/Rapport%20annuel%20sur%20les%20services%20financiers%20num%C3%A9riques%20dans%20l%27UEMOA%20-%202024.pdf"
+      },
+      {
+       "t": "AllAfrica (12 nov. 2026) – Inclusion financière dans l'UEMOA : un taux record de 76,1 % en 2025",
+       "u": "https://fr.allafrica.com/stories/202611120441.html"
+      },
+      {
+       "t": "BNP Paribas (4 déc. 2008) – Orange lance, avec BNP Paribas, Orange Money en Côte d'Ivoire",
+       "u": "https://group.bnpparibas/communique-de-presse/orange-lance-partenariat-bnp-paribas-orange-money-cote-ivoire-premier-service-paiement-transfert-argent-telephone-mobile-afrique-ouest"
+      },
+      {
+       "t": "Orange (27 sept. 2018) – Orange Money celebrates a decade of financial innovation",
+       "u": "https://newsroom.orange.com/orange-money-celebrates-a-decade-of-financial-innovation?lang=eng"
+      },
+      {
+       "t": "Koaci (11 sept. 2025) – Téléphonie mobile : 59 942 676 abonnés au 30 juin 2025 (données ARTCI)",
+       "u": "https://www.koaci.com/article/2025/09/11/cote-divoire/societe/cote-divoire-telephonie-mobile-59942676-dabonnes-au-30-juin-2025-et-un-chiffre-daffaires-de-plus-de-257-milliards-ht_190072.html"
+      },
+      {
+       "t": "Margulieux et Catrambone (2016), Learning and Instruction – Subgoal labels in expository text and worked examples",
+       "u": "https://scholarworks.gsu.edu/ltd_facpub/4"
+      },
+      {
+       "t": "Margulieux et Catrambone (2016), Cognitive Science Society – Subgoal learning and self-explanation",
+       "u": "https://escholarship.org/content/qt35z8842x/qt35z8842x.pdf"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "pes",
+     "src": "original",
+     "ref": "Entraînement · 19 déc. 2026",
+     "t": "« Un plan national de développement vaut moins par ses objectifs que par les investissements qu'il parvient à attirer. » Discutez cette affirmation à la lumière du PND 2026-2030 de la Côte d'Ivoire.",
+     "plan": [
+      "Introduction : définir plan de développement et investissement ; repères : PND 2026-2030 de 114 838,5 milliards de FCFA, 70,2 % de financement privé, 7,2 % de croissance visée ; problématique : la réussite d'un plan se joue-t-elle dans les chiffres annoncés ou dans la mobilisation effective des capitaux ?",
+      "I. L'affirmation est largement fondée : A. Sans investissement, pas de croissance (raisonnement de Harrod-Domar : croissance = investissement ÷ ICOR ; taux d'investissement visé de 25,4 % à 34,5 % du PIB). B. Le privé porte plus des deux tiers du financement : le climat des affaires décide du succès.",
+      "II. Mais les objectifs ne sont pas secondaires : A. Ils fixent un cap, coordonnent l'État, les entreprises et les bailleurs (six piliers, groupe consultatif) et engagent l'État sur les dépenses publiques (sécurité, capital humain). B. La qualité de l'investissement compte autant que sa quantité (ICOR, productivité) ; l'Engagement de Séville rappelle l'importance de l'impôt national et de la dette soutenable.",
+      "Conclusion : objectifs et investissements sont indissociables ; ouverture : les ODD (17 objectifs, 169 cibles) comme cadre d'évaluation du PND à l'horizon 2030."
+     ]
+    }
+   ]
   }
  ]
 }
