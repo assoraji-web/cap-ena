@@ -46088,6 +46088,1188 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "questions": [
+    {
+     "id": "n20261220-dv05-01",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Selon l'article 1108 du Code civil, laquelle de ces conditions N'EST PAS une condition essentielle de validité d'une convention ?",
+     "o": [
+      "Le consentement de la partie qui s'oblige",
+      "La capacité de contracter",
+      "La rédaction d'un écrit signé devant notaire",
+      "Une cause licite dans l'obligation"
+     ],
+     "a": 2,
+     "e": "L'article 1108 cite quatre conditions : le consentement, la capacité, un objet certain et une cause licite. L'écrit notarié n'en fait pas partie. Moyen mnémotechnique : « Ce Contrat Ouvre des Créances ».",
+     "ed": [
+      "Le consentement est la première condition citée par l'article 1108.",
+      "La capacité de contracter figure dans l'article 1108.",
+      null,
+      "La cause licite est la quatrième condition de l'article 1108."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-02",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Comment l'article 1102 définit-il le contrat synallagmatique ?",
+     "o": [
+      "Un contrat où une seule partie s'oblige envers l'autre",
+      "Un contrat qui procure à l'autre partie un avantage gratuit",
+      "Un contrat dont l'équivalent dépend d'une chance de gain ou de perte",
+      "Un contrat où les contractants s'obligent réciproquement les uns envers les autres"
+     ],
+     "a": 3,
+     "e": "Selon l'article 1102, le contrat est synallagmatique ou bilatéral lorsque les contractants s'obligent réciproquement les uns envers les autres, comme l'acheteur et le vendeur.",
+     "ed": [
+      "C'est la définition du contrat unilatéral (article 1103).",
+      "C'est la définition du contrat de bienfaisance (article 1105).",
+      "C'est la définition du contrat aléatoire (article 1104).",
+      null
+     ],
+     "src": {
+      "t": "Code civil, Titre III, chapitre 1er : Dispositions préliminaires (art. 1101 à 1107) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/titre-iii-des-contrats-ou-des-obligations-conventionnelles-en-general-chapitre-premier-dispositions-preliminaires/lois-article-par-article/codes/le-code-civil/427/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-03",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Quels sont les trois vices du consentement énumérés par l'article 1109 ?",
+     "o": [
+      "L'erreur, la violence et le dol",
+      "L'erreur, la lésion et l'incapacité",
+      "Le dol, la fraude et la simulation",
+      "La violence, la contrainte économique et l'imprévision"
+     ],
+     "a": 0,
+     "e": "L'article 1109 dispose qu'il n'y a point de consentement valable s'il a été donné par erreur, extorqué par violence ou surpris par dol. « Se tromper seul, être forcé, être trompé ».",
+     "ed": [
+      null,
+      "La lésion ne vicie que certains contrats (article 1118) et l'incapacité relève de la capacité, non du consentement.",
+      "Fraude et simulation ne sont pas les vices énumérés par l'article 1109.",
+      "La contrainte économique et l'imprévision ne figurent pas à l'article 1109."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-04",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Que dit l'article 1134 des conventions légalement formées ?",
+     "o": [
+      "Elles peuvent être révoquées par une seule des parties à tout moment",
+      "Elles n'engagent que la partie la plus forte",
+      "Elles tiennent lieu de loi à ceux qui les ont faites",
+      "Elles s'imposent à tous les tiers comme une loi"
+     ],
+     "a": 2,
+     "e": "L'article 1134 pose la force obligatoire : les conventions légalement formées tiennent lieu de loi à ceux qui les ont faites ; elles ne se révoquent que du consentement mutuel et s'exécutent de bonne foi.",
+     "ed": [
+      "Faux : la révocation exige le consentement mutuel ou une cause autorisée par la loi.",
+      "Faux : le contrat oblige les deux parties de la même façon.",
+      null,
+      "Faux : l'effet relatif (article 1165) protège les tiers ; le contrat tient lieu de loi aux seules parties."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 3 : De l'effet des obligations (art. 1134, 1135, 1165) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-3-de-leffet-des-obligations/lois-article-par-article/codes/le-code-civil/423/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-05",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Qui l'article 1124 désigne-t-il comme incapables de contracter ?",
+     "o": [
+      "Les commerçants et les fonctionnaires",
+      "Les étrangers résidant moins de cinq ans dans le pays",
+      "Toutes les personnes qui ne savent ni lire ni écrire",
+      "Les mineurs, les interdits et ceux à qui la loi interdit certains contrats"
+     ],
+     "a": 3,
+     "e": "L'article 1124 énumère les mineurs, les interdits et, généralement, tous ceux à qui la loi a interdit certains contrats. Le principe reste la capacité (article 1123).",
+     "ed": [
+      "Les commerçants et les fonctionnaires ne sont pas visés par l'article 1124.",
+      "La nationalité ou la durée de résidence n'apparaissent pas à l'article 1124.",
+      "L'article 1124 ne vise pas l'illettrisme.",
+      null
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-06",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Combien de temps dure l'action en nullité d'une convention, en l'absence de loi particulière fixant un délai plus court (article 1304) ?",
+     "o": [
+      "Un an",
+      "Cinq ans",
+      "Trente ans",
+      "Dix ans"
+     ],
+     "a": 3,
+     "e": "L'article 1304 prévoit que, lorsqu'aucune loi particulière ne la limite à un moindre temps, l'action en nullité ou en rescision d'une convention dure dix ans.",
+     "ed": [
+      "Un an n'est pas le délai général de l'article 1304.",
+      "Cinq ans n'est pas le délai fixé par l'article 1304.",
+      "Trente ans n'est pas le délai de l'action en nullité de l'article 1304.",
+      null
+     ],
+     "src": {
+      "t": "Code civil, chapitre 5 : De l'extinction des obligations, section 7 (art. 1304) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-5-de-lextinction-des-obligations/lois-article-par-article/codes/le-code-civil/411/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-07",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Adjoua donne sa vieille moto, sans contrepartie, à son neveu. Comment qualifier ce contrat au regard de l'article 1105 ?",
+     "o": [
+      "Un contrat de bienfaisance",
+      "Un contrat à titre onéreux",
+      "Un contrat aléatoire",
+      "Un contrat synallagmatique"
+     ],
+     "a": 0,
+     "e": "L'article 1105 définit le contrat de bienfaisance comme celui dans lequel une partie procure à l'autre un avantage gratuit : c'est le cas d'une moto donnée sans contrepartie.",
+     "ed": [
+      null,
+      "Le contrat à titre onéreux suppose que chacun donne ou fasse quelque chose (article 1106) ; le neveu ne donne rien.",
+      "Aucun événement incertain ne conditionne la prestation : ce n'est pas un contrat aléatoire.",
+      "Seule Adjoua s'oblige : il n'y a pas d'obligations réciproques."
+     ],
+     "src": {
+      "t": "Code civil, Titre III, chapitre 1er : Dispositions préliminaires (art. 1101 à 1107) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/titre-iii-des-contrats-ou-des-obligations-conventionnelles-en-general-chapitre-premier-dispositions-preliminaires/lois-article-par-article/codes/le-code-civil/427/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-08",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Un acheteur paie un collier qu'il croit en or massif ; il est en laiton doré, mais le vendeur n'a rien dit ni fait pour le tromper. Quel vice peut-il invoquer ?",
+     "o": [
+      "Le dol",
+      "La violence",
+      "L'erreur sur la substance de la chose",
+      "L'incapacité"
+     ],
+     "a": 2,
+     "e": "L'erreur annule la convention lorsqu'elle tombe sur la substance même de la chose (article 1110). Le métal du collier est une qualité substantielle ; sans manœuvre du vendeur, c'est une erreur et non un dol.",
+     "ed": [
+      "Le dol suppose des manœuvres du cocontractant (article 1116) ; ici le vendeur n'a rien fait.",
+      "Aucune menace n'a été exercée.",
+      null,
+      "Rien n'indique que l'acheteur soit mineur ou interdit."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-09",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Un commerçant d'Abidjan est menacé par un tiers, étranger au contrat, pour qu'il signe la vente de son magasin. Que prévoit l'article 1111 ?",
+     "o": [
+      "La vente est valable car la menace ne vient pas de l'acheteur",
+      "La vente devient automatiquement une donation",
+      "Seul le tiers peut demander la nullité",
+      "La violence est une cause de nullité même si elle vient d'un tiers"
+     ],
+     "a": 3,
+     "e": "L'article 1111 dispose que la violence exercée contre celui qui a contracté est une cause de nullité, encore qu'elle ait été exercée par un tiers autre que le bénéficiaire de la convention.",
+     "ed": [
+      "Faux : l'origine de la violence importe peu (article 1111).",
+      "Aucun texte ne transforme la vente en donation.",
+      "C'est la victime de la violence, non son auteur, qui peut agir.",
+      null
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-10",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Kouamé découvre le 10 juin 2024 qu'un dol l'a conduit à acheter un terrain en 2019. Jusqu'à quelle date peut-il agir en nullité (article 1304) ?",
+     "o": [
+      "Jusqu'au 10 juin 2029",
+      "Jusqu'en 2029, dix ans après la vente",
+      "Jusqu'au 10 juin 2034",
+      "Il est déjà hors délai"
+     ],
+     "a": 2,
+     "e": "En cas de dol, le délai de dix ans de l'article 1304 ne court que du jour où il a été découvert : 10 juin 2024 + 10 ans = 10 juin 2034.",
+     "ed": [
+      "Cinq ans ne correspond pas au délai de l'article 1304.",
+      "Le point de départ n'est pas la vente mais la découverte du dol.",
+      null,
+      "Le délai a commencé le 10 juin 2024 : il n'est pas expiré."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 5 : De l'extinction des obligations, section 7 (art. 1304) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-5-de-lextinction-des-obligations/lois-article-par-article/codes/le-code-civil/411/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-11",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Une femme est contrainte par des menaces de vendre sa plantation en 2018 ; les menaces cessent en mars 2021. À partir de quand court le délai de l'action en nullité ?",
+     "o": [
+      "Du jour de la vente, en 2018",
+      "Du jour où la violence a cessé, en mars 2021",
+      "Du jour où elle saisit le tribunal",
+      "Du jour où l'acheteur revend la plantation"
+     ],
+     "a": 1,
+     "e": "L'article 1304 précise qu'en cas de violence le temps ne court que du jour où elle a cessé : on ne peut reprocher à la victime de ne pas agir tant qu'elle reste sous la menace.",
+     "ed": [
+      "La date de la vente n'est pas le point de départ en cas de violence.",
+      null,
+      "La saisine du tribunal n'est pas un point de départ du délai.",
+      "La revente par l'acheteur ne fait pas courir le délai."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 5 : De l'extinction des obligations, section 7 (art. 1304) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-5-de-lextinction-des-obligations/lois-article-par-article/codes/le-code-civil/411/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-12",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Une association et un transporteur ont conclu un contrat de deux ans. Après six mois, l'association veut y mettre fin seule, sans motif légal. Que dit l'article 1134 ?",
+     "o": [
+      "Elle le peut si elle prévient huit jours avant",
+      "Elle le peut car l'association poursuit un but non lucratif",
+      "Le contrat prend fin dès que l'une des parties n'y trouve plus d'intérêt",
+      "Le contrat ne peut être révoqué que du consentement mutuel ou pour une cause autorisée par la loi"
+     ],
+     "a": 3,
+     "e": "L'article 1134 dispose que les conventions ne peuvent être révoquées que de leur consentement mutuel ou pour les causes que la loi autorise : « loi entre nous ».",
+     "ed": [
+      "L'article 1134 ne prévoit pas de préavis permettant une révocation unilatérale.",
+      "La nature non lucrative de l'association ne l'autorise pas à révoquer seule.",
+      "La perte d'intérêt d'une partie n'est pas une cause de révocation.",
+      null
+     ],
+     "src": {
+      "t": "Code civil, chapitre 3 : De l'effet des obligations (art. 1134, 1135, 1165) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-3-de-leffet-des-obligations/lois-article-par-article/codes/le-code-civil/423/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-13",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Un contrat de vente de bétail conclu entre deux éleveurs prévoit que le vendeur livrera aussi à un voisin, qui n'a rien signé, une charge de fourrage à payer par ce voisin. Le voisin est-il obligé de payer ?",
+     "o": [
+      "Oui, car le contrat a force de loi",
+      "Oui, s'il habite le même village",
+      "Non, car le contrat ne nuit point aux tiers",
+      "Non, car un contrat de vente ne peut porter sur du fourrage"
+     ],
+     "a": 2,
+     "e": "Selon l'article 1165, les conventions n'ont d'effet qu'entre les parties contractantes et ne nuisent point au tiers : le voisin, qui n'a pas consenti, ne peut être obligé de payer.",
+     "ed": [
+      "La force obligatoire (article 1134) ne vaut que pour ceux qui ont fait la convention.",
+      "Le lieu de résidence ne fait pas d'un tiers une partie.",
+      null,
+      "Le fourrage est une chose dans le commerce (article 1128) : l'argument est faux."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 3 : De l'effet des obligations (art. 1134, 1135, 1165) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-3-de-leffet-des-obligations/lois-article-par-article/codes/le-code-civil/423/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-14",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Laquelle de ces affirmations sur la cause est FAUSSE au regard des articles 1131 à 1133 ?",
+     "o": [
+      "L'obligation sur une cause illicite ne peut avoir aucun effet",
+      "Une convention est nulle dès que sa cause n'est pas écrite dans l'acte",
+      "La cause est illicite si elle est contraire à l'ordre public",
+      "La cause est illicite si elle est contraire aux bonnes mœurs"
+     ],
+     "a": 1,
+     "e": "L'article 1132 dispose que la convention n'est pas moins valable quoique la cause n'en soit pas exprimée : l'absence de mention écrite ne suffit pas à annuler.",
+     "ed": [
+      "Vrai : c'est l'article 1131.",
+      null,
+      "Vrai : c'est l'article 1133.",
+      "Vrai : l'article 1133 vise aussi les bonnes mœurs."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-15",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Un vendeur vante son riz comme « le meilleur d'Abidjan ». L'acheteur, déçu, invoque le dol mais n'apporte aucune preuve de manœuvre. Quelle règle de l'article 1116 lui est opposée ?",
+     "o": [
+      "Le dol se présume dès que l'acheteur est déçu",
+      "Le dol ne se présume pas et doit être prouvé",
+      "Le dol ne concerne que les ventes de terrains",
+      "Le dol est sans effet si le vendeur est commerçant"
+     ],
+     "a": 1,
+     "e": "L'article 1116 précise que le dol ne se présume pas et doit être prouvé ; c'est à l'acheteur d'établir des manœuvres sans lesquelles il n'aurait pas contracté.",
+     "ed": [
+      "C'est l'inverse : le dol ne se présume pas.",
+      null,
+      "L'article 1116 vise toute convention, pas seulement les terrains.",
+      "La qualité de commerçant n'exclut pas le dol."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-16",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Une convention porte sur une chose qui n'est pas « dans le commerce ». Quel article du Code civil est méconnu ?",
+     "o": [
+      "L'article 1128",
+      "L'article 1165",
+      "L'article 1102",
+      "L'article 1304"
+     ],
+     "a": 0,
+     "e": "L'article 1128 dispose qu'il n'y a que les choses qui sont dans le commerce qui puissent être l'objet des conventions ; l'objet est l'une des quatre conditions de l'article 1108.",
+     "ed": [
+      null,
+      "L'article 1165 pose l'effet relatif des conventions.",
+      "L'article 1102 définit le contrat synallagmatique.",
+      "L'article 1304 fixe le délai de l'action en nullité."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-17",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Konan, mineur, a vendu un vélo à 15 ans. À partir de quand court le délai de dix ans pour agir en nullité de cette vente ?",
+     "o": [
+      "Du jour de la vente",
+      "Du jour où ses parents découvrent la vente",
+      "Du jour où l'acheteur utilise le vélo",
+      "Du jour de sa majorité"
+     ],
+     "a": 3,
+     "e": "L'article 1304 précise qu'à l'égard des actes faits par les mineurs, le temps ne court que du jour de la majorité : la protection dure tant que l'incapacité existe.",
+     "ed": [
+      "Pour un mineur, la date de l'acte n'est pas le point de départ.",
+      "La découverte par les parents n'est pas le point de départ prévu pour les mineurs.",
+      "L'usage par l'acheteur ne fait pas courir le délai.",
+      null
+     ],
+     "src": {
+      "t": "Code civil, chapitre 5 : De l'extinction des obligations, section 7 (art. 1304) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-5-de-lextinction-des-obligations/lois-article-par-article/codes/le-code-civil/411/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-18",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Après avoir découvert une erreur sur la substance, l'acheteur d'un tracteur continue de payer volontairement les échéances, alors qu'il pouvait confirmer le contrat. Quel est l'effet de cette exécution selon l'article 1338 ?",
+     "o": [
+      "Elle n'a aucun effet juridique",
+      "Elle double le délai de l'action en nullité",
+      "Elle vaut confirmation et renonciation aux moyens de nullité",
+      "Elle transforme le contrat en contrat aléatoire"
+     ],
+     "a": 2,
+     "e": "L'article 1338 prévoit qu'à défaut d'acte de confirmation, l'exécution volontaire de l'obligation, après l'époque où elle pouvait être confirmée, emporte renonciation aux moyens et exceptions qu'on pouvait opposer.",
+     "ed": [
+      "Faux : l'article 1338 lui attache un effet de confirmation.",
+      "Aucun texte ne double le délai de l'article 1304.",
+      null,
+      "La qualification du contrat ne change pas."
+     ],
+     "src": {
+      "t": "Code civil, chapitre 6 : De la preuve des obligations (art. 1338) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-6-de-la-preuve-des-obligations-et-de-celle-du-payement/lois-article-par-article/codes/le-code-civil/421/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-19",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Un contrat de vente de récolte prévoit un prix fixe quelle que soit la quantité récoltée, qui dépend de la pluie. Ce contrat est-il commutatif ou aléatoire (article 1104) ?",
+     "o": [
+      "Commutatif, car le prix est fixé à l'avance",
+      "Aléatoire, car l'équivalent dépend d'un événement incertain qui crée une chance de gain ou de perte",
+      "Unilatéral, car seul l'acheteur paie",
+      "De bienfaisance, car le vendeur prend un risque"
+     ],
+     "a": 1,
+     "e": "L'article 1104 qualifie d'aléatoire le contrat où l'équivalent consiste dans la chance de gain ou de perte d'après un événement incertain : ici la quantité dépend de la pluie.",
+     "ed": [
+      "Le prix est fixe, mais ce que reçoit l'acheteur dépend d'un aléa : le contrat n'est pas commutatif.",
+      null,
+      "Les deux parties s'obligent (livrer, payer) : il n'est pas unilatéral.",
+      "Chacun donne quelque chose : il n'y a pas d'avantage gratuit."
+     ],
+     "src": {
+      "t": "Code civil, Titre III, chapitre 1er : Dispositions préliminaires (art. 1101 à 1107) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/titre-iii-des-contrats-ou-des-obligations-conventionnelles-en-general-chapitre-premier-dispositions-preliminaires/lois-article-par-article/codes/le-code-civil/427/naty/"
+     }
+    },
+    {
+     "id": "n20261220-dv05-20",
+     "m": "dciv",
+     "tag": "niv-dv05",
+     "q": "Un bijoutier achète une statuette ancienne à un particulier qui ignore sa valeur ; le prix est très bas. Le vendeur invoque la lésion. Que prévoit l'article 1118 ?",
+     "o": [
+      "La lésion annule toujours un contrat déséquilibré",
+      "La lésion n'existe qu'en droit commercial",
+      "La lésion est un quatrième vice général du consentement",
+      "La lésion ne vicie les conventions que dans certains contrats ou à l'égard de certaines personnes"
+     ],
+     "a": 3,
+     "e": "L'article 1118 dispose que la lésion ne vicie les conventions que dans certains contrats ou à l'égard de certaines personnes : un simple déséquilibre de prix n'annule pas, en principe, la vente.",
+     "ed": [
+      "Faux : la lésion n'est pas une cause générale de nullité.",
+      "L'article 1118 figure dans le Code civil, pas seulement en droit commercial.",
+      "L'article 1109 ne cite que trois vices : erreur, violence, dol.",
+      null
+     ],
+     "src": {
+      "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+     }
+    },
+    {
+     "id": "n20261220-mp09-01",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Auprès de quelle institution les assujettis déposent-ils leur déclaration de patrimoine selon l'article 7 de l'ordonnance n° 2013-660 ?",
+     "o": [
+      "La Cour suprême",
+      "La Haute Autorité pour la Bonne Gouvernance",
+      "L'Inspection générale d'État",
+      "Le Médiateur de la République"
+     ],
+     "a": 1,
+     "e": "L'article 7 de l'ordonnance n° 2013-660 prévoit le dépôt des déclarations auprès de la Haute Autorité pour la Bonne Gouvernance (HABG), sous réserve de règles particulières pour certains déclarants.",
+     "ed": [
+      "La Cour suprême n'est pas l'institution de dépôt prévue par l'article 7.",
+      null,
+      "L'Inspection générale d'État n'est pas citée par l'article 7.",
+      "Le Médiateur n'est pas l'organe de dépôt des déclarations."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2013-660 du 20 septembre 2013 relative à la prévention et à la lutte contre la corruption (texte consolidé) – loidici.biz",
+      "u": "https://loidici.biz/?p=57196"
+     }
+    },
+    {
+     "id": "n20261220-mp09-02",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Dans quel délai la déclaration de patrimoine doit-elle être faite après la prise de fonction (article 8 de l'ordonnance n° 2013-660) ?",
+     "o": [
+      "Huit jours",
+      "Trois mois",
+      "Trente jours",
+      "Un an"
+     ],
+     "a": 2,
+     "e": "L'article 8 exige une déclaration dans les trente jours qui suivent la prise de fonction ou le début du mandat ; une nouvelle déclaration suit la fin des fonctions, dans trente jours au plus.",
+     "ed": [
+      "Huit jours n'est pas le délai de l'article 8.",
+      "Trois mois dépasse le délai de trente jours.",
+      null,
+      "Un an n'est pas le délai prévu."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2013-660 du 20 septembre 2013 relative à la prévention et à la lutte contre la corruption (texte consolidé) – loidici.biz",
+      "u": "https://loidici.biz/?p=57196"
+     }
+    },
+    {
+     "id": "n20261220-mp09-03",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Quelles sont, dans l'ordre, les trois phases du modèle de changement de Kurt Lewin ?",
+     "o": [
+      "Décristallisation, changement, recristallisation",
+      "Planifier, organiser, contrôler",
+      "Urgence, coalition, vision",
+      "Choc, déni, intégration"
+     ],
+     "a": 0,
+     "e": "Lewin décrit trois phases : décristallisation (préparer), changement (introduire) et recristallisation (ancrer la nouvelle norme). Moyen mnémotechnique : « dégeler, changer, regeler ».",
+     "ed": [
+      null,
+      "Ce sont des fonctions du management, pas les phases de Lewin.",
+      "Ce sont les trois premières étapes de Kotter.",
+      "Ce sont des étapes de la courbe de Kübler-Ross."
+     ],
+     "src": {
+      "t": "Rework – Le modèle de conduite du changement de Lewin : décristallisation, changement, recristallisation",
+      "u": "https://resources.rework.com/fr/libraries/strategic-management/lewins-change-management-model"
+     }
+    },
+    {
+     "id": "n20261220-mp09-04",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Quelle est la première étape du modèle en huit étapes de John Kotter ?",
+     "o": [
+      "Ancrer les nouvelles pratiques",
+      "Responsabiliser les collaborateurs",
+      "Générer rapidement des résultats",
+      "Créer un sentiment d'urgence"
+     ],
+     "a": 3,
+     "e": "Le modèle de Kotter (Leading Change, 1996) s'ouvre sur la création d'un sentiment d'urgence : sans conviction qu'il faut changer maintenant, aucune coalition ne se forme.",
+     "ed": [
+      "C'est la huitième et dernière étape.",
+      "C'est la cinquième étape.",
+      "C'est la sixième étape.",
+      null
+     ],
+     "src": {
+      "t": "HubSpot (mis à jour le 8 déc. 2022) – Utiliser le modèle de Kotter pour conduire le changement",
+      "u": "https://blog.hubspot.fr/marketing/modele-de-kotter"
+     }
+    },
+    {
+     "id": "n20261220-mp09-05",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Que prévoit l'article 13 de l'ordonnance n° 2013-660 lorsque les intérêts privés d'un agent entrent en conflit avec l'intérêt public ?",
+     "o": [
+      "L'agent démissionne immédiatement",
+      "L'agent le déclare à son supérieur",
+      "L'agent publie l'information dans la presse",
+      "L'agent saisit directement le juge pénal"
+     ],
+     "a": 1,
+     "e": "L'article 13 impose à l'agent de déclarer à son supérieur le conflit entre ses intérêts privés et l'intérêt public, pour que ce dernier puisse organiser son retrait du dossier.",
+     "ed": [
+      "La démission n'est pas exigée par l'article 13.",
+      null,
+      "Aucune publication dans la presse n'est prévue.",
+      "L'article 13 ne prévoit pas la saisine du juge par l'agent."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2013-660 du 20 septembre 2013 relative à la prévention et à la lutte contre la corruption (texte consolidé) – loidici.biz",
+      "u": "https://loidici.biz/?p=57196"
+     }
+    },
+    {
+     "id": "n20261220-mp09-06",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Dans la théorie du champ de forces de Lewin, comment appelle-t-on les forces qui freinent le changement ?",
+     "o": [
+      "Les forces motrices",
+      "Les forces de coalition",
+      "Les forces d'urgence",
+      "Les forces résistantes (ou de freinage)"
+     ],
+     "a": 3,
+     "e": "Lewin oppose les forces motrices, qui facilitent le changement, aux forces résistantes, qui le freinent ; le manager cherche à affaiblir les secondes plus qu'à renforcer les premières.",
+     "ed": [
+      "Les forces motrices poussent vers le changement.",
+      "La coalition est une étape de Kotter.",
+      "L'urgence est une étape de Kotter, pas une catégorie de forces.",
+      null
+     ],
+     "src": {
+      "t": "L'Université numérique – Initiation au management, chap. 4, leçon 2 (résistance au changement, Lewin, Kübler-Ross)",
+      "u": "https://moodle.luniversitenumerique.fr/pluginfile.php/14797/mod_folder/content/0/initiation-management-chap-4-lecon-2-cours-v4.pdf"
+     }
+    },
+    {
+     "id": "n20261220-mp09-07",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Selon Fraternité Matin (31 août 2026), quel était le taux de déclaration de patrimoine en 2024 ?",
+     "o": [
+      "39 %",
+      "79 %",
+      "83,03 %",
+      "90,99 %"
+     ],
+     "a": 3,
+     "e": "Fraternité Matin rapporte que le taux de déclaration de patrimoine est passé à 90,99 % en 2024, contre 83,03 % l'année précédente. Repère : « 79 – 83 – 91 ».",
+     "ed": [
+      "39 % est le taux des élus locaux sur 2015-2020 selon l'OGP.",
+      "79 % est le taux global sur 2015-2020 selon l'OGP.",
+      "83,03 % est le taux de l'année précédente.",
+      null
+     ],
+     "src": {
+      "t": "Fraternité Matin (31 août 2026) – Lutte contre la corruption : la HABG examine les résultats de 2024 à Grand-Bassam",
+      "u": "https://www.fratmat.info/article/2644215/economie/lutte-contre-la-corruption-la-habg-examine-les-resultats-de-2024-a-grand-bassam"
+     }
+    },
+    {
+     "id": "n20261220-mp09-08",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Le taux de déclaration de patrimoine est passé de 83,03 % à 90,99 %. Quelle est la progression, en points ?",
+     "o": [
+      "7,96 points",
+      "9,59 points",
+      "17,4 points",
+      "8,96 points"
+     ],
+     "a": 0,
+     "e": "On soustrait les deux pourcentages : 90,99 − 83,03 = 7,96. Une différence entre deux pourcentages s'exprime en points, et non en pourcentage.",
+     "ed": [
+      null,
+      "Erreur de calcul : 90,99 − 83,03 ne fait pas 9,59.",
+      "Ce n'est ni la différence ni un rapport correct.",
+      "Erreur de retenue : 90,99 − 83,03 = 7,96."
+     ],
+     "src": {
+      "t": "Fraternité Matin (31 août 2026) – Lutte contre la corruption : la HABG examine les résultats de 2024 à Grand-Bassam",
+      "u": "https://www.fratmat.info/article/2644215/economie/lutte-contre-la-corruption-la-habg-examine-les-resultats-de-2024-a-grand-bassam"
+     },
+     "verif": "calcul",
+     "calc": "90.99-83.03"
+    },
+    {
+     "id": "n20261220-mp09-09",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Une directrice prend ses fonctions le 10 janvier. Quelle est la dernière date utile pour déposer sa déclaration de patrimoine, si l'on compte trente jours après la prise de fonction ?",
+     "o": [
+      "31 janvier",
+      "9 février",
+      "10 mars",
+      "10 avril"
+     ],
+     "a": 1,
+     "e": "L'article 8 fixe trente jours après la prise de fonction. Du 10 janvier, il reste 21 jours en janvier (31 − 10), puis 9 jours en février : 21 + 9 = 30, soit le 9 février.",
+     "ed": [
+      "Le 31 janvier ne fait que 21 jours après le 10 janvier.",
+      null,
+      "Le 10 mars dépasse largement trente jours.",
+      "Le 10 avril correspond à trois mois, pas à trente jours."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2013-660 du 20 septembre 2013 relative à la prévention et à la lutte contre la corruption (texte consolidé) – loidici.biz",
+      "u": "https://loidici.biz/?p=57196"
+     }
+    },
+    {
+     "id": "n20261220-mp09-10",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Un chef de service veut généraliser le courrier électronique interne. Il réunit d'abord ses agents pour montrer les pertes de courrier papier et les retards. Quelle phase de Lewin met-il en œuvre ?",
+     "o": [
+      "La recristallisation",
+      "Le changement",
+      "La consolidation",
+      "La décristallisation"
+     ],
+     "a": 3,
+     "e": "Montrer les défauts de la situation actuelle pour préparer les esprits relève de la décristallisation : on remet en question les habitudes avant d'introduire l'outil.",
+     "ed": [
+      "La recristallisation ancre une pratique déjà adoptée.",
+      "Le changement introduit l'outil ; ici, il n'est pas encore introduit.",
+      "La consolidation est une étape de Kotter, pas une phase de Lewin.",
+      null
+     ],
+     "src": {
+      "t": "Rework – Le modèle de conduite du changement de Lewin : décristallisation, changement, recristallisation",
+      "u": "https://resources.rework.com/fr/libraries/strategic-management/lewins-change-management-model"
+     }
+    },
+    {
+     "id": "n20261220-mp09-11",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Après six mois, une préfecture inscrit la nouvelle procédure de rendez-vous en ligne dans son manuel et en suit les délais chaque mois. Quelle étape de Kotter cela illustre-t-il le mieux ?",
+     "o": [
+      "Créer une coalition",
+      "Ancrer les nouvelles pratiques",
+      "Créer un sentiment d'urgence",
+      "Développer une vision"
+     ],
+     "a": 1,
+     "e": "Inscrire la procédure dans les règles du service et la suivre durablement, c'est ancrer les nouvelles pratiques, huitième étape de Kotter.",
+     "ed": [
+      "La coalition se forme au début, pour porter le projet.",
+      null,
+      "L'urgence se crée au tout début du processus.",
+      "La vision se définit avant la mise en œuvre."
+     ],
+     "src": {
+      "t": "HubSpot (mis à jour le 8 déc. 2022) – Utiliser le modèle de Kotter pour conduire le changement",
+      "u": "https://blog.hubspot.fr/marketing/modele-de-kotter"
+     }
+    },
+    {
+     "id": "n20261220-mp09-12",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Dans un cas pratique, des agents refusent un nouveau logiciel car ils n'ont reçu aucune formation. Quelle action est la plus conforme aux conseils de Rework sur le champ de forces ?",
+     "o": [
+      "Supprimer ce frein en organisant une formation pratique",
+      "Ajouter une prime pour ceux qui utilisent le logiciel, sans formation",
+      "Sanctionner les agents récalcitrants",
+      "Abandonner le projet"
+     ],
+     "a": 0,
+     "e": "Rework souligne que supprimer une force de freinage est souvent plus efficace qu'ajouter une force motrice : la formation lève la cause du refus.",
+     "ed": [
+      null,
+      "La prime ajoute une force motrice mais laisse intact le frein (le manque de formation).",
+      "La sanction renforce la résistance sans traiter sa cause.",
+      "L'abandon ignore les forces motrices du projet."
+     ],
+     "src": {
+      "t": "Rework – Le modèle de conduite du changement de Lewin : décristallisation, changement, recristallisation",
+      "u": "https://resources.rework.com/fr/libraries/strategic-management/lewins-change-management-model"
+     }
+    },
+    {
+     "id": "n20261220-mp09-13",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Selon le cours de L'Université numérique, quelle méthode a convaincu le plus de participants dans l'expérience comparant exposé et discussion ?",
+     "o": [
+      "L'exposé magistral, avec 32 % de convaincus",
+      "La discussion en petits groupes, avec 32 % de convaincus contre 3 %",
+      "L'exposé et la discussion à égalité",
+      "La note de service écrite"
+     ],
+     "a": 1,
+     "e": "Le cours rapporte 3 % de convaincus dans le groupe qui avait écouté un exposé et 32 % dans celui qui avait discuté : la discussion en petits groupes réduit la résistance.",
+     "ed": [
+      "Les 32 % concernent le groupe de discussion, pas l'exposé (3 %).",
+      null,
+      "Les résultats sont très différents : 3 % contre 32 %.",
+      "La note de service ne fait pas partie de l'expérience citée."
+     ],
+     "src": {
+      "t": "L'Université numérique – Initiation au management, chap. 4, leçon 2 (résistance au changement, Lewin, Kübler-Ross)",
+      "u": "https://moodle.luniversitenumerique.fr/pluginfile.php/14797/mod_folder/content/0/initiation-management-chap-4-lecon-2-cours-v4.pdf"
+     }
+    },
+    {
+     "id": "n20261220-mp09-14",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Selon l'Open Government Partnership, quelle catégorie d'assujettis avait le plus faible taux de déclaration de patrimoine entre 2015 et 2020 ?",
+     "o": [
+      "Les magistrats",
+      "Les membres du Gouvernement",
+      "L'ensemble des assujettis",
+      "Les élus locaux"
+     ],
+     "a": 3,
+     "e": "L'OGP indique environ 96 % pour les magistrats, 83 % pour les membres du Gouvernement et 39 % seulement pour les élus locaux, pour un total d'environ 79 %.",
+     "ed": [
+      "Les magistrats avaient le taux le plus élevé (96 %).",
+      "Les membres du Gouvernement étaient à 83 %.",
+      "L'ensemble était à environ 79 %, au-dessus des élus locaux.",
+      null
+     ],
+     "src": {
+      "t": "Open Government Partnership – Côte d'Ivoire, engagement CI0030 : déclaration de patrimoine des agents publics",
+      "u": "https://www.opengovpartnership.org/fr/members/cote-divoire/commitments/ci0030/"
+     }
+    },
+    {
+     "id": "n20261220-mp09-15",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Selon l'OGP, quel écart en points sépare le taux de déclaration des magistrats (96 %) de celui des élus locaux (39 %) ?",
+     "o": [
+      "57 points",
+      "47 points",
+      "135 points",
+      "67 points"
+     ],
+     "a": 0,
+     "e": "On soustrait : 96 − 39 = 57 points. Cet écart désigne la cible prioritaire d'une action managériale : l'information et l'accompagnement des élus locaux.",
+     "ed": [
+      null,
+      "Erreur de soustraction : 96 − 39 = 57.",
+      "135 est la somme, pas l'écart.",
+      "Erreur de soustraction : 96 − 39 = 57."
+     ],
+     "src": {
+      "t": "Open Government Partnership – Côte d'Ivoire, engagement CI0030 : déclaration de patrimoine des agents publics",
+      "u": "https://www.opengovpartnership.org/fr/members/cote-divoire/commitments/ci0030/"
+     },
+     "verif": "calcul",
+     "calc": "96-39"
+    },
+    {
+     "id": "n20261220-mp09-16",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Laquelle de ces affirmations sur la déclaration de patrimoine est FAUSSE au regard de l'ordonnance n° 2013-660 ?",
+     "o": [
+      "Elle concerne notamment les membres du Gouvernement et les magistrats",
+      "Son contenu est publié intégralement au Journal officiel",
+      "Elle est déposée auprès de la HABG",
+      "Une nouvelle déclaration suit la fin des fonctions"
+     ],
+     "a": 1,
+     "e": "L'article 9 précise que la déclaration a un caractère confidentiel ; seule la liste des déclarants est publiée au Journal officiel, pas leur contenu.",
+     "ed": [
+      "Vrai : l'article 5 vise notamment ces personnes.",
+      null,
+      "Vrai : c'est l'article 7.",
+      "Vrai : l'article 8 prévoit une déclaration de fin de fonctions."
+     ],
+     "src": {
+      "t": "Ordonnance n° 2013-660 du 20 septembre 2013 relative à la prévention et à la lutte contre la corruption (texte consolidé) – loidici.biz",
+      "u": "https://loidici.biz/?p=57196"
+     }
+    },
+    {
+     "id": "n20261220-mp09-17",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Une équipe vient d'apprendre la fusion de deux directions. Les agents répètent : « ce n'est pas possible, cela ne se fera pas ». Où les situer sur la courbe de Kübler-Ross reprise par le cours de L'Université numérique ?",
+     "o": [
+      "Intégration",
+      "Expérimentation",
+      "Décision",
+      "Déni"
+     ],
+     "a": 3,
+     "e": "Refuser de croire au changement annoncé correspond au déni, qui suit le choc sur la courbe : choc, déni, frustration, dépression, expérimentation, décision, intégration.",
+     "ed": [
+      "L'intégration est la dernière étape, quand le changement est accepté.",
+      "L'expérimentation suppose que l'on essaie déjà la nouveauté.",
+      "La décision vient après l'expérimentation.",
+      null
+     ],
+     "src": {
+      "t": "L'Université numérique – Initiation au management, chap. 4, leçon 2 (résistance au changement, Lewin, Kübler-Ross)",
+      "u": "https://moodle.luniversitenumerique.fr/pluginfile.php/14797/mod_folder/content/0/initiation-management-chap-4-lecon-2-cours-v4.pdf"
+     }
+    },
+    {
+     "id": "n20261220-mp09-18",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Un directeur réunit le chef du personnel, deux chefs de bureau respectés et un représentant syndical pour porter une réforme. Quelle étape de Kotter applique-t-il ?",
+     "o": [
+      "Créer une coalition",
+      "Consolider le succès",
+      "Générer rapidement des résultats",
+      "Ancrer les nouvelles pratiques"
+     ],
+     "a": 0,
+     "e": "Réunir des personnes influentes pour porter ensemble le projet, c'est créer une coalition, deuxième étape de Kotter, juste après l'urgence.",
+     "ed": [
+      null,
+      "Consolider le succès suppose des résultats déjà obtenus.",
+      "Aucun résultat n'est encore produit à ce stade.",
+      "L'ancrage intervient à la fin du processus."
+     ],
+     "src": {
+      "t": "HubSpot (mis à jour le 8 déc. 2022) – Utiliser le modèle de Kotter pour conduire le changement",
+      "u": "https://blog.hubspot.fr/marketing/modele-de-kotter"
+     }
+    },
+    {
+     "id": "n20261220-mp09-19",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Quelle phrase résume le mieux la complémentarité entre Lewin et Kotter selon Rework ?",
+     "o": [
+      "Lewin dit ce qui doit se produire ; Kotter dit comment y parvenir",
+      "Kotter étudie les individus, Lewin les budgets",
+      "Lewin et Kotter proposent exactement les mêmes étapes",
+      "Kotter remplace Lewin, devenu inutile"
+     ],
+     "a": 0,
+     "e": "Rework résume : Lewin dit ce qui doit se produire (trois phases), Kotter dit comment y parvenir (huit étapes d'action). On peut donc combiner les deux dans une copie.",
+     "ed": [
+      null,
+      "Aucun des deux modèles ne porte sur les budgets.",
+      "Lewin propose trois phases, Kotter huit étapes : ils diffèrent.",
+      "Rework présente les modèles comme complémentaires."
+     ],
+     "src": {
+      "t": "Rework – Le modèle de conduite du changement de Lewin : décristallisation, changement, recristallisation",
+      "u": "https://resources.rework.com/fr/libraries/strategic-management/lewins-change-management-model"
+     }
+    },
+    {
+     "id": "n20261220-mp09-20",
+     "m": "mop",
+     "tag": "niv-mp09",
+     "q": "Un chef de service annonce la dématérialisation par une seule note, puis ne communique plus pendant six mois. Quelle erreur commet-il au regard des conseils de Rework ?",
+     "o": [
+      "Il aurait dû communiquer pendant les trois phases, par des points réguliers et courts",
+      "Il aurait dû garder le projet secret jusqu'à la fin",
+      "Il aurait dû commencer par ancrer les pratiques",
+      "Il n'a commis aucune erreur"
+     ],
+     "a": 0,
+     "e": "Rework recommande de communiquer pendant les trois phases, par des points réguliers, fréquents et courts, plutôt qu'une seule annonce de lancement qui laisse place aux rumeurs.",
+     "ed": [
+      null,
+      "Le secret nourrit la résistance au lieu de la réduire.",
+      "L'ancrage est la dernière phase, pas la première.",
+      "Une seule annonce suivie de silence est précisément l'erreur visée."
+     ],
+     "src": {
+      "t": "Rework – Le modèle de conduite du changement de Lewin : décristallisation, changement, recristallisation",
+      "u": "https://resources.rework.com/fr/libraries/strategic-management/lewins-change-management-model"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261220dv05",
+     "niv": "dv05",
+     "m": "dciv",
+     "titre": "Les obligations : le contrat — formation, validité et effets",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez qualifier un contrat (synallagmatique ou unilatéral, onéreux ou de bienfaisance), vérifier ses quatre conditions de validité de l'article 1108 du Code civil et dire quels effets il produit entre les parties et à l'égard des tiers.",
+      "= Vous saurez aussi calculer le délai de l'action en nullité (article 1304) et repérer le vice du consentement caché dans un cas pratique.",
+      "## Ce que demande l'épreuve",
+      "L'épreuve de droit civil prend souvent la forme d'un cas pratique : une vente, un prêt ou un bail a « mal tourné », et l'on vous demande si le contrat est valable et ce que la victime peut obtenir. Le correcteur attend une démarche ordonnée : les faits utiles, la question de droit, la règle citée avec son article, puis l'application aux faits et une conclusion nette.",
+      "! Piège habituel : sauter directement à la sanction (« le contrat est nul ») sans avoir montré quelle condition de l'article 1108 manque. Une nullité se démontre condition par condition.",
+      "## La méthode pas à pas",
+      "- 1. Qualifiez le contrat : qui s'oblige envers qui (articles 1102 et 1103) ? chacun donne-t-il quelque chose (article 1106) ou l'un rend-il service gratuitement (article 1105) ?",
+      "- 2. Passez les quatre conditions de l'article 1108 dans l'ordre : consentement, capacité, objet, cause.",
+      "- 3. Si une condition manque, nommez le vice précis (erreur, violence, dol, incapacité, objet hors commerce, cause illicite) et l'article qui le prévoit.",
+      "- 4. Vérifiez le délai : l'action en nullité dure dix ans, avec un point de départ propre à chaque vice (article 1304).",
+      "- 5. Si le contrat est valable, tirez-en les effets : il « tient lieu de loi » aux parties (article 1134) mais n'engage pas les tiers (article 1165).",
+      "> Pour retenir les quatre conditions : « Ce Contrat Ouvre des Créances » — Consentement, Capacité, Objet, Cause, dans l'ordre de l'article 1108.",
+      "> Méthode du jour, réviser en deux séances séparées par une nuit : étudiez la leçon le soir, dormez, puis réapprenez-la le lendemain matin en vous testant d'abord. Selon l'Association for Psychological Science, l'équipe de Stéphanie Mazza (Université de Lyon, Psychological Science, 2016) a fait apprendre 16 paires de mots swahili-français à 40 adultes : ceux qui avaient dormi entre les deux séances ont réappris en environ 3 essais au lieu de 6 et retrouvaient environ 15 paires une semaine plus tard, contre 11 pour ceux restés éveillés ; l'avantage restait visible six mois après. Le soir : cours et exercices. Le matin : récitez les « À retenir » sans regarder, puis réétudiez seulement ce qui vous a échappé."
+     ],
+     "fond": [
+      "## Notion 1 : qu'est-ce qu'un contrat ? Définir et classer",
+      "L'article 1101 définit le contrat comme « une convention par laquelle une ou plusieurs personnes s'obligent, envers une ou plusieurs autres, à donner, à faire ou à ne pas faire quelque chose ». Une obligation est le lien de droit qui permet à un créancier d'exiger une prestation d'un débiteur. Le contrat est la source d'obligations la plus courante : chaque achat au marché en est un.",
+      "Pourquoi classer ? Parce que les règles changent selon la catégorie. Le contrat est synallagmatique (ou bilatéral) lorsque les parties « s'obligent réciproquement » (article 1102) ; il est unilatéral lorsque seule une partie s'oblige, sans engagement de l'autre (article 1103). Il est à titre onéreux lorsqu'il assujettit chaque partie à donner ou à faire quelque chose (article 1106) ; le « contrat de bienfaisance » procure à l'autre « un avantage gratuit » (article 1105). Il est commutatif quand chaque prestation est regardée comme l'équivalent de l'autre, aléatoire quand l'équivalent dépend d'une chance de gain ou de perte liée à un événement incertain (article 1104).",
+      "~ Exemple résolu : M. Gnagne loue un taxi-compteur à M. Bamba pour 15 000 F par jour. Étape 1, qui s'oblige ? Le propriétaire met le véhicule à disposition ; le chauffeur paie le loyer. Les deux s'obligent réciproquement : contrat synallagmatique (article 1102). Étape 2, chacun donne-t-il quelque chose ? Oui, la jouissance du véhicule contre de l'argent : contrat à titre onéreux (article 1106). Étape 3, les prestations sont fixées d'avance : contrat commutatif (article 1104).",
+      "? Mme Yao prête gratuitement sa machine à coudre à sa voisine pour un mois ; seule la voisine doit la rendre. Qualifiez ce contrat selon les articles 1103 et 1105. || C'est un contrat unilatéral : seule l'emprunteuse s'oblige (restituer la machine), sans engagement de la prêteuse en retour (article 1103). C'est aussi un contrat de bienfaisance : Mme Yao procure un avantage gratuit (article 1105).",
+      "! Piège : « unilatéral » ne veut pas dire « signé par une seule personne ». Le prêt gratuit suppose l'accord de deux personnes ; il est unilatéral parce qu'une seule d'entre elles est obligée.",
+      "## Notion 2 : le consentement et ses trois vices",
+      "Le consentement est l'accord libre et éclairé de la partie qui s'oblige. L'article 1109 pose qu'il n'y a « point de consentement valable » s'il n'a été donné que par erreur, s'il a été extorqué par violence ou surpris par dol. Pourquoi ? Parce que le contrat tire sa force de la volonté : une volonté trompée ou forcée ne mérite pas la protection de la loi.",
+      "- L'erreur n'annule la convention que lorsqu'elle tombe « sur la substance même de la chose » ; l'erreur sur la personne n'annule que si la considération de cette personne était la cause principale du contrat (article 1110).",
+      "- La violence annule même si elle vient d'un tiers étranger au contrat (article 1111) ; elle doit être de nature à faire impression sur une personne raisonnable et à lui inspirer la crainte d'un « mal considérable et présent » (article 1112).",
+      "- Le dol, ce sont des manœuvres d'une partie sans lesquelles l'autre n'aurait pas contracté ; il « ne se présume pas, et doit être prouvé » (article 1116).",
+      "~ Exemple résolu : un vendeur de Yamoussoukro maquille le compteur d'une moto pour afficher 4 000 km au lieu de 40 000 ; l'acheteur, rassuré, achète. Étape 1, la manœuvre émane du cocontractant : c'est un dol possible. Étape 2, sans le compteur trafiqué, l'acheteur n'aurait pas acheté à ce prix : la manœuvre est déterminante. Étape 3, l'acheteur doit le prouver, car le dol ne se présume pas (article 1116). Conclusion : nullité possible pour dol.",
+      "> Pour retenir : « se tromper seul = erreur ; être trompé = dol ; être forcé = violence ».",
+      "? Pendant la signature d'une vente de terrain, le cousin de l'acheteur, qui n'est pas partie au contrat, menace la vendeuse de brûler sa boutique si elle refuse. La vente est-elle attaquable ? || Oui. L'article 1111 prévoit que la violence est une cause de nullité même lorsqu'elle est exercée par un tiers. La menace de détruire un bien vise un mal considérable et présent, de nature à impressionner une personne raisonnable (article 1112).",
+      "## Notion 3 : la capacité de contracter",
+      "Le principe est la liberté : « toute personne peut contracter, si elle n'en est pas déclarée incapable par la loi » (article 1123). Les incapables sont les mineurs, les interdits et ceux à qui la loi interdit certains contrats (article 1124). Pourquoi cette protection ? Parce que certaines personnes, par leur âge ou leur état, risquent de s'engager contre leur propre intérêt.",
+      "~ Exemple résolu : un élève mineur achète à crédit un téléphone de 250 000 F sans l'accord de ses parents. Étape 1, la capacité est-elle présente ? Non, il est mineur (article 1124). Étape 2, quelle conséquence ? Une condition de l'article 1108 fait défaut : le contrat est annulable. Étape 3, délai : pour les actes des mineurs, les dix ans de l'article 1304 ne courent que du jour de la majorité.",
+      "! Piège : l'incapacité est l'exception. Dans un cas pratique, ne la présumez jamais : cherchez dans les faits un âge ou une mesure de protection.",
+      "## Notion 4 : l'objet et la cause",
+      "Tout contrat a pour objet une chose qu'une partie s'oblige à donner, à faire ou à ne pas faire (article 1126). L'article 1108 exige « un objet certain qui forme la matière de l'engagement ». Seules les choses « qui sont dans le commerce » peuvent être l'objet des conventions (article 1128). La cause est la raison pour laquelle on s'engage : l'obligation sans cause, sur une fausse cause ou sur une cause illicite « ne peut avoir aucun effet » (article 1131). La cause est illicite quand elle est prohibée par la loi, contraire aux bonnes mœurs ou à l'ordre public (article 1133).",
+      "~ Exemple résolu : un candidat à une élection municipale promet par écrit 50 000 F à un électeur qui s'engage à voter pour lui. Étape 1, l'objet existe (une somme d'argent). Étape 2, la raison de l'engagement est l'achat d'un vote. Étape 3, cette cause est contraire à l'ordre public (article 1133) : l'obligation ne peut avoir aucun effet (article 1131).",
+      "? Une reconnaissance de dette indique seulement « Je dois 300 000 F à M. Diallo », sans dire pourquoi. Est-elle nulle faute de cause ? || Non. L'article 1132 précise que la convention n'est pas moins valable quoique la cause n'en soit pas exprimée. L'absence de mention n'est pas l'absence de cause ; c'est à celui qui conteste de démontrer qu'il n'y a pas de cause réelle.",
+      "## Notion 5 : la sanction et les effets du contrat",
+      "Si une condition manque, la victime agit en nullité. L'action dure dix ans, sauf loi particulière ; en cas de violence, ce temps ne court que du jour où elle a cessé ; en cas d'erreur ou de dol, du jour où ils ont été découverts (article 1304). La victime peut aussi renoncer à agir : l'exécution volontaire de l'obligation, après l'époque où elle pouvait être confirmée, vaut confirmation (article 1338).",
+      "Le contrat valable produit deux effets majeurs. D'abord la force obligatoire : les conventions légalement formées « tiennent lieu de loi à ceux qui les ont faites », ne peuvent être révoquées que de leur consentement mutuel et doivent être exécutées de bonne foi (article 1134). Ensuite l'effet relatif : elles n'ont d'effet qu'entre les parties et ne nuisent point aux tiers (article 1165).",
+      "~ Exemple résolu de délai : Mme Kassi découvre le 3 mars 2025 qu'on lui a vendu, par dol, un champ d'hévéas dont la moitié appartient à un autre. Étape 1, vice : dol. Étape 2, point de départ : le jour de la découverte, 3 mars 2025 (article 1304). Étape 3, durée : dix ans. Elle peut agir jusqu'au 3 mars 2035.",
+      "? Un fournisseur et une cantine scolaire ont signé un contrat de livraison de riz pour un an. Au bout de deux mois, le fournisseur annonce seul qu'il arrête. Le peut-il ? || Non. Le contrat tient lieu de loi aux parties et ne peut être révoqué que de leur consentement mutuel ou pour une cause que la loi autorise (article 1134). Une rupture décidée par un seul contractant engage sa responsabilité.",
+      "> Pour retenir les effets : « loi entre nous, rien pour les autres » (1134 et 1165)."
+     ],
+     "retenir": [
+      "Le contrat est une convention par laquelle des personnes s'obligent à donner, à faire ou à ne pas faire quelque chose (article 1101).",
+      "Les quatre conditions de validité de l'article 1108 : consentement, capacité, objet certain, cause licite.",
+      "Les trois vices du consentement sont l'erreur, la violence et le dol (article 1109).",
+      "La violence annule le contrat même lorsqu'elle est exercée par un tiers (article 1111).",
+      "Le dol ne se présume pas : il doit être prouvé (article 1116).",
+      "L'action en nullité dure dix ans ; pour l'erreur ou le dol, elle court du jour de leur découverte (article 1304).",
+      "Les conventions légalement formées tiennent lieu de loi à ceux qui les ont faites (article 1134).",
+      "Les conventions n'ont d'effet qu'entre les parties contractantes (article 1165)."
+     ],
+     "exo": {
+      "tag": "niv-dv05",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Code civil, Titre III, chapitre 1er : Dispositions préliminaires (art. 1101 à 1107) – loidici.biz",
+       "u": "https://loidici.biz/2018/08/19/titre-iii-des-contrats-ou-des-obligations-conventionnelles-en-general-chapitre-premier-dispositions-preliminaires/lois-article-par-article/codes/le-code-civil/427/naty/"
+      },
+      {
+       "t": "Code civil, chapitre 2 : Des conditions essentielles pour la validité des conventions (art. 1108 à 1133) – loidici.biz",
+       "u": "https://loidici.biz/2018/08/19/chapitre-2-des-conditions-essentielles-pour-la-validite-des-conventions/"
+      },
+      {
+       "t": "Code civil, chapitre 3 : De l'effet des obligations (art. 1134, 1135, 1165) – loidici.biz",
+       "u": "https://loidici.biz/2018/08/19/chapitre-3-de-leffet-des-obligations/lois-article-par-article/codes/le-code-civil/423/naty/"
+      },
+      {
+       "t": "Code civil, chapitre 5 : De l'extinction des obligations, section 7 (art. 1304) – loidici.biz",
+       "u": "https://loidici.biz/2018/08/19/chapitre-5-de-lextinction-des-obligations/lois-article-par-article/codes/le-code-civil/411/naty/"
+      },
+      {
+       "t": "Code civil, chapitre 6 : De la preuve des obligations (art. 1338) – loidici.biz",
+       "u": "https://loidici.biz/2018/08/19/chapitre-6-de-la-preuve-des-obligations-et-de-celle-du-payement/lois-article-par-article/codes/le-code-civil/421/naty/"
+      },
+      {
+       "t": "Association for Psychological Science (22 août 2016) – Sleep Makes Relearning Faster and Longer-Lasting",
+       "u": "https://www.psychologicalscience.org/news/releases/sleep-makes-relearning-faster-and-longer-lasting.html"
+      },
+      {
+       "t": "BPS Research Digest (10 nov. 2016) – Faster learning and longer retention: interleave study sessions with sleep",
+       "u": "https://www.bps.org.uk/research-digest/faster-learning-and-longer-retention-interleave-study-sessions-sleep"
+      }
+     ]
+    },
+    {
+     "id": "L20261220mp09",
+     "niv": "mp09",
+     "m": "mop",
+     "titre": "Éthique, conduite du changement et modernisation : prévenir la corruption et réussir une réforme",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez expliquer les règles ivoiriennes de prévention de la corruption qui s'imposent aux agents publics (déclaration de patrimoine, conflit d'intérêts) et lire les indicateurs de la bonne gouvernance.",
+      "= Vous saurez aussi conduire un changement dans un service public avec les modèles de Lewin et de Kotter, et traiter la résistance au changement dans un cas pratique.",
+      "## Ce que demande l'épreuve",
+      "Les sujets de management public prennent deux formes : une réflexion (« Peut-on moderniser l'administration sans l'adhésion des agents ? ») ou un cas pratique (« Vous êtes chef de service ; la dématérialisation de votre guichet suscite des résistances. Que faites-vous ? »). Le correcteur attend des notions définies, un modèle nommé et correctement appliqué, des exemples ivoiriens vérifiés et des propositions concrètes, datées et mesurables.",
+      "! Piège habituel : réciter les huit étapes de Kotter sans les appliquer au cas. Un modèle cité mais non appliqué ne rapporte presque rien.",
+      "## La méthode pas à pas pour un cas de changement",
+      "- 1. Diagnostiquez : quel est le changement, pourquoi maintenant, qui est concerné ?",
+      "- 2. Dressez le champ de forces : forces motrices d'un côté, forces de résistance de l'autre.",
+      "- 3. Choisissez le modèle : Lewin pour structurer en trois phases, Kotter pour le détail des actions.",
+      "- 4. Traitez la résistance : information, participation en petits groupes, premiers résultats visibles.",
+      "- 5. Vérifiez l'éthique : conflit d'intérêts, transparence, égalité des usagers.",
+      "- 6. Mesurez : un ou deux indicateurs chiffrés avec une échéance.",
+      "> Pour retenir la méthode : « Diagnostic, Forces, Modèle, Résistance, Éthique, Mesure » — « De Fortes Mesures Réussissent En Mesurant ».",
+      "> Méthode du jour, réviser en deux séances séparées par une nuit : étudiez la leçon le soir, dormez, puis réapprenez-la le lendemain matin en vous testant d'abord. Selon l'Association for Psychological Science, l'équipe de Stéphanie Mazza (Université de Lyon, Psychological Science, 2016) a fait apprendre 16 paires de mots swahili-français à 40 adultes : ceux qui avaient dormi entre les deux séances ont réappris en environ 3 essais au lieu de 6 et retrouvaient environ 15 paires une semaine plus tard, contre 11 pour ceux restés éveillés ; l'avantage restait visible six mois après. Le soir : cours et exercices. Le matin : récitez les « À retenir » sans regarder, puis réétudiez seulement ce qui vous a échappé."
+     ],
+     "fond": [
+      "## Notion 1 : l'éthique publique et la prévention de la corruption",
+      "L'éthique publique est l'ensemble des règles et des valeurs qui garantissent que l'agent sert l'intérêt général et non son intérêt privé. En Côte d'Ivoire, l'ordonnance n° 2013-660 du 20 septembre 2013 relative à la prévention et à la lutte contre la corruption en fixe les mesures préventives. Pourquoi des règles écrites ? Parce qu'une confiance sans contrôle ouvre la porte aux abus, et que l'usager doit pouvoir vérifier que l'administration est impartiale.",
+      "- Déclaration de patrimoine : elle concerne notamment le Président de la République, les membres du Gouvernement, les élus, les magistrats et les personnes exerçant de hautes fonctions dans l'Administration ou chargées de la gestion des fonds publics (article 5).",
+      "- Elle est déposée auprès de la Haute Autorité pour la Bonne Gouvernance (HABG) (article 7), dans les trente jours qui suivent la prise de fonction ; une nouvelle déclaration suit la fin des fonctions, dans un délai qui ne peut excéder trente jours (article 8).",
+      "- Son contenu est confidentiel, mais la liste des déclarants est publiée au Journal officiel (article 9).",
+      "- Conflit d'intérêts : l'agent dont les intérêts privés entrent en conflit avec l'intérêt public le déclare à son supérieur (article 13).",
+      "~ Exemple résolu : M. Ouattara, directeur des achats d'un ministère, apprend que l'entreprise de son beau-frère répond à un appel d'offres qu'il doit évaluer. Étape 1, intérêt privé (lien familial) et intérêt public (choix impartial) s'opposent : il y a conflit d'intérêts. Étape 2, règle : il le déclare à son supérieur (article 13 de l'ordonnance n° 2013-660). Étape 3, en management : le supérieur confie l'évaluation à un autre agent et garde une trace écrite.",
+      "? Une directrice générale nommée prend ses fonctions le 5 mars. Avant quelle date doit-elle déposer sa déclaration de patrimoine auprès de la HABG ? || Dans les trente jours qui suivent la prise de fonction (article 8). Du 5 mars, on compte 26 jours pour finir mars (31 − 5) puis 4 jours en avril : la dernière date utile est le 4 avril.",
+      "! Piège : la déclaration n'est pas publique. Seule la liste des déclarants est publiée au Journal officiel ; le contenu reste confidentiel (article 9).",
+      "## Notion 2 : mesurer la bonne gouvernance",
+      "Gouverner « bien » se mesure. L'Open Government Partnership rapporte qu'entre 2015 et 2020 le taux de respect de l'obligation de déclaration était d'environ 79 % au total, de 96 % chez les magistrats, de 83 % chez les membres du Gouvernement et de 39 % seulement chez les élus locaux. Selon Fraternité Matin (31 août 2026), ce taux est passé à 90,99 % en 2024 contre 83,03 % l'année précédente ; la HABG a traité 902 plaintes et dénonciations, et le score du pays à l'indice de perception de la corruption est passé de 40 à 45 points entre 2023 et 2024. Une Stratégie nationale de lutte contre la corruption 2024-2028 a été adoptée le 12 juin 2024.",
+      "~ Exemple résolu : comment écrire l'évolution du taux de déclaration ? Étape 1 : 90,99 − 83,03 = 7,96. Étape 2 : il s'agit d'une différence entre deux pourcentages, donc de points. Phrase juste : « le taux de déclaration a progressé de 7,96 points en un an ». Étape 3, interprétation : le progrès est net, mais près d'un assujetti sur dix ne déclare toujours pas.",
+      "? À partir des chiffres de l'OGP, quel écart en points sépare le taux de déclaration des magistrats de celui des élus locaux, et quelle action managériale proposer ? || 96 − 39 = 57 points. L'écart montre que l'effort doit porter sur les élus locaux : information ciblée, missions de proximité, rappel des délais de l'article 8.",
+      "> Pour retenir : « 79 – 83 – 91 » : environ 79 % sur 2015-2020, 83,03 % en 2023, 90,99 % en 2024.",
+      "## Notion 3 : le changement selon Lewin",
+      "Kurt Lewin décrit le changement en trois phases : la décristallisation (on remet en question les habitudes et on prépare les esprits), le changement (on introduit les nouveaux comportements ou outils) et la recristallisation (les nouvelles pratiques deviennent la norme). Le site Rework date ce modèle de 1947. Lewin propose aussi la métaphore du champ de forces : les forces motrices facilitent le changement, les forces résistantes le freinent. Pourquoi est-ce utile ? Parce qu'un changement imposé sans préparation se heurte aux habitudes, et qu'un changement non ancré revient vite en arrière.",
+      "~ Exemple résolu : une mairie passe aux demandes d'extraits d'acte de naissance en ligne. Décristallisation : montrer aux agents les files d'attente et les plaintes des usagers. Changement : former les agents, ouvrir la plateforme, garder un guichet d'aide. Recristallisation : inscrire la procédure dans le manuel du service et suivre chaque mois le délai de délivrance.",
+      "! Piège : ajouter des forces motrices (primes, ordres) ne suffit pas. Rework souligne que supprimer une force de freinage est souvent plus efficace qu'ajouter une force motrice.",
+      "? Dans un hôpital public, l'introduction du dossier patient informatisé se heurte à la crainte des infirmiers de ne pas savoir utiliser l'outil. Citez une force motrice, une force de résistance et l'action la plus efficace selon Lewin. || Force motrice : la perte de dossiers papier et les délais de recherche. Force de résistance : la crainte de ne pas maîtriser l'outil. Action : supprimer ce frein par une formation pratique en petits groupes, plutôt que d'imposer l'outil par note de service.",
+      "## Notion 4 : les huit étapes de Kotter",
+      "John Kotter, professeur à la Harvard Business School, a présenté dans « Leading Change » (1996) un modèle en huit étapes : 1. créer un sentiment d'urgence ; 2. créer une coalition ; 3. développer une vision et une stratégie ; 4. communiquer la vision ; 5. responsabiliser les collaborateurs ; 6. générer rapidement des résultats ; 7. consolider le succès ; 8. ancrer les nouvelles pratiques. Rework résume la complémentarité : Lewin dit ce qui doit se produire, Kotter dit comment y parvenir.",
+      "~ Exemple résolu : un directeur régional veut réduire de moitié le délai de traitement des dossiers de pension. Étape 1, urgence : il présente les retards et leurs effets sur les retraités. Étape 2, coalition : chefs de bureau et délégué du personnel. Étapes 3 et 4 : la vision « un dossier traité en un mois » est affichée et expliquée. Étape 5 : les agents proposent eux-mêmes la simplification des pièces. Étape 6 : premier bilan après trois mois. Étapes 7 et 8 : extension à tous les bureaux et inscription dans les procédures.",
+      "> Pour retenir l'ordre : « Une Coalition Voit, Communique, Responsabilise, Réussit vite, Consolide, Ancre ».",
+      "? Remettez dans l'ordre de Kotter : ancrer les pratiques ; créer l'urgence ; générer des résultats rapides ; communiquer la vision. || Créer l'urgence (étape 1), communiquer la vision (étape 4), générer des résultats rapides (étape 6), ancrer les pratiques (étape 8). L'urgence vient toujours d'abord ; l'ancrage toujours en dernier.",
+      "## Notion 5 : comprendre et réduire la résistance au changement",
+      "La résistance au changement est la réaction, souvent normale, de personnes qui craignent de perdre leurs repères. Le cours d'initiation au management de L'Université numérique reprend la courbe de Kübler-Ross : choc, déni, frustration, dépression, expérimentation, décision, intégration. Le manager ne supprime pas ces étapes ; il aide l'équipe à les traverser. Le même cours rapporte une expérience où 3 % d'un groupe qui avait écouté un exposé étaient convaincus, contre 32 % d'un groupe qui en avait discuté, et conclut que la discussion en petits groupes réduit la résistance.",
+      "~ Exemple résolu : au troisième mois de la dématérialisation, des agents disent « ça ne marchera jamais ici ». Étape 1, situer : déni ou frustration sur la courbe. Étape 2, répondre : écouter, montrer un premier résultat chiffré, associer les sceptiques à la recherche de solutions. Étape 3, communiquer régulièrement pendant les trois phases, comme le recommande Rework, plutôt qu'une seule annonce.",
+      "! Piège : traiter tout opposant comme un ennemi. La résistance signale souvent un vrai problème (formation insuffisante, matériel manquant) ; Rework conseille de la rendre visible."
+     ],
+     "retenir": [
+      "Les agents assujettis déposent leur déclaration de patrimoine auprès de la HABG dans les trente jours suivant la prise de fonction (ordonnance n° 2013-660, articles 7 et 8).",
+      "Le contenu de la déclaration de patrimoine est confidentiel ; seule la liste des déclarants est publiée au Journal officiel.",
+      "L'agent en conflit d'intérêts le déclare à son supérieur (article 13 de l'ordonnance n° 2013-660).",
+      "Le taux de déclaration de patrimoine est passé de 83,03 % à 90,99 % en 2024, selon Fraternité Matin.",
+      "Les trois phases de Lewin : décristallisation, changement, recristallisation.",
+      "Kotter commence par créer un sentiment d'urgence et finit par ancrer les nouvelles pratiques (Leading Change, 1996).",
+      "Supprimer une force de résistance est souvent plus efficace qu'ajouter une force motrice.",
+      "La discussion en petits groupes réduit davantage la résistance au changement qu'un simple exposé."
+     ],
+     "exo": {
+      "tag": "niv-mp09",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Ordonnance n° 2013-660 du 20 septembre 2013 relative à la prévention et à la lutte contre la corruption (texte consolidé) – loidici.biz",
+       "u": "https://loidici.biz/?p=57196"
+      },
+      {
+       "t": "Open Government Partnership – Côte d'Ivoire, engagement CI0030 : déclaration de patrimoine des agents publics",
+       "u": "https://www.opengovpartnership.org/fr/members/cote-divoire/commitments/ci0030/"
+      },
+      {
+       "t": "Fraternité Matin (31 août 2026) – Lutte contre la corruption : la HABG examine les résultats de 2024 à Grand-Bassam",
+       "u": "https://www.fratmat.info/article/2644215/economie/lutte-contre-la-corruption-la-habg-examine-les-resultats-de-2024-a-grand-bassam"
+      },
+      {
+       "t": "Rework – Le modèle de conduite du changement de Lewin : décristallisation, changement, recristallisation",
+       "u": "https://resources.rework.com/fr/libraries/strategic-management/lewins-change-management-model"
+      },
+      {
+       "t": "HubSpot (mis à jour le 8 déc. 2022) – Utiliser le modèle de Kotter pour conduire le changement",
+       "u": "https://blog.hubspot.fr/marketing/modele-de-kotter"
+      },
+      {
+       "t": "L'Université numérique – Initiation au management, chap. 4, leçon 2 (résistance au changement, Lewin, Kübler-Ross)",
+       "u": "https://moodle.luniversitenumerique.fr/pluginfile.php/14797/mod_folder/content/0/initiation-management-chap-4-lecon-2-cours-v4.pdf"
+      },
+      {
+       "t": "Association for Psychological Science (22 août 2016) – Sleep Makes Relearning Faster and Longer-Lasting",
+       "u": "https://www.psychologicalscience.org/news/releases/sleep-makes-relearning-faster-and-longer-lasting.html"
+      },
+      {
+       "t": "BPS Research Digest (10 nov. 2016) – Faster learning and longer retention: interleave study sessions with sleep",
+       "u": "https://www.bps.org.uk/research-digest/faster-learning-and-longer-retention-interleave-study-sessions-sleep"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "mop",
+     "src": "original",
+     "ref": "Entraînement · 20 déc. 2026",
+     "t": "« Moderniser l'administration, c'est changer les comportements avant de changer les outils. » Vous discuterez cette affirmation en vous appuyant sur les modèles de conduite du changement et sur l'exemple ivoirien de la prévention de la corruption.",
+     "plan": [
+      "Introduction : définir modernisation et conduite du changement ; repère : déclaration de patrimoine auprès de la HABG dans les trente jours (ordonnance n° 2013-660) ; problématique : l'outil suffit-il sans l'adhésion des agents ?",
+      "I. L'affirmation est fondée : A. sans décristallisation, l'outil est rejeté (Lewin, champ de forces) ; B. la discussion en petits groupes et la coalition (Kotter) obtiennent l'adhésion.",
+      "II. Mais l'outil et la règle changent aussi les comportements : A. une obligation écrite et contrôlée fait progresser la conformité (83,03 % en 2023, 90,99 % en 2024) ; B. la recristallisation exige procédures et indicateurs.",
+      "Conclusion : comportements et outils avancent ensemble ; proposer un plan en trois phases avec un indicateur chiffré et une échéance."
+     ]
+    }
+   ]
   }
  ]
 }
