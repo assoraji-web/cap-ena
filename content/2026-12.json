@@ -49100,6 +49100,582 @@
       "t": "Communiqué du Conseil des ministres du 15 juin 2023 (composition des conseils régionaux et municipaux) – Gouv.ci",
       "u": "https://www.gouv.ci/uploads/publications/1686864376Communique-du-Conseil-des-Ministres-du-jeudi-15-juin-2023.pdf"
      }
+    },
+    {
+     "id": "c20261221-ec03-13",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "Un journal présente comme « coupable » une personne arrêtée la veille et pas encore jugée. Quel principe de l'article 7 de la Constitution oublie-t-il ?",
+     "o": [
+      "Le droit de grève",
+      "L'inviolabilité du domicile",
+      "La présomption d'innocence",
+      "La liberté d'entreprendre"
+     ],
+     "a": 2,
+     "e": "L'article 7 consacre la présomption d'innocence : tant qu'elle n'a pas été jugée coupable au terme d'un procès, une personne arrêtée est tenue pour innocente.",
+     "ed": [
+      "Le droit de grève relève de l'article 17 et concerne les travailleurs, pas les personnes arrêtées.",
+      "L'inviolabilité du domicile relève de l'article 8 et protège le lieu de vie.",
+      null,
+      "La libre entreprise relève de l'article 13 et concerne l'activité économique."
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-ec03-14",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "Selon l'article 8 de la Constitution, quelle est la règle pour le domicile ?",
+     "o": [
+      "Il est inviolable, et seule la loi peut prévoir des atteintes ou des restrictions",
+      "Il peut être visité librement par tout agent public",
+      "Il n'est protégé que si l'occupant est propriétaire",
+      "Il n'est protégé que pendant la nuit"
+     ],
+     "a": 0,
+     "e": "L'article 8 déclare le domicile inviolable ; on ne peut y porter atteinte que dans les cas prévus par la loi. C'est elle, et non la volonté d'un agent, qui fixe les exceptions.",
+     "ed": [
+      null,
+      "La qualité d'agent public ne suffit pas : il faut un cas prévu par la loi.",
+      "L'article 8 protège le domicile sans exiger que l'occupant en soit propriétaire.",
+      "L'article 8 pose une protection générale, de jour comme de nuit."
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-ec03-15",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "L'État veut prendre le terrain d'un particulier pour construire une route. Que lui impose l'article 11 de la Constitution ?",
+     "o": [
+      "Rien : l'intérêt général suffit",
+      "Une indemnité versée après les travaux, si le budget le permet",
+      "L'accord écrit de tous les voisins",
+      "Une cause d'utilité publique et une juste et préalable indemnisation"
+     ],
+     "a": 3,
+     "e": "L'article 11 garantit la propriété : on ne peut en être privé que pour cause d'utilité publique et contre une juste et préalable indemnisation, donc versée avant la prise du bien.",
+     "ed": [
+      "L'intérêt général ne suffit pas : la Constitution exige aussi une indemnisation.",
+      "L'indemnisation doit être préalable, c'est-à-dire antérieure, et non subordonnée au budget.",
+      "La Constitution ne demande pas l'accord des voisins.",
+      null
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-ec03-16",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "D'après l'article 12 de la Constitution, lequel de ces acquéreurs ne peut PAS accéder à la propriété foncière rurale ?",
+     "o": [
+      "L'État",
+      "Une société commerciale privée",
+      "Une collectivité publique",
+      "Un agriculteur ivoirien, personne physique"
+     ],
+     "a": 1,
+     "e": "L'article 12 réserve l'accès à la propriété foncière rurale à l'État, aux collectivités publiques et aux personnes physiques ivoiriennes. Une société, personne morale privée, n'y figure pas.",
+     "ed": [
+      "L'État est cité expressément parmi ceux qui peuvent accéder à cette propriété.",
+      null,
+      "Les collectivités publiques sont citées par l'article 12.",
+      "Les personnes physiques ivoiriennes sont citées par l'article 12."
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-ec03-17",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "Une association demande à consulter un document détenu par une administration. Quel droit constitutionnel peut-elle invoquer ?",
+     "o": [
+      "Le droit au logement",
+      "Le droit syndical",
+      "Le droit à l'information et l'accès aux documents publics (article 18)",
+      "Le droit d'asile"
+     ],
+     "a": 2,
+     "e": "L'article 18 reconnaît le droit à l'information et l'accès aux documents publics, dans les conditions prévues par la loi : ce n'est donc pas un accès sans limite.",
+     "ed": [
+      "Le logement est traité à l'article 38 et n'a pas de rapport avec la demande.",
+      "Le droit syndical (article 17) concerne la défense des intérêts des travailleurs.",
+      null,
+      "L'asile concerne une personne persécutée, pas l'accès à un document."
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-ec03-18",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "Une loi pourrait-elle condamner un Ivoirien à l'exil, c'est-à-dire à quitter son pays ?",
+     "o": [
+      "Oui, pour tout crime",
+      "Oui, si le Parlement vote à l'unanimité",
+      "Oui, mais pour cinq ans au plus",
+      "Non, l'article 22 interdit de contraindre un Ivoirien à l'exil"
+     ],
+     "a": 3,
+     "e": "L'article 22 dispose qu'aucun Ivoirien ne peut être contraint à l'exil. La Constitution étant supérieure à la loi, une loi ne peut pas décider le contraire.",
+     "ed": [
+      "La gravité de l'infraction ne change rien : l'interdiction de l'article 22 est générale.",
+      "Même unanime, une loi ordinaire reste inférieure à la Constitution.",
+      "L'article 22 ne prévoit aucune durée pendant laquelle l'exil serait permis.",
+      null
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-ec03-19",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "Un ministre vient d'être nommé. Quelle obligation l'article 41 de la Constitution lui impose-t-il au nom de la bonne gouvernance ?",
+     "o": [
+      "Déclarer son patrimoine",
+      "Renoncer à tous ses biens",
+      "Adhérer à un parti politique",
+      "Publier son bulletin de vote"
+     ],
+     "a": 0,
+     "e": "L'article 41 lie bonne gouvernance et lutte contre la corruption : il oblige les titulaires de hautes fonctions, dont les ministres, à déclarer leurs biens.",
+     "ed": [
+      null,
+      "Il s'agit de déclarer ses biens, non d'y renoncer.",
+      "Aucun article n'oblige un ministre à adhérer à un parti.",
+      "Le vote est secret : nul n'a à révéler son choix."
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-ec03-20",
+     "m": "ecm",
+     "tag": "niv-ec03",
+     "q": "Laquelle de ces associations entre un article de la Constitution et son contenu est FAUSSE ?",
+     "o": [
+      "Article 6 : accès à la justice et procès équitable",
+      "Article 36 : cumul des mandats",
+      "Article 34 : protection de la jeunesse",
+      "Article 42 : service public de qualité"
+     ],
+     "a": 1,
+     "e": "L'article 36 porte sur la promotion des droits politiques de la femme et ses chances d'accès aux assemblées élues ; le cumul des mandats est traité à l'article 46.",
+     "ed": [
+      "C'est exact : l'article 6 garantit l'accès à la justice et un procès équitable.",
+      null,
+      "C'est exact : l'article 34 protège la jeunesse contre l'exploitation et l'abandon.",
+      "C'est exact : l'article 42 garantit à tous un service public de qualité."
+     ],
+     "src": {
+      "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "c20261221-in03-13",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "À quoi sert un système de fichiers, comme NTFS ou exFAT ?",
+     "o": [
+      "À protéger l'ordinateur contre les virus",
+      "À organiser, classer et retrouver les données sur un support de stockage",
+      "À convertir un document Word en PDF",
+      "À relier l'ordinateur à Internet"
+     ],
+     "a": 1,
+     "e": "Le système de fichiers est la façon dont un disque ou une clé USB organise, classe et retrouve les données. On le choisit au moment du formatage du support.",
+     "ed": [
+      "Contre les virus, on utilise un antivirus : c'est un logiciel de sécurité.",
+      null,
+      "La conversion d'un document se fait avec « Exporter » ou « Enregistrer sous ».",
+      "La connexion à Internet dépend du réseau, pas de l'organisation du disque."
+     ],
+     "src": {
+      "t": "JustGeek – FAT32, NTFS, exFAT : quel système de fichiers choisir pour votre disque ?",
+      "u": "https://www.justgeek.fr/fat32-ntfs-exfat-systemes-de-fichiers-148521/"
+     }
+    },
+    {
+     "id": "c20261221-in03-14",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "Une clé USB de 32 Go, vide et formatée en FAT32, refuse une vidéo de 6 Go. Pourquoi ?",
+     "o": [
+      "La clé est pleine",
+      "FAT32 n'accepte pas les vidéos",
+      "Le nom de la vidéo est trop court",
+      "FAT32 n'accepte pas un fichier de plus de 4 Go"
+     ],
+     "a": 3,
+     "e": "FAT32 ne supporte pas les fichiers de plus de 4 Go, même si la clé a beaucoup de place libre. La limite porte sur la taille de chaque fichier, pas sur l'espace total.",
+     "ed": [
+      "La clé est vide : l'espace libre n'est pas en cause.",
+      "FAT32 accepte tous les types de fichiers ; seule la taille bloque.",
+      "Un nom court est valide et n'empêche pas la copie.",
+      null
+     ],
+     "src": {
+      "t": "JustGeek – FAT32, NTFS, exFAT : quel système de fichiers choisir pour votre disque ?",
+      "u": "https://www.justgeek.fr/fat32-ntfs-exfat-systemes-de-fichiers-148521/"
+     }
+    },
+    {
+     "id": "c20261221-in03-15",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "Une même clé USB doit recevoir des fichiers de 10 Go et être lue et modifiée sous Windows et sous macOS. Quel système de fichiers choisir ?",
+     "o": [
+      "exFAT",
+      "FAT32",
+      "NTFS",
+      "PDF"
+     ],
+     "a": 0,
+     "e": "exFAT accepte les très gros fichiers et se lit comme il s'écrit sous Windows et sous macOS : c'est le choix adapté à une clé partagée entre les deux.",
+     "ed": [
+      null,
+      "FAT32 est compatible avec les deux, mais bloque les fichiers de plus de 4 Go.",
+      "macOS peut lire NTFS mais n'y écrit pas nativement : la modification serait impossible.",
+      "PDF est un format de document, pas un système de fichiers."
+     ],
+     "src": {
+      "t": "JustGeek – FAT32, NTFS, exFAT : quel système de fichiers choisir pour votre disque ?",
+      "u": "https://www.justgeek.fr/fat32-ntfs-exfat-systemes-de-fichiers-148521/"
+     }
+    },
+    {
+     "id": "c20261221-in03-16",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "Un collègue branche sur un Mac un disque externe formaté en NTFS. Sans logiciel supplémentaire, que peut-il faire ?",
+     "o": [
+      "Rien : le disque est invisible",
+      "Lire et modifier les fichiers normalement",
+      "Lire les fichiers, mais pas en écrire",
+      "Écrire des fichiers, mais pas les lire"
+     ],
+     "a": 2,
+     "e": "macOS sait lire NTFS mais refuse d'y écrire nativement. Le collègue peut donc ouvrir ou copier les fichiers vers son Mac, sans pouvoir en enregistrer sur le disque.",
+     "ed": [
+      "Le disque est bien lisible : macOS prend en charge la lecture de NTFS.",
+      "L'écriture n'est pas prise en charge nativement par macOS sur NTFS.",
+      null,
+      "C'est l'inverse : la lecture est possible, l'écriture ne l'est pas."
+     ],
+     "src": {
+      "t": "JustGeek – FAT32, NTFS, exFAT : quel système de fichiers choisir pour votre disque ?",
+      "u": "https://www.justgeek.fr/fat32-ntfs-exfat-systemes-de-fichiers-148521/"
+     }
+    },
+    {
+     "id": "c20261221-in03-17",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "Dans l'Explorateur de fichiers de Windows, quel raccourci crée directement un nouveau dossier ?",
+     "o": [
+      "Ctrl+N",
+      "Ctrl+Maj+N",
+      "Alt+N",
+      "F2"
+     ],
+     "a": 1,
+     "e": "Ctrl+Maj+N crée un dossier vide, prêt à être renommé. Moyen de s'en souvenir : N comme « nouveau », avec Maj en plus pour un dossier.",
+     "ed": [
+      "Sans la touche Maj, Ctrl+N ne crée pas de dossier dans l'Explorateur.",
+      null,
+      "Alt+N n'est pas le raccourci de création d'un dossier.",
+      "F2 renomme un élément existant ; il n'en crée pas."
+     ],
+     "src": {
+      "t": "JustGeek – Explorateur de fichiers Windows : les raccourcis clavier à connaître",
+      "u": "https://www.justgeek.fr/raccourcis-clavier-explorateur-fichiers-windows-141191/"
+     }
+    },
+    {
+     "id": "c20261221-in03-18",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "Un agent veut connaître la taille et les dates de modification d'un fichier sélectionné, sans l'ouvrir. Quel raccourci utiliser ?",
+     "o": [
+      "Ctrl+X",
+      "F5",
+      "Maj+Suppr",
+      "Alt+Entrée"
+     ],
+     "a": 3,
+     "e": "Alt+Entrée ouvre la fenêtre des propriétés de l'élément sélectionné : on y lit sa taille, son emplacement et ses dates, sans ouvrir le fichier.",
+     "ed": [
+      "Ctrl+X coupe le fichier pour le déplacer.",
+      "F5 actualise l'affichage du dossier.",
+      "Maj+Suppr supprime définitivement le fichier : l'erreur serait grave.",
+      null
+     ],
+     "src": {
+      "t": "JustGeek – Explorateur de fichiers Windows : les raccourcis clavier à connaître",
+      "u": "https://www.justgeek.fr/raccourcis-clavier-explorateur-fichiers-windows-141191/"
+     }
+    },
+    {
+     "id": "c20261221-in03-19",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "Vous êtes dans C:\\Courrier\\2026\\Depart et vous appuyez sur Alt + flèche haut. Où arrivez-vous ?",
+     "o": [
+      "Dans C:\\Courrier\\2026",
+      "Dans C:\\",
+      "Dans la Corbeille",
+      "Dans un nouveau dossier créé dans Depart"
+     ],
+     "a": 0,
+     "e": "Alt + flèche haut remonte d'un seul niveau dans l'arborescence, vers le dossier parent. Le parent de Depart est le dossier 2026.",
+     "ed": [
+      null,
+      "Il faudrait remonter trois niveaux pour atteindre la racine C:\\.",
+      "Ce raccourci déplace l'affichage, il ne supprime rien.",
+      "La création d'un dossier se fait avec Ctrl+Maj+N."
+     ],
+     "src": {
+      "t": "JustGeek – Explorateur de fichiers Windows : les raccourcis clavier à connaître",
+      "u": "https://www.justgeek.fr/raccourcis-clavier-explorateur-fichiers-windows-141191/"
+     }
+    },
+    {
+     "id": "c20261221-in03-20",
+     "m": "info",
+     "tag": "niv-in03",
+     "q": "Un collègue vient de déposer un fichier dans un dossier partagé déjà ouvert sur votre écran, mais il n'apparaît pas. Quel est le premier geste utile ?",
+     "o": [
+      "Formater le disque",
+      "Renommer le dossier avec F2",
+      "Actualiser l'affichage avec F5",
+      "Supprimer le dossier avec Suppr"
+     ],
+     "a": 2,
+     "e": "F5 actualise le contenu affiché du dossier : un fichier copié ou déplacé récemment peut alors apparaître. C'est un geste simple et sans aucun risque.",
+     "ed": [
+      "Le formatage effacerait les données : il ne faut jamais commencer par là.",
+      "Renommer le dossier ne met pas l'affichage à jour et gênerait les autres utilisateurs.",
+      null,
+      "Supprimer le dossier enverrait son contenu à la Corbeille."
+     ],
+     "src": {
+      "t": "JustGeek – Explorateur de fichiers Windows : les raccourcis clavier à connaître",
+      "u": "https://www.justgeek.fr/raccourcis-clavier-explorateur-fichiers-windows-141191/"
+     }
+    },
+    {
+     "id": "c20261221-dp03-13",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "Selon l'article 2 du Code pénal ivoirien, le fait de ne pas agir peut-il constituer une infraction ?",
+     "o": [
+      "Non, seule une action positive est punissable",
+      "Oui, l'infraction peut être une action ou une omission légalement sanctionnée",
+      "Oui, toute inaction est punissable, même sans texte",
+      "Non, sauf si la victime porte plainte"
+     ],
+     "a": 1,
+     "e": "L'article 2 vise « tout fait, action ou omission » qui trouble ou peut troubler l'ordre public et qui est légalement sanctionné. L'abstention est donc punissable lorsqu'un texte la réprime.",
+     "ed": [
+      "L'article 2 cite expressément l'omission à côté de l'action.",
+      null,
+      "Il faut toujours un texte : l'infraction doit être légalement sanctionnée.",
+      "La plainte n'entre pas dans la définition de l'infraction."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire – Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261221-dp03-14",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "Poursuivi pour un délit, Aka affirme qu'il ignorait que la loi interdisait son acte. Quel est l'effet de cet argument selon l'article 95 du Code pénal ?",
+     "o": [
+      "Il fait disparaître l'infraction",
+      "Il transforme le délit en contravention",
+      "Il oblige le juge à renvoyer l'affaire au Parlement",
+      "Aucun : l'ignorance de la loi pénale est sans conséquence sur la responsabilité"
+     ],
+     "a": 3,
+     "e": "L'article 95 dispose que l'ignorance de la loi pénale est sans conséquence sur la responsabilité pénale. Sans cette règle, il suffirait de se dire mal informé pour échapper à toute peine.",
+     "ed": [
+      "L'article 95 dit l'inverse : la responsabilité demeure.",
+      "La catégorie dépend de la peine prévue par la loi, pas des connaissances de l'auteur.",
+      "Aucune règle ne prévoit un tel renvoi : le juge applique la loi.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Code pénal ivoirien, responsabilité pénale : dispositions générales (articles 94 à 96)",
+      "u": "https://loidici.biz/2019/08/17/chapitre-1-dispositions-generales-2019/lois-article-par-article/codes/le-code-penal-2019/"
+     }
+    },
+    {
+     "id": "c20261221-dp03-15",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "La victime d'un vol déclare au tribunal qu'elle pardonne à l'auteur. Selon l'article 95 du Code pénal, ce pardon :",
+     "o": [
+      "est sans conséquence sur la responsabilité pénale",
+      "efface l'infraction",
+      "supprime l'élément matériel",
+      "remplace la peine par une amende"
+     ],
+     "a": 0,
+     "e": "L'article 95 range le pardon de la victime parmi les éléments sans conséquence sur la responsabilité pénale : l'infraction trouble la société entière, pas seulement la victime.",
+     "ed": [
+      null,
+      "L'infraction reste constituée : le pardon intervient après les faits.",
+      "L'élément matériel est l'acte déjà accompli ; un pardon ne peut pas l'effacer.",
+      "Aucune conversion automatique de la peine n'est prévue par l'article 95."
+     ],
+     "src": {
+      "t": "Loidici – Code pénal ivoirien, responsabilité pénale : dispositions générales (articles 94 à 96)",
+      "u": "https://loidici.biz/2019/08/17/chapitre-1-dispositions-generales-2019/lois-article-par-article/codes/le-code-penal-2019/"
+     }
+    },
+    {
+     "id": "c20261221-dp03-16",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "Dans l'obscurité, Brou veut frapper son rival mais frappe un passant qu'il prend pour lui. Peut-il échapper à sa responsabilité en invoquant cette erreur ?",
+     "o": [
+      "Oui, car il ne voulait pas frapper ce passant",
+      "Oui, car l'élément légal fait défaut",
+      "Non, l'erreur sur la personne de la victime est sans conséquence sur la responsabilité",
+      "Non, sauf si le passant lui pardonne"
+     ],
+     "a": 2,
+     "e": "Brou a voulu frapper une personne et l'a fait : l'intention existe. L'article 95 précise que l'erreur sur la personne de la victime est sans conséquence sur la responsabilité.",
+     "ed": [
+      "L'intention porte sur l'acte interdit, frapper autrui, et non sur l'identité de la victime.",
+      "Le texte qui réprime les violences existe : l'élément légal n'est pas en cause.",
+      null,
+      "Le pardon est lui aussi sans effet sur la responsabilité selon l'article 95."
+     ],
+     "src": {
+      "t": "Loidici – Code pénal ivoirien, responsabilité pénale : dispositions générales (articles 94 à 96)",
+      "u": "https://loidici.biz/2019/08/17/chapitre-1-dispositions-generales-2019/lois-article-par-article/codes/le-code-penal-2019/"
+     }
+    },
+    {
+     "id": "c20261221-dp03-17",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "Une personne retient illégalement une autre du 3 mars au 20 mai. Selon l'article 26 du Code pénal, jusqu'à quand l'infraction est-elle réputée se commettre ?",
+     "o": [
+      "Jusqu'au 3 mars, jour où elle a commencé",
+      "Jusqu'au 20 mai, jour où les faits ont pris fin",
+      "Jusqu'au jour du jugement",
+      "Jusqu'au dépôt de la plainte"
+     ],
+     "a": 1,
+     "e": "Lorsque les faits se prolongent, l'article 26 répute l'infraction commise jusqu'au moment où ils ont pris fin. La séquestration a cessé le 20 mai : c'est la date à retenir.",
+     "ed": [
+      "Le début des faits ne suffit pas : l'infraction continue tant que la situation dure.",
+      null,
+      "Le jugement est postérieur aux faits et ne les prolonge pas.",
+      "La plainte ne détermine pas la durée de l'infraction."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire – Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261221-dp03-18",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "Un étudiant écrit : « Sans intention, il n'y a jamais de délit. » Comment corriger cette phrase à la lumière de l'article 94-1 du Code pénal ?",
+     "o": [
+      "Elle est exacte et ne connaît aucune exception",
+      "L'intention n'est exigée que pour les contraventions",
+      "L'intention n'est exigée pour aucune infraction",
+      "L'intention est la règle, mais la loi peut prévoir des délits sans intention"
+     ],
+     "a": 3,
+     "e": "L'article 94-1 pose le principe : pas de crime ou de délit sans intention de le commettre, « sauf » si la loi en dispose autrement. Le mot « jamais » est donc le piège.",
+     "ed": [
+      "Le texte réserve expressément le cas où la loi en dispose autrement.",
+      "C'est l'inverse : pour les contraventions, l'intention n'est pas exigée.",
+      "L'intention est au contraire le principe pour les crimes et les délits.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Code pénal ivoirien, responsabilité pénale : dispositions générales (articles 94 à 96)",
+      "u": "https://loidici.biz/2019/08/17/chapitre-1-dispositions-generales-2019/lois-article-par-article/codes/le-code-penal-2019/"
+     }
+    },
+    {
+     "id": "c20261221-dp03-19",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "Un fait est puni de six mois d'emprisonnement et de 200 000 francs d'amende. Comment le classer selon l'article 3 du Code pénal ?",
+     "o": [
+      "Délit, car la peine privative de liberté dépasse deux mois",
+      "Contravention, car l'amende est inférieure à 360 000 francs",
+      "Crime, car il y a emprisonnement",
+      "Contravention, car la peine est inférieure à dix ans"
+     ],
+     "a": 0,
+     "e": "Une peine privative de liberté supérieure à deux mois et n'excédant pas dix ans désigne un délit. L'amende faible ne change rien : l'emprisonnement suffit à dépasser le seuil de la contravention.",
+     "ed": [
+      null,
+      "Pour une contravention, l'emprisonnement ne doit pas dépasser deux mois : six mois l'excluent.",
+      "Le crime suppose une peine privative de liberté supérieure à dix ans.",
+      "Dix ans est la limite haute du délit, pas celle de la contravention."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire – Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
+    },
+    {
+     "id": "c20261221-dp03-20",
+     "m": "dpen",
+     "tag": "niv-dp03",
+     "q": "Lors d'un contrôle, un agent constate un comportement qu'il juge choquant, réel et volontaire, mais qu'aucun texte ne réprime. Quel élément de l'infraction manque ?",
+     "o": [
+      "L'élément matériel",
+      "L'élément moral",
+      "L'élément légal",
+      "Aucun : l'infraction est constituée"
+     ],
+     "a": 2,
+     "e": "L'acte est réel (élément matériel) et volontaire (élément moral), mais aucun texte ne l'interdit : l'élément légal manque. L'article 14 interdit de punir un fait non légalement défini.",
+     "ed": [
+      "L'acte est réel et visible : l'élément matériel est présent.",
+      "Le comportement est volontaire : l'élément moral est présent.",
+      null,
+      "L'article 26 exige que tous les éléments soient réunis ; ici, un élément manque."
+     ],
+     "src": {
+      "t": "Assemblée nationale de Côte d'Ivoire – Loi portant Code pénal (2019)",
+      "u": "https://assnat.ci/IMG/pdf/loi_portant_code_penal.pdf"
+     }
     }
    ],
    "lessons": [
@@ -49661,6 +50237,176 @@
       }
      ],
      "rev": 1
+    },
+    {
+     "id": "L20261027cg04",
+     "niv": "cg04",
+     "m": "cg",
+     "titre": "Côte d'Ivoire : de l'indépendance à nos jours",
+     "min": 60,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez réciter sans aide la chaîne des cinq chefs de l'État depuis 1960 et rattacher à chacun ses dates clés.",
+      "= Vous saurez distinguer les trois grands accords de la crise (Linas-Marcoussis, Pretoria, Ouagadougou) et expliquer, en cause et conséquence, chaque tournant politique.",
+      "## Ce que demande le concours",
+      "En présélection, une question d'histoire nationale vise un détail précis : une date, un lieu, un médiateur, une institution. Les mauvaises réponses sont choisies parmi des événements voisins ; connaître « à peu près » ne suffit donc pas. À l'écrit, ces repères nourrissent les sujets sur la paix, la démocratie, les élections ou la cohésion sociale.",
+      "## La méthode, pas à pas",
+      "- 1. Apprenez la chaîne avant les détails : Houphouët-Boigny, Bédié, Guéï, Gbagbo, Ouattara.",
+      "- 2. Découpez l'histoire en cinq périodes : 1960-1990, 1990-1993, 1993-2000, 2000-2011, depuis 2011. Une date inconnue se devine souvent par sa période.",
+      "- 3. Pour chaque événement, répondez de mémoire à quatre questions : quand, où, qui, avec quelle conséquence ?",
+      "- 4. Cachez la leçon et refaites la frise sur une feuille blanche ; vérifiez, puis recommencez deux jours plus tard et une semaine plus tard. Se tester à intervalles espacés, en mélangeant les périodes, est plus efficace que relire.",
+      "- 5. Le jour de l'épreuve, éliminez d'abord les réponses impossibles (un acteur pas encore au pouvoir, une institution pas encore créée).",
+      "> Barème +1 / 0 / −1 : si vous éliminez deux réponses sur quatre, répondre au hasard entre les deux autres donne un gain moyen nul. Répondez si un indice de plus fait pencher la balance ; sinon, passez.",
+      "~ Exemple résolu : « Qui a servi de médiateur à l'accord de Pretoria : Blaise Compaoré, Thabo Mbeki, Kofi Annan ou Jacques Chirac ? » Étape 1, le lieu : Pretoria est en Afrique du Sud. Étape 2, l'époque : l'accord date de 2005. Étape 3, le dirigeant sud-africain d'alors : Thabo Mbeki. Le lieu a conduit au médiateur."
+     ],
+     "fond": [
+      "## Notion 1 : 1960-1990, l'indépendance, le parti unique et le « miracle »",
+      "Les faits. La Côte d'Ivoire devient indépendante le 7 août 1960. Félix Houphouët-Boigny la dirige jusqu'à sa mort. Un parti unique est un parti seul autorisé à exercer et à disputer le pouvoir : ici, le PDCI. À partir de 1980, plusieurs candidats peuvent se présenter à certaines élections, mais tous viennent du PDCI, et la présidentielle n'est pas concernée. En 1983, Yamoussoukro devient la capitale politique.",
+      "Pourquoi ce régime a-t-il duré ? Parce que l'économie progressait. Portée par le café et le cacao, la richesse produite par habitant passe de 186 dollars en 1960 à 1 045 dollars en 1980, selon l'encyclopédie Larousse. On parle de « miracle ivoirien ». Un pouvoir qui améliore les conditions de vie est moins contesté.",
+      "~ Exemple résolu (calcul de repère) : par combien la richesse par habitant a-t-elle été multipliée entre 1960 et 1980 ? 1 045 ÷ 186 ≈ 5,6. Elle a donc été multipliée par plus de cinq en vingt ans. Attention : ce sont des dollars de l'époque ; une partie de la hausse vient de celle des prix.",
+      "! « Parti unique » ne veut pas dire « aucune élection » : on votait, mais sans concurrence entre partis.",
+      "## Notion 2 : 1990-1993, la crise et le retour au multipartisme",
+      "Les causes. Au début des années 1980, les prix du café et du cacao baissent. Les recettes de l'État reculent et la dette se creuse. En 1987, le pays suspend ses remboursements et bloque ses ventes de cacao pour faire remonter les cours : c'est la « guerre du cacao », abandonnée fin 1988. L'État doit réduire ses dépenses ; fonctionnaires et étudiants manifestent.",
+      "La conséquence. Le multipartisme est le régime où plusieurs partis peuvent exister et se présenter aux élections. Il revient en trois temps : la décision est prise le 30 avril 1990 ; elle entre dans les faits le 3 mai 1990 ; le 31 mai, neuf formations sont légalisées. Le 28 octobre 1990, la première présidentielle à plusieurs candidats donne 81,68 % à Houphouët-Boigny et 18,32 % à Laurent Gbagbo (FPI).",
+      "> Pour retenir : « 30-3-31 ». 30 avril, on décide ; 3 mai, on applique ; 31 mai, on enregistre les partis. Lisez bien le verbe de la question : « décidé », « instauré » ou « légalisés ».",
+      "~ Exemple résolu (chaîne de causes) : baisse des cours → moins de recettes → dette et rigueur → manifestations → multipartisme. À l'écrit, chaque flèche devient une phrase. Vous transformez ainsi une date en argument.",
+      "? Un candidat écrit : « En 1990, le pays est passé au multipartisme uniquement parce que l'Europe de l'Est changeait. » Corrigez-le. || Le mot « uniquement » est faux. Le vent de démocratisation venu d'Europe de l'Est a compté, mais la cause intérieure est essentielle : la crise économique et les manifestations de fonctionnaires et d'étudiants ont forcé le pouvoir à céder.",
+      "## Notion 3 : 1993-2000, la succession, l'ivoirité et le coup d'État",
+      "La succession. Houphouët-Boigny meurt le 7 décembre 1993. La Constitution prévoit que le président de l'Assemblée nationale achève le mandat : c'est Henri Konan Bédié. Une brève lutte l'oppose au Premier ministre, Alassane Ouattara, qui démissionne le 9 décembre.",
+      "L'ivoirité. Ce concept est promu sous la présidence de Bédié. Lui le défend comme l'affirmation d'une identité culturelle ; ses critiques y voient une exclusion des personnes d'origine étrangère. Avant le scrutin d'octobre 1995, la loi électorale exige d'un candidat deux parents ivoiriens et cinq ans de résidence. Le RDR et le FPI boycottent ; Bédié obtient 96 % des voix.",
+      "Le coup d'État. Un coup d'État est la prise du pouvoir par la force, hors des règles constitutionnelles. Des soldats se soulèvent le 23 décembre 1999 et Bédié est renversé le 24. Le général Robert Guéï, à la retraite, n'a pas conduit la mutinerie : il est appelé à la tête d'un Comité national de salut public.",
+      "L'année 2000. Une nouvelle Constitution est approuvée les 23 et 24 juillet (86,53 % de oui). Elle exige que les deux parents d'un candidat soient ivoiriens, ce qui écarte Ouattara. À la présidentielle du 22 octobre, Guéï se proclame vainqueur ; des manifestations le chassent et Laurent Gbagbo prend ses fonctions le 26 octobre.",
+      "> Pour retenir : deux dates de rue et une date de caserne. 1990, la rue obtient les partis ; 1999, la caserne prend le pouvoir ; 2000, la rue le retire à Guéï.",
+      "? Vrai ou faux : « Robert Guéï est devenu chef de l'État en gagnant la présidentielle d'octobre 2000. » || Faux, pour deux raisons. Il dirigeait déjà le pays depuis le coup d'État de décembre 1999, et il a perdu le pouvoir après le scrutin d'octobre 2000, au profit de Laurent Gbagbo.",
+      "## Notion 4 : 2002-2010, la crise et ses trois accords",
+      "La rupture. Dans la nuit du 18 au 19 septembre 2002, des militaires attaquent plusieurs villes, dont Abidjan. Bouaké et Korhogo tombent ; le pays est coupé en deux. Les mouvements rebelles se regroupent ensuite sous le nom de Forces nouvelles.",
+      "Les accords, du plus ancien au plus récent :",
+      "- Linas-Marcoussis (France), 24 janvier 2003. Objet : un gouvernement de réconciliation nationale ouvert à toutes les parties. Premier ministre de consensus : Seydou Diarra.",
+      "- Pretoria (Afrique du Sud), 6 avril 2005. Médiateur : Thabo Mbeki. Objet : relancer le désarmement et la préparation des élections. Charles Konan Banny devient Premier ministre en décembre 2005.",
+      "- Ouagadougou (Burkina Faso), 4 mars 2007. Médiateur : Blaise Compaoré. Signataires : Laurent Gbagbo et Guillaume Soro. Objet : réunifier le pays et fixer un calendrier électoral. Soro devient Premier ministre le 29 mars 2007.",
+      "L'ONU. Le Conseil de sécurité crée l'Opération des Nations unies en Côte d'Ivoire (ONUCI) par la résolution 1528 du 27 février 2004. Elle commence le 4 avril 2004, pour aider à appliquer l'accord de janvier 2003, et s'achève le 30 juin 2017.",
+      "Pourquoi trois accords et non un seul ? Parce qu'un accord ne vaut que s'il est appliqué. Désarmement et élections restaient bloqués ; chaque nouveau texte tente de débloquer le précédent. Celui de 2007 se distingue : il est négocié directement entre les deux camps, et le chef de l'ancienne rébellion entre à la tête du gouvernement.",
+      "> Pour retenir : « 3-5-7, M-P-O ». 2003 Marcoussis, 2005 Pretoria, 2007 Ouagadougou. Trois années impaires, trois villes, et chaque Premier ministre suit son accord : Diarra, Banny, Soro.",
+      "~ Exemple résolu (intrus) : « Diarra, Banny, Soro, Guéï : quel est l'intrus ? » Les trois premiers ont été Premiers ministres pendant la crise ouverte en 2002. Guéï a été chef de l'État avant elle, en 1999-2000. L'intrus est Guéï. La méthode : chercher la fonction commune, puis la période.",
+      "? Associez chaque ville à son médiateur ou à son pays d'accueil, sans regarder : Pretoria, Ouagadougou, Linas-Marcoussis ; Burkina Faso, France, Afrique du Sud. || Pretoria : Afrique du Sud (Thabo Mbeki). Ouagadougou : Burkina Faso (Blaise Compaoré). Linas-Marcoussis : France. Ces trois accords portent le nom du lieu de signature, et aucun de ces lieux n'est ivoirien : c'est un indice utile en QCM.",
+      "## Notion 5 : 2010-2011, la crise postélectorale",
+      "Le scrutin. Au premier tour, le 31 octobre 2010, arrivent en tête Laurent Gbagbo (38 %), Alassane Ouattara (32 %) et Henri Konan Bédié (25 %). Le second tour a lieu le 28 novembre.",
+      "Le conflit des résultats. Deux institutions donnent deux vainqueurs. La Commission électorale indépendante (CEI) annonce le 2 décembre Ouattara à 54,1 %, contre 45,9 %. Le lendemain, le Conseil constitutionnel annule les votes de sept départements du nord et proclame Gbagbo, à 51,45 %. L'ONU, chargée de certifier le scrutin, reconnaît la victoire de Ouattara.",
+      "Les conséquences. Les combats font environ 3 000 morts. Laurent Gbagbo est arrêté le 11 avril 2011 ; Alassane Ouattara est investi à Yamoussoukro le 21 mai 2011. Transféré à la Cour pénale internationale en novembre 2011, Laurent Gbagbo est acquitté le 15 janvier 2019. L'acquittement devient définitif en appel le 31 mars 2021 et il rentre au pays le 17 juin 2021.",
+      "! Transféré ne veut pas dire condamné. Écrire dans une copie que la CPI a condamné Laurent Gbagbo serait une faute grave : elle l'a acquitté.",
+      "? Dans une dissertation sur les élections, quelle leçon tirer de 2010 en deux phrases neutres ? || Quand deux institutions proclament deux vainqueurs, l'élection cesse d'arbitrer le conflit et peut l'aggraver. La confiance dans les organes électoraux et la clarté de leurs compétences sont donc des conditions de la paix. La réponse est solide parce qu'elle s'appuie sur un fait et ne prend pas parti.",
+      "## Notion 6 : depuis 2011, la IIIe République",
+      "Les faits. Alassane Ouattara est réélu au premier tour le 25 octobre 2015, avec 83,66 % des voix. Une nouvelle Constitution est approuvée par référendum le 30 octobre 2016, avec plus de 93 % de oui et environ 42 % de participation selon la CEI ; l'opposition, qui appelait au boycott, conteste ces chiffres. Elle est promulguée le 8 novembre 2016.",
+      "Ce qu'elle change : un vice-président, un Sénat, une Chambre nationale des Rois et Chefs traditionnels. Le candidat à la présidence doit être né de père ou de mère ivoirien d'origine : un seul parent suffit désormais. La limite d'âge de 75 ans disparaît.",
+      "La suite. La révision de 2020 modifie le choix du vice-président : il n'est plus élu avec le président, mais choisi par lui en accord avec le Parlement. Alassane Ouattara est réélu le 31 octobre 2020, dans un scrutin boycotté par l'opposition, puis le 25 octobre 2025, avec 89,77 % des voix selon les résultats définitifs du 4 novembre 2025.",
+      "> Pour retenir le « ou » et le « et » : en 2000, père ET mère ivoiriens ; en 2016, père OU mère. Un seul mot sépare les deux Constitutions, et il explique une grande part du débat politique.",
+      "Le débat pour l'écrit. Les uns mettent en avant la stabilité retrouvée, la croissance et la continuité de l'État. Les autres soulignent les boycotts, le débat sur les mandats successifs et l'inachèvement de la réconciliation. Une bonne copie expose les deux lectures, puis propose une condition commune : des institutions électorales acceptées par tous.",
+      "? Remettez en ordre, puis datez : fin de l'ONUCI, création du Sénat, accord de Pretoria, mort d'Houphouët-Boigny, premier scrutin présidentiel pluraliste. || Premier scrutin pluraliste (28 octobre 1990), mort d'Houphouët-Boigny (7 décembre 1993), accord de Pretoria (6 avril 2005), création du Sénat par la Constitution de 2016, fin de l'ONUCI (30 juin 2017). Si vous hésitez, replacez d'abord chaque fait dans sa période."
+     ],
+     "retenir": [
+      "Chefs de l'État depuis 1960, dans l'ordre : Houphouët-Boigny, Bédié, Guéï, Gbagbo, Ouattara.",
+      "Multipartisme : décidé le 30 avril 1990, appliqué le 3 mai ; première présidentielle pluraliste le 28 octobre 1990.",
+      "Houphouët-Boigny meurt le 7 décembre 1993 ; Bédié, président de l'Assemblée nationale, lui succède et est renversé le 24 décembre 1999.",
+      "Les accords « 3-5-7 » : Linas-Marcoussis (janvier 2003), Pretoria (avril 2005), Ouagadougou (mars 2007).",
+      "Médiateurs : Thabo Mbeki à Pretoria, Blaise Compaoré à Ouagadougou ; Guillaume Soro devient Premier ministre le 29 mars 2007.",
+      "En 2010, la CEI proclame Ouattara vainqueur et le Conseil constitutionnel proclame Gbagbo ; la crise fait environ 3 000 morts.",
+      "La CPI acquitte Laurent Gbagbo le 15 janvier 2019 ; l'acquittement est confirmé en appel le 31 mars 2021.",
+      "Constitution de 2016 : vice-président, Sénat, un seul parent ivoirien d'origine exigé du candidat (père ou mère) ; elle est révisée en 2020."
+     ],
+     "exo": {
+      "tag": "niv-cg04",
+      "n": 12
+     },
+     "sources": [
+      {
+       "t": "Wikipedia – History of Ivory Coast (1960–1999)",
+       "u": "https://en.wikipedia.org/wiki/History_of_Ivory_Coast_(1960%E2%80%931999)"
+      },
+      {
+       "t": "Wikipedia – History of Ivory Coast (1999–present)",
+       "u": "https://en.wikipedia.org/wiki/History_of_Ivory_Coast_(1999%E2%80%93present)"
+      },
+      {
+       "t": "Wikipedia – 1990 Ivorian presidential election",
+       "u": "https://en.wikipedia.org/wiki/1990_Ivorian_presidential_election"
+      },
+      {
+       "t": "Wikipedia – Henri Konan Bédié",
+       "u": "https://en.wikipedia.org/wiki/Henri_Konan_B%C3%A9di%C3%A9"
+      },
+      {
+       "t": "The New Humanitarian – « Implement peace agreement, Security Council urges » (5 février 2003)",
+       "u": "https://www.thenewhumanitarian.org/news/2003/02/05/implement-peace-agreement-security-council-urges"
+      },
+      {
+       "t": "Wikipedia – Ouagadougou Agreement",
+       "u": "https://en.wikipedia.org/wiki/Ouagadougou_Agreement"
+      },
+      {
+       "t": "Al Jazeera – « Ouattara sworn in as Ivorian president » (22 mai 2011)",
+       "u": "https://www.aljazeera.com/news/2011/5/22/ouattara-sworn-in-as-ivorian-president"
+      },
+      {
+       "t": "Library of Congress (Global Legal Monitor) – Côte d'Ivoire: New Constitution Adopted (25 novembre 2016)",
+       "u": "https://www.loc.gov/item/global-legal-monitor/2016-11-25/cte-divoire-new-constitution-adopted/"
+      },
+      {
+       "t": "AllAfrica / Fraternité Matin – Présidentielle 2025 : le Conseil constitutionnel confirme l'élection d'Alassane Ouattara au premier tour (4 novembre 2025)",
+       "u": "https://fr.allafrica.com/stories/202511040549.html"
+      },
+      {
+       "t": "Larousse – Félix Houphouët-Boigny",
+       "u": "https://www.larousse.fr/encyclopedie/personnage/F%C3%A9lix_Houphou%C3%ABt-Boigny/124280"
+      },
+      {
+       "t": "Larousse, Journal de l'année – chronologie de mai 1990",
+       "u": "https://www.larousse.fr/archives/journaux_annee/1991/chrono/1990-05"
+      },
+      {
+       "t": "Abidjan.net – Colloque sur les 20 ans du multipartisme en Côte d'Ivoire (31 mai 2010)",
+       "u": "https://news.abidjan.net/articles/365619/la-convention-de-la-societe-civile-ivoirienne-organise-un-colloque-sur-les-20-ans-du-multipartisme-en-cote-divoire"
+      },
+      {
+       "t": "Wikipedia – 1999 Ivorian coup d'état",
+       "u": "https://en.wikipedia.org/wiki/1999_Ivorian_coup_d%27%C3%A9tat"
+      },
+      {
+       "t": "ONUCI – Chronologie de la crise ivoirienne",
+       "u": "https://onuci.unmissions.org/sites/default/files/chrono.pdf"
+      },
+      {
+       "t": "Afrik.com / IRIN – Côte d'Ivoire : chronologie des événements (15 décembre 2010)",
+       "u": "https://www.afrik.com/cote-d-ivoire-chronologie-des-evenements"
+      },
+      {
+       "t": "Nations unies, maintien de la paix – ONUCI",
+       "u": "https://peacekeeping.un.org/mission/past/unoci.shtml"
+      },
+      {
+       "t": "Wikipedia – 2010 Ivorian presidential election",
+       "u": "https://en.wikipedia.org/wiki/2010_Ivorian_presidential_election"
+      },
+      {
+       "t": "Cour pénale internationale – Confirmation de l'acquittement de Laurent Gbagbo et Charles Blé Goudé (31 mars 2021)",
+       "u": "https://www.icc-cpi.int/news/icc-appeals-chamber-confirms-trial-chamber-decision-acquitting-laurent-gbagbo-and-charles-ble"
+      },
+      {
+       "t": "PBS / AP – Ex-president Gbagbo back in Ivory Coast after acquittal (17 juin 2021)",
+       "u": "https://www.pbs.org/newshour/world/ex-president-gbagbo-back-in-ivory-coast-after-acquittal"
+      },
+      {
+       "t": "RTBF – Le Conseil constitutionnel confirme la réélection du président Ouattara (2 novembre 2015)",
+       "u": "https://www.rtbf.be/article/elections-en-cote-d-ivoire-le-conseil-constitutionnel-confirme-la-reelection-du-president-ouattara-9125500"
+      },
+      {
+       "t": "Digithèque MJP (Université de Perpignan) – Constitution de la Côte d'Ivoire du 8 novembre 2016, révisée en 2020",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "Université du Minnesota – Spaced and interleaved practice improves recall",
+       "u": "https://cei.umn.edu/teaching-resources/leveraging-learning-sciences/spaced-and-interleaved-practice-improves-recall"
+      }
+     ],
+     "rev": 2
     }
    ],
    "sujets": [
