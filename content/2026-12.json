@@ -50510,6 +50510,1394 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "questions": [
+    {
+     "id": "n20261222-da08-01",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Selon l'article 1 du Code ivoirien des marchés publics de 2019, quelle est la définition du marché public ?",
+     "o": [
+      "Toute convention, même verbale, passée par l'État avec un particulier",
+      "Le contrat écrit, conclu à titre onéreux par une autorité contractante, pour ses besoins en travaux, fournitures ou services",
+      "Tout contrat comportant une clause exorbitante du droit commun",
+      "L'acte unilatéral par lequel l'Administration fixe le prix d'un service"
+     ],
+     "a": 1,
+     "e": "L'article 1 retient quatre éléments : un contrat écrit, à titre onéreux, conclu par une autorité contractante, pour ses besoins de travaux, de fournitures ou de services (moyen mnémotechnique É-O-A-B).",
+     "ed": [
+      "Le marché public est un contrat écrit, et il peut être passé par d'autres autorités contractantes que l'État.",
+      null,
+      "La clause exorbitante est un critère du contrat administratif, pas la définition du marché public.",
+      "Un marché est un contrat, donc un accord de volontés, pas un acte unilatéral."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), chapitre « Définitions », article 1 – Loidici",
+      "u": "https://loidici.biz/2020/02/17/chapitre-1-definitions-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-02",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Quel mode de passation l'article 55 du Code des marchés publics pose-t-il comme règle ?",
+     "o": [
+      "Le gré à gré",
+      "L'appel d'offres restreint",
+      "Le concours",
+      "L'appel d'offres ouvert"
+     ],
+     "a": 3,
+     "e": "« L'appel d'offres ouvert est la règle » (article 55) : tout candidat remplissant les conditions peut déposer une offre ; tout autre mode est exceptionnel, justifié et autorisé au préalable.",
+     "ed": [
+      "Le gré à gré est une exception limitée à trois cas (article 61).",
+      "L'appel d'offres restreint est une exception réservée aux prestations rares (article 60).",
+      "Le concours sert à des études ou recherches particulières (article 59), ce n'est pas la règle.",
+      null
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), modes de passation, articles 55 à 62 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-2-mode-de-passation-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-03",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Selon l'article 1 du Code des marchés publics, comment appelle-t-on le soumissionnaire dont l'offre a été retenue, avant l'approbation du marché ?",
+     "o": [
+      "L'attributaire",
+      "Le titulaire",
+      "L'autorité contractante",
+      "Le délégataire"
+     ],
+     "a": 0,
+     "e": "L'attributaire est le soumissionnaire retenu avant l'approbation ; il devient titulaire lorsque le marché est approuvé (article 1).",
+     "ed": [
+      null,
+      "Le titulaire est l'attributaire dont le marché a déjà été approuvé.",
+      "L'autorité contractante est la personne qui passe le marché, pas l'entreprise retenue.",
+      "Le délégataire est le cocontractant d'une délégation de service public, pas d'un marché."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), chapitre « Définitions », article 1 – Loidici",
+      "u": "https://loidici.biz/2020/02/17/chapitre-1-definitions-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-04",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Dans l'arrêt Époux Bertin du 20 avril 1956, quel critère conduit le Conseil d'État à qualifier le contrat d'administratif ?",
+     "o": [
+      "La présence d'une clause de résiliation unilatérale",
+      "Le montant élevé du contrat",
+      "Le contrat confie au cocontractant l'exécution même du service public",
+      "La forme écrite et solennelle du contrat"
+     ],
+     "a": 2,
+     "e": "Selon le Conseil d'État, un contrat est administratif dès lors qu'il confie au cocontractant « l'exécution même du service public », même sans clause exorbitante ; ici, nourrir les personnes hébergées au centre de rapatriement.",
+     "ed": [
+      "L'arrêt Bertin n'exige justement aucune clause particulière.",
+      "Le montant ne joue aucun rôle dans la qualification.",
+      null,
+      "Le contrat des époux Bertin était verbal : la forme n'a pas compté."
+     ],
+     "src": {
+      "t": "Conseil d'État, Les grandes décisions : CE, 20 avril 1956, Époux Bertin",
+      "u": "https://www.conseil-etat.fr/ressources/decisions-contentieuses/les-grandes-decisions-du-conseil-d-etat/conseil-d-etat-20-avril-1956-epoux-bertin-et-ministre-de-l-agriculture-c-consorts-grimouard-et-autres"
+     }
+    },
+    {
+     "id": "n20261222-da08-05",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Quelle autorité, créée par une ordonnance adoptée en Conseil des ministres le 15 janvier 2025, régule la commande publique en Côte d'Ivoire ?",
+     "o": [
+      "La Haute Autorité pour la Bonne Gouvernance (HABG)",
+      "L'Autorité de Régulation de la Commande Publique (ARCOP)",
+      "La Cour des comptes",
+      "La Direction générale du Trésor"
+     ],
+     "a": 1,
+     "e": "Le Conseil des ministres du 15 janvier 2025 a adopté une ordonnance sur l'Autorité de Régulation de la Commande Publique (ARCOP), nouvelle dénomination de l'ancienne autorité de régulation des marchés publics, dotée de pouvoirs quasi juridictionnels.",
+     "ed": [
+      "La HABG n'est pas l'autorité visée par l'ordonnance adoptée le 15 janvier 2025.",
+      null,
+      "La Cour des comptes est une juridiction ; l'ordonnance de 2025 vise l'ARCOP.",
+      "Le Trésor est une direction du ministère, pas l'autorité de régulation créée en 2025."
+     ],
+     "src": {
+      "t": "Gouvernement de Côte d'Ivoire – Communiqué du Conseil des ministres du mercredi 15 janvier 2025",
+      "u": "https://www.gouv.ci/publications/conseils-des-ministres/3000"
+     }
+    },
+    {
+     "id": "n20261222-da08-06",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Selon l'article 10 du Code des marchés publics, à quel moment l'exécution d'un marché peut-elle commencer ?",
+     "o": [
+      "Dès la publication de l'avis d'appel d'offres",
+      "Dès l'ouverture des plis",
+      "Dès que l'offre est retenue par la commission",
+      "Après que le marché a été passé, approuvé et notifié"
+     ],
+     "a": 3,
+     "e": "Les marchés publics doivent être « passés, approuvés et notifiés avant tout commencement d'exécution » (article 10) : l'approbation rend le marché exécutoire (article 83).",
+     "ed": [
+      "L'avis d'appel d'offres ouvre seulement la concurrence.",
+      "L'ouverture des plis précède l'évaluation des offres.",
+      "Une offre retenue fait de l'entreprise un attributaire, pas encore un titulaire.",
+      null
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), principes, articles 8 à 10 – Loidici",
+      "u": "https://loidici.biz/2020/02/17/chapitre-3-principes-des-marches-publics/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-07",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Une commune achète des fournitures de bureau livrées dans les conditions d'une vente ordinaire, sans clause particulière. Selon la logique de l'arrêt Granits porphyroïdes des Vosges (1912), ce contrat est :",
+     "o": [
+      "Administratif, car une commune y est partie",
+      "Administratif, car il porte sur de l'argent public",
+      "De droit privé, car il est passé selon les règles des contrats entre particuliers",
+      "Nul, car une commune ne peut pas acheter de fournitures"
+     ],
+     "a": 2,
+     "e": "Dans l'affaire des pavés de Lille, le marché portait sur des fournitures livrées « selon les règles et conditions des contrats intervenus entre particuliers » : le juge administratif s'est déclaré incompétent. La personne publique ne suffit pas.",
+     "ed": [
+      "La présence d'une personne publique est nécessaire mais non suffisante.",
+      "L'argent public ne rend pas à lui seul un contrat administratif.",
+      null,
+      "Une commune peut parfaitement acheter des fournitures ; la question est seulement celle du régime du contrat."
+     ],
+     "src": {
+      "t": "Conseil d'État, ArianeWeb : CE, 31 juillet 1912, Société des granits porphyroïdes des Vosges, n° 30701",
+      "u": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/1912-07-31/30701"
+     }
+    },
+    {
+     "id": "n20261222-da08-08",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un marché de travaux est conclu pour 180 millions de FCFA avec une garantie de bonne exécution au taux maximal autorisé. Quel est le montant de cette garantie ?",
+     "o": [
+      "5,4 millions de FCFA",
+      "9 millions de FCFA",
+      "18 millions de FCFA",
+      "27 millions de FCFA"
+     ],
+     "a": 1,
+     "e": "La garantie de bonne exécution va de 3 % à 5 % du montant initial (article 97) ; au taux maximal : 180 × 0,05 = 9 millions de FCFA.",
+     "ed": [
+      "5,4 millions correspond au taux minimal de 3 %, pas au taux maximal.",
+      null,
+      "18 millions représente 10 %, au-delà du plafond de 5 %.",
+      "27 millions représente 15 %, très au-delà du plafond de 5 %."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), financement et garanties, articles 95 à 115 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-3-financement-et-garanties-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     },
+     "verif": "calcul",
+     "calc": "180*5/100"
+    },
+    {
+     "id": "n20261222-da08-09",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un marché initial vaut 400 millions de FCFA. Quel est le montant cumulé maximal des avenants autorisé par l'article 92 du Code ?",
+     "o": [
+      "40 millions de FCFA",
+      "80 millions de FCFA",
+      "120 millions de FCFA",
+      "200 millions de FCFA"
+     ],
+     "a": 2,
+     "e": "Les avenants ne peuvent pas faire varier le montant de plus de 30 % du marché initial (article 92) : 400 × 0,30 = 120 millions ; au-delà, il faut passer un nouveau marché.",
+     "ed": [
+      "40 millions correspond à 10 %, ce n'est pas le plafond des avenants.",
+      "80 millions correspond à 20 %, le plafond est de 30 %.",
+      null,
+      "200 millions correspond à 50 %, bien au-delà du plafond de 30 %."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), suivi de l'exécution, articles 91 et 92 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-2-suivi-de-lexecution-des-marches-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     },
+     "verif": "calcul",
+     "calc": "400*30/100"
+    },
+    {
+     "id": "n20261222-da08-10",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un ministère veut acheter un logiciel dont un seul éditeur détient les droits exclusifs. Quelle procédure le Code permet-il ?",
+     "o": [
+      "Le gré à gré, après autorisation préalable du ministre chargé des Marchés publics",
+      "L'appel d'offres ouvert obligatoirement, sans exception possible",
+      "Le gré à gré, sans aucune autorisation puisque le fournisseur est unique",
+      "Un simple bon de commande verbal"
+     ],
+     "a": 0,
+     "e": "L'article 61 admet le gré à gré pour les prestations couvertes par un brevet ou des droits exclusifs, mais seulement après autorisation préalable du ministre ; sans elle, le marché est nul.",
+     "ed": [
+      null,
+      "Le Code prévoit justement une exception pour les droits exclusifs (article 61).",
+      "L'autorisation préalable du ministre reste obligatoire, sous peine de nullité.",
+      "Le marché public est un contrat écrit (article 1)."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), modes de passation, articles 55 à 62 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-2-mode-de-passation-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-11",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Une société d'État ivoirienne doit-elle appliquer le Code des marchés publics pour ses achats ?",
+     "o": [
+      "Non, car c'est une société commerciale",
+      "Non, sauf si elle le décide volontairement",
+      "Seulement pour ses marchés de travaux",
+      "Oui, l'article 2 cite expressément les sociétés d'État"
+     ],
+     "a": 3,
+     "e": "L'article 2 étend le Code aux sociétés d'État, aux sociétés à participation financière publique majoritaire et aux associations formées par des personnes morales de droit public, car elles engagent des fonds publics.",
+     "ed": [
+      "Sa forme commerciale ne l'exclut pas : l'article 2 la vise.",
+      "L'application du Code ne dépend pas de sa volonté.",
+      "L'article 2 ne limite pas le Code aux seuls travaux.",
+      null
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), champ d'application, articles 2 à 7 – Loidici",
+      "u": "https://loidici.biz/2020/02/17/chapitre-2-champ-d-application-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-12",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un candidat évincé veut contester l'attribution d'un marché. Dans quel délai doit-il exercer le recours préalable ?",
+     "o": [
+      "Dans les sept jours ouvrables",
+      "Dans les deux mois",
+      "Dans les trente jours calendaires",
+      "Dans l'année"
+     ],
+     "a": 0,
+     "e": "Le recours préalable doit être exercé dans les sept jours ouvrables de la publication ou de la notification de la décision (article 144). Repère : « 7, 5, 10 ».",
+     "ed": [
+      null,
+      "Deux mois ne figure pas à l'article 144, qui fixe sept jours ouvrables.",
+      "Le Code compte en jours ouvrables, et le délai est bien plus court.",
+      "Un an rendrait la procédure incertaine ; le délai est de sept jours ouvrables."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), recours préalables, articles 144 à 147 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-1-recours-prealables-non-juridictionnels-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-13",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un titulaire accumule les retards et ne réagit pas à la mise en demeure. Quelle mesure l'autorité contractante peut-elle prendre ensuite ?",
+     "o": [
+      "Faire exécuter les prestations par un tiers sans aucune formalité",
+      "Saisir directement le juge pénal pour obtenir la résiliation",
+      "Mettre le marché en régie ou le résilier, aux frais et risques du titulaire",
+      "Rien, tant que le titulaire n'a pas donné son accord"
+     ],
+     "a": 2,
+     "e": "Après une mise en demeure restée sans effet dans le délai de 15 jours, l'article 118 permet la régie, totale ou partielle, ou la résiliation, aux frais et risques du titulaire ; la régie doit être autorisée par la structure de contrôle.",
+     "ed": [
+      "La mise en régie doit être autorisée par la structure de contrôle (article 119).",
+      "La résiliation est une mesure administrative, pas pénale.",
+      null,
+      "Ces pouvoirs existent justement sans l'accord du titulaire : c'est une prérogative de l'Administration."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), mesures coercitives, articles 116 à 127 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-4-mesures-coercitives-ajournement-resiliation-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-14",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Comparez : (A) une région achète du papier selon les usages commerciaux ; (B) une commune confie à une entreprise le ramassage quotidien des ordures de la ville. Quelle affirmation est exacte ?",
+     "o": [
+      "Les deux contrats sont de droit privé",
+      "Le contrat B est administratif, car il confie l'exécution même du service public",
+      "Le contrat A est administratif, et non le B",
+      "Les deux contrats sont administratifs par la seule présence d'une personne publique"
+     ],
+     "a": 1,
+     "e": "Les deux contrats ont une personne publique ; seul B confie l'exécution même d'un service public, critère de l'arrêt Époux Bertin (1956). A ressemble à l'achat des pavés de Lille (1912), contrat de droit privé.",
+     "ed": [
+      "Le contrat B remplit le critère matériel du service public.",
+      null,
+      "C'est l'inverse : A est un achat ordinaire, B confie le service public.",
+      "La personne publique est nécessaire mais ne suffit pas."
+     ],
+     "src": {
+      "t": "Conseil d'État, Les grandes décisions : CE, 20 avril 1956, Époux Bertin",
+      "u": "https://www.conseil-etat.fr/ressources/decisions-contentieuses/les-grandes-decisions-du-conseil-d-etat/conseil-d-etat-20-avril-1956-epoux-bertin-et-ministre-de-l-agriculture-c-consorts-grimouard-et-autres"
+     }
+    },
+    {
+     "id": "n20261222-da08-15",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Laquelle de ces affirmations sur l'appel d'offres restreint est FAUSSE ?",
+     "o": [
+      "Il suppose des prestations disponibles auprès d'un nombre limité de fournisseurs",
+      "Il exige l'autorisation préalable du ministre",
+      "Il peut être lancé librement dès que l'Administration veut gagner du temps",
+      "Sans autorisation, il est nul et de nul effet"
+     ],
+     "a": 2,
+     "e": "L'article 60 réserve l'appel d'offres restreint aux prestations rares, avec au moins cinq candidats et l'autorisation préalable du ministre ; la recherche de rapidité n'est pas un motif.",
+     "ed": [
+      "C'est exact : c'est la condition de l'article 60.",
+      "C'est exact : l'autorisation est préalable, après avis de la structure de contrôle.",
+      null,
+      "C'est exact : l'article 60 frappe de nullité le marché passé sans autorisation."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), modes de passation, articles 55 à 62 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-2-mode-de-passation-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-16",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un marché de 100 millions de FCFA a reçu un premier avenant de 18 millions. Quel est le montant maximal d'un second avenant ?",
+     "o": [
+      "12 millions de FCFA",
+      "18 millions de FCFA",
+      "30 millions de FCFA",
+      "Aucun : un seul avenant est permis"
+     ],
+     "a": 0,
+     "e": "Le plafond cumulé est de 30 % du marché initial, soit 30 millions (article 92). Il reste 30 − 18 = 12 millions ; au-delà, un nouveau marché est nécessaire.",
+     "ed": [
+      null,
+      "18 millions porterait le cumul à 36 %, au-delà du plafond de 30 %.",
+      "30 millions est le plafond total, déjà entamé par le premier avenant.",
+      "Le Code limite le montant cumulé, pas le nombre d'avenants."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), suivi de l'exécution, articles 91 et 92 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-2-suivi-de-lexecution-des-marches-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     },
+     "verif": "calcul",
+     "calc": "100*30/100-18"
+    },
+    {
+     "id": "n20261222-da08-17",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Le marché est attribué à « l'offre économiquement la plus avantageuse ». Que signifie cette expression dans le Code de 2019 ?",
+     "o": [
+      "L'offre la moins chère, quelle que soit sa qualité",
+      "L'offre de l'entreprise la plus ancienne",
+      "L'offre déposée en premier",
+      "L'offre qui satisfait au mieux l'ensemble des critères d'attribution, en termes de qualité et de prix"
+     ],
+     "a": 3,
+     "e": "Selon l'article 1, l'offre économiquement la plus avantageuse est celle qui satisfait au mieux l'ensemble des critères d'attribution, en termes de qualité et prix : la moins chère n'est pas forcément retenue.",
+     "ed": [
+      "Le prix n'est qu'un des critères ; la qualité compte aussi.",
+      "L'ancienneté de l'entreprise n'est pas le critère d'attribution.",
+      "L'ordre de dépôt ne joue aucun rôle dans l'évaluation des offres.",
+      null
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), chapitre « Définitions », article 1 – Loidici",
+      "u": "https://loidici.biz/2020/02/17/chapitre-1-definitions-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-18",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un candidat conteste devant le juge la décision de l'organe de régulation. Quelle affirmation est exacte selon l'article 148 ?",
+     "o": [
+      "Le recours suspend automatiquement l'exécution du marché",
+      "Le recours doit être formé dans les dix jours ouvrables et n'est pas suspensif",
+      "Aucun recours n'est possible contre l'organe de régulation",
+      "Le recours doit être formé dans les deux mois"
+     ],
+     "a": 1,
+     "e": "L'article 148 ouvre un recours en annulation dans un délai de dix jours ouvrables, et ce recours « n'est pas suspensif » : la décision continue de s'appliquer pendant l'instance.",
+     "ed": [
+      "Le texte dit l'inverse : le recours n'est pas suspensif.",
+      null,
+      "Le recours en annulation existe bien (article 148).",
+      "Le délai est de dix jours ouvrables, pas de deux mois."
+     ],
+     "src": {
+      "t": "Code des marchés publics (ordonnance n° 2019-679), recours juridictionnels, articles 148 à 150 – Loidici",
+      "u": "https://loidici.biz/2020/02/16/chapitre-2-recours-juridictionnels-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+     }
+    },
+    {
+     "id": "n20261222-da08-19",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Selon l'ARCOP (juin 2026), quelle sanction a frappé près de 180 entreprises pour des irrégularités dans les marchés publics ?",
+     "o": [
+      "Une amende égale au montant du marché",
+      "La dissolution de l'entreprise",
+      "Une exclusion de la commande publique pour deux ans",
+      "Une peine d'emprisonnement de leurs dirigeants"
+     ],
+     "a": 2,
+     "e": "Le secrétaire général de l'ARCOP a indiqué en juin 2026 que près de 180 entreprises avaient été exclues pour une période de deux ans ; l'exclusion est prévue par l'article 155 du Code.",
+     "ed": [
+      "L'ARCOP n'a pas annoncé d'amendes égales au montant des marchés.",
+      "La dissolution n'est pas une sanction prononcée par l'organe de régulation.",
+      null,
+      "L'organe de régulation ne prononce pas de peines d'emprisonnement, réservées au juge pénal."
+     ],
+     "src": {
+      "t": "Koaci – Régulation des marchés publics : près de 21 000 marchés audités et près de 180 entreprises exclues (23 juin 2026)",
+      "u": "https://www.koaci.com/article/2026/06/23/cote-divoire/economie/cote-divoire-regulation-de-marches-publics-plus-de-21000-audits-realises-et-pres-de-180-entreprises-exclues-pour-non-respect-des-regles_197895.html"
+     }
+    },
+    {
+     "id": "n20261222-da08-20",
+     "m": "da",
+     "tag": "niv-da08",
+     "q": "Un contrat est conclu entre deux sociétés privées, sans qu'aucune n'agisse pour le compte d'une personne publique. Il prévoit des clauses très inhabituelles. Quelle est sa nature de principe ?",
+     "o": [
+      "Contrat de droit privé, faute de personne publique",
+      "Contrat administratif, grâce aux clauses inhabituelles",
+      "Marché public, car il comporte un prix",
+      "Contrat administratif par détermination de la loi"
+     ],
+     "a": 0,
+     "e": "Le critère organique est une condition nécessaire : un contrat entre personnes privées est en principe de droit privé (Tribunal des conflits, 2013, SEEP), sauf si l'une agit pour le compte d'une personne publique.",
+     "ed": [
+      null,
+      "Sans personne publique, la clause, même inhabituelle, ne suffit pas.",
+      "Un marché public suppose une autorité contractante (article 1 du Code).",
+      "Aucune loi n'est citée qui qualifierait ce contrat d'administratif."
+     ],
+     "src": {
+      "t": "Université Paris 1 Panthéon-Sorbonne, fiche de TD n° 6 : L'identification du contrat administratif (2024-2025)",
+      "u": "https://idai.pantheonsorbonne.fr/sites/default/files/inline-files/FICHE%206_L%27identification%20du%20contrat%20administratif_0.pdf"
+     }
+    },
+    {
+     "id": "n20261222-in06-01",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Dans une adresse Web, que définit le schéma, placé avant « :// » ?",
+     "o": [
+      "Le nom du fichier affiché",
+      "Le protocole réseau utilisé, comme http ou https",
+      "Le pays du propriétaire du site",
+      "L'endroit précis de la page à afficher"
+     ],
+     "a": 1,
+     "e": "Le schéma, avant « :// », définit le protocole réseau : une adresse en https impose une connexion HTTPS. C'est la première partie de l'URL.",
+     "ed": [
+      "Le nom du fichier se trouve dans le chemin, après le domaine.",
+      null,
+      "Le schéma ne dit rien du pays du propriétaire.",
+      "L'endroit précis de la page est le fragment, après le #."
+     ],
+     "src": {
+      "t": "web.dev (Google) – Quelles sont les parties d'une URL ?",
+      "u": "https://web.dev/articles/url-parts?hl=fr"
+     }
+    },
+    {
+     "id": "n20261222-in06-02",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Quel est le port par défaut d'une adresse en HTTPS ?",
+     "o": [
+      "80",
+      "8080",
+      "443",
+      "21"
+     ],
+     "a": 2,
+     "e": "Selon web.dev, le port par défaut est 80 pour HTTP et 443 pour HTTPS ; c'est pourquoi il n'apparaît généralement pas dans l'adresse.",
+     "ed": [
+      "80 est le port par défaut de HTTP, pas de HTTPS.",
+      "8080 n'est pas le port par défaut de HTTPS.",
+      null,
+      "21 n'est pas le port par défaut de HTTPS."
+     ],
+     "src": {
+      "t": "web.dev (Google) – Quelles sont les parties d'une URL ?",
+      "u": "https://web.dev/articles/url-parts?hl=fr"
+     }
+    },
+    {
+     "id": "n20261222-in06-03",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Comment l'Office québécois de la langue française définit-il le navigateur Web ?",
+     "o": [
+      "Un logiciel client qui exploite les ressources du Web et permet la recherche et l'accès à l'information",
+      "Un ordinateur qui héberge les sites Internet",
+      "Un service en ligne qui classe les pages par mots-clés",
+      "Un câble reliant l'ordinateur au réseau"
+     ],
+     "a": 0,
+     "e": "Le navigateur Web est un « logiciel client » qui exploite les ressources hypertextes et hypermédias du Web et permet la recherche d'information et l'accès à celle-ci.",
+     "ed": [
+      null,
+      "L'ordinateur qui héberge les sites est un serveur.",
+      "Ce service correspond au moteur de recherche.",
+      "Un navigateur est un logiciel, pas un élément matériel."
+     ],
+     "src": {
+      "t": "Office québécois de la langue française, Grand dictionnaire terminologique : « navigateur Web »",
+      "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/1299148/navigateur-web"
+     }
+    },
+    {
+     "id": "n20261222-in06-04",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Qui voit l'adresse d'un destinataire placé en Cci ?",
+     "o": [
+      "Tous les destinataires du message",
+      "Seuls les destinataires en Cc",
+      "Les destinataires de la ligne À seulement",
+      "Aucun des autres destinataires du message"
+     ],
+     "a": 3,
+     "e": "Le destinataire en Cci reçoit une copie sans que son adresse soit visible par les autres destinataires (Microsoft). Repère : « Cc se voit, Cci se tait ».",
+     "ed": [
+      "Le Cci sert justement à masquer l'adresse aux autres destinataires.",
+      "Les destinataires en Cc ne voient pas non plus les adresses en Cci.",
+      "Les destinataires de la ligne À ne voient pas les adresses en Cci.",
+      null
+     ],
+     "src": {
+      "t": "Support Microsoft – Afficher, masquer et afficher le champ Cci dans Outlook pour Windows",
+      "u": "https://support.microsoft.com/fr-FR/Outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+     }
+    },
+    {
+     "id": "n20261222-in06-05",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Quand on transfère un courriel qui comportait une pièce jointe, que devient-elle ?",
+     "o": [
+      "Elle est supprimée et doit être jointe de nouveau",
+      "Elle est automatiquement incluse",
+      "Elle est convertie en lien vers le message d'origine",
+      "Elle n'est envoyée qu'au premier destinataire"
+     ],
+     "a": 1,
+     "e": "Selon Microsoft, toutes les pièces jointes du message d'origine sont automatiquement incluses lorsqu'on transfère un message, alors qu'elles ne le sont pas quand on répond.",
+     "ed": [
+      "C'est ce qui se passe quand on répond, pas quand on transfère.",
+      null,
+      "Elle reste une pièce jointe, pas un lien.",
+      "Tous les destinataires du transfert la reçoivent."
+     ],
+     "src": {
+      "t": "Support Microsoft – Répondre à un message ou le transférer (Outlook)",
+      "u": "https://support.microsoft.com/fr-FR/Outlook/reply-to-or-forward-an-email-message"
+     }
+    },
+    {
+     "id": "n20261222-in06-06",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Selon l'aide de la Recherche Google, à quoi servent les guillemets autour d'une expression ?",
+     "o": [
+      "À exclure cette expression des résultats",
+      "À limiter la recherche à un site",
+      "À rechercher exactement ce mot ou cette expression",
+      "À traduire l'expression en anglais"
+     ],
+     "a": 2,
+     "e": "Les guillemets imposent une correspondance exacte : saisir un mot ou une expression entre guillemets, par exemple \"plus haut bâtiment\".",
+     "ed": [
+      "L'exclusion se fait avec le signe moins collé au mot.",
+      "La limitation à un site se fait avec site:.",
+      null,
+      "Les guillemets ne déclenchent aucune traduction."
+     ],
+     "src": {
+      "t": "Aide Recherche Google – Affiner les recherches Google",
+      "u": "https://support.google.com/websearch/answer/2466433?hl=fr-US"
+     }
+    },
+    {
+     "id": "n20261222-in06-07",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Dans l'adresse https://www.exemple.org/recrutement?annee=2027#resultats, quelle partie n'est pas transmise au serveur ?",
+     "o": [
+      "resultats",
+      "annee=2027",
+      "/recrutement",
+      "www.exemple.org"
+     ],
+     "a": 0,
+     "e": "« resultats » est le fragment, placé après le #. Selon web.dev, la valeur du fragment n'est pas transmise lorsqu'une requête HTTP est envoyée au serveur.",
+     "ed": [
+      null,
+      "annee=2027 est un paramètre de la requête, envoyé au serveur.",
+      "/recrutement est le chemin, transmis au serveur.",
+      "www.exemple.org est le nom de domaine, indispensable pour joindre le serveur."
+     ],
+     "src": {
+      "t": "web.dev (Google) – Quelles sont les parties d'une URL ?",
+      "u": "https://web.dev/articles/url-parts?hl=fr"
+     }
+    },
+    {
+     "id": "n20261222-in06-08",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Dans l'adresse https://appui.exemple.org.au, quel est le domaine de premier niveau (TLD) ?",
+     "o": [
+      "appui",
+      "exemple",
+      "org",
+      "au"
+     ],
+     "a": 3,
+     "e": "Le TLD est la dernière partie du nom de domaine, celle qui figure dans la zone racine ; web.dev donne l'exemple de example.org.au, dont le TLD est au.",
+     "ed": [
+      "appui est un sous-domaine, placé à gauche.",
+      "exemple est une partie du nom de domaine, pas le TLD.",
+      "org précède le TLD dans cette adresse ; c'est au qui est en dernière position.",
+      null
+     ],
+     "src": {
+      "t": "web.dev (Google) – Quelles sont les parties d'une URL ?",
+      "u": "https://web.dev/articles/url-parts?hl=fr"
+     }
+    },
+    {
+     "id": "n20261222-in06-09",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Vous cherchez des pages sur le jaguar, l'animal, en écartant celles qui parlent de voitures. Quelle requête convient ?",
+     "o": [
+      "voiture -jaguar",
+      "jaguar -voiture",
+      "jaguar site:voiture",
+      "jaguar filetype:voiture"
+     ],
+     "a": 1,
+     "e": "Le signe moins, collé au mot, exclut ce mot des résultats ; l'aide Google donne justement l'exemple vitesse jaguar -voiture.",
+     "ed": [
+      "Cette requête exclut le mot jaguar et garde voiture : c'est l'inverse du but recherché.",
+      null,
+      "site: limite à un site ou un domaine ; « voiture » n'en est pas un.",
+      "filetype: sert à choisir un format de fichier ; « voiture » n'en est pas un et rien n'est exclu."
+     ],
+     "src": {
+      "t": "Aide Recherche Google – Affiner les recherches Google",
+      "u": "https://support.google.com/websearch/answer/2466433?hl=fr-US"
+     }
+    },
+    {
+     "id": "n20261222-in06-10",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Un agent écrit site: fonctionpublique.gouv.ci concours, avec une espace après les deux-points. Que faut-il corriger ?",
+     "o": [
+      "Mettre le mot site en majuscules",
+      "Ajouter des guillemets autour de site:",
+      "Supprimer l'espace entre site: et le nom du site",
+      "Remplacer site: par filetype:"
+     ],
+     "a": 2,
+     "e": "L'aide Google précise qu'il ne faut pas insérer d'espace entre l'opérateur et le terme : site:lemonde.fr fonctionne, site: lemonde.fr ne fonctionne pas.",
+     "ed": [
+      "La casse n'est pas le problème signalé par l'aide Google.",
+      "Des guillemets transformeraient l'opérateur en texte à rechercher.",
+      null,
+      "filetype: sert à choisir un format de fichier, pas un site."
+     ],
+     "src": {
+      "t": "Aide Recherche Google – Affiner les recherches Google",
+      "u": "https://support.google.com/websearch/answer/2466433?hl=fr-US"
+     }
+    },
+    {
+     "id": "n20261222-in06-11",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Une direction convoque 80 candidats par un seul courriel et ne veut pas que chacun voie les adresses des autres. Où placer les adresses des candidats ?",
+     "o": [
+      "Dans la zone Cci",
+      "Dans la zone À",
+      "Dans la zone Cc",
+      "Dans l'objet du message"
+     ],
+     "a": 0,
+     "e": "Placées en Cci, les adresses ne sont pas visibles des autres destinataires ; Microsoft présente le Cci comme un moyen de respecter la vie privée lors d'un envoi à plusieurs personnes.",
+     "ed": [
+      null,
+      "En À, toutes les adresses seraient visibles de tous.",
+      "Les adresses en Cc sont visibles des autres destinataires, et Répondre à tous les atteint.",
+      "L'objet sert à résumer le message, pas à saisir des destinataires."
+     ],
+     "src": {
+      "t": "Support Microsoft – Afficher, masquer et afficher le champ Cci dans Outlook pour Windows",
+      "u": "https://support.microsoft.com/fr-FR/Outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+     }
+    },
+    {
+     "id": "n20261222-in06-12",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Vous recevez un message adressé à vous, avec deux collègues en Cc. Vous cliquez sur « Répondre à tous ». Qui reçoit votre réponse ?",
+     "o": [
+      "Seulement l'expéditeur",
+      "L'expéditeur, les destinataires en À et les deux collègues en Cc",
+      "Seulement les deux collègues en Cc",
+      "Tous vos contacts"
+     ],
+     "a": 1,
+     "e": "Répondre à tous envoie la réponse à l'expéditeur initial et à tous les autres destinataires des lignes À et Cc (Microsoft). Répondre seul vise uniquement l'expéditeur.",
+     "ed": [
+      "C'est l'effet du bouton Répondre, pas de Répondre à tous.",
+      null,
+      "L'expéditeur reçoit aussi la réponse.",
+      "Répondre à tous ne vise que les destinataires du message d'origine."
+     ],
+     "src": {
+      "t": "Support Microsoft – Répondre à un message ou le transférer (Outlook)",
+      "u": "https://support.microsoft.com/fr-FR/Outlook/reply-to-or-forward-an-email-message"
+     }
+    },
+    {
+     "id": "n20261222-in06-13",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Que signifie HTTPS par rapport à HTTP ?",
+     "o": [
+      "Une version plus rapide de HTTP réservée aux administrations",
+      "Un protocole réservé à la messagerie électronique",
+      "Un HTTP qui fonctionne sans connexion Internet",
+      "HTTP avec le chiffrement TLS"
+     ],
+     "a": 3,
+     "e": "« HTTPS est HTTP avec le chiffrement TLS » (Cloudflare) : les requêtes et réponses sont chiffrées, ce qui empêche le vol de données en transit.",
+     "ed": [
+      "HTTPS n'est pas défini par sa vitesse ni réservé aux administrations.",
+      "HTTPS sert au Web, pas spécialement à la messagerie.",
+      "HTTPS a besoin d'une connexion, comme HTTP.",
+      null
+     ],
+     "src": {
+      "t": "Cloudflare – Pourquoi utiliser HTTPS ?",
+      "u": "https://www.cloudflare.com/fr-fr/learning/ssl/why-use-https/"
+     }
+    },
+    {
+     "id": "n20261222-in06-14",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Vous voulez retrouver uniquement des documents PDF sur l'effet photoélectrique. Quel opérateur ajouter à votre requête ?",
+     "o": [
+      "filetype:pdf",
+      "site:pdf",
+      "-pdf",
+      "after:pdf"
+     ],
+     "a": 0,
+     "e": "L'opérateur filetype:, placé devant le type de fichier, limite les résultats à ce format ; l'aide Google donne l'exemple article sur l'effet photoélectrique filetype:pdf.",
+     "ed": [
+      null,
+      "site: limite à un site ou un domaine, pas à un format.",
+      "Le signe moins exclurait le mot pdf.",
+      "after: attend une année ou une date, pas un format."
+     ],
+     "src": {
+      "t": "Aide Recherche Google – Affiner les recherches Google",
+      "u": "https://support.google.com/websearch/answer/2466433?hl=fr-US"
+     }
+    },
+    {
+     "id": "n20261222-in06-15",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Laquelle de ces affirmations sur le cadenas affiché au début d'une adresse est FAUSSE ?",
+     "o": [
+      "Il signale, sur certains navigateurs, l'usage de HTTPS",
+      "Il indique que les échanges sont chiffrés",
+      "Il prouve que le site appartient bien à l'organisme qu'il prétend représenter",
+      "Il ne dispense pas de vérifier le nom de domaine"
+     ],
+     "a": 2,
+     "e": "Le Centre canadien pour la cybersécurité rappelle que la présence de HTTPS ne garantit pas en soi qu'un site est légitime ; il faut vérifier que l'adresse correspond au bon domaine.",
+     "ed": [
+      "C'est exact : le cadenas signale l'usage de HTTPS sur certains navigateurs.",
+      "C'est exact : HTTPS chiffre les échanges grâce à TLS.",
+      null,
+      "C'est exact : la vérification du domaine reste nécessaire."
+     ],
+     "src": {
+      "t": "Centre canadien pour la cybersécurité – ITSAP.40.017, protocole HTTPS (octobre 2024)",
+      "u": "https://cyber.gc.ca/sites/default/files/itsap40.017-f.pdf"
+     }
+    },
+    {
+     "id": "n20261222-in06-16",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Vous répondez à un message qui contenait un tableau en pièce jointe. Votre réponse contiendra-t-elle ce tableau ?",
+     "o": [
+      "Oui, toujours",
+      "Oui, mais seulement avec Répondre à tous",
+      "Oui, mais seulement pour les destinataires en Cc",
+      "Non, les pièces jointes ne sont pas incluses dans une réponse"
+     ],
+     "a": 3,
+     "e": "Selon Microsoft, quand on répond ou qu'on répond à tous, les pièces jointes ne sont pas incluses, car on renverrait la même pièce ; il faut la joindre de nouveau si nécessaire.",
+     "ed": [
+      "Une réponse n'inclut pas les pièces jointes.",
+      "Répondre à tous n'inclut pas non plus les pièces jointes.",
+      "Aucun destinataire ne reçoit la pièce jointe dans une réponse.",
+      null
+     ],
+     "src": {
+      "t": "Support Microsoft – Répondre à un message ou le transférer (Outlook)",
+      "u": "https://support.microsoft.com/fr-FR/Outlook/reply-to-or-forward-an-email-message"
+     }
+    },
+    {
+     "id": "n20261222-in06-17",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Comparez : (A) http://www.exemple.org/paiement ; (B) https://www.exemple-paiement-securise.org/paiement. Quelle analyse est exacte ?",
+     "o": [
+      "B est forcément le site officiel, puisqu'il est en HTTPS",
+      "A est chiffré, B ne l'est pas",
+      "B est chiffré, mais cela ne prouve pas qu'il appartient à l'organisme attendu",
+      "Les deux adresses mènent au même serveur"
+     ],
+     "a": 2,
+     "e": "B utilise HTTPS, donc une connexion chiffrée, mais HTTPS ne garantit pas la légitimité d'un site : son nom de domaine diffère de celui de A et doit être vérifié (Centre canadien pour la cybersécurité).",
+     "ed": [
+      "HTTPS ne prouve pas qu'un site est officiel.",
+      "C'est l'inverse : le schéma https de B indique le chiffrement, pas celui de A.",
+      null,
+      "Les noms de domaine sont différents, rien n'indique un même serveur."
+     ],
+     "src": {
+      "t": "Centre canadien pour la cybersécurité – ITSAP.40.017, protocole HTTPS (octobre 2024)",
+      "u": "https://cyber.gc.ca/sites/default/files/itsap40.017-f.pdf"
+     }
+    },
+    {
+     "id": "n20261222-in06-18",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Dans l'adresse https://exemple.org:8000/recherche?q=budget, que désigne « /recherche » ?",
+     "o": [
+      "Le port",
+      "Le chemin",
+      "La requête",
+      "Le fragment"
+     ],
+     "a": 1,
+     "e": "Le chemin est la partie qui suit le domaine et le port ; web.dev cite l'exemple /search dans https://example.com:8000/search?q=tabby.",
+     "ed": [
+      "Le port est le nombre 8000, après les deux-points.",
+      null,
+      "La requête est q=budget, après le point d'interrogation.",
+      "Il n'y a pas de fragment : aucun # dans l'adresse."
+     ],
+     "src": {
+      "t": "web.dev (Google) – Quelles sont les parties d'une URL ?",
+      "u": "https://web.dev/articles/url-parts?hl=fr"
+     }
+    },
+    {
+     "id": "n20261222-in06-19",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Pourquoi Microsoft met-il en garde contre l'usage du Cci, tout en le recommandant pour protéger la vie privée ?",
+     "o": [
+      "Parce que le Cci efface le message après lecture",
+      "Parce que le Cci est une technique favorite des expéditeurs de courrier indésirable",
+      "Parce que le Cci empêche de joindre des fichiers",
+      "Parce que le Cci rend l'expéditeur invisible"
+     ],
+     "a": 1,
+     "e": "La page de Microsoft présente le Cci comme un moyen de garder des personnes dans la boucle sans divulguer leur identité, mais note qu'il est aussi l'une des techniques favorites des expéditeurs de courrier indésirable.",
+     "ed": [
+      "Le Cci n'efface pas les messages.",
+      null,
+      "Le Cci n'a aucun effet sur les pièces jointes.",
+      "Le Cci masque des destinataires, pas l'expéditeur."
+     ],
+     "src": {
+      "t": "Support Microsoft – Afficher, masquer et afficher le champ Cci dans Outlook pour Windows",
+      "u": "https://support.microsoft.com/fr-FR/Outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+     }
+    },
+    {
+     "id": "n20261222-in06-20",
+     "m": "info",
+     "tag": "niv-in06",
+     "q": "Quelle requête trouve les pages du site gouv.ci contenant exactement « fonction publique », mises à jour après le 1er janvier 2026 ?",
+     "o": [
+      "fonction publique site gouv.ci 2026",
+      "\"fonction publique\" -gouv.ci after:2026/01/01",
+      "\"fonction publique\" site:gouv.ci after:2026/01/01",
+      "site: gouv.ci \"fonction publique\" before:2026/01/01"
+     ],
+     "a": 2,
+     "e": "Les guillemets imposent l'expression exacte, site: limite au domaine et after: aux pages mises à jour après la date, sans espace après les deux-points (aide de la Recherche Google).",
+     "ed": [
+      "Sans opérateurs, le moteur ne limite ni l'expression, ni le site, ni la date.",
+      "Le signe moins exclurait gouv.ci au lieu de s'y limiter.",
+      null,
+      "L'espace après site: rend l'opérateur inopérant, et before: vise les pages antérieures à la date."
+     ],
+     "src": {
+      "t": "Aide Recherche Google – Affiner les recherches Google",
+      "u": "https://support.google.com/websearch/answer/2466433?hl=fr-US"
+     }
+    },
+    {
+     "id": "n20261222-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quelle ville ivoirienne a vu l'inauguration, le 25 novembre 2022, de la quatrième cour d'appel du pays ?",
+     "o": [
+      "Man",
+      "San-Pedro",
+      "Korhogo",
+      "Yamoussoukro"
+     ],
+     "a": 2,
+     "e": "La cour d'appel de Korhogo, inaugurée le 25 novembre 2022 par le Premier ministre Patrick Achi, est la quatrième du pays, après celles d'Abidjan, de Bouaké et de Daloa.",
+     "ed": [
+      "Man n'est pas citée parmi les cours d'appel inaugurées en 2022.",
+      "San-Pedro n'est pas la ville de la cour d'appel inaugurée en 2022.",
+      null,
+      "Yamoussoukro n'est pas la ville de la quatrième cour d'appel."
+     ],
+     "src": {
+      "t": "Abidjan.net – Cour d'appel de Korhogo : un autre pas pour consolider l'État de droit (2 décembre 2022)",
+      "u": "https://news.abidjan.net/articles/715365/cour-dappel-de-korhogo-un-autre-pas-pour-consolider-letat-de-droit-en-cote-divoire"
+     }
+    },
+    {
+     "id": "n20261222-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Avant l'inauguration de la cour d'appel de Korhogo en 2022, quelles villes ivoiriennes abritaient les trois cours d'appel du pays ?",
+     "o": [
+      "Abidjan, Bouaké et Daloa",
+      "Abidjan, Yamoussoukro et Man",
+      "Abidjan, Bouaké et San-Pedro",
+      "Bouaké, Daloa et Odienné"
+     ],
+     "a": 0,
+     "e": "Le discours du Premier ministre du 25 novembre 2022 présente Korhogo comme la quatrième cour d'appel fonctionnelle, après celles d'Abidjan, Bouaké et Daloa.",
+     "ed": [
+      null,
+      "Yamoussoukro et Man ne figurent pas parmi les trois cours d'appel citées.",
+      "San-Pedro ne figure pas parmi les trois cours d'appel citées.",
+      "Odienné relevait d'une section détachée rattachée au TPI de Korhogo, pas d'une cour d'appel."
+     ],
+     "src": {
+      "t": "Primature de Côte d'Ivoire – Discours d'inauguration du siège de la Cour d'appel de Korhogo (25 novembre 2022)",
+      "u": "https://www.primature.ci/docs/1672144406def202211241517DiscoursPMCourdAppelKorhogo2.pdf"
+     }
+    },
+    {
+     "id": "n20261222-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Lors de son audience de rentrée du 14 novembre 2025, combien de décisions la cour d'appel d'Abidjan a-t-elle annoncé avoir rendues entre 2024 et 2025 ?",
+     "o": [
+      "1 387",
+      "6 707",
+      "21 000",
+      "180"
+     ],
+     "a": 1,
+     "e": "L'audience solennelle de rentrée 2025-2026 a fait état de 6 707 décisions rendues entre 2024 et 2025, toutes matières confondues, soit une hausse de 14,5 %.",
+     "ed": [
+      "1 387 correspond aux décisions annoncées par la cour d'appel de Bouaké en 2026.",
+      null,
+      "21 000 environ est le nombre de marchés publics audités cité par l'ARCOP.",
+      "180 environ est le nombre d'entreprises exclues des marchés publics cité par l'ARCOP."
+     ],
+     "src": {
+      "t": "AllAfrica – Rentrée judiciaire 2025-2026 : la Cour d'appel d'Abidjan affiche 6 707 décisions rendues (14 novembre 2025)",
+      "u": "https://fr.allafrica.com/stories/202511150050.html"
+     }
+    },
+    {
+     "id": "n20261222-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "À sa rentrée 2026-2027, la cour d'appel de Bouaké a annoncé 1 387 décisions rendues sur 1 522 affaires enregistrées. Quel taux de traitement cela représente-t-il environ ?",
+     "o": [
+      "Environ 50 %",
+      "Environ 75 %",
+      "Environ 91 %",
+      "Environ 110 %"
+     ],
+     "a": 2,
+     "e": "1 387 ÷ 1 522 ≈ 0,911, soit environ 91 % ; c'est le taux de traitement annoncé lors de l'audience de rentrée de novembre 2026.",
+     "ed": [
+      "La moitié de 1 522 serait 761 décisions, bien moins que 1 387.",
+      "75 % de 1 522 donnerait environ 1 142 décisions, moins que 1 387.",
+      null,
+      "Un taux supérieur à 100 % supposerait plus de décisions que d'affaires enregistrées."
+     ],
+     "src": {
+      "t": "Koaci – Bouaké : la Cour d'appel lance son année avec 9 nouveaux magistrats et un bilan en hausse (10 novembre 2026)",
+      "u": "https://www.koaci.com/article/2026/11/10/cote-divoire/justice/cote-divoire-bouake-la-cour-dappel-lance-son-annee-avec-9-nouveaux-magistrats-et-un-bilan-en-hausse_202461.html"
+     }
+    },
+    {
+     "id": "n20261222-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon la Direction générale des marchés publics, le montant des marchés approuvés est passé de 1 403 milliards de FCFA en 2024 à plus de 1 897 milliards en 2025. De combien a-t-il augmenté ?",
+     "o": [
+      "394 milliards de FCFA",
+      "494 milliards de FCFA",
+      "594 milliards de FCFA",
+      "3 300 milliards de FCFA"
+     ],
+     "a": 1,
+     "e": "1 897 − 1 403 = 494 milliards de FCFA de hausse entre 2024 et 2025, d'après le bilan présenté par la Direction générale des marchés publics en avril 2026.",
+     "ed": [
+      "394 résulte d'une erreur de retenue dans la soustraction.",
+      null,
+      "594 dépasse l'écart réel entre les deux montants.",
+      "3 300 est la somme des deux montants, pas leur différence."
+     ],
+     "src": {
+      "t": "Fraternité Matin via AllAfrica – Plus de 1 897 milliards de FCFA de marchés approuvés en 2025 (8 avril 2026)",
+      "u": "https://fr.allafrica.com/stories/202604090464.html"
+     },
+     "verif": "calcul",
+     "calc": "1897-1403"
+    },
+    {
+     "id": "n20261222-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel nouvel acteur l'ordonnance portant Code des marchés publics, adoptée en Conseil des ministres le 24 juillet 2019, a-t-elle introduit ?",
+     "o": [
+      "Le Médiateur de la République",
+      "La Commission administrative de conciliation",
+      "La Haute Autorité pour la Bonne Gouvernance",
+      "La Personne responsable des marchés publics"
+     ],
+     "a": 3,
+     "e": "Le communiqué du 24 juillet 2019 cite parmi les innovations la Personne responsable des marchés publics, une commission d'ouverture des plis et de jugement des offres, et la passation par voie électronique.",
+     "ed": [
+      "Le Médiateur de la République n'est pas cité dans ce passage du communiqué.",
+      "Le communiqué annonce au contraire la suppression de cette commission comme organe des marchés publics.",
+      "La HABG n'est pas citée parmi les innovations de ce Code.",
+      null
+     ],
+     "src": {
+      "t": "Gouvernement de Côte d'Ivoire – Communiqué du Conseil des ministres du mercredi 24 juillet 2019",
+      "u": "https://www.gouv.ci/uploads/publications/1564004646Communique-du-Conseil-des-Ministres-du-mercredi-24-juillet-2019.pdf"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261222da08",
+     "niv": "da08",
+     "m": "da",
+     "titre": "Contrats administratifs et marchés publics : critères, procédures, Code des marchés publics",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez dire si un contrat est administratif, en appliquant le critère organique puis le critère matériel, et citer les deux arrêts fondateurs.",
+      "= Vous saurez aussi présenter le marché public selon l'ordonnance n° 2019-679 du 24 juillet 2019 : définition, procédure de principe, exceptions, garanties, avenants et recours.",
+      "## Ce que demande l'épreuve",
+      "En droit administratif, deux formes reviennent : une question de cours (« Le contrat administratif », « La passation des marchés publics ») et un cas pratique où une commune, un ministère ou une société d'État signe un contrat. Le correcteur attend un raisonnement en étapes et des articles exacts.",
+      "! Piège habituel : croire qu'un contrat signé par l'Administration est toujours administratif. La présence d'une personne publique est nécessaire, mais elle ne suffit pas.",
+      "## La méthode, pas à pas",
+      "- 1. Qui signe ? Cherchez une personne publique (État, collectivité, établissement public). Sans elle, le contrat est en principe de droit privé.",
+      "- 2. Que contient le contrat ? Cherchez soit l'exécution même d'un service public, soit une clause exorbitante du droit commun.",
+      "- 3. Est-ce un marché public ? Vérifiez les quatre mots de l'article 1 du Code : écrit, onéreux, autorité contractante, besoins (travaux, fournitures, services).",
+      "- 4. Comment a-t-il été passé ? L'appel d'offres ouvert est la règle (article 55) ; toute autre procédure doit être justifiée et autorisée.",
+      "- 5. Que se passe-t-il ensuite ? Approbation, garanties, avenants (30 % au plus), pouvoirs de l'Administration, recours dans des délais très courts.",
+      "> Méthode du jour, la comparaison de cas : étudiez deux cas côte à côte et cherchez d'abord ce qu'ils ont en commun, puis lisez la règle. La méta-analyse d'Alfieri, Nokes-Malach et Schunn (2013), portant sur 57 expériences et 336 tests, trouve un effet moyen d = 0,50 en faveur de la comparaison ; chercher les ressemblances et recevoir le principe après la comparaison renforcent l'effet. Chaque notion ci-dessous vous propose une paire de cas à comparer."
+     ],
+     "fond": [
+      "## Notion 1 : reconnaître un contrat administratif",
+      "Définition : un contrat administratif est un contrat soumis au droit public et au juge administratif, parce qu'il sert l'intérêt général d'une manière que le droit privé ne prévoit pas. Le Code ivoirien des marchés publics renvoie d'ailleurs les litiges d'exécution « aux juridictions compétentes pour connaître du contentieux des contrats administratifs » (article 149).",
+      "Deux critères, dégagés par la jurisprudence administrative française et enseignés comme les critères classiques, se combinent. Le critère organique : une personne publique est partie au contrat. C'est une condition nécessaire mais non suffisante, souligne le support de cours de l'université Paris 1 ; et un contrat entre deux personnes privées est en principe de droit privé (Tribunal des conflits, 2013, SEEP). Le critère matériel : le contrat confie l'exécution même du service public, ou il contient une clause exorbitante du droit commun.",
+      "Pourquoi ces critères ? L'Administration ne mérite un régime spécial que lorsqu'elle agit vraiment comme puissance publique. Quand elle achète comme un particulier, le droit privé suffit.",
+      "~ Exemple résolu, deux cas à comparer. Cas A (Conseil d'État, 31 juillet 1912, Société des granits porphyroïdes des Vosges) : la ville de Lille achète des pavés et retient 3 436,20 francs de pénalités de retard. Cas B (Conseil d'État, 20 avril 1956, Époux Bertin) : par un contrat verbal de 1944, des époux s'engagent à nourrir des ressortissants soviétiques hébergés dans un centre de rapatriement, pour 30 francs par homme et par jour. Étape 1, ressemblance : dans les deux cas, une personne publique paie un cocontractant privé. Étape 2, différence : à Lille, le marché portait sur des fournitures livrées « selon les règles et conditions des contrats intervenus entre particuliers » ; le juge administratif se déclare incompétent. Dans l'affaire Bertin, le contrat confie « l'exécution même du service public » : il est administratif, même verbal et sans clause particulière. Étape 3, principe : personne publique + (service public ou clause exorbitante) = contrat administratif.",
+      "> Pour retenir : « Lille achète des pavés, contrat privé ; Bertin nourrit les rapatriés, contrat public. » 1912 = clause, 1956 = service public.",
+      "Depuis 2014, le Tribunal des conflits (arrêt Axa France IARD) définit la clause exorbitante comme celle qui, notamment par les prérogatives qu'elle reconnaît à la personne publique, « implique, dans l'intérêt général », que le contrat relève du régime exorbitant des contrats administratifs.",
+      "? Un ministère loue, par un contrat ordinaire, des chaises pour une cérémonie, sans aucune clause particulière. Le contrat est-il administratif ? || Pas d'après ces seuls éléments. Le critère organique est rempli (un ministère est partie), mais il ne suffit pas. La location de chaises ne confie pas au loueur l'exécution du service public, et aucune clause exorbitante n'apparaît : comme les pavés de Lille, c'est un achat ordinaire, donc un contrat de droit privé. Attention cependant : un tel achat écrit et payant entre dans la définition du marché public, qui obéit au Code quelle que soit cette qualification.",
+      "## Notion 2 : le marché public dans le Code de 2019",
+      "Règle : le marché public est « le contrat écrit, conclu à titre onéreux par une autorité contractante, pour répondre à ses besoins en matière de travaux, de fournitures ou de services » (article 1 de l'ordonnance n° 2019-679 du 24 juillet 2019, ratifiée par la loi n° 2020-629 du 14 août 2020). Le Code distingue le marché de travaux (article 44), de fournitures (article 45), de services (article 46) et le marché mixte (article 47) ; les prestations intellectuelles, comme les études ou la maîtrise d'œuvre, ont des règles propres (article 62).",
+      "Qui passe des marchés publics ? L'État, les établissements publics, les collectivités territoriales et toute personne morale de droit public, mais aussi les sociétés d'État et les sociétés à participation financière publique majoritaire (article 2). Pourquoi inclure des sociétés ? Parce qu'elles dépensent de l'argent public.",
+      "Le Code nomme précisément les candidats. Le soumissionnaire est le candidat qui dépose une offre. L'attributaire est le soumissionnaire dont l'offre a été retenue, avant l'approbation du marché. Le titulaire est l'attributaire dont le marché a été approuvé.",
+      "~ Exemple résolu : un établissement public commande par écrit 300 kits scolaires, payés 6 millions de FCFA. Étape 1, écrit : oui, un bon de commande signé. Étape 2, onéreux : oui, un prix est payé. Étape 3, autorité contractante : un établissement public, cité à l'article 2. Étape 4, besoin : des fournitures (article 45). Conclusion : c'est un marché public de fournitures, soumis au Code.",
+      "> Pour retenir les quatre mots de la définition : « É-O-A-B » : Écrit, Onéreux, Autorité contractante, Besoins.",
+      "? Une entreprise apprend que son offre est retenue, mais le marché n'est pas encore approuvé. Est-elle titulaire ? || Non, elle est attributaire. Selon l'article 1, l'attributaire est le soumissionnaire retenu avant l'approbation ; il ne devient titulaire qu'une fois le marché approuvé. Elle ne peut donc pas encore commencer les travaux : l'article 10 exige que le marché soit passé, approuvé et notifié avant tout commencement d'exécution.",
+      "## Notion 3 : la passation, une concurrence encadrée",
+      "Règle : la passation respecte des principes posés à l'article 8, notamment « le libre accès à la commande publique », « l'égalité de traitement des candidats et soumissionnaires » et « la transparence des procédures ». Pourquoi ? La mise en concurrence protège l'argent public et l'égalité des entreprises.",
+      "D'où la hiérarchie des procédures. « L'appel d'offres ouvert est la règle » (article 55) : tout candidat qui remplit les conditions peut déposer une offre. L'appel d'offres restreint n'est possible que si les prestations ne sont disponibles qu'auprès d'un nombre limité de fournisseurs, avec au moins cinq candidats, nombre que le ministre peut ramener à trois (article 60). Le gré à gré, ou entente directe, est réservé à trois cas : brevet ou droits exclusifs, raisons artistiques ou techniques, urgence impérieuse (article 61). Ces deux exceptions exigent l'autorisation préalable du ministre chargé des Marchés publics ; sans elle, le marché est nul.",
+      "Le marché est attribué à l'offre « économiquement la plus avantageuse », c'est-à-dire celle qui satisfait au mieux l'ensemble des critères, « en termes de qualité et prix » (article 1). Ce n'est donc pas forcément la moins chère.",
+      "~ Exemple résolu, deux cas à comparer. Cas A : un conseil régional achète des tables-bancs pour ses écoles ; des dizaines de fabricants existent. Cas B : un hôpital doit remplacer une pièce d'un appareil d'imagerie protégée par un brevet détenu par un seul fournisseur. Étape 1, ressemblance : deux autorités contractantes, deux marchés de fournitures. Étape 2, différence : le nombre de prestataires possibles. Cas A : appel d'offres ouvert, la règle. Cas B : gré à gré pour droits exclusifs (article 61), après autorisation préalable du ministre. Étape 3, principe : plus la concurrence est possible, plus la procédure doit être ouverte.",
+      "> Pour retenir : « Ouvert par principe, restreint par rareté, gré à gré par exception : brevet, artiste, urgence. » En 2025, selon la Direction générale des marchés publics, le taux des marchés de gré à gré était de 11,6 %, contre 12,7 % en 2024.",
+      "? Une mairie veut passer de gré à gré un marché de bitumage « pour aller plus vite », sans urgence impérieuse ni autorisation. Que risque-t-elle ? || Le marché est irrégulier deux fois. Aucun des trois cas de l'article 61 n'est réuni : la simple commodité n'est pas une urgence impérieuse. Et l'autorisation préalable du ministre manque : l'article 61 frappe alors le marché de nullité. La procédure normale est l'appel d'offres ouvert (article 55).",
+      "## Notion 4 : approbation, garanties et pouvoirs pendant l'exécution",
+      "Règle : le marché doit être « passé, approuvé et notifié avant tout commencement d'exécution » (article 10). L'approbation, donnée selon les cas par le ministre chargé des Marchés publics ou une autre autorité désignée, rend le marché exécutoire (article 83) ; un refus d'approbation doit être motivé (article 84).",
+      "Des garanties protègent l'autorité contractante : garantie de soumission de 1 % à 1,5 % du montant prévisionnel (article 95), garantie de bonne exécution de 3 % à 5 % du montant initial (article 97), retenue de garantie de 3 % à 5 % de chaque paiement (article 98). Les avenants, qui modifient un marché approuvé, ne peuvent pas faire varier le montant de plus de 30 % au total ; au-delà, il faut passer un nouveau marché (article 92).",
+      "L'Administration dispose de pouvoirs que n'a pas un client ordinaire : pénalités de retard, mise en demeure avec un délai de 15 jours (article 117), puis mise en régie aux frais et risques du titulaire, autorisée par la structure de contrôle (articles 118 et 119), ou résiliation, qui suppose en cas de faute une mise en demeure préalable (article 124). Quand les pénalités atteignent 10 % de la valeur initiale du marché et de ses avenants, la résiliation est possible (articles 91 et 124).",
+      "~ Exemple résolu chiffré : un marché de construction d'un centre de santé est conclu pour 240 millions de FCFA, avec une garantie de bonne exécution de 5 %. Étape 1, la garantie : 240 × 0,05 = 12 millions. Étape 2, le plafond des avenants : 240 × 0,30 = 72 millions ; les avenants cumulés ne peuvent pas porter le montant au-delà de 240 + 72 = 312 millions. Étape 3, le seuil de résiliation lié aux pénalités : 240 × 0,10 = 24 millions. Vérification : 12 est bien compris entre 3 % (7,2 millions) et 5 % (12 millions) de 240.",
+      "? Un marché de 150 millions a déjà reçu un avenant de 30 millions. L'autorité veut en signer un second de 20 millions. Est-ce possible ? || Non. Le cumul serait de 30 + 20 = 50 millions, soit 50 ÷ 150 ≈ 33 % du montant initial, au-delà du plafond de 30 % (45 millions) de l'article 92. Il faut passer un nouveau marché. De plus, tout avenant qui modifie le montant exige l'autorisation préalable du ministre, sous peine de nullité.",
+      "## Notion 5 : contrôle, régulation et recours",
+      "Le Code sépare trois fonctions : passation, contrôle et régulation (article 9). Le contrôle est confié à une structure administrative placée auprès du ministre chargé des Marchés publics (article 16). La régulation revient à une autorité indépendante. Le Conseil des ministres du 15 janvier 2025 a adopté une ordonnance qui change la dénomination de l'ancienne autorité de régulation en Autorité de Régulation de la Commande Publique (ARCOP), lui confère des « pouvoirs quasi juridictionnels » et réaffirme sa compétence sur les marchés publics, les délégations de service public et les partenariats public-privé.",
+      "Les recours sont rapides, pour ne pas bloquer les chantiers. Un candidat évincé exerce d'abord un recours préalable devant l'auteur de la décision, dans les sept jours ouvrables (article 144) ; il peut ensuite saisir l'organe de régulation dans un délai de cinq jours ouvrables (article 145). La décision de l'organe de régulation peut être attaquée en annulation dans les dix jours ouvrables, et ce recours n'est pas suspensif (article 148). Les litiges d'exécution vont au juge des contrats administratifs ou à l'arbitrage (articles 149 et 150).",
+      "Les sanctions frappent les entreprises fautives : exclusion des marchés publics, définitive ou pour une durée déterminée, prononcée par l'organe de régulation (article 155). En juin 2026, l'ARCOP indiquait que près de 180 entreprises avaient été exclues pour deux ans en raison d'irrégularités.",
+      "~ Exemple résolu : une entreprise joint à son offre de fausses attestations. Étape 1, qualifier : les inexactitudes délibérées entraînent l'élimination de la concurrence en cours et une exclusion temporaire ou définitive (article 154). Étape 2, qui sanctionne : l'exclusion des marchés publics est prononcée par l'organe de régulation (article 155). Étape 3, cas voisin : en cas de corruption, l'offre est annulée et la garantie confisquée (article 156).",
+      "> Pour retenir les délais de recours : « 7, 5, 10 » jours ouvrables : 7 devant l'auteur, 5 devant le régulateur, 10 contre la décision du régulateur.",
+      "? Un candidat évincé conteste l'attribution d'un marché. Dans quel ordre agit-il, et quel piège de calcul doit-il éviter ? || D'abord le recours préalable devant l'autorité qui a pris la décision, dans les sept jours ouvrables (article 144) ; ensuite, si nécessaire, l'organe de régulation dans les cinq jours ouvrables (article 145) ; enfin le recours en annulation contre la décision du régulateur dans les dix jours ouvrables (article 148). Le piège : compter en jours calendaires. Les week-ends et jours fériés ne comptent pas dans un délai en jours ouvrables."
+     ],
+     "retenir": [
+      "Un contrat est administratif s'il associe une personne publique et soit l'exécution même du service public, soit une clause exorbitante du droit commun.",
+      "Granits porphyroïdes des Vosges (1912) : achat de pavés « comme entre particuliers », contrat privé ; Époux Bertin (1956) : exécution même du service public, contrat administratif.",
+      "Marché public (article 1 du Code de 2019) : contrat écrit, à titre onéreux, conclu par une autorité contractante pour ses besoins de travaux, fournitures ou services.",
+      "L'appel d'offres ouvert est la règle (article 55) ; restreint et gré à gré exigent l'autorisation préalable du ministre, sinon le marché est nul.",
+      "Gré à gré seulement pour droits exclusifs, raisons artistiques ou techniques, ou urgence impérieuse (article 61).",
+      "Garantie de bonne exécution : 3 % à 5 % du montant initial ; avenants cumulés : 30 % au plus, sinon nouveau marché.",
+      "Recours : 7 jours ouvrables devant l'auteur, 5 devant le régulateur, 10 contre la décision du régulateur (recours non suspensif).",
+      "Depuis le Conseil des ministres du 15 janvier 2025, la régulation de la commande publique relève de l'ARCOP."
+     ],
+     "exo": {
+      "tag": "niv-da08",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Conseil d'État, ArianeWeb : CE, 31 juillet 1912, Société des granits porphyroïdes des Vosges, n° 30701",
+       "u": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/1912-07-31/30701"
+      },
+      {
+       "t": "Conseil d'État, Les grandes décisions : CE, 20 avril 1956, Époux Bertin",
+       "u": "https://www.conseil-etat.fr/ressources/decisions-contentieuses/les-grandes-decisions-du-conseil-d-etat/conseil-d-etat-20-avril-1956-epoux-bertin-et-ministre-de-l-agriculture-c-consorts-grimouard-et-autres"
+      },
+      {
+       "t": "Université Paris 1 Panthéon-Sorbonne, fiche de TD n° 6 : L'identification du contrat administratif (2024-2025)",
+       "u": "https://idai.pantheonsorbonne.fr/sites/default/files/inline-files/FICHE%206_L%27identification%20du%20contrat%20administratif_0.pdf"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), chapitre « Définitions », article 1 – Loidici",
+       "u": "https://loidici.biz/2020/02/17/chapitre-1-definitions-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), champ d'application, articles 2 à 7 – Loidici",
+       "u": "https://loidici.biz/2020/02/17/chapitre-2-champ-d-application-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), principes, articles 8 à 10 – Loidici",
+       "u": "https://loidici.biz/2020/02/17/chapitre-3-principes-des-marches-publics/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), modes de passation, articles 55 à 62 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-2-mode-de-passation-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), typologie des marchés, articles 44 à 54 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-1-typologie-des-marches-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), signature et approbation, articles 78 à 84 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-4-signature-et-approbation-des-marches/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), financement et garanties, articles 95 à 115 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-3-financement-et-garanties-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), suivi de l'exécution, articles 91 et 92 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-2-suivi-de-lexecution-des-marches-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), mesures coercitives, articles 116 à 127 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-4-mesures-coercitives-ajournement-resiliation-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), recours préalables, articles 144 à 147 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-1-recours-prealables-non-juridictionnels-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), recours juridictionnels, articles 148 à 150 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-2-recours-juridictionnels-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Code des marchés publics (ordonnance n° 2019-679), sanctions des candidats et titulaires, articles 154 à 156 – Loidici",
+       "u": "https://loidici.biz/2020/02/16/chapitre-2-sanctions-des-violations-commises-par-les-candidats-soumissionnaires-ou-titulaires-2019/lois-article-par-article/codes/le-code-des-marches-publics/"
+      },
+      {
+       "t": "Gouvernement de Côte d'Ivoire – Communiqué du Conseil des ministres du mercredi 15 janvier 2025",
+       "u": "https://www.gouv.ci/publications/conseils-des-ministres/3000"
+      },
+      {
+       "t": "Koaci – Régulation des marchés publics : près de 21 000 marchés audités et près de 180 entreprises exclues (23 juin 2026)",
+       "u": "https://www.koaci.com/article/2026/06/23/cote-divoire/economie/cote-divoire-regulation-de-marches-publics-plus-de-21000-audits-realises-et-pres-de-180-entreprises-exclues-pour-non-respect-des-regles_197895.html"
+      },
+      {
+       "t": "Fraternité Matin via AllAfrica – Plus de 1 897 milliards de FCFA de marchés approuvés en 2025 (8 avril 2026)",
+       "u": "https://fr.allafrica.com/stories/202604090464.html"
+      },
+      {
+       "t": "Alfieri, Nokes-Malach et Schunn (2013), « Learning Through Case Comparisons: A Meta-Analytic Review », Educational Psychologist",
+       "u": "https://www.lrdc.pitt.edu/Schunn/papers/ContrastingCasesMeta-AlfieriEtAl2013.pdf"
+      }
+     ]
+    },
+    {
+     "id": "L20261222in06",
+     "niv": "in06",
+     "m": "info",
+     "titre": "Internet et messagerie : lire une adresse, chercher efficacement, maîtriser le courriel",
+     "min": 40,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez découper une adresse Web en ses parties, dire ce que garantit (et ne garantit pas) le cadenas HTTPS et utiliser les opérateurs de recherche.",
+      "= Vous saurez aussi choisir entre À, Cc et Cci, et entre Répondre, Répondre à tous et Transférer, en sachant ce qu'il advient des pièces jointes.",
+      "## Ce que demande l'épreuve",
+      "L'épreuve d'informatique pose surtout des QCM de vocabulaire et de situations : « que désigne la partie après le # ? », « qui voit un destinataire en Cci ? », « quel bouton conserve les pièces jointes ? ». Les distracteurs jouent sur des mots voisins : navigateur et moteur, Cc et Cci, Répondre et Répondre à tous.",
+      "! Piège habituel : croire que le cadenas prouve qu'un site est honnête. Il indique seulement une connexion chiffrée.",
+      "## La méthode, pas à pas",
+      "- 1. Repérez le mot-clé de la question (adresse, recherche, courriel).",
+      "- 2. Pour une adresse, lisez-la de gauche à droite : schéma, nom de domaine, port, chemin, requête, fragment.",
+      "- 3. Pour une recherche, demandez-vous ce qu'il faut imposer (guillemets), exclure (signe moins) ou limiter (site:, filetype:).",
+      "- 4. Pour un courriel, demandez-vous qui doit voir qui, et qui doit recevoir la réponse.",
+      "- 5. En cas de doute entre deux réponses voisines, comparez-les mot à mot : la différence porte presque toujours sur la visibilité ou sur les pièces jointes.",
+      "> Méthode du jour, la comparaison de cas : apprenez les notions par paires (Cc et Cci, Répondre et Transférer, HTTP et HTTPS). La méta-analyse d'Alfieri, Nokes-Malach et Schunn (2013), sur 57 expériences et 336 tests, trouve un effet moyen d = 0,50 des activités de comparaison ; chercher d'abord les ressemblances, puis lire le principe, renforce l'effet."
+     ],
+     "fond": [
+      "## Notion 1 : le navigateur, porte d'entrée du Web",
+      "Définition : le navigateur Web est un « logiciel client » qui exploite les ressources hypertextes et hypermédias du Web et d'Internet, et « permet donc la recherche d'information et l'accès à cette information » (Office québécois de la langue française). On dit aussi « logiciel de navigation », terme recommandé en France.",
+      "Pourquoi « client » ? Le navigateur demande des pages à des ordinateurs distants, les serveurs, puis les affiche. Il ne faut pas le confondre avec un site (l'ensemble des pages d'un organisme) ni avec un moteur de recherche (un service qui trouve des pages à partir de mots-clés, comme la Recherche Google).",
+      "~ Exemple résolu : Awa ouvre son logiciel de navigation, va sur un moteur de recherche, tape « avis concours direct », puis clique sur la page officielle d'un ministère. Étape 1, le logiciel ouvert au départ : le navigateur. Étape 2, le service qui a proposé une liste de pages : le moteur de recherche. Étape 3, l'ensemble des pages du ministère : le site. Trois outils, trois rôles.",
+      "> Pour retenir : « Le navigateur affiche, le moteur trouve, le site contient. »",
+      "? Un candidat dit : « J'ai tapé les mots “calendrier concours ENA” dans le navigateur, et le navigateur a cherché sur tous les sites. » Qu'est-ce qui est imprécis ? || C'est le moteur de recherche qui trouve les pages correspondant aux mots-clés ; le navigateur est le logiciel qui affiche le moteur puis les pages trouvées. Les deux travaillent ensemble, mais ce ne sont pas les mêmes outils.",
+      "## Notion 2 : lire une adresse Web (URL)",
+      "Règle : une adresse se lit de gauche à droite. Le schéma, avant « :// », définit le protocole réseau (http ou https). Vient ensuite le nom de domaine, fait de parties séparées par des points ; la dernière est le domaine de premier niveau (TLD), comme com ou org. Un nombre après « : » désigne le port ; par défaut, c'est 80 pour HTTP et 443 pour HTTPS. Le chemin suit le domaine et le port. Un « ? » introduit la requête, une série de paires clé=valeur. Enfin, le fragment suit le caractère « # » ; sa valeur n'est pas transmise au serveur (web.dev).",
+      "Pourquoi tant de parties ? Chacune répond à une question : comment se connecter (schéma), à quel serveur (domaine), à quelle page (chemin), avec quels réglages (requête), à quel endroit de la page (fragment).",
+      "~ Exemple résolu : découpons l'adresse fictive https://recrutement.exemple.org:443/concours/avis?annee=2027&mode=direct#calendrier. Étape 1, schéma : https. Étape 2, nom de domaine : recrutement.exemple.org, dont « recrutement » est un sous-domaine d'exemple.org et « org » le TLD. Étape 3, port : 443, le port par défaut de HTTPS, que le navigateur peut ne pas afficher. Étape 4, chemin : /concours/avis. Étape 5, requête : deux paramètres, annee=2027 et mode=direct. Étape 6, fragment : calendrier, qui fait défiler la page jusqu'à cette section sans être envoyé au serveur.",
+      "> Pour retenir l'ordre : « Sept Dauphins Plongent, Cherchent, Remontent, Filent » : Schéma, Domaine, Port, Chemin, Requête, Fragment (#).",
+      "? Dans l'adresse https://www.exemple.org/annonces?ville=bouake#contact, que désignent « ville=bouake » et « contact » ? || « ville=bouake » est un paramètre de la requête, introduite par le « ? » : une paire clé=valeur envoyée au serveur. « contact » est le fragment, placé après le « # » : il désigne un endroit de la page et n'est pas transmis au serveur.",
+      "## Notion 3 : HTTP, HTTPS et le cadenas",
+      "Règle : « HTTPS est HTTP avec le chiffrement TLS » (Cloudflare). Le chiffrement empêche qu'un tiers lise en route les données échangées, par exemple un mot de passe. Sur certains navigateurs, un cadenas au début de l'adresse signale l'usage de HTTPS (Centre canadien pour la cybersécurité).",
+      "! Mais « la présence du protocole HTTPS ne garantit pas en soi qu'un site Web est légitime » : un faux site peut, lui aussi, être chiffré. Le même organisme conseille de vérifier que l'adresse correspond au bon domaine.",
+      "~ Exemple résolu, deux cas à comparer. Cas A : http://www.exemple.org/inscription. Cas B : https://www.exemple-inscription-concours.org/inscription, avec un cadenas. Étape 1, ressemblance : deux pages d'inscription qui demandent des données personnelles. Étape 2, différence : A n'est pas chiffré ; B est chiffré, mais son domaine n'est pas celui de l'organisme attendu. Étape 3, principe : HTTPS protège le transport, le nom de domaine identifie l'émetteur ; il faut vérifier les deux.",
+      "> Pour retenir : « Le cadenas ferme le tuyau, il ne contrôle pas qui est au bout. »",
+      "? Un ami affirme : « Le site a un cadenas, donc je peux y saisir mes identifiants sans crainte. » Que lui répondez-vous ? || Le cadenas indique seulement une connexion HTTPS chiffrée. Selon le Centre canadien pour la cybersécurité, HTTPS ne garantit pas à lui seul qu'un site est légitime. Il faut d'abord vérifier que le nom de domaine est bien celui de l'organisme attendu.",
+      "## Notion 4 : chercher efficacement avec les opérateurs",
+      "Règle : la Recherche Google propose des opérateurs. Les guillemets imposent une expression exacte (\"plus haut bâtiment\"). Le signe moins exclut un mot (vitesse jaguar -voiture). site: limite à un site ou à un domaine. filetype: limite à un type de fichier, par exemple filetype:pdf. before: et after: limitent aux pages mises à jour avant ou après une date. Attention : pas d'espace entre l'opérateur et le terme ; site:lemonde.fr fonctionne, site: lemonde.fr ne fonctionne pas.",
+      "Pourquoi ces outils ? Un moteur renvoie des milliers de pages ; chaque opérateur retire du bruit et rapproche la bonne source.",
+      "~ Exemple résolu : un candidat veut un arrêté d'ouverture de concours au format PDF, mis à jour après 2025. Étape 1, imposer l'expression : \"arrêté d'ouverture\". Étape 2, le format : filetype:pdf. Étape 3, la période : after:2025. Requête : \"arrêté d'ouverture\" concours filetype:pdf after:2025. Vérification : aucune espace après les deux-points.",
+      "? Vous cherchez un document PDF contenant exactement l'expression « concours directs », publié sur le site fonctionpublique.gouv.ci, en excluant les pages qui parlent d'oral. Écrivez la requête. || \"concours directs\" site:fonctionpublique.gouv.ci filetype:pdf -oral. Les guillemets imposent l'expression exacte, site: limite au site, filetype:pdf aux fichiers PDF et le signe moins collé au mot exclut « oral ». Aucune espace après les deux-points.",
+      "> Pour retenir : « Guillemets pour imposer, moins pour chasser, site: pour cibler, filetype: pour le format. »",
+      "## Notion 5 : le courriel, qui voit quoi ?",
+      "Règle : à la création d'un message, on saisit les adresses dans les zones À, Cc ou Cci, puis l'objet, et l'on joint un fichier par Insérer > Joindre un fichier (Microsoft). Le destinataire en Cci (copie carbone invisible, ou aveugle) reçoit une copie sans que son adresse soit visible par les autres destinataires. Cci sert à respecter la vie privée, par exemple pour un envoi à de nombreuses personnes qui ne se connaissent pas ; Microsoft note aussi que c'est une technique prisée des expéditeurs de courrier indésirable.",
+      "Répondre envoie la réponse à l'expéditeur seul. Répondre à tous l'envoie à l'expéditeur et à tous les destinataires des lignes À et Cc. Transférer permet de choisir de nouveaux destinataires. Point décisif : quand on répond, les pièces jointes ne sont pas incluses ; quand on transfère, elles le sont automatiquement.",
+      "~ Exemple résolu, deux cas à comparer. Cas A : le secrétariat d'une direction régionale convoque 60 candidats ; il ne veut pas que chacun voie les adresses des autres. Cas B : le chef de service écrit à deux collègues et veut que sa directrice soit informée, ouvertement. Étape 1, ressemblance : plusieurs destinataires pour un même message. Étape 2, différence : la confidentialité des adresses. Cas A : adresses en Cci. Cas B : collègues en À, directrice en Cc. Étape 3, principe : Cci quand les destinataires ne doivent pas se voir.",
+      "> Pour retenir : « Cc se voit, Cci se tait. Répondre retire les pièces jointes, Transférer les emporte. »",
+      "? Vous recevez un message avec un rapport en pièce jointe, envoyé à vous et, en Cc, à deux collègues. Vous devez faire suivre le rapport à un agent absent de la liste. Quel bouton choisir, et pourquoi pas Répondre à tous ? || Transférer : il permet de saisir un nouveau destinataire et inclut automatiquement les pièces jointes. Répondre à tous enverrait le message à l'expéditeur et aux deux collègues en Cc, pas à l'agent absent, et sans la pièce jointe, car une réponse n'inclut pas les pièces jointes."
+     ],
+     "retenir": [
+      "Le navigateur Web est le logiciel client qui affiche les ressources du Web ; le moteur de recherche trouve des pages à partir de mots-clés.",
+      "Ordre d'une URL : schéma, nom de domaine, port, chemin, requête (après ?), fragment (après #).",
+      "Ports par défaut : 80 pour HTTP, 443 pour HTTPS.",
+      "Le fragment, placé après #, n'est pas transmis au serveur.",
+      "HTTPS est HTTP chiffré par TLS ; le cadenas ne garantit pas qu'un site est légitime : vérifiez le nom de domaine.",
+      "Opérateurs : guillemets pour l'expression exacte, signe moins pour exclure, site: pour un site, filetype: pour un format, sans espace après les deux-points.",
+      "Un destinataire en Cci reçoit le message sans que les autres destinataires voient son adresse.",
+      "Répondre à tous vise l'expéditeur et les lignes À et Cc ; une réponse n'inclut pas les pièces jointes, un transfert les inclut."
+     ],
+     "exo": {
+      "tag": "niv-in06",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Office québécois de la langue française, Grand dictionnaire terminologique : « navigateur Web »",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/1299148/navigateur-web"
+      },
+      {
+       "t": "web.dev (Google) – Quelles sont les parties d'une URL ?",
+       "u": "https://web.dev/articles/url-parts?hl=fr"
+      },
+      {
+       "t": "Cloudflare – Pourquoi utiliser HTTPS ?",
+       "u": "https://www.cloudflare.com/fr-fr/learning/ssl/why-use-https/"
+      },
+      {
+       "t": "Centre canadien pour la cybersécurité – ITSAP.40.017, protocole HTTPS (octobre 2024)",
+       "u": "https://cyber.gc.ca/sites/default/files/itsap40.017-f.pdf"
+      },
+      {
+       "t": "Aide Recherche Google – Affiner les recherches Google",
+       "u": "https://support.google.com/websearch/answer/2466433?hl=fr-US"
+      },
+      {
+       "t": "Support Microsoft – Créer un e-mail dans Outlook",
+       "u": "https://support.microsoft.com/fr-FR/Outlook/mail/create-an-email-message-in-outlook"
+      },
+      {
+       "t": "Support Microsoft – Afficher, masquer et afficher le champ Cci dans Outlook pour Windows",
+       "u": "https://support.microsoft.com/fr-FR/Outlook/mail/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows"
+      },
+      {
+       "t": "Support Microsoft – Répondre à un message ou le transférer (Outlook)",
+       "u": "https://support.microsoft.com/fr-FR/Outlook/reply-to-or-forward-an-email-message"
+      },
+      {
+       "t": "Alfieri, Nokes-Malach et Schunn (2013), « Learning Through Case Comparisons: A Meta-Analytic Review », Educational Psychologist",
+       "u": "https://www.lrdc.pitt.edu/Schunn/papers/ContrastingCasesMeta-AlfieriEtAl2013.pdf"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "da",
+     "src": "original",
+     "ref": "Entraînement · 22 déc. 2026",
+     "t": "« L'appel d'offres ouvert est la règle. » Commentez cette disposition de l'article 55 du Code ivoirien des marchés publics (ordonnance n° 2019-679 du 24 juillet 2019) en montrant ce qu'elle protège et comment le droit encadre ses exceptions.",
+     "plan": [
+      "Introduction : définir le marché public (article 1 : écrit, onéreux, autorité contractante, besoins) ; repère : plus de 1 897 milliards de FCFA de marchés approuvés en 2025 ; problématique : comment concilier concurrence, rapidité et bonne gestion des fonds publics ?",
+      "I. Une règle au service de la concurrence : A. les principes de libre accès, d'égalité de traitement et de transparence (article 8) ; B. l'attribution à l'offre économiquement la plus avantageuse, en qualité et prix (article 1).",
+      "II. Des exceptions strictement encadrées : A. appel d'offres restreint et gré à gré limités à des cas précis et autorisés au préalable, sous peine de nullité (articles 60 et 61) ; B. un contrôle et une régulation renforcés : structure de contrôle, ARCOP (janvier 2025), recours en 7, 5 et 10 jours ouvrables.",
+      "Conclusion : la règle protège l'argent public et l'égalité des entreprises ; le recul du gré à gré (11,6 % en 2025) montre que l'exception doit rester exceptionnelle."
+     ]
+    }
+   ]
   }
  ]
 }
