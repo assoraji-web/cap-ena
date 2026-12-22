@@ -51625,6 +51625,174 @@
       "t": "Gouvernement de Côte d'Ivoire – Communiqué du Conseil des ministres du mercredi 24 juillet 2019",
       "u": "https://www.gouv.ci/uploads/publications/1564004646Communique-du-Conseil-des-Ministres-du-mercredi-24-juillet-2019.pdf"
      }
+    },
+    {
+     "id": "n20261222-rd06c-01",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Un arrêté vise deux décrets de même rang : l'un de 2019, l'autre de 2023. Dans quel ordre les place-t-on ?",
+     "o": [
+      "Le plus récent d'abord, car il est plus à jour",
+      "Dans l'ordre alphabétique de leur intitulé",
+      "Le décret de 2019, puis celui de 2023",
+      "Dans n'importe quel ordre, à rang égal"
+     ],
+     "a": 2,
+     "e": "À rang égal dans la hiérarchie des normes, les visas se rangent dans l'ordre chronologique : le texte le plus ancien (2019) précède le plus récent (2023).",
+     "ed": [
+      "L'ordre chronologique place le plus ancien d'abord, pas le plus récent.",
+      "L'ordre alphabétique n'est pas une règle de présentation des visas.",
+      null,
+      "L'ordre n'est pas libre : à rang égal, on suit la chronologie."
+     ]
+    },
+    {
+     "id": "n20261222-rd06c-02",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Repérez l'erreur dans ce visa : « Vu la loi n° … portant statut général de la Fonction publique. »",
+     "o": [
+      "Il manque « Considérant » au début",
+      "Le visa doit se terminer par un point-virgule, non par un point",
+      "Le mot « portant » est incorrect dans un visa",
+      "Une loi ne peut pas être visée dans un arrêté"
+     ],
+     "a": 1,
+     "e": "Chaque visa commence par « Vu » et se termine par un point-virgule ; le point final est réservé à la fin de la série, juste avant la formule d'autorité ou les considérants.",
+     "ed": [
+      "« Considérant » ouvre les motifs ; un visa commence par « Vu ».",
+      null,
+      "« Portant » est justement le mot qui annonce l'objet du texte visé.",
+      "Une loi se vise au contraire très souvent : elle fonde l'acte, juste après la Constitution."
+     ]
+    },
+    {
+     "id": "n20261222-rd06c-03",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Dans l'intitulé « ARRÊTÉ N° … portant création d'un comité de suivi des projets », quel est le rôle du mot « portant » ?",
+     "o": [
+      "Il annonce en quelques mots l'objet de l'acte",
+      "Il indique l'autorité qui signe l'acte",
+      "Il signale que l'acte est provisoire",
+      "Il introduit la liste des textes visés"
+     ],
+     "a": 0,
+     "e": "Dans l'intitulé d'un acte administratif, « portant » annonce l'objet de l'acte en quelques mots : ici, la création d'un comité de suivi.",
+     "ed": [
+      null,
+      "L'autorité signataire figure dans le timbre et la signature, pas après « portant ».",
+      "« Portant » ne donne aucune indication de durée ; l'acte n'est pas provisoire pour autant.",
+      "Les textes visés viennent après l'intitulé et commencent chacun par « Vu »."
+     ]
+    },
+    {
+     "id": "n20261222-rd06c-04",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Un chef de service rédige une décision accordant une autorisation d'absence à un agent. Quelle formule d'autorité écrit-il avant l'article premier ?",
+     "o": [
+      "ARRÊTE :",
+      "Il est décidé ce qui suit :",
+      "Décidons :",
+      "DÉCIDE :"
+     ],
+     "a": 3,
+     "e": "La formule d'autorité se place au centre, en capitales, au présent et à la troisième personne : ARRÊTE pour un arrêté, DÉCIDE pour une décision.",
+     "ed": [
+      "ARRÊTE est la formule de l'arrêté, pas de la décision.",
+      "Une formule impersonnelle de ce type n'est pas en usage dans un acte moderne.",
+      "La première personne du pluriel (« Décidons ») est une forme ancienne à éviter.",
+      null
+     ]
+    },
+    {
+     "id": "n20261222-rd06c-05",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Un maire veut fixer, pour tous les commerçants, les jours et heures d'ouverture du marché municipal. Quel acte rédige-t-il ?",
+     "o": [
+      "Une circulaire adressée aux commerçants",
+      "Un arrêté, car il pose une règle générale",
+      "Une décision individuelle pour chaque commerçant",
+      "Un procès-verbal de réunion"
+     ],
+     "a": 1,
+     "e": "Poser une règle générale applicable à tous relève de l'arrêté, acte par lequel un ministre, un préfet ou un maire prend une mesure générale ou individuelle.",
+     "ed": [
+      "La circulaire donne des instructions aux services placés sous l'autorité de son auteur ; les commerçants n'en font pas partie et elle ne crée pas de règle.",
+      null,
+      "Une décision règle une situation particulière ; multiplier les décisions ne pose pas une règle commune.",
+      "Le procès-verbal relate des faits ou une réunion ; il n'ordonne rien."
+     ]
+    },
+    {
+     "id": "n20261222-rd06c-06",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Quel ordre suit le corps d'une circulaire ?",
+     "o": [
+      "Instructions, puis rappel du texte, puis explications",
+      "Visas, considérants, puis articles numérotés",
+      "Rappel du texte et de son objectif, explication des points délicats, instructions précises, demande de compte rendu",
+      "Formule d'insistance, puis instructions, puis rappel du texte"
+     ],
+     "a": 2,
+     "e": "La circulaire rappelle d'abord le texte et son objectif, explique les points délicats, donne des instructions précises (qui fait quoi, dans quel délai), puis demande un compte rendu.",
+     "ed": [
+      "On ne peut pas donner d'instructions avant d'avoir rappelé le texte qu'elles appliquent.",
+      "Visas, considérants et articles sont la structure de l'arrêté ou de la décision, pas de la circulaire.",
+      null,
+      "La formule d'insistance termine la circulaire ; elle ne l'ouvre pas."
+     ]
+    },
+    {
+     "id": "n20261222-rd06c-07",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Laquelle de ces affirmations sur les considérants est fausse ?",
+     "o": [
+      "Ils sont obligatoires dans tout arrêté, même réglementaire simple",
+      "Ils exposent les motifs de fait ou d'opportunité",
+      "Ils se placent après les visas et avant la formule d'autorité",
+      "Ils sont utiles quand la mesure doit être justifiée"
+     ],
+     "a": 0,
+     "e": "Les considérants sont facultatifs dans un arrêté réglementaire simple : les visas donnent le fondement juridique, les considérants les motifs, quand il faut justifier la mesure.",
+     "ed": [
+      null,
+      "C'est exact : les considérants disent pourquoi on agit.",
+      "C'est exact : visas, considérants, puis ARRÊTE ou DÉCIDE.",
+      "C'est exact : c'est précisément leur utilité."
+     ]
+    },
+    {
+     "id": "n20261222-rd06c-08",
+     "m": "redac",
+     "tag": "niv-rd06",
+     "verif": "methode",
+     "q": "Dans une décision d'intérim, un article indique : « La présente décision prend effet à compter de sa date de signature. » Quelle est sa fonction ?",
+     "o": [
+      "Désigner l'autorité chargée de l'exécution",
+      "Fixer l'entrée en vigueur de l'acte",
+      "Exposer les motifs de la mesure",
+      "Citer le fondement juridique de l'acte"
+     ],
+     "a": 1,
+     "e": "Cet article fixe la date d'entrée en vigueur. Dans le dispositif, chaque article porte une seule mesure : la mesure elle-même, puis l'entrée en vigueur, puis l'exécution.",
+     "ed": [
+      "L'exécution fait l'objet du dernier article (« … est chargé de l'exécution de la présente décision »).",
+      null,
+      "Les motifs figurent dans les considérants, avant la formule d'autorité.",
+      "Le fondement juridique est donné par les visas, pas par un article du dispositif."
+     ]
     }
    ],
    "lessons": [
@@ -51882,6 +52050,105 @@
        "u": "https://www.lrdc.pitt.edu/Schunn/papers/ContrastingCasesMeta-AlfieriEtAl2013.pdf"
       }
      ]
+    },
+    {
+     "id": "L20261130lo16",
+     "niv": "lo16",
+     "m": "log",
+     "titre": "Lecture de tableaux et de graphiques",
+     "min": 60,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez lire un tableau ou un graphique sans vous tromper d'unité, calculer une part, un taux d'évolution, une moyenne pondérée et un indice, et repérer un graphique trompeur.",
+      "= Vous saurez aussi décider, avec le barème +2 / 0 / −2, quand une réponse vaut la peine d'être donnée.",
+      "## Ce que demande l'épreuve",
+      "En logique, les questions de données présentent un petit tableau ou un graphique (ventes, effectifs, budget), suivi d'une question : quelle part, quelle hausse, quelle moyenne, quelle année record ? Le calcul est simple ; les erreurs viennent de la lecture : unité oubliée (milliers, tonnes, %), base du pourcentage mal choisie, confusion entre points et pour cent, axe qui ne commence pas à zéro.",
+      "## La méthode, pas à pas",
+      "- 1. Lisez d'abord le titre, les unités et la source du tableau, avant les chiffres.",
+      "- 2. Reformulez la question : « part de quoi dans quoi ? », « évolution de quand à quand ? ».",
+      "- 2 bis. Posez-vous la question-clé « sur 100 quoi ? » : la réponse désigne le total qui va au dénominateur (le total d'une ligne, d'une colonne, ou le total général).",
+      "- 3. Écrivez la formule avant les nombres : part = valeur ÷ total × 100 ; taux = (arrivée − départ) ÷ départ × 100.",
+      "- 4. Estimez l'ordre de grandeur, puis éliminez les options trop loin.",
+      "- 5. Vérifiez : une part est entre 0 et 100 % ; une moyenne est entre le minimum et le maximum.",
+      "- 6. Barème +2 / 0 / −2 : répondez seulement si vous êtes plus sûr qu'à une chance sur deux.",
+      "~ Exemple résolu : un tableau indique, pour une coopérative fictive, 240 sacs vendus en avril et 300 en mai. Quelle hausse en % ? Étape 1 : formule (arrivée − départ) ÷ départ × 100. Étape 2 : (300 − 240) ÷ 240 = 60 ÷ 240 = 0,25. Étape 3 : × 100 = 25 %. Vérification : 240 × 1,25 = 300.",
+      "> Méthode du jour, la comparaison de cas contrastés : au lieu d'étudier les exemples un par un, placez deux cas côte à côte (Cas A / Cas B), cherchez d'abord ce qu'ils ont en commun, puis ce qui les distingue, et seulement ensuite lisez la règle. Une méta-analyse d'Alfieri, Nokes-Malach et Schunn (2013), portant sur 57 expériences et 336 tests, trouve un gain moyen d = 0,50 pour l'apprentissage par comparaison de cas ; le gain est plus fort quand on demande de chercher les ressemblances entre les cas et quand le principe est donné après la comparaison. Dans cette leçon, chaque paire « Cas A / Cas B » se lit ainsi : comparez, puis vérifiez avec la règle."
+     ],
+     "fond": [
+      "## Notion 1 : lire un tableau et calculer une part",
+      "Règle : la part d'un élément dans un total se calcule par part = valeur ÷ total × 100. Le total est la base : c'est toujours lui qui est au dénominateur.",
+      "Pourquoi ? Un pourcentage répond à la question « combien sur 100 ? ». On ramène la valeur à un total de 100 pour comparer des ensembles de tailles différentes.",
+      "~ Exemple résolu : une mairie fictive reçoit 500 demandes d'actes d'état civil : 300 extraits de naissance, 125 certificats de résidence, 75 actes de mariage. Part des actes de mariage ? Étape 1 : total = 300 + 125 + 75 = 500. Étape 2 : 75 ÷ 500 = 0,15. Étape 3 : × 100 = 15 %. Vérification : 60 % + 25 % + 15 % = 100 %.",
+      "! Piège : lire « en milliers » et oublier de multiplier. Un tableau où figure 45 « en milliers de tonnes » signifie 45 000 tonnes.",
+      "? Un service compte 64 agents, dont 16 cadres. Quelle est la part des cadres ? || Part = 16 ÷ 64 × 100 = 25 %. Astuce : 16 est le quart de 64, et un quart vaut 25 %.",
+      "## Notion 1 bis : le tableau à double entrée, une case, deux pourcentages",
+      "Règle : un tableau à double entrée croise deux critères, par exemple la filière (en lignes) et le résultat (en colonnes). Chaque case est le croisement d'une ligne et d'une colonne. La part « en ligne » se calcule sur le total de la ligne ; la part « en colonne », sur le total de la colonne.",
+      "Pourquoi ? Le même nombre peut répondre à deux questions différentes. « Combien d'admis parmi les candidats d'agriculture ? » et « combien de candidats d'agriculture parmi les admis ? » portent sur la même case, mais pas sur le même total.",
+      "~ Exemple résolu : un centre de formation fictif présente ses résultats. Agriculture : 24 admis, 36 ajournés, total 60. Commerce : 72 admis, 18 ajournés, total 90. Total : 96 admis, 54 ajournés, 150 candidats. Question A : quelle part des candidats d'agriculture est admise ? Sur 100 candidats d'agriculture : 24 ÷ 60 × 100 = 40 %. Question B : quelle part des admis vient de l'agriculture ? Sur 100 admis : 24 ÷ 96 × 100 = 25 %. Même case (24), deux totaux, deux réponses.",
+      "! Piège : prendre la moyenne des taux de réussite des filières pour le taux global. (40 % + 80 %) ÷ 2 = 60 %, alors que le taux global vaut 96 ÷ 150 × 100 = 64 %. Le commerce, plus nombreux, pèse davantage : c'est une moyenne pondérée, (40 × 60 + 80 × 90) ÷ 150 = 9 600 ÷ 150 = 64 %.",
+      "> Pour retenir : « Sur 100 quoi ? La réponse désigne le total à mettre au dénominateur. »",
+      "? Avec le même tableau, quelle part des ajournés vient du commerce ? || On cherche « sur 100 ajournés » : le total est celui de la colonne des ajournés, 36 + 18 = 54. Part = 18 ÷ 54 × 100 = 33,3 % environ, soit un tiers. Vérification : les ajournés d'agriculture font 36 ÷ 54 = deux tiers, et un tiers + deux tiers = 1.",
+      "## Notion 1 ter : la part d'une part se multiplie",
+      "Règle : quand une part est prise à l'intérieur d'une autre part, on multiplie les deux proportions. 25 % de 30 % font 0,25 × 0,30 = 0,075, soit 7,5 % du total.",
+      "Pourquoi ? Prendre 30 %, c'est multiplier par 0,30 ; prendre ensuite 25 % de ce résultat, c'est multiplier encore par 0,25. Les additionner (55 %) n'a aucun sens : les deux pourcentages ne portent pas sur le même total.",
+      "~ Exemple résolu : une commune fictive a un budget de 12 000 000 F ; 30 % vont à la santé, et 25 % de la part santé servent à acheter des médicaments. Étape 1 : part santé : 12 000 000 × 0,30 = 3 600 000 F. Étape 2 : médicaments : 3 600 000 × 0,25 = 900 000 F. Étape 3 : part dans le budget total : 900 000 ÷ 12 000 000 = 0,075, soit 7,5 %. Raccourci : 0,30 × 0,25 = 0,075 directement.",
+      "! Piège : additionner les pourcentages emboîtés (30 % + 25 % = 55 %) ou garder seulement le dernier (25 %). Les deux options figurent souvent parmi les mauvaises réponses.",
+      "? Dans un programme d'insertion fictif, 60 % des inscrits sont des femmes et 35 % de ces femmes ont choisi l'agriculture. Quelle part de l'ensemble des inscrits représentent les femmes qui ont choisi l'agriculture ? || Part d'une part : 0,60 × 0,35 = 0,21, soit 21 %. Vérification avec 1 000 inscrits : 600 femmes, dont 35 %, soit 210 agricultrices ; 210 ÷ 1 000 = 21 %.",
+      "## Notion 2 : taux d'évolution et points de pourcentage",
+      "Règle : taux d'évolution = (valeur d'arrivée − valeur de départ) ÷ valeur de départ × 100. Une hausse de t % revient à multiplier par (1 + t ÷ 100) ; une baisse de t %, par (1 − t ÷ 100). Des évolutions successives se multiplient, elles ne s'additionnent pas.",
+      "Pourquoi ? Le pourcentage est toujours calculé sur la valeur de départ ; après une première hausse, la base a changé.",
+      "Cas A / Cas B : un taux de réussite passe de 40 % à 50 % (A) ; un effectif passe de 40 à 50 candidats (B). Point commun : le même calcul (50 − 40) ÷ 40 × 100 = 25 % de hausse relative. Différence : en A, on peut aussi dire « +10 points de pourcentage », écart direct entre deux taux ; en B, il n'y a pas de points, seulement des candidats en plus.",
+      "> Pour retenir : « Les points se soustraient, les pour cent se divisent. »",
+      "~ Exemple résolu : un prix augmente de 10 %, puis baisse de 10 %. Revient-il à son niveau de départ ? Étape 1 : coefficients 1,10 puis 0,90. Étape 2 : 1,10 × 0,90 = 0,99. Étape 3 : le prix final vaut 99 % du prix de départ, soit une baisse de 1 %. Réponse : non.",
+      "! Piège : le pourcentage inverse. Si une valeur vaut 60 000 après une hausse de 20 %, la valeur de départ est 60 000 ÷ 1,2 = 50 000, et non 60 000 − 20 % = 48 000.",
+      "? Le nombre d'inscrits d'un centre fictif passe de 80 000 à 92 000. Quel est le taux d'évolution ? || (92 000 − 80 000) ÷ 80 000 × 100 = 12 000 ÷ 80 000 × 100 = 15 %. Vérification : 80 000 × 1,15 = 92 000.",
+      "## Notion 3 : moyenne simple et moyenne pondérée",
+      "Règle : moyenne simple = somme des valeurs ÷ nombre de valeurs. Moyenne pondérée = somme (valeur × effectif) ÷ effectif total.",
+      "Pourquoi ? Quand les groupes n'ont pas la même taille, chaque valeur doit peser selon le nombre de personnes qu'elle représente.",
+      "~ Exemple résolu : 30 agents gagnent 150 000 F et 10 agents 250 000 F. Salaire moyen ? Étape 1 : masse salariale = 30 × 150 000 + 10 × 250 000 = 4 500 000 + 2 500 000 = 7 000 000 F. Étape 2 : effectif = 40. Étape 3 : 7 000 000 ÷ 40 = 175 000 F. Piège évité : la moyenne des deux salaires (200 000 F) ignore que les premiers sont trois fois plus nombreux.",
+      "> Pour retenir : « Une moyenne pondérée penche du côté du groupe le plus nombreux. »",
+      "? Un candidat obtient 12 en culture générale (coefficient 3) et 8 en logique (coefficient 1). Quelle est sa moyenne ? || (12 × 3 + 8 × 1) ÷ (3 + 1) = (36 + 8) ÷ 4 = 44 ÷ 4 = 11. Vérification : 11 est plus proche de 12, la note la plus pondérée.",
+      "## Notion 4 : graphiques et indices",
+      "Règle 1, diagramme circulaire : l'angle d'un secteur vaut part × 360 ÷ 100. Une part de 25 % donne 90 degrés ; un angle de 72 degrés donne 72 ÷ 360 × 100 = 20 %.",
+      "Règle 2, indice base 100 : indice = valeur ÷ valeur de l'année de base × 100. Un indice de 130 signifie une hausse de 30 % depuis l'année de base.",
+      "Règle 3, échelle : vérifiez où commence l'axe vertical. S'il ne part pas de zéro, les écarts paraissent plus grands qu'ils ne sont.",
+      "Cas A / Cas B : deux graphiques montrent les mêmes données, 200 et 210 tonnes. En A, l'axe part de 0 : les barres ont presque la même hauteur. En B, l'axe part de 190 : la seconde barre paraît deux fois plus haute. Point commun : les données. Différence : l'échelle. Règle : calculez toujours sur les nombres, jamais sur la hauteur des barres. La hausse réelle est (210 − 200) ÷ 200 × 100 = 5 %.",
+      "? Le prix d'un sac de riz passe de 400 F à 460 F. Quel est l'indice du nouveau prix, base 100 pour l'ancien ? || 460 ÷ 400 × 100 = 115. L'indice 115 signifie une hausse de 15 %.",
+      "## Notion 4 bis : lire une courbe, variation absolue et variation relative",
+      "Règle 1 : la variation absolue est l'écart dans l'unité du graphique (arrivée − départ, en tonnes, en francs, en agents). La variation relative est cet écart rapporté au départ, en %. La variation moyenne par période = variation absolue ÷ nombre d'intervalles entre la première et la dernière date.",
+      "Règle 2 : entre n dates, il y a n − 1 intervalles. De 2019 à 2025, on compte 2025 − 2019 = 6 années d'écart, et non 7.",
+      "Pourquoi ? Une évolution se produit entre deux dates : ce sont les intervalles qui comptent, pas les points de la courbe.",
+      "~ Exemple résolu : une courbe montre la production d'un groupement maraîcher fictif : 40 t en 2019, 64 t en 2025. Étape 1 : variation absolue : 64 − 40 = 24 t. Étape 2 : nombre d'intervalles : 2025 − 2019 = 6. Étape 3 : hausse moyenne : 24 ÷ 6 = 4 t par an. Étape 4 : variation relative sur la période : 24 ÷ 40 × 100 = 60 %. Vérification : 40 + 6 × 4 = 64.",
+      "Cas A / Cas B : le produit A passe de 20 t à 30 t ; le produit B passe de 100 t à 120 t. Point commun : les deux augmentent. Différence : A gagne 10 t, soit +50 % ; B gagne 20 t, soit +20 %. La plus forte hausse en tonnes est celle de B ; la plus forte hausse en pourcentage est celle de A. Lisez l'unité demandée par la question avant de choisir.",
+      "> Pour retenir : « Entre n points, n − 1 intervalles. En tonnes ou en % ? L'unité de la question décide. »",
+      "? Les recettes d'un marché fictif passent de 2 400 000 F en 2020 à 3 000 000 F en 2024. Quelle est la hausse moyenne par an en francs, et la hausse totale en pourcentage ? || Variation absolue : 3 000 000 − 2 400 000 = 600 000 F. Intervalles : 2024 − 2020 = 4, donc 600 000 ÷ 4 = 150 000 F par an (et non 600 000 ÷ 5 = 120 000 F). Hausse totale : 600 000 ÷ 2 400 000 × 100 = 25 %.",
+      "## Notion 5 : gérer le temps et le barème",
+      "Règle : avec le barème +2 / 0 / −2, une réponse au hasard entre deux options a une espérance de 0,5 × 2 − 0,5 × 2 = 0. Il faut donc être sûr à plus d'une chance sur deux pour que répondre rapporte en moyenne.",
+      "Pourquoi ? Le gain et la perte sont égaux : on ne gagne en moyenne que si la probabilité d'avoir juste dépasse celle d'avoir faux.",
+      "> Pour retenir : « Données : formule, ordre de grandeur, puis réponse ; plus d'une chance sur deux, je réponds. »",
+      "? Pratique mélangée. Les dépenses d'un service fictif, en milliers de francs, sont : fournitures 150, carburant 250, entretien 100. (a) Quelle part va au carburant ? (b) Quel angle aurait son secteur dans un diagramme circulaire ? (c) Si le carburant augmente de 20 % et le reste ne bouge pas, de combien de % augmente le total ? || (a) Total : 150 + 250 + 100 = 500 milliers de F ; part du carburant : 250 ÷ 500 × 100 = 50 %. (b) Angle : 50 × 360 ÷ 100 = 180 degrés. (c) Le carburant passe à 250 × 1,2 = 300, le total à 550 ; hausse : (550 − 500) ÷ 500 × 100 = 10 %. Une hausse de 20 % sur la moitié du budget fait monter le total de 10 % : c'est une part de part, 0,5 × 20 %."
+     ],
+     "retenir": [
+      "Part = valeur ÷ total × 100 : demandez-vous « sur 100 quoi ? », ce total va au dénominateur.",
+      "Tableau à double entrée : part en ligne sur le total de la ligne, part en colonne sur le total de la colonne.",
+      "Taux d'évolution = (arrivée − départ) ÷ départ × 100 ; les points de pourcentage, eux, se soustraient.",
+      "Évolutions successives et parts emboîtées se multiplient : +10 % puis −10 % donnent 0,99 ; 25 % de 30 % font 7,5 %.",
+      "Moyenne pondérée = somme (valeur × effectif) ÷ effectif total ; le taux global n'est pas la moyenne des taux.",
+      "Entre deux dates, comptez les intervalles : de 2019 à 2025, il y a 6 années d'écart, pas 7.",
+      "Diagramme circulaire : angle = part × 360 ÷ 100 ; indice base 100 = valeur ÷ valeur de base × 100.",
+      "Barème +2 / 0 / −2 : répondez seulement si vous êtes sûr à plus d'une chance sur deux."
+     ],
+     "exo": {
+      "tag": "niv-lo16",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "L. Alfieri, T. J. Nokes-Malach, C. D. Schunn, « Learning Through Case Comparisons: A Meta-Analytic Review », Educational Psychologist 48(2), 2013",
+       "u": "https://www.lrdc.pitt.edu/Schunn/papers/ContrastingCasesMeta-AlfieriEtAl2013.pdf"
+      }
+     ],
+     "verif": "calcul",
+     "rev": 2
     }
    ],
    "sujets": [
