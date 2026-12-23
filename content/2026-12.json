@@ -52225,6 +52225,1377 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "questions": [
+    {
+     "id": "n20261223-oj05-01",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Selon l'article 12 de la loi n° 2025-219, quelles juridictions composent le second degré ?",
+     "o": [
+      "Les tribunaux de première instance et les tribunaux administratifs",
+      "La Cour de cassation et le Conseil d'État",
+      "Les cours d'appel et les cours administratives d'appel",
+      "Les cours d'appel et les chambres régionales des comptes"
+     ],
+     "a": 2,
+     "e": "L'article 12 dispose que les juridictions de second degré comprennent les cours d'appel et les cours administratives d'appel : elles rejugent les affaires tranchées au premier degré.",
+     "ed": [
+      "Ce sont des juridictions du premier degré (article 27).",
+      "Ce sont des juridictions suprêmes (article 11), qui ne rejugent pas les faits.",
+      null,
+      "Les chambres régionales des comptes appartiennent au premier degré, selon l'article 27."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-02",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Quel magistrat dirige le siège d'une cour d'appel ?",
+     "o": [
+      "Le premier président",
+      "Le procureur général",
+      "Le président du tribunal de première instance",
+      "Le greffier en chef"
+     ],
+     "a": 0,
+     "e": "L'article 13 place le premier président en tête des magistrats du siège ; l'article 23 en fait l'organisateur de sa cour.",
+     "ed": [
+      null,
+      "Le procureur général dirige le parquet général, pas le siège (article 25).",
+      "Il dirige un TPI, juridiction du premier degré, pas la cour d'appel.",
+      "Le greffier en chef dirige le greffe, sous l'autorité du premier président (article 15) ; ce n'est pas un magistrat du siège."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-03",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Lequel de ces magistrats appartient au parquet général d'une cour d'appel ?",
+     "o": [
+      "Un conseiller à la cour",
+      "Un président de chambre",
+      "Un juge des tutelles",
+      "Un avocat général"
+     ],
+     "a": 3,
+     "e": "Selon l'article 13, le ministère public près la cour comprend le procureur général, les avocats généraux et les substituts du procureur général. L'« avocat » général est un magistrat du parquet.",
+     "ed": [
+      "Le conseiller est un magistrat du siège de la cour.",
+      "Le président de chambre est un magistrat du siège.",
+      "Le juge des tutelles siège au tribunal de première instance, pas à la cour d'appel.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-04",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Combien de formations l'article 16 de la loi n° 2025-219 prévoit-il pour la réunion d'une cour d'appel ?",
+     "o": [
+      "Deux",
+      "Quatre",
+      "Trois",
+      "Cinq"
+     ],
+     "a": 1,
+     "e": "L'article 16 énumère quatre formations : audience solennelle, assemblée générale, audience ordinaire et chambre du conseil. Moyen mnémotechnique : « SAOC ».",
+     "ed": [
+      "Il y en a quatre, pas deux : l'audience ordinaire et la chambre du conseil ne sont pas les seules.",
+      null,
+      "Il manque une formation : la liste en compte quatre.",
+      "L'article 16 n'en énumère que quatre."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-05",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Dans quelle formation la cour d'appel statue-t-elle sur les appels des jugements des tribunaux de son ressort ?",
+     "o": [
+      "L'audience solennelle",
+      "L'assemblée générale",
+      "L'audience ordinaire",
+      "Le comité de lecture"
+     ],
+     "a": 2,
+     "e": "L'article 19 confie à l'audience ordinaire le jugement des appels des décisions des tribunaux du ressort, en nombre impair, avec trois juges au moins.",
+     "ed": [
+      "L'audience solennelle sert aux serments, à la rentrée et aux installations (article 17).",
+      "L'assemblée générale traite de l'organisation et du service intérieur (article 18), pas des litiges.",
+      null,
+      "Le comité de lecture n'est pas une formation de la cour d'appel prévue à l'article 16."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-06",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Quel est le délai de droit commun pour interjeter appel en matière civile en Côte d'Ivoire ?",
+     "o": [
+      "Quinze jours",
+      "Un mois",
+      "Deux mois",
+      "Trois mois"
+     ],
+     "a": 1,
+     "e": "L'article 168 du Code de procédure civile, commerciale et administrative fixe le délai d'appel à un mois ; l'appel relevé hors délai est irrecevable.",
+     "ed": [
+      "Quinze jours n'est pas le délai d'appel fixé par l'article 168.",
+      null,
+      "Deux mois est le délai laissé aux parties pour déposer conclusions et pièces après la signification de l'appel (article 166), pas le délai d'appel.",
+      "Aucun article des voies de recours ordinaires ne fixe trois mois pour faire appel."
+     ],
+     "src": {
+      "t": "Loidici – Code de procédure civile, commerciale et administrative, voies de recours ordinaires (art. 153 à 183)",
+      "u": "https://loidici.biz/2018/08/21/titre-iii-voies-de-recours-chapitre-premier-voies-de-recours-ordinaires/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-07",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "En audience ordinaire, une chambre de cour d'appel peut-elle juger valablement à quatre conseillers ?",
+     "o": [
+      "Oui, car quatre est supérieur au minimum de trois",
+      "Oui, si le premier président l'autorise par ordonnance",
+      "Non, car l'audience ordinaire siège toujours à cinq",
+      "Non, car elle doit siéger en nombre impair"
+     ],
+     "a": 3,
+     "e": "L'article 19 exige deux conditions cumulatives : un nombre impair et trois juges au moins. Quatre respecte le minimum mais pas l'imparité, qui évite le partage des voix.",
+     "ed": [
+      "Le minimum de trois ne suffit pas : le nombre doit aussi être impair.",
+      "Aucune ordonnance ne peut écarter l'exigence d'un nombre impair posée par la loi.",
+      "La loi exige trois juges au moins, pas cinq.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-08",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "L'audience de rentrée d'une cour d'appel se tient :",
+     "o": [
+      "en audience solennelle",
+      "en chambre du conseil",
+      "en audience ordinaire",
+      "en assemblée générale du parquet seul"
+     ],
+     "a": 0,
+     "e": "L'article 17 réserve à l'audience solennelle les prestations de serment, l'audience de rentrée et l'installation des membres ; la présence du ministère public y est obligatoire.",
+     "ed": [
+      null,
+      "La chambre du conseil connaît des appels de décisions rendues en chambre du conseil (article 20).",
+      "L'audience ordinaire sert à juger les appels (article 19).",
+      "L'assemblée générale réunit siège et parquet, et ne sert pas à l'audience de rentrée."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-09",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Qui convoque l'assemblée générale d'une cour d'appel ?",
+     "o": [
+      "Le ministre de la Justice",
+      "Le procureur général",
+      "Le premier président",
+      "Le bâtonnier"
+     ],
+     "a": 2,
+     "e": "L'article 18 prévoit que l'assemblée générale se réunit à la demande du premier président ; l'article 23 range sa convocation parmi les tâches de l'organisateur de la cour.",
+     "ed": [
+      "Le ministre reçoit le rapport annuel du procureur général, mais ne convoque pas l'assemblée générale.",
+      "Le procureur général y participe, mais ne la convoque pas.",
+      null,
+      "Le bâtonnier dirige le barreau ; il n'appartient pas à la cour."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-10",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Une cour d'appel compte 18 membres pour son assemblée générale. Combien doivent au moins être présents pour qu'elle délibère valablement ?",
+     "o": [
+      "9",
+      "10",
+      "12",
+      "18"
+     ],
+     "a": 2,
+     "e": "L'article 18 exige la présence des deux tiers des membres : 18 × 2 ÷ 3 = 12. Les décisions se prennent ensuite à la majorité des présents.",
+     "ed": [
+      "9 est la moitié, pas les deux tiers de 18.",
+      "10 reste en dessous des deux tiers (12).",
+      null,
+      "L'unanimité de présence n'est pas exigée : les deux tiers suffisent."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     },
+     "verif": "calcul",
+     "calc": "18 * 2 / 3"
+    },
+    {
+     "id": "n20261223-oj05-11",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Le premier président est empêché. Qui le remplace selon l'article 22 ?",
+     "o": [
+      "Le procureur général",
+      "Le conseiller le plus jeune",
+      "Le président de chambre le plus ancien dans le grade le plus élevé",
+      "Le président du TPI du chef-lieu"
+     ],
+     "a": 2,
+     "e": "L'article 22 désigne le président de chambre le plus ancien dans le grade le plus élevé : on compare d'abord le grade, puis l'ancienneté.",
+     "ed": [
+      "Le procureur général dirige le parquet ; il ne remplace pas le chef du siège.",
+      "La règle retient l'ancienneté, et vise un président de chambre, pas un conseiller.",
+      null,
+      "Un magistrat du premier degré ne remplace pas le chef d'une cour d'appel."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-12",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Laquelle de ces tâches revient au procureur général près la cour d'appel ?",
+     "o": [
+      "Établir le roulement annuel des conseillers",
+      "Inspecter les parquets des tribunaux du ressort",
+      "Présider les audiences solennelles",
+      "Diriger le greffe de la cour"
+     ],
+     "a": 1,
+     "e": "L'article 25 fait du procureur général le chef et l'organisateur du parquet général ; il inspecte les parquets des tribunaux du ressort et en rend compte au ministre (article 26).",
+     "ed": [
+      "Le roulement des conseillers relève du premier président (article 23).",
+      null,
+      "Le premier président préside les audiences solennelles (article 21).",
+      "Le greffe est dirigé par le greffier en chef sous l'autorité du premier président (article 15)."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-13",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "À qui le procureur général adresse-t-il, à la fin de chaque année judiciaire, le rapport sur ses constatations d'inspection ?",
+     "o": [
+      "Au président de la République",
+      "Au premier président de la cour",
+      "Au président de la Cour de cassation",
+      "Au ministre de la Justice"
+     ],
+     "a": 3,
+     "e": "L'article 26 prévoit l'envoi de ce rapport au ministre de la Justice, chef de l'administration de la justice.",
+     "ed": [
+      "Le texte ne vise pas le chef de l'État.",
+      "Le premier président dirige le siège ; le rapport du parquet ne lui est pas adressé.",
+      "La Cour de cassation n'est pas le destinataire prévu par l'article 26.",
+      null
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-14",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Jugé en premier ressort, M. Koffi fait appel en critiquant seulement le montant de l'indemnité. Que peut faire la cour ?",
+     "o": [
+      "Statuer seulement sur le montant critiqué",
+      "Rejuger toute l'affaire, responsabilité comprise",
+      "Renvoyer l'affaire au TPI",
+      "Statuer sur une demande nouvelle d'expulsion"
+     ],
+     "a": 0,
+     "e": "L'article 177 du Code de procédure civile : l'appel remet la cause en l'état d'avant le jugement, mais la juridiction d'appel ne statue que sur les chefs critiqués par l'appelant.",
+     "ed": [
+      null,
+      "La responsabilité n'est pas critiquée : elle échappe à la cour (article 177).",
+      "L'effet dévolutif saisit la cour elle-même ; elle ne renvoie pas au premier juge.",
+      "Les demandes nouvelles sont interdites en appel, sauf compensation ou défense à l'action principale (article 175)."
+     ],
+     "src": {
+      "t": "Loidici – Code de procédure civile, commerciale et administrative, voies de recours ordinaires (art. 153 à 183)",
+      "u": "https://loidici.biz/2018/08/21/titre-iii-voies-de-recours-chapitre-premier-voies-de-recours-ordinaires/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-15",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Un jugement en premier ressort, sans exécution provisoire, condamne une société à payer. Elle fait appel dans le délai. Que devient la condamnation ?",
+     "o": [
+      "Elle doit être exécutée immédiatement",
+      "Elle est annulée de plein droit",
+      "Son exécution est suspendue",
+      "Elle est transformée en amende"
+     ],
+     "a": 2,
+     "e": "L'article 180 du Code de procédure civile : l'appel formé dans le délai légal est suspensif, sauf disposition contraire de la loi ou exécution provisoire ordonnée.",
+     "ed": [
+      "L'exécution immédiate suppose l'exécution provisoire, absente ici.",
+      "L'appel suspend, il n'annule pas : seule la cour pourra infirmer le jugement.",
+      null,
+      "Aucune règle ne transforme une condamnation civile en amende du fait de l'appel."
+     ],
+     "src": {
+      "t": "Loidici – Code de procédure civile, commerciale et administrative, voies de recours ordinaires (art. 153 à 183)",
+      "u": "https://loidici.biz/2018/08/21/titre-iii-voies-de-recours-chapitre-premier-voies-de-recours-ordinaires/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-16",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Laquelle de ces affirmations sur la cour d'appel est fausse ?",
+     "o": [
+      "Elle comprend un greffe dirigé par un greffier en chef",
+      "Elle juge en troisième degré les arrêts de la Cour de cassation",
+      "Son premier président surveille l'activité des juridictions de son ressort",
+      "Elle peut se réunir en chambre du conseil"
+     ],
+     "a": 1,
+     "e": "La Cour de cassation est une juridiction suprême (article 11) placée au-dessus de la cour d'appel ; la cour d'appel ne connaît que des décisions des tribunaux de son ressort (article 19).",
+     "ed": [
+      "C'est exact : article 15.",
+      null,
+      "C'est exact : article 24.",
+      "C'est exact : article 16."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 1 : juridictions suprêmes (art. 11)",
+      "u": "https://loidici.biz/2026/02/07/section-1-juridictions-supremes/lois-article-par-article/plus-de-textes-de-lois/75443/naty/"
+     }
+    },
+    {
+     "id": "n20261223-oj05-17",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Selon le communiqué du Conseil des ministres du 30 juillet 2025, quel texte fixe le siège, le ressort territorial et la composition des juridictions de première instance et d'appel ?",
+     "o": [
+      "La loi n° 61-155 du 18 mai 1961",
+      "La Constitution du 8 novembre 2016",
+      "Un arrêté du premier président",
+      "Le décret n° 80-1197 du 28 octobre 1980 et ses tableaux A et B"
+     ],
+     "a": 3,
+     "e": "Le communiqué indique que le décret adopté modifie les tableaux A et B annexés au décret n° 80-1197 du 28 octobre 1980 portant création de juridictions de première instance et d'appel et fixant leur siège, leur ressort territorial et leur composition.",
+     "ed": [
+      "La loi de 1961 sur l'organisation judiciaire a été abrogée par la loi n° 2025-219.",
+      "La Constitution ne fixe pas la carte des juridictions.",
+      "Un chef de cour ne fixe pas la carte judiciaire ; c'est le rôle d'un décret.",
+      null
+     ],
+     "src": {
+      "t": "Fraternité Matin – Communiqué du Conseil des ministres du 30 juillet 2025",
+      "u": "https://www.fratmat.info/article/2635744/politique/communique-du-conseil-des-ministre-de-ce-mercredi-30-juillet-2025"
+     }
+    },
+    {
+     "id": "n20261223-oj05-18",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "D'après son audience de rentrée de novembre 2026, de quels tribunaux la cour d'appel de Bouaké reçoit-elle notamment les appels ?",
+     "o": [
+      "Des TPI de Korhogo, Boundiali et Odienné",
+      "Des TPI de Bouaké, Toumodi, Dimbokro, Bongouanou, Katiola et M'Bahiakro",
+      "Des TPI de Daloa et de Gagnoa seulement",
+      "De tous les TPI du pays"
+     ],
+     "a": 1,
+     "e": "Koaci (10 novembre 2026) rapporte que la cour d'appel de Bouaké connaît des appels des TPI de Bouaké, Toumodi, Dimbokro, Bongouanou, Katiola et M'Bahiakro : chaque cour a son propre ressort.",
+     "ed": [
+      "Korhogo, Boundiali et Odienné relèvent du ressort de la cour d'appel de Korhogo.",
+      null,
+      "Ces villes ne figurent pas dans le ressort annoncé pour Bouaké.",
+      "Une cour d'appel n'a pas compétence nationale : son ressort est limité."
+     ],
+     "src": {
+      "t": "Koaci – Bouaké : la cour d'appel lance son année avec 9 nouveaux magistrats (10 novembre 2026)",
+      "u": "https://www.koaci.com/article/2026/11/10/cote-divoire/justice/cote-divoire-bouake-la-cour-dappel-lance-son-annee-avec-9-nouveaux-magistrats-et-un-bilan-en-hausse_202461.html"
+     }
+    },
+    {
+     "id": "n20261223-oj05-19",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "La cour d'appel de Bouaké a rendu 1 387 décisions en 2025-2026 contre 1 151 l'année précédente. Combien de décisions de plus cela représente-t-il ?",
+     "o": [
+      "136",
+      "226",
+      "236",
+      "336"
+     ],
+     "a": 2,
+     "e": "1 387 − 1 151 = 236 décisions de plus, soit une hausse d'environ 20,5 % (236 ÷ 1 151). Vérification : 1 151 + 236 = 1 387.",
+     "ed": [
+      "Erreur de 100 sur la soustraction.",
+      "Erreur de retenue : 1 151 + 226 = 1 377, pas 1 387.",
+      null,
+      "Erreur de 100 sur la soustraction."
+     ],
+     "src": {
+      "t": "Koaci – Bouaké : la cour d'appel lance son année avec 9 nouveaux magistrats (10 novembre 2026)",
+      "u": "https://www.koaci.com/article/2026/11/10/cote-divoire/justice/cote-divoire-bouake-la-cour-dappel-lance-son-annee-avec-9-nouveaux-magistrats-et-un-bilan-en-hausse_202461.html"
+     },
+     "verif": "calcul",
+     "calc": "1387 - 1151"
+    },
+    {
+     "id": "n20261223-oj05-20",
+     "m": "oj",
+     "tag": "niv-oj05",
+     "q": "Laquelle de ces juridictions est un juge du second degré ?",
+     "o": [
+      "La cour administrative d'appel",
+      "La chambre régionale des comptes",
+      "Le tribunal administratif",
+      "Le tribunal des conflits"
+     ],
+     "a": 0,
+     "e": "L'article 12 range la cour administrative d'appel, avec la cour d'appel, au second degré ; elle a la même composition que la cour d'appel (article 14).",
+     "ed": [
+      null,
+      "La chambre régionale des comptes est une juridiction du premier degré (article 27).",
+      "Le tribunal administratif est une juridiction du premier degré (article 27).",
+      "Le tribunal des conflits fait partie des juridictions suprêmes (article 11)."
+     ],
+     "src": {
+      "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+      "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+     }
+    },
+    {
+     "id": "n20261223-cm07-01",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Selon le glossaire du GIEC, comment définit-on l'atténuation du changement climatique ?",
+     "o": [
+      "Une démarche d'ajustement au climat actuel ou attendu",
+      "Une intervention humaine visant à réduire les sources ou à renforcer les puits de gaz à effet de serre",
+      "La réparation des dommages causés par les catastrophes climatiques",
+      "La capacité d'un système à se remettre d'une perturbation"
+     ],
+     "a": 1,
+     "e": "Le GIEC définit l'atténuation comme une intervention humaine visant à réduire les sources ou à renforcer les puits de gaz à effet de serre. Repère : atténuer = moins de gaz, la cause.",
+     "ed": [
+      "C'est la définition de l'adaptation, qui agit sur les conséquences.",
+      null,
+      "Ce sont les pertes et préjudices, qui réparent ce que l'adaptation n'a pas évité.",
+      "Cela décrit la résilience, pas l'atténuation."
+     ],
+     "src": {
+      "t": "GIEC – Glossaire du cinquième Rapport de synthèse (AR5), version française",
+      "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261223-cm07-02",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Laquelle de ces mesures relève de l'adaptation au changement climatique ?",
+     "o": [
+      "Construire une centrale solaire",
+      "Remplacer des bus diesel par des bus électriques",
+      "Protéger le littoral contre la submersion marine",
+      "Taxer les émissions de carbone"
+     ],
+     "a": 2,
+     "e": "L'adaptation est l'ajustement au climat et à ses conséquences (GIEC) : protéger la côte contre la submersion réduit les dégâts, sans agir sur les émissions.",
+     "ed": [
+      "Une centrale solaire réduit une source d'émissions : c'est de l'atténuation.",
+      "Réduire la consommation de diesel diminue les émissions : atténuation.",
+      null,
+      "Une taxe carbone vise à réduire les émissions : atténuation."
+     ],
+     "src": {
+      "t": "GIEC – Glossaire du cinquième Rapport de synthèse (AR5), version française",
+      "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+     }
+    },
+    {
+     "id": "n20261223-cm07-03",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Selon l'OMM (rapport publié en septembre 2023), quelle part des émissions mondiales de gaz à effet de serre l'Afrique représente-t-elle ?",
+     "o": [
+      "Moins de 10 %",
+      "Environ 25 %",
+      "Environ un tiers",
+      "Plus de la moitié"
+     ],
+     "a": 0,
+     "e": "Le secrétaire général de l'OMM rappelle que l'Afrique est responsable de moins de 10 % des émissions mondiales, alors qu'elle est le continent le moins capable de faire face aux effets du changement climatique.",
+     "ed": [
+      null,
+      "Ce chiffre surestime largement la part africaine, inférieure à 10 % selon l'OMM.",
+      "Un tiers est sans rapport avec la part africaine indiquée par l'OMM.",
+      "L'Afrique est au contraire l'un des plus faibles émetteurs."
+     ],
+     "src": {
+      "t": "OMM – Africa suffers disproportionately from climate change (State of the Climate in Africa 2022, 4 septembre 2023)",
+      "u": "https://wmo.int/media/press-release/africa-suffers-disproportionately-from-climate-change"
+     }
+    },
+    {
+     "id": "n20261223-cm07-04",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Selon l'OMM, à quel rythme l'Afrique s'est-elle réchauffée sur la période 1991-2022 ?",
+     "o": [
+      "+0,1 °C par décennie",
+      "+0,2 °C par décennie",
+      "+0,3 °C par décennie",
+      "+1,5 °C par décennie"
+     ],
+     "a": 2,
+     "e": "L'OMM indique +0,3 °C par décennie sur 1991-2022, contre +0,2 °C sur 1961-1990 : le réchauffement s'accélère, légèrement au-dessus de la moyenne mondiale.",
+     "ed": [
+      "Ce rythme est trop faible ; l'OMM donne +0,3 °C par décennie.",
+      "+0,2 °C correspond à la période 1961-1990, pas à 1991-2022.",
+      null,
+      "1,5 °C est un seuil de l'Accord de Paris, pas un rythme par décennie."
+     ],
+     "src": {
+      "t": "OMM – Africa suffers disproportionately from climate change (State of the Climate in Africa 2022, 4 septembre 2023)",
+      "u": "https://wmo.int/media/press-release/africa-suffers-disproportionately-from-climate-change"
+     }
+    },
+    {
+     "id": "n20261223-cm07-05",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Le réchauffement africain passe de +0,2 °C à +0,3 °C par décennie. De combien de pour cent son rythme a-t-il augmenté ?",
+     "o": [
+      "10 %",
+      "33 %",
+      "50 %",
+      "150 %"
+     ],
+     "a": 2,
+     "e": "Écart : 0,3 − 0,2 = 0,1 ; hausse relative : 0,1 ÷ 0,2 = 0,5, soit 50 %. Vérification : 0,2 × 1,5 = 0,3.",
+     "ed": [
+      "10 confond l'écart en dixièmes de degré avec un pourcentage.",
+      "33 % rapporte l'écart à 0,3 au lieu de la valeur de départ 0,2.",
+      null,
+      "150 % est le rapport 0,3 ÷ 0,2 exprimé en pourcentage, pas la hausse."
+     ],
+     "src": {
+      "t": "OMM – Africa suffers disproportionately from climate change (State of the Climate in Africa 2022, 4 septembre 2023)",
+      "u": "https://wmo.int/media/press-release/africa-suffers-disproportionately-from-climate-change"
+     },
+     "verif": "calcul",
+     "calc": "(0.3 - 0.2) / 0.2 * 100"
+    },
+    {
+     "id": "n20261223-cm07-06",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "D'après l'OCDE, combien les pays développés ont-ils fourni et mobilisé pour l'action climatique des pays en développement en 2022 ?",
+     "o": [
+      "83,3 milliards de dollars",
+      "100 milliards de dollars tout juste",
+      "300 milliards de dollars",
+      "115,9 milliards de dollars"
+     ],
+     "a": 3,
+     "e": "L'OCDE (mai 2024) chiffre à 115,9 milliards de dollars la finance climatique de 2022 : pour la première fois, l'objectif annuel de 100 milliards est dépassé.",
+     "ed": [
+      "Ce n'est pas le chiffre de 2022 publié par l'OCDE.",
+      "L'objectif a été dépassé, pas tout juste atteint.",
+      "300 milliards par an est l'objectif fixé à Bakou pour 2035.",
+      null
+     ],
+     "src": {
+      "t": "OCDE – Les pays développés ont nettement dépassé leur engagement de 100 milliards USD de financement climatique en 2022 (mai 2024)",
+      "u": "https://www.oecd.org/fr/about/news/press-releases/2024/05/developed-countries-materially-surpassed-their-usd-100-billion-climate-finance-commitment-in-2022-oecd.html"
+     }
+    },
+    {
+     "id": "n20261223-cm07-07",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Quel était l'état de l'objectif des 100 milliards de dollars à la clôture de la COP27, en novembre 2022 ?",
+     "o": [
+      "Il était atteint depuis 2015",
+      "Il n'était pas encore atteint",
+      "Il avait été abandonné",
+      "Il avait été remplacé par un objectif de 50 milliards"
+     ],
+     "a": 1,
+     "e": "Le communiqué de la CCNUCC du 20 novembre 2022 indique que l'objectif n'a pas encore été atteint ; l'OCDE constatera en 2024 son dépassement pour l'année 2022.",
+     "ed": [
+      "Il n'était pas atteint en 2015 ; l'OCDE situe le premier dépassement en 2022.",
+      null,
+      "Il n'a pas été abandonné : les discussions ont porté sur un nouvel objectif plus élevé.",
+      "Aucun objectif de 50 milliards ne l'a remplacé."
+     ],
+     "src": {
+      "t": "CCNUCC – La COP 27 parvient à un accord décisif sur un nouveau fonds « pertes et préjudices » (20 novembre 2022)",
+      "u": "https://www.unfccc.int/fr/news/la-cop-27-parvient-a-un-accord-decisif-sur-un-nouveau-fonds-pertes-et-prejudices-pour-les-pays"
+     }
+    },
+    {
+     "id": "n20261223-cm07-08",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Quelle COP a décidé la création d'un fonds spécifique pour les pertes et préjudices ?",
+     "o": [
+      "La COP27 de Charm el-Cheikh (2022)",
+      "La COP21 de Paris (2015)",
+      "La COP15 d'Abidjan (2022)",
+      "La COP3 de Kyoto (1997)"
+     ],
+     "a": 0,
+     "e": "La CCNUCC annonce le 20 novembre 2022 que la COP27 a décidé de nouveaux mécanismes de financement, dont un fonds spécifique pour aider les pays en développement vulnérables face aux pertes et préjudices.",
+     "ed": [
+      null,
+      "La COP21 a adopté l'Accord de Paris, pas ce fonds.",
+      "La COP15 d'Abidjan portait sur la désertification, pas sur le climat.",
+      "Kyoto a adopté un protocole de réduction des émissions."
+     ],
+     "src": {
+      "t": "CCNUCC – La COP 27 parvient à un accord décisif sur un nouveau fonds « pertes et préjudices » (20 novembre 2022)",
+      "u": "https://www.unfccc.int/fr/news/la-cop-27-parvient-a-un-accord-decisif-sur-un-nouveau-fonds-pertes-et-prejudices-pour-les-pays"
+     }
+    },
+    {
+     "id": "n20261223-cm07-09",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Quelle différence y a-t-il entre l'adaptation et les « pertes et préjudices » ?",
+     "o": [
+      "Il n'y en a aucune, ce sont deux noms d'une même chose",
+      "L'adaptation concerne les pays riches, les pertes et préjudices les pays pauvres",
+      "L'adaptation réduit les émissions, les pertes et préjudices les compensent",
+      "L'adaptation prévient les dommages, les pertes et préjudices visent ceux qui n'ont pu être évités"
+     ],
+     "a": 3,
+     "e": "L'adaptation ajuste les sociétés au climat pour limiter les dégâts (GIEC) ; le fonds décidé à la COP27 aide les pays vulnérables face aux dommages subis malgré tout.",
+     "ed": [
+      "La COP27 a créé un fonds spécifique, distinct des financements d'adaptation.",
+      "Les deux notions concernent tous les pays ; la COP27 cible les pays vulnérables.",
+      "Réduire les émissions, c'est l'atténuation, pas l'adaptation.",
+      null
+     ],
+     "src": {
+      "t": "CCNUCC – La COP 27 parvient à un accord décisif sur un nouveau fonds « pertes et préjudices » (20 novembre 2022)",
+      "u": "https://www.unfccc.int/fr/news/la-cop-27-parvient-a-un-accord-decisif-sur-un-nouveau-fonds-pertes-et-prejudices-pour-les-pays"
+     }
+    },
+    {
+     "id": "n20261223-cm07-10",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Quand et par qui le Fonds vert pour le climat a-t-il été créé ?",
+     "o": [
+      "En 2015, par l'Accord de Paris seul",
+      "En 2010, par les 194 Parties à la CCNUCC",
+      "En 1992, au Sommet de la Terre de Rio",
+      "En 2022, par la Banque mondiale"
+     ],
+     "a": 1,
+     "e": "Le Fonds vert indique avoir été créé en 2010 par les 194 Parties à la CCNUCC ; il aide les pays en développement à concrétiser leurs ambitions climatiques.",
+     "ed": [
+      "Le Fonds existe depuis 2010 ; il joue un rôle dans l'Accord de Paris, mais n'en est pas issu.",
+      null,
+      "Rio 1992 ouvre la CCNUCC à la signature ; le Fonds vient bien plus tard.",
+      "Le Fonds a été créé par les Parties à la CCNUCC, pas par la Banque mondiale."
+     ],
+     "src": {
+      "t": "Fonds vert pour le climat – À propos du Fonds",
+      "u": "https://www.greenclimate.fund/fr/resources/about"
+     }
+    },
+    {
+     "id": "n20261223-cm07-11",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Quelle répartition le Fonds vert pour le climat vise-t-il à terme entre atténuation et adaptation ?",
+     "o": [
+      "90 % atténuation, 10 % adaptation",
+      "Tout pour l'adaptation",
+      "Un équilibre 50/50",
+      "Deux tiers pour l'atténuation"
+     ],
+     "a": 2,
+     "e": "Le Fonds vise à terme une répartition équilibrée (50/50) de ses investissements entre atténuation et adaptation, et destine au moins la moitié de ses financements d'adaptation aux pays les plus vulnérables.",
+     "ed": [
+      "Une telle répartition contredirait l'équilibre visé.",
+      "Le Fonds finance aussi l'atténuation.",
+      null,
+      "Ce n'est pas l'objectif affiché ; il vise 50/50."
+     ],
+     "src": {
+      "t": "Fonds vert pour le climat – À propos du Fonds",
+      "u": "https://www.greenclimate.fund/fr/resources/about"
+     }
+    },
+    {
+     "id": "n20261223-cm07-12",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Combien de secteurs prioritaires le Plan national d'adaptation de la Côte d'Ivoire 2026-2035 retient-il ?",
+     "o": [
+      "Trois",
+      "Cinq",
+      "Sept",
+      "Dix-sept"
+     ],
+     "a": 1,
+     "e": "Le PNA cible cinq secteurs : agriculture, ressources en eau, utilisation des terres, zones côtières et santé ; le genre y est un thème transversal.",
+     "ed": [
+      "Il en manque deux.",
+      null,
+      "Le plan n'en compte que cinq.",
+      "Dix-sept est le nombre des ODD, pas des secteurs du PNA."
+     ],
+     "src": {
+      "t": "CCNUCC – Plan national d'adaptation aux changements climatiques de la Côte d'Ivoire 2026-2035",
+      "u": "https://unfccc.int/sites/default/files/resource/C%C3%B4te_d_Ivoire_NAP_2026_FR.pdf"
+     }
+    },
+    {
+     "id": "n20261223-cm07-13",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Lequel de ces secteurs ne figure pas parmi les secteurs prioritaires du PNA ivoirien 2026-2035 ?",
+     "o": [
+      "La santé",
+      "Les zones côtières",
+      "Les ressources en eau",
+      "Le tourisme"
+     ],
+     "a": 3,
+     "e": "Les cinq secteurs du PNA sont l'agriculture, les ressources en eau, l'utilisation des terres, les zones côtières et la santé : le tourisme n'en fait pas partie.",
+     "ed": [
+      "La santé est l'un des cinq secteurs.",
+      "Les zones côtières en font partie (érosion, submersion marine).",
+      "Les ressources en eau en font partie.",
+      null
+     ],
+     "src": {
+      "t": "CCNUCC – Plan national d'adaptation aux changements climatiques de la Côte d'Ivoire 2026-2035",
+      "u": "https://unfccc.int/sites/default/files/resource/C%C3%B4te_d_Ivoire_NAP_2026_FR.pdf"
+     }
+    },
+    {
+     "id": "n20261223-cm07-14",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Selon le PNA ivoirien, quelle est la longueur approximative du littoral de la Côte d'Ivoire ?",
+     "o": [
+      "Près de 566 km",
+      "Près de 120 km",
+      "Près de 1 500 km",
+      "Près de 3 000 km"
+     ],
+     "a": 0,
+     "e": "Le PNA indique que la Côte d'Ivoire possède près de 566 km de côtes, exposées à l'érosion, à l'inondation et à la submersion marine.",
+     "ed": [
+      null,
+      "Ce chiffre est bien trop faible.",
+      "Ce chiffre est près de trois fois trop élevé.",
+      "Ce chiffre est sans rapport avec le littoral ivoirien."
+     ],
+     "src": {
+      "t": "CCNUCC – Plan national d'adaptation aux changements climatiques de la Côte d'Ivoire 2026-2035",
+      "u": "https://unfccc.int/sites/default/files/resource/C%C3%B4te_d_Ivoire_NAP_2026_FR.pdf"
+     }
+    },
+    {
+     "id": "n20261223-cm07-15",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Quel objectif de part d'énergies renouvelables la Côte d'Ivoire s'est-elle fixé pour 2030 ?",
+     "o": [
+      "20 %",
+      "30 %",
+      "45 %",
+      "100 %"
+     ],
+     "a": 2,
+     "e": "Le gouvernement a rappelé en juillet 2025 l'ambition d'un mix énergétique renouvelable de 45 % d'ici 2030, objectif déjà cité lors de l'inauguration de la centrale de Boundiali en 2024.",
+     "ed": [
+      "20 % n'est pas l'objectif énergétique annoncé.",
+      "30 % reste en dessous de l'objectif de 45 %.",
+      null,
+      "Aucun objectif de 100 % renouvelable n'a été fixé pour 2030."
+     ],
+     "src": {
+      "t": "Fraternité Matin – Énergies renouvelables : la Côte d'Ivoire s'engage dans une révolution énergétique durable (23 juillet 2025)",
+      "u": "https://www.fratmat.info/article/2635550/economie/energies-renouvelables-la-cote-divoire-sengage-dans-une-revolution-energetique-durable"
+     }
+    },
+    {
+     "id": "n20261223-cm07-16",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "La puissance renouvelable ivoirienne est passée de 604 à 925 MW depuis 2014. De combien de mégawatts a-t-elle augmenté ?",
+     "o": [
+      "221 MW",
+      "321 MW",
+      "331 MW",
+      "1 529 MW"
+     ],
+     "a": 1,
+     "e": "925 − 604 = 321 MW, soit une hausse d'environ 53 % (321 ÷ 604), le chiffre de l'Irena cité lors de l'inauguration de Boundiali. Vérification : 604 + 321 = 925.",
+     "ed": [
+      "Erreur de 100 dans la soustraction.",
+      null,
+      "Erreur de retenue : 604 + 331 = 935, pas 925.",
+      "1 529 est la somme des deux puissances, pas l'augmentation."
+     ],
+     "src": {
+      "t": "AllAfrica – Inauguration de la première centrale solaire à Boundiali (3 avril 2024)",
+      "u": "https://fr.allafrica.com/stories/202404040063.html"
+     },
+     "verif": "calcul",
+     "calc": "925 - 604"
+    },
+    {
+     "id": "n20261223-cm07-17",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "La centrale solaire de Boundiali, inaugurée en avril 2024, relève principalement de :",
+     "o": [
+      "l'adaptation, car elle protège contre la chaleur",
+      "la compensation des pertes et préjudices",
+      "la lutte contre la désertification au sens de la CNULCD",
+      "l'atténuation, car elle réduit les émissions liées à l'électricité"
+     ],
+     "a": 3,
+     "e": "Produire de l'électricité solaire au lieu de brûler des combustibles fossiles réduit une source de gaz à effet de serre : c'est la définition de l'atténuation par le GIEC.",
+     "ed": [
+      "Une centrale n'ajuste pas la société au climat : elle réduit les émissions.",
+      "Elle ne répare aucun dommage subi.",
+      "Elle n'a pas pour objet la lutte contre la dégradation des terres.",
+      null
+     ],
+     "src": {
+      "t": "AllAfrica – Inauguration de la première centrale solaire à Boundiali (3 avril 2024)",
+      "u": "https://fr.allafrica.com/stories/202404040063.html"
+     }
+    },
+    {
+     "id": "n20261223-cm07-18",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Selon la fiche de l'Institut européen de la forêt (données 2020), quelle part de son cacao la Côte d'Ivoire exporte-t-elle vers l'Union européenne ?",
+     "o": [
+      "59 %",
+      "25 %",
+      "10 %",
+      "95 %"
+     ],
+     "a": 0,
+     "e": "La fiche indique que la Côte d'Ivoire exporte 59 % de sa production de cacao vers l'UE (UN Comtrade 2020) : d'où le poids des règles européennes sur la filière.",
+     "ed": [
+      null,
+      "Cette part est bien inférieure au chiffre de la fiche.",
+      "Ce chiffre sous-estime fortement la dépendance au marché européen.",
+      "Ce chiffre surestime la part exportée vers l'UE."
+     ],
+     "src": {
+      "t": "EFI – Fiche RDUE et cacao en Côte d'Ivoire (septembre 2023)",
+      "u": "https://efi.int/sites/default/files/files/flegtredd/Sustainable-cocoa-programme/Factsheets/20230920%20EUDR%20Cocoa%20factsheet_CDI_FR.pdf"
+     }
+    },
+    {
+     "id": "n20261223-cm07-19",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Qu'exige le règlement (UE) 2023/1115 des opérateurs qui vendent du cacao dans l'Union européenne ?",
+     "o": [
+      "Un label biologique obligatoire",
+      "Un prix minimum garanti au producteur",
+      "La géolocalisation des produits jusqu'aux parcelles et une déclaration de diligence raisonnée",
+      "Une interdiction totale d'importer du cacao"
+     ],
+     "a": 2,
+     "e": "Le règlement contre la déforestation impose la géolocalisation de l'origine des produits jusqu'aux parcelles de production et une déclaration de diligence raisonnée.",
+     "ed": [
+      "Le règlement ne porte pas sur l'agriculture biologique.",
+      "Il ne fixe aucun prix.",
+      null,
+      "Il n'interdit pas le cacao, seulement celui issu de terres déboisées."
+     ],
+     "src": {
+      "t": "Vie publique – Règlement européen contre la déforestation : entrée en vigueur reportée (4 décembre 2025)",
+      "u": "https://www.vie-publique.fr/en-bref/301156-reglement-europeen-contre-la-deforestation-entree-en-vigueur-reportee"
+     }
+    },
+    {
+     "id": "n20261223-cm07-20",
+     "m": "cmc",
+     "tag": "niv-cm07",
+     "q": "Sur la finance climatique et l'exposition de l'Afrique, laquelle de ces affirmations est fausse ?",
+     "o": [
+      "La COP27 réaffirme l'objectif de limiter le réchauffement à 1,5 °C",
+      "Le dépassement de l'objectif des 100 milliards a été constaté pour l'année 2015",
+      "Le Fonds vert destine au moins la moitié de ses financements d'adaptation aux pays les plus vulnérables",
+      "L'OMM juge l'Afrique le continent le moins capable de faire face au changement climatique"
+     ],
+     "a": 1,
+     "e": "L'OCDE situe le premier dépassement de l'objectif des 100 milliards en 2022 (115,9 milliards), et non en 2015 ; à la COP27, il n'était pas encore atteint.",
+     "ed": [
+      "C'est exact : les décisions de la COP27 réaffirment l'objectif de 1,5 °C.",
+      null,
+      "C'est exact, selon le Fonds vert lui-même.",
+      "C'est exact : c'est le constat de l'OMM en 2023."
+     ],
+     "src": {
+      "t": "OCDE – Les pays développés ont nettement dépassé leur engagement de 100 milliards USD de financement climatique en 2022 (mai 2024)",
+      "u": "https://www.oecd.org/fr/about/news/press-releases/2024/05/developed-countries-materially-surpassed-their-usd-100-billion-climate-finance-commitment-in-2022-oecd.html"
+     }
+    },
+    {
+     "id": "n20261223-cg-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel montant total de nouvelles promesses au Fonds pour l'adaptation la COP27 a-t-elle enregistré ?",
+     "o": [
+      "Plus de 230 millions de dollars",
+      "Plus de 2,3 milliards de dollars",
+      "Environ 23 millions de dollars",
+      "100 milliards de dollars"
+     ],
+     "a": 0,
+     "e": "La CCNUCC indique, dans son communiqué de clôture de la COP27 (20 novembre 2022), de nouvelles promesses au Fonds pour l'adaptation pour plus de 230 millions de dollars.",
+     "ed": [
+      null,
+      "Ce montant est dix fois trop élevé.",
+      "Ce montant est dix fois trop faible.",
+      "100 milliards est l'objectif annuel de finance climatique, pas les promesses au Fonds pour l'adaptation."
+     ],
+     "src": {
+      "t": "CCNUCC – La COP 27 parvient à un accord décisif sur un nouveau fonds « pertes et préjudices » (20 novembre 2022)",
+      "u": "https://www.unfccc.int/fr/news/la-cop-27-parvient-a-un-accord-decisif-sur-un-nouveau-fonds-pertes-et-prejudices-pour-les-pays"
+     }
+    },
+    {
+     "id": "n20261223-cg-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "À la COP27, quel plan le secrétaire général de l'ONU a-t-il annoncé pour couvrir le monde en systèmes d'alerte précoce en cinq ans ?",
+     "o": [
+      "Un plan de 300 millions de dollars",
+      "Un plan de 3,1 milliards de dollars",
+      "Un plan de 31 milliards de dollars",
+      "Un plan de 115,9 milliards de dollars"
+     ],
+     "a": 1,
+     "e": "Selon la CCNUCC (20 novembre 2022), António Guterres a annoncé un plan de 3,1 milliards de dollars pour garantir la couverture de tous par des systèmes d'alerte précoce d'ici cinq ans.",
+     "ed": [
+      "Ce montant est environ dix fois trop faible.",
+      null,
+      "Ce montant est dix fois trop élevé.",
+      "115,9 milliards est la finance climatique de 2022 mesurée par l'OCDE."
+     ],
+     "src": {
+      "t": "CCNUCC – La COP 27 parvient à un accord décisif sur un nouveau fonds « pertes et préjudices » (20 novembre 2022)",
+      "u": "https://www.unfccc.int/fr/news/la-cop-27-parvient-a-un-accord-decisif-sur-un-nouveau-fonds-pertes-et-prejudices-pour-les-pays"
+     }
+    },
+    {
+     "id": "n20261223-cg-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Avec quel État le Fonds vert pour le climat a-t-il conclu son accord de siège ?",
+     "o": [
+      "La Suisse",
+      "Le Kenya",
+      "La République de Corée",
+      "Les États-Unis"
+     ],
+     "a": 2,
+     "e": "Le Fonds vert mentionne l'accord de siège conclu avec la République de Corée : c'est en Asie que siège ce fonds créé en 2010 par les Parties à la CCNUCC.",
+     "ed": [
+      "La Suisse accueille de nombreuses organisations, mais pas le siège du Fonds vert.",
+      "Le Kenya accueille le PNUE, pas le Fonds vert.",
+      null,
+      "Le siège du Fonds vert n'est pas aux États-Unis."
+     ],
+     "src": {
+      "t": "Fonds vert pour le climat – À propos du Fonds",
+      "u": "https://www.greenclimate.fund/fr/resources/about"
+     }
+    },
+    {
+     "id": "n20261223-cg-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon l'OMM (2023), quelle part de son financement climatique la Banque africaine de développement a-t-elle consacrée à l'adaptation ?",
+     "o": [
+      "17 %",
+      "33 %",
+      "50 %",
+      "67 %"
+     ],
+     "a": 3,
+     "e": "Le communiqué de l'OMM du 4 septembre 2023 indique que la BAD a consacré 67 % de son financement climatique à l'adaptation, priorité d'un continent très exposé.",
+     "ed": [
+      "Ce chiffre ne correspond pas à celui de l'OMM.",
+      "Un tiers est l'inverse approximatif du chiffre réel.",
+      "La BAD dépasse l'équilibre : 67 %.",
+      null
+     ],
+     "src": {
+      "t": "OMM – Africa suffers disproportionately from climate change (State of the Climate in Africa 2022, 4 septembre 2023)",
+      "u": "https://wmo.int/media/press-release/africa-suffers-disproportionately-from-climate-change"
+     }
+    },
+    {
+     "id": "n20261223-cg-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "D'après l'OMM, jusqu'à combien pourrait coûter la mise en œuvre des CDN africaines entre 2020 et 2030 ?",
+     "o": [
+      "2,8 milliards de dollars",
+      "28 milliards de dollars",
+      "2 800 milliards de dollars",
+      "280 000 milliards de dollars"
+     ],
+     "a": 2,
+     "e": "L'OMM indique que la mise en œuvre des contributions déterminées au niveau national africaines exigera jusqu'à 2 800 milliards de dollars (2,8 billions) entre 2020 et 2030.",
+     "ed": [
+      "L'ordre de grandeur est mille fois trop faible.",
+      "L'ordre de grandeur est cent fois trop faible.",
+      null,
+      "Ce montant dépasse de loin le chiffre de l'OMM."
+     ],
+     "src": {
+      "t": "OMM – Africa suffers disproportionately from climate change (State of the Climate in Africa 2022, 4 septembre 2023)",
+      "u": "https://wmo.int/media/press-release/africa-suffers-disproportionately-from-climate-change"
+     }
+    },
+    {
+     "id": "n20261223-cg-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel plan l'OMM a-t-elle lancé avec son rapport sur l'état du climat en Afrique publié en septembre 2023 ?",
+     "o": [
+      "Le plan d'action « Alertes précoces pour tous en Afrique »",
+      "La Grande Muraille verte",
+      "L'Agenda 2063",
+      "Le programme Abidjan Legacy"
+     ],
+     "a": 0,
+     "e": "Le communiqué de l'OMM du 4 septembre 2023 annonce le lancement du plan d'action « Early Warnings For All in Africa », car les services d'alerte précoce restent très insuffisants sur le continent.",
+     "ed": [
+      null,
+      "La Grande Muraille verte est une initiative contre la désertification au Sahel, sans lien avec ce rapport.",
+      "L'Agenda 2063 est le projet de l'Union africaine adopté bien avant.",
+      "Abidjan Legacy est issu de la COP15 désertification de 2022."
+     ],
+     "src": {
+      "t": "OMM – Africa suffers disproportionately from climate change (State of the Climate in Africa 2022, 4 septembre 2023)",
+      "u": "https://wmo.int/media/press-release/africa-suffers-disproportionately-from-climate-change"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261223oj05",
+     "niv": "oj05",
+     "m": "oj",
+     "titre": "Les cours d'appel : organisation, chambres et formations, compétences",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez situer les cours d'appel dans le second degré (article 12 de la loi n° 2025-219 du 28 mars 2025), dire qui les compose et dans quelles formations elles siègent.",
+      "= Vous saurez aussi expliquer le rôle du premier président et du procureur général, et appliquer à un cas les règles de l'appel civil : délai d'un mois, effet suspensif, effet dévolutif.",
+      "## Ce que demande le concours",
+      "L'épreuve d'organisation judiciaire de l'INFJ attend une copie qui rattache chaque affirmation à un article. Sur la cour d'appel, les questions portent sur trois points : la composition (siège, parquet général, greffe), les formations (audience solennelle, assemblée générale, audience ordinaire, chambre du conseil) et le rôle des chefs de cour. Le sujet de cours peut être : « La cour d'appel, juge du second degré ».",
+      "! Piège habituel : présenter la Cour de cassation comme un « troisième degré ». Elle est une juridiction suprême (article 11 de la loi) : elle contrôle l'application du droit et ne rejuge pas les faits comme le fait la cour d'appel.",
+      "## La méthode, pas à pas",
+      "- 1. Qualifiez la décision attaquée : rendue en premier ressort (appel possible) ou en premier et dernier ressort (pas d'appel).",
+      "- 2. Identifiez la cour : celle dont le ressort comprend le tribunal qui a jugé ; en matière administrative, la cour administrative d'appel.",
+      "- 3. Vérifiez le délai : un mois (article 168 du Code de procédure civile).",
+      "- 4. Énoncez les effets : la décision n'est en principe pas exécutée pendant le délai et l'instance (effet suspensif) ; la cause est remise en l'état d'avant le jugement, dans la limite des chefs critiqués (effet dévolutif).",
+      "- 5. Pour la formation de jugement, citez l'article 19 : nombre impair de juges, trois au moins.",
+      "~ Exemple résolu : le TPI de Dimbokro condamne un transporteur à payer 2 400 000 francs. Étape 1 : la demande dépasse 500 000 francs, le jugement est rendu en premier ressort. Étape 2 : le TPI de Dimbokro relève de la cour d'appel de Bouaké. Étape 3 : l'appel doit être formé dans le mois. Étape 4 : sauf exécution provisoire, la condamnation est suspendue et la cour réexamine les chefs critiqués."
+     ],
+     "fond": [
+      "> Méthode du jour, vider son inquiétude sur le papier avant l'épreuve : Gerardo Ramirez et Sian Beilock (Université de Chicago, Science, 2011) ont fait écrire des élèves pendant 10 minutes, juste avant un examen, sur ce qu'ils ressentaient face à l'épreuve. Les élèves les plus anxieux qui avaient écrit ont obtenu en moyenne B+, contre B– pour les anxieux qui n'avaient pas écrit. Le jour du concours, prenez 5 à 10 minutes avant d'entrer pour écrire ce qui vous inquiète, puis jetez la feuille ; à l'entraînement, faites-le avant chaque sujet blanc.",
+      "## Notion 1 : la cour d'appel, juge du second degré",
+      "Règle : « Les juridictions de second degré comprennent les Cours d'Appel et les Cours administratives d'Appel » (article 12 de la loi n° 2025-219). La cour d'appel juge en matière civile, commerciale, sociale et pénale ; la cour administrative d'appel juge les appels en matière administrative.",
+      "Pourquoi un second degré ? Un juge peut se tromper sur les faits ou sur le droit. Le double degré de juridiction permet au perdant de faire réexaminer toute l'affaire par des magistrats plus nombreux et plus expérimentés. Selon l'article 162 du Code de procédure civile, sont susceptibles d'appel toutes les décisions rendues en premier ressort, contradictoirement ou par défaut.",
+      "> Pour retenir : « 1-2-S » : le premier degré juge, le second degré rejuge, la juridiction Suprême contrôle le droit.",
+      "~ Exemple résolu : un tribunal administratif annule une sanction prise contre un agent communal, et la commune veut contester. Étape 1 : la matière est administrative. Étape 2 : l'article 12 prévoit des cours administratives d'appel. Conclusion : la commune ne saisit pas la cour d'appel ordinaire, mais la cour administrative d'appel.",
+      "! Piège : une décision rendue en premier et dernier ressort n'est pas susceptible d'appel ; seul un pourvoi devant la juridiction suprême reste envisageable.",
+      "## Notion 2 : qui compose la cour d'appel ?",
+      "Règle : la cour comprend des magistrats du siège et du ministère public (article 13). Au siège : le premier président, les présidents de chambre et les conseillers à la cour. Au parquet général : le procureur général, les avocats généraux et les substituts du procureur général. La cour administrative d'appel a la même composition (article 14).",
+      "La cour comprend aussi un greffe, dirigé par un greffier en chef placé sous l'autorité et le contrôle du premier président ; il comprend des greffiers en chef adjoints, des greffiers et du personnel administratif (article 15).",
+      "Pourquoi ces titres ? À la cour, le juge du siège s'appelle « conseiller » et le chef du parquet « procureur général » : les titres changent avec le degré pour marquer la hiérarchie des juridictions.",
+      "> Pour retenir, le tableau de correspondance : TPI → cour d'appel ; président → premier président ; juge → conseiller ; procureur de la République → procureur général ; substitut → avocat général ou substitut général.",
+      "? Classez entre le siège et le parquet général : un président de chambre, un avocat général, un conseiller, un substitut du procureur général. || Siège : le président de chambre et le conseiller, cités avec le premier président parmi les magistrats du siège de l'article 13. Parquet général : l'avocat général et le substitut du procureur général, placés sous l'autorité du procureur général. Astuce : « avocat » général ne désigne pas un avocat du barreau, mais un magistrat du parquet.",
+      "## Notion 3 : les quatre formations de la cour",
+      "Règle : la cour peut se réunir en audience solennelle, en assemblée générale, en audience ordinaire ou en chambre du conseil (article 16).",
+      "- Audience solennelle (article 17) : tous les magistrats du siège ; elle sert aux prestations de serment, à l'audience de rentrée et à l'installation des membres. La présence du ministère public y est obligatoire.",
+      "- Assemblée générale (article 18) : convoquée par le premier président, elle réunit les magistrats du siège et du parquet ; elle adopte le règlement de service intérieur et fixe les audiences. Elle délibère valablement quand les deux tiers des membres sont présents, à la majorité des présents.",
+      "- Audience ordinaire (article 19) : c'est là que la cour statue sur les appels des décisions des tribunaux de son ressort, en nombre impair, avec trois juges au moins, après délibéré des juges qui ont siégé.",
+      "- Chambre du conseil (article 20) : elle connaît des appels des décisions rendues en chambre du conseil par les tribunaux du ressort.",
+      "Pourquoi trois juges au moins ? La collégialité protège contre l'erreur et la pression ; le nombre impair évite le partage des voix.",
+      "> Pour retenir : « SAOC » : Solennelle pour les serments, Assemblée pour l'organisation, Ordinaire pour juger, Conseil pour ce qui a été jugé en chambre du conseil.",
+      "~ Exemple résolu : la cour d'appel d'Abidjan a tenu le 14 novembre 2025 l'audience de rentrée de l'année judiciaire 2025-2026. Quelle formation ? Étape 1 : il ne s'agit pas de juger un appel, donc pas d'audience ordinaire. Étape 2 : l'article 17 range l'audience de rentrée parmi les objets de l'audience solennelle. Réponse : audience solennelle, en présence obligatoire du ministère public.",
+      "? Une chambre de la cour se compose ce jour-là de quatre conseillers pour juger un appel en matière commerciale. Est-elle régulièrement composée ? || Non. L'article 19 exige un nombre impair de juges, trois au moins. Quatre est un nombre pair : un conseiller doit se retirer pour que la chambre siège à trois, ou un cinquième doit être ajouté.",
+      "## Notion 4 : les chefs de cour",
+      "Règle : le premier président préside les audiences solennelles et les assemblées générales (article 21). Il est « l'organisateur » de sa cour (article 23) : roulement annuel des conseillers, distribution des affaires, convocation des assemblées générales, discipline. Il surveille l'activité des juridictions de son ressort (article 24).",
+      "En cas d'empêchement, le premier président est remplacé par le président de chambre le plus ancien dans le grade le plus élevé ; un président de chambre est remplacé par le conseiller le plus ancien (article 22).",
+      "Le procureur général est le chef et l'organisateur du parquet général (article 25) : distribution des affaires, permanences, discipline des magistrats du parquet ; il inspecte les parquets des tribunaux du ressort. À la fin de chaque année judiciaire, il adresse au ministre de la Justice un rapport sur ses constatations (article 26).",
+      "Pourquoi deux chefs ? C'est la séparation entre ceux qui jugent (le siège, dirigé par le premier président) et ceux qui requièrent au nom de la société (le parquet, dirigé par le procureur général).",
+      "? Le premier président est en congé ; deux présidents de chambre sont présents, l'un plus ancien que l'autre dans le même grade, le plus élevé. Qui le remplace ? || Le plus ancien des deux. L'article 22 désigne le président de chambre le plus ancien dans le grade le plus élevé. On compare d'abord le grade, puis, à grade égal, l'ancienneté. Ce n'est pas le procureur général, qui dirige le parquet et non le siège.",
+      "## Notion 5 : la carte des cours d'appel",
+      "Règle : le siège, le ressort territorial et la composition des juridictions de première instance et d'appel sont fixés par le décret n° 80-1197 du 28 octobre 1980 et ses tableaux A et B, modifiés en dernier lieu, selon le communiqué du Conseil des ministres du 30 juillet 2025, par le décret qui érige les 35 sections détachées en tribunaux de première instance.",
+      "En novembre 2022, la cour d'appel de Korhogo est devenue la quatrième du pays, après celles d'Abidjan, de Bouaké et de Daloa. Exemple de ressort : selon son audience de rentrée de novembre 2026, la cour d'appel de Bouaké connaît des appels des TPI de Bouaké, Toumodi, Dimbokro, Bongouanou, Katiola et M'Bahiakro.",
+      "~ Exemple résolu chiffré : la cour d'appel de Bouaké a rendu 1 387 décisions au cours de l'année 2025-2026, contre 1 151 l'année précédente. Étape 1 : écart = 1 387 − 1 151 = 236 décisions. Étape 2 : hausse = 236 ÷ 1 151 ≈ 0,205, soit environ 20,5 %. Vérification : 1 151 × 1,205 ≈ 1 387.",
+      "## Notion 6 : ce que produit l'appel",
+      "- Délai : un mois pour interjeter appel ; l'appel relevé hors délai est irrecevable (article 168 du Code de procédure civile).",
+      "- Effet suspensif : l'appel formé dans le délai suspend l'exécution, sauf exécution provisoire ou disposition contraire de la loi (article 180).",
+      "- Effet dévolutif : l'appel remet la cause en l'état où elle se trouvait avant la décision attaquée, et la cour ne statue que sur les chefs critiqués par l'appelant (article 177).",
+      "- Pas de demande nouvelle en appel, sauf compensation ou défense à l'action principale (article 175).",
+      "> Pour retenir : « 1 mois, 2 effets » : suspendre l'exécution, dévoluer l'affaire à la cour.",
+      "? Condamné le 3 mars par un jugement en premier ressort, M. Yao ne critique que le montant des dommages-intérêts. La cour peut-elle revenir sur sa responsabilité, qu'il ne conteste pas ? || Non. Par l'effet dévolutif, la cour réexamine l'affaire, mais l'article 177 précise qu'elle ne statue que sur les chefs critiqués par l'appelant. La responsabilité, non critiquée, reste acquise ; seul le montant est rejugé."
+     ],
+     "retenir": [
+      "Article 12 de la loi n° 2025-219 : le second degré comprend les cours d'appel et les cours administratives d'appel.",
+      "Siège de la cour d'appel : premier président, présidents de chambre, conseillers ; parquet général : procureur général, avocats généraux, substituts généraux.",
+      "La cour siège en audience solennelle, assemblée générale, audience ordinaire ou chambre du conseil (article 16).",
+      "En audience ordinaire, la cour juge en nombre impair, avec trois juges au moins (article 19).",
+      "Le premier président organise la cour ; empêché, il est remplacé par le président de chambre le plus ancien du grade le plus élevé.",
+      "Le procureur général dirige le parquet général, inspecte les parquets du ressort et adresse un rapport annuel au ministre de la Justice.",
+      "Délai d'appel civil : un mois (article 168 du Code de procédure civile) ; hors délai, l'appel est irrecevable.",
+      "L'appel est suspensif sauf exécution provisoire, et dévolutif dans la limite des chefs critiqués (articles 180 et 177)."
+     ],
+     "exo": {
+      "tag": "niv-oj05",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Loidici – Loi portant organisation des juridictions, section 2 : juridictions de second degré (art. 12 à 26)",
+       "u": "https://loidici.biz/2026/02/07/section-2-juridictions-de-second-degre/lois-article-par-article/plus-de-textes-de-lois/75446/naty/"
+      },
+      {
+       "t": "Loidici – Loi portant organisation des juridictions, section 1 : juridictions suprêmes (art. 11)",
+       "u": "https://loidici.biz/2026/02/07/section-1-juridictions-supremes/lois-article-par-article/plus-de-textes-de-lois/75443/naty/"
+      },
+      {
+       "t": "Loidici – Loi portant organisation des juridictions, section 3 : juridictions de premier degré (art. 27)",
+       "u": "https://loidici.biz/2026/02/07/section-3-juridictions-de-premier-degre/lois-article-par-article/plus-de-textes-de-lois/75449/naty/"
+      },
+      {
+       "t": "Loidici – Code de procédure civile, commerciale et administrative, voies de recours ordinaires (art. 153 à 183)",
+       "u": "https://loidici.biz/2018/08/21/titre-iii-voies-de-recours-chapitre-premier-voies-de-recours-ordinaires/"
+      },
+      {
+       "t": "Fraternité Matin – Communiqué du Conseil des ministres du 30 juillet 2025",
+       "u": "https://www.fratmat.info/article/2635744/politique/communique-du-conseil-des-ministre-de-ce-mercredi-30-juillet-2025"
+      },
+      {
+       "t": "AllAfrica (CICG) – Patrick Achi inaugure le siège de la Cour d'appel de Korhogo (25 novembre 2022)",
+       "u": "https://fr.allafrica.com/stories/202211250528.html"
+      },
+      {
+       "t": "Connectionivoirienne – La Côte d'Ivoire inaugure sa 4e cour d'appel à Korhogo (26 novembre 2022)",
+       "u": "https://connectionivoirienne.net/2022/11/26/la-cote-divoire-inaugure-sa-4e-cour-dappel-a-korhogo-avec-un-barreau-unique-a-abidjan/"
+      },
+      {
+       "t": "AllAfrica – Rentrée judiciaire 2025-2026 de la Cour d'appel d'Abidjan",
+       "u": "https://fr.allafrica.com/stories/202511150050.html"
+      },
+      {
+       "t": "Koaci – Bouaké : la cour d'appel lance son année avec 9 nouveaux magistrats (10 novembre 2026)",
+       "u": "https://www.koaci.com/article/2026/11/10/cote-divoire/justice/cote-divoire-bouake-la-cour-dappel-lance-son-annee-avec-9-nouveaux-magistrats-et-un-bilan-en-hausse_202461.html"
+      },
+      {
+       "t": "Université de Chicago – Writing about worries eases anxiety and improves test performance (13 janvier 2011)",
+       "u": "https://news.uchicago.edu/story/writing-about-worries-eases-anxiety-and-improves-test-performance"
+      },
+      {
+       "t": "PubMed – Writing about testing worries boosts exam performance in the classroom (Science, 2011, 331 : 211-213)",
+       "u": "https://pubmed.ncbi.nlm.nih.gov/21233387/"
+      }
+     ]
+    },
+    {
+     "id": "L20261223cm07",
+     "niv": "cm07",
+     "m": "cmc",
+     "titre": "Climat, environnement et développement durable : atténuer, s'adapter, financer la transition",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez distinguer atténuation et adaptation, expliquer pourquoi l'Afrique est à la fois peu émettrice et très exposée, et présenter les outils de la finance climatique (objectif des 100 milliards, Fonds vert, fonds pour les pertes et préjudices).",
+      "= Vous saurez aussi situer la Côte d'Ivoire : Plan national d'adaptation 2026-2035, objectif de 45 % d'énergies renouvelables en 2030, cacao et déforestation, puis construire un débat nuancé pour la dissertation.",
+      "## Ce que demande l'épreuve",
+      "L'épreuve de connaissance du monde contemporain est une dissertation. Sur l'environnement, le jury n'attend pas une liste de COP : il attend un raisonnement. Les sujets prennent la forme d'une assertion à discuter (« La protection de l'environnement est un frein au développement de l'Afrique »), d'une question (« Qui doit payer la transition climatique ? ») ou d'un thème (« L'Afrique face au changement climatique »).",
+      "! Piège habituel : réciter les dates des conférences sans les relier au sujet. Une date n'a de valeur que si elle prouve une idée : « En 2022, l'objectif des 100 milliards est enfin dépassé, avec deux ans de retard » prouve l'écart entre promesse et réalité.",
+      "## La méthode, pas à pas",
+      "- 1. Définissez les mots du sujet avec le vocabulaire du GIEC : atténuation, adaptation, vulnérabilité.",
+      "- 2. Distinguez les échelles : mondiale (négociations), africaine (exposition), nationale (politiques ivoiriennes), locale (littoral, plantations).",
+      "- 3. Pour chaque idée, un fait daté et sourcé : un chiffre de l'OMM, de l'OCDE ou du Plan national d'adaptation.",
+      "- 4. Problématisez par une tension : responsabilité contre exposition, croissance contre préservation, aide contre souveraineté.",
+      "- 5. Concluez par une nuance : ni « tout est la faute du Nord », ni « l'Afrique doit renoncer à se développer ».",
+      "~ Exemple résolu de problématique. Sujet : « Le changement climatique est-il une injustice pour l'Afrique ? ». Étape 1 : définir l'injustice comme un écart entre responsabilité et charge. Étape 2 : fait — selon l'OMM (2023), l'Afrique émet moins de 10 % des gaz à effet de serre mondiaux, mais elle est le continent le moins capable de faire face. Étape 3 : problématique — l'Afrique subit-elle seulement une injustice, ou peut-elle en faire un levier de financement et de transformation ?"
+     ],
+     "fond": [
+      "> Méthode du jour, vider son inquiétude sur le papier : Ramirez et Beilock (Université de Chicago, Science, 2011) ont montré qu'écrire 10 minutes sur ses craintes juste avant un examen améliore les notes des élèves anxieux. Avant chaque dissertation blanche, écrivez en 5 minutes ce qui vous inquiète, jetez la feuille, puis lisez le sujet.",
+      "## Notion 1 : atténuation et adaptation, les deux réponses",
+      "Définitions du GIEC. L'atténuation est une « intervention humaine visant à réduire les sources ou à renforcer les puits de gaz à effet de serre ». L'adaptation est une « démarche d'ajustement au climat actuel ou attendu, ainsi qu'à ses conséquences » : pour les sociétés humaines, il s'agit d'atténuer les effets préjudiciables et d'exploiter les effets bénéfiques.",
+      "Pourquoi deux réponses ? L'atténuation agit sur la cause, mais ses effets sont lents et mondiaux. L'adaptation agit sur les conséquences, tout de suite et localement. Un pays qui émet peu, comme la Côte d'Ivoire, a d'abord intérêt à s'adapter, sans renoncer à émettre moins.",
+      "> Pour retenir : « Atténuer = moins de gaz (la cause). Adapter = moins de dégâts (les effets). »",
+      "~ Exemple résolu : classer deux politiques ivoiriennes. Étape 1, la centrale solaire de Boundiali, inaugurée le 3 avril 2024 : elle produit de l'électricité sans brûler de combustible fossile, donc elle réduit une source d'émissions. C'est de l'atténuation. Étape 2, le Plan national d'adaptation qui cible l'érosion côtière et la submersion marine : il réduit les dégâts d'un climat qui change. C'est de l'adaptation.",
+      "? Classez : (a) reboiser une forêt classée ; (b) construire des digues à Grand-Lahou ; (c) diffuser des semences de cacao résistantes à la sécheresse ; (d) remplacer une centrale thermique par un barrage. || Atténuation : (a), car la forêt est un puits qui absorbe le carbone, et (d), car on réduit une source d'émissions. Adaptation : (b) et (c), qui réduisent les dommages de la mer et de la sécheresse. Remarque utile en copie : le reboisement sert aussi l'adaptation (sols, pluies) ; certaines mesures font les deux.",
+      "! Piège : « atténuation » ne veut pas dire « réduire les effets » au sens courant. Dans le vocabulaire du climat, elle vise les gaz à effet de serre ; réduire les effets, c'est l'adaptation.",
+      "## Notion 2 : l'Afrique, peu responsable et très exposée",
+      "Faits (OMM, rapport sur l'état du climat en Afrique en 2022, publié le 4 septembre 2023) : l'Afrique est responsable de moins de 10 % des émissions mondiales de gaz à effet de serre, mais elle est le continent le moins capable de faire face aux effets du changement climatique. Le réchauffement y atteint +0,3 °C par décennie sur 1991-2022, contre +0,2 °C par décennie sur 1961-1990.",
+      "Pourquoi cette vulnérabilité ? Une forte dépendance à l'agriculture pluviale, des réseaux d'observation météorologique lacunaires et des budgets publics limités. La mise en œuvre des contributions déterminées au niveau national (CDN) africaines pourrait coûter jusqu'à 2 800 milliards de dollars entre 2020 et 2030.",
+      "~ Exemple résolu chiffré : de combien le rythme du réchauffement africain s'est-il accéléré ? Étape 1 : écart = 0,3 − 0,2 = 0,1 °C par décennie. Étape 2 : hausse relative = 0,1 ÷ 0,2 = 0,5, soit +50 %. Vérification : 0,2 × 1,5 = 0,3.",
+      "? Un candidat écrit : « L'Afrique émet peu ; elle n'a donc pas à se soucier du climat. » Corrigez l'argument. || Il confond responsabilité et exposition. L'OMM rappelle que l'Afrique émet moins de 10 % des gaz à effet de serre mais qu'elle est le continent le moins capable de faire face. Le faible niveau d'émissions fonde une demande de justice et de financement ; il ne protège pas des sécheresses ni de la montée des eaux.",
+      "## Notion 3 : la finance climatique, entre promesses et réalisations",
+      "Règle : les pays développés s'étaient engagés à fournir et mobiliser 100 milliards de dollars par an pour l'action climatique des pays en développement. Selon l'OCDE (mai 2024), ils ont fourni et mobilisé 115,9 milliards de dollars en 2022 : pour la première fois, l'objectif annuel est dépassé.",
+      "Trois instruments à connaître. Le Fonds vert pour le climat, créé en 2010 par les 194 Parties à la CCNUCC, vise à terme une répartition équilibrée (50/50) de ses investissements entre atténuation et adaptation, et destine au moins la moitié de ses financements d'adaptation aux pays les plus vulnérables. Le fonds pour les pertes et préjudices, décidé à la COP27 qui s'achève le 20 novembre 2022 à Charm el-Cheikh, finance les dommages que l'adaptation n'a pas pu éviter ; un comité de transition devait en préparer la mise en œuvre pour la COP28.",
+      "Pourquoi distinguer adaptation et pertes et préjudices ? L'adaptation prévient ; les pertes et préjudices réparent ce qui n'a pas pu être prévenu (une côte rongée, une récolte détruite). C'est le cœur de la justice climatique.",
+      "> Pour retenir : « 100 promis, 115,9 versés en 2022, avec retard » ; « Fonds vert 2010 : 50/50 » ; « Charm el-Cheikh 2022 : pertes et préjudices ».",
+      "! Piège : l'objectif des 100 milliards n'a pas été atteint à la COP27 ; le communiqué de la CCNUCC du 20 novembre 2022 indique qu'il « n'a pas encore été atteint ». Le dépassement concerne l'année 2022, constaté par l'OCDE en 2024.",
+      "## Notion 4 : la Côte d'Ivoire, s'adapter et changer d'énergie",
+      "Le Plan national d'adaptation aux changements climatiques (PNA) 2026-2035, porté par le ministère de l'Environnement, cible cinq secteurs : l'agriculture, les ressources en eau, l'utilisation des terres, les zones côtières et la santé. Il rappelle que le pays possède près de 566 km de côtes et qu'un déficit pluviométrique moyen de 21 % a été observé sur le littoral à la fin des années 1980, par rapport à 1951-1960. Sans adaptation, les pertes pour l'économie ivoirienne pourraient atteindre 380 à 770 milliards de FCFA d'ici 2040.",
+      "Côté atténuation, le gouvernement vise un mix énergétique renouvelable de 45 % d'ici 2030. En avril 2024, la Côte d'Ivoire a inauguré à Boundiali sa première centrale solaire, sur 75 hectares, pour un coût de 75,6 millions d'euros. Selon l'Irena citée à cette occasion, la puissance renouvelable est passée de 604 à 925 MW depuis 2014, alors que l'électricité reste produite aux deux tiers par l'énergie thermique.",
+      "~ Exemple résolu chiffré : vérifier la hausse de la puissance renouvelable. Étape 1 : 925 ÷ 604 ≈ 1,531. Étape 2 : hausse ≈ 53 %. Étape 3 : interpréter — la progression est réelle, mais le thermique domine encore : l'objectif de 45 % suppose d'accélérer.",
+      "? Pourquoi le PNA ivoirien range-t-il les zones côtières parmi ses cinq secteurs prioritaires ? || Parce que le littoral, long de près de 566 km, concentre des menaces que le plan nomme : érosion côtière, inondation et submersion marine, dégradation des écosystèmes côtiers. Ce sont des conséquences du changement climatique : la réponse relève donc de l'adaptation.",
+      "## Notion 5 : forêt, cacao et commerce mondial",
+      "Le cacao est l'un des principaux moteurs de la déforestation en Côte d'Ivoire, selon la stratégie nationale REDD+ citée par l'Institut européen de la forêt, et le pays exporte 59 % de son cacao vers l'Union européenne (données 2020). Or le règlement (UE) 2023/1115 du 31 mai 2023 impose la géolocalisation des produits jusqu'aux parcelles et une déclaration de diligence raisonnée ; son application a été reportée d'un an, report approuvé par le Parlement européen le 26 novembre 2025.",
+      "Pourquoi c'est un bon sujet de dissertation ? Il montre qu'une règle environnementale adoptée au Nord transforme une filière du Sud : contrainte coûteuse pour les petits producteurs, mais aussi occasion de moderniser la traçabilité et de valoriser un cacao « durable ».",
+      "## Notion 6 : le débat pour la dissertation",
+      "- Pour l'idée d'un frein : l'adaptation coûte cher (le coût du plan d'investissement du PNA est estimé à 20 346 milliards de FCFA) ; les normes importées pèsent sur les exportateurs.",
+      "- Contre : l'inaction coûte plus (380 à 770 milliards de FCFA de pertes possibles d'ici 2040) ; le solaire diversifie l'énergie ; la finance climatique apporte des ressources nouvelles.",
+      "- Nuance : la question n'est pas « environnement ou développement », mais quel développement, à quel rythme, et qui paie. D'où la justice climatique : responsabilités communes mais différenciées."
+     ],
+     "retenir": [
+      "Atténuation (GIEC) : réduire les sources ou renforcer les puits de gaz à effet de serre ; adaptation : s'ajuster au climat et à ses conséquences.",
+      "Selon l'OMM (2023), l'Afrique émet moins de 10 % des gaz à effet de serre mondiaux mais est le continent le moins capable d'y faire face.",
+      "En Afrique, le réchauffement atteint +0,3 °C par décennie sur 1991-2022, contre +0,2 °C sur 1961-1990.",
+      "En 2022, les pays développés ont fourni et mobilisé 115,9 milliards de dollars : l'objectif des 100 milliards est dépassé pour la première fois.",
+      "Fonds vert pour le climat : créé en 2010 par les 194 Parties à la CCNUCC, il vise un équilibre 50/50 entre atténuation et adaptation.",
+      "La COP27 de Charm el-Cheikh (novembre 2022) décide de créer un fonds pour les pertes et préjudices des pays vulnérables.",
+      "Le PNA ivoirien 2026-2035 cible cinq secteurs : agriculture, ressources en eau, utilisation des terres, zones côtières, santé.",
+      "La Côte d'Ivoire vise 45 % d'énergies renouvelables dans son mix en 2030 ; sa première centrale solaire, à Boundiali, date d'avril 2024."
+     ],
+     "exo": {
+      "tag": "niv-cm07",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "GIEC – Glossaire du cinquième Rapport de synthèse (AR5), version française",
+       "u": "https://www.ipcc.ch/site/assets/uploads/2019/03/AR5_SYR_Glossary_fr.pdf"
+      },
+      {
+       "t": "OMM – Africa suffers disproportionately from climate change (State of the Climate in Africa 2022, 4 septembre 2023)",
+       "u": "https://wmo.int/media/press-release/africa-suffers-disproportionately-from-climate-change"
+      },
+      {
+       "t": "OCDE – Les pays développés ont nettement dépassé leur engagement de 100 milliards USD de financement climatique en 2022 (mai 2024)",
+       "u": "https://www.oecd.org/fr/about/news/press-releases/2024/05/developed-countries-materially-surpassed-their-usd-100-billion-climate-finance-commitment-in-2022-oecd.html"
+      },
+      {
+       "t": "CCNUCC – La COP 27 parvient à un accord décisif sur un nouveau fonds « pertes et préjudices » (20 novembre 2022)",
+       "u": "https://www.unfccc.int/fr/news/la-cop-27-parvient-a-un-accord-decisif-sur-un-nouveau-fonds-pertes-et-prejudices-pour-les-pays"
+      },
+      {
+       "t": "Fonds vert pour le climat – À propos du Fonds",
+       "u": "https://www.greenclimate.fund/fr/resources/about"
+      },
+      {
+       "t": "CCNUCC – Plan national d'adaptation aux changements climatiques de la Côte d'Ivoire 2026-2035",
+       "u": "https://unfccc.int/sites/default/files/resource/C%C3%B4te_d_Ivoire_NAP_2026_FR.pdf"
+      },
+      {
+       "t": "AllAfrica – Inauguration de la première centrale solaire à Boundiali (3 avril 2024)",
+       "u": "https://fr.allafrica.com/stories/202404040063.html"
+      },
+      {
+       "t": "Fraternité Matin – Énergies renouvelables : la Côte d'Ivoire s'engage dans une révolution énergétique durable (23 juillet 2025)",
+       "u": "https://www.fratmat.info/article/2635550/economie/energies-renouvelables-la-cote-divoire-sengage-dans-une-revolution-energetique-durable"
+      },
+      {
+       "t": "EFI – Fiche RDUE et cacao en Côte d'Ivoire (septembre 2023)",
+       "u": "https://efi.int/sites/default/files/files/flegtredd/Sustainable-cocoa-programme/Factsheets/20230920%20EUDR%20Cocoa%20factsheet_CDI_FR.pdf"
+      },
+      {
+       "t": "Vie publique – Règlement européen contre la déforestation : entrée en vigueur reportée (4 décembre 2025)",
+       "u": "https://www.vie-publique.fr/en-bref/301156-reglement-europeen-contre-la-deforestation-entree-en-vigueur-reportee"
+      },
+      {
+       "t": "Université de Chicago – Writing about worries eases anxiety and improves test performance (13 janvier 2011)",
+       "u": "https://news.uchicago.edu/story/writing-about-worries-eases-anxiety-and-improves-test-performance"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "cmc",
+     "src": "original",
+     "ref": "Entraînement · 23 déc. 2026",
+     "t": "« L'Afrique ne doit pas payer la facture d'un climat qu'elle n'a pas déréglé. » Vous discuterez cette affirmation.",
+     "plan": [
+      "Introduction : définir facture (coût de l'adaptation et des pertes), dérèglement (émissions historiques) ; fait d'accroche : moins de 10 % des émissions mondiales selon l'OMM ; problématique : la justice climatique dispense-t-elle l'Afrique d'agir ?",
+      "I. Une revendication fondée : faible responsabilité et forte exposition (OMM 2023 : +0,3 °C par décennie) ; promesses tardives (100 milliards dépassés seulement en 2022) ; légitimité du fonds pour les pertes et préjudices (COP27).",
+      "II. Mais l'Afrique ne peut pas attendre : coût de l'inaction (380 à 770 milliards de FCFA de pertes possibles en Côte d'Ivoire d'ici 2040) ; normes des marchés (règlement européen sur la déforestation et cacao).",
+      "III. Dépasser l'alternative : obtenir des financements tout en agissant (PNA 2026-2035, objectif de 45 % de renouvelables, Boundiali) ; faire de la transition un levier de développement.",
+      "Conclusion : l'Afrique doit exiger sa part de financement sans faire dépendre sa propre adaptation de la bonne volonté des autres."
+     ]
+    }
+   ]
   }
  ]
 }
