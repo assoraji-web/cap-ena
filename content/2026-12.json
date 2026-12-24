@@ -54366,6 +54366,1344 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "questions": [
+    {
+     "id": "n20261224-cm08-01",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Selon l'UNFPA, en quoi consiste la transition démographique ?",
+     "o": [
+      "Le passage de taux de fécondité et de mortalité élevés à des taux faibles",
+      "Le passage d'une population rurale à une population urbaine",
+      "Le remplacement des actifs par des retraités",
+      "L'arrivée massive de migrants dans un pays"
+     ],
+     "a": 0,
+     "e": "L'UNFPA définit la transition démographique comme le passage de taux de fécondité et de mortalité élevés à des taux de fécondité et de mortalité faibles ; c'est la condition d'un dividende démographique.",
+     "ed": [
+      null,
+      "C'est l'urbanisation, un phénomène distinct de la transition démographique.",
+      "C'est le vieillissement, conséquence lointaine de la transition, non sa définition.",
+      "L'immigration modifie la population mais ne définit pas la transition démographique."
+     ],
+     "src": {
+      "t": "UNFPA – Le dividende démographique",
+      "u": "https://www.unfpa.org/fr/le-dividende-d%C3%A9mographique"
+     }
+    },
+    {
+     "id": "n20261224-cm08-02",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "D'après les projections des Nations unies publiées en 2024, quand la population mondiale devrait-elle atteindre son maximum ?",
+     "o": [
+      "Vers 2030",
+      "Vers 2050",
+      "Jamais avant 2150",
+      "Au milieu des années 2080"
+     ],
+     "a": 3,
+     "e": "Le rapport World Population Prospects 2024 prévoit un maximum d'environ 10,3 milliards d'habitants au milieu des années 2080. Repère : « 8,2 – 10,3 – 10,2 ».",
+     "ed": [
+      "En 2030, la population mondiale sera encore en forte croissance selon l'ONU.",
+      "En 2050, la croissance se poursuit : le pic n'arrive qu'une trentaine d'années plus tard.",
+      "L'ONU juge le pic probable au cours de ce siècle, à 80 % de probabilité.",
+      null
+     ],
+     "src": {
+      "t": "ONU DESA – World Population Prospects 2024 : Key Messages",
+      "u": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-03",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Selon l'ONU (2024), quelle est la fécondité moyenne mondiale ?",
+     "o": [
+      "1,4 naissance par femme",
+      "3,3 naissances par femme",
+      "2,3 naissances par femme",
+      "4,7 naissances par femme"
+     ],
+     "a": 2,
+     "e": "L'ONU indique une fécondité mondiale de 2,3 naissances vivantes par femme en 2024, contre 3,3 en 1990 : les femmes ont en moyenne un enfant de moins qu'en 1990.",
+     "ed": [
+      "1,4 est le seuil de la fécondité « ultra-basse » de certains pays, pas la moyenne mondiale.",
+      "3,3 était la fécondité mondiale de 1990, pas celle de 2024.",
+      null,
+      "Ce niveau ne correspond à aucune moyenne mondiale donnée par l'ONU en 2024."
+     ],
+     "src": {
+      "t": "ONU DESA – World Population Prospects 2024 : Key Messages",
+      "u": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-04",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Comment l'UNFPA définit-il les personnes qui ne sont pas ou plus en âge de travailler dans le calcul du dividende démographique ?",
+     "o": [
+      "Les moins de 18 ans et les plus de 60 ans",
+      "Les 14 ans et moins et les 65 ans et plus",
+      "Les moins de 25 ans",
+      "Les chômeurs et les retraités"
+     ],
+     "a": 1,
+     "e": "L'UNFPA oppose la population active, de 15 à 64 ans, aux personnes de 14 ans et moins et de 65 ans et plus ; le dividende apparaît quand la première pèse davantage.",
+     "ed": [
+      "Ces seuils ne sont pas ceux retenus par l'UNFPA pour le dividende démographique.",
+      null,
+      "La jeunesse au sens large n'est pas la tranche d'âge inactive retenue par l'UNFPA.",
+      "Le dividende se calcule par tranches d'âge, non par situation d'emploi."
+     ],
+     "src": {
+      "t": "UNFPA – Le dividende démographique",
+      "u": "https://www.unfpa.org/fr/le-dividende-d%C3%A9mographique"
+     }
+    },
+    {
+     "id": "n20261224-cm08-05",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Dans les chiffres 2025 de l'ONU sur l'urbanisation, quelle part de la population mondiale vit dans des villes ?",
+     "o": [
+      "19 %",
+      "45 %",
+      "36 %",
+      "81 %"
+     ],
+     "a": 1,
+     "e": "Selon World Urbanization Prospects 2025, les villes abritent 45 % des 8,2 milliards d'humains, contre 20 % en 1950. Repère : « 45 – 36 – 19 ».",
+     "ed": [
+      "19 % est la part des zones rurales.",
+      null,
+      "36 % est la part des villes moyennes et bourgs (« towns »).",
+      "81 % additionne villes (45 %) et bourgs (36 %)."
+     ],
+     "src": {
+      "t": "ONU DESA – World Urbanization Prospects 2025 : Key Messages",
+      "u": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-06",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Quel texte organise, depuis 1979, la libre circulation des personnes entre les États de la CEDEAO ?",
+     "o": [
+      "Le Protocole A/P.1/5/79 signé à Dakar",
+      "Le Code ivoirien des investissements",
+      "La Convention de Genève de 1951 sur les réfugiés",
+      "Le Protocole de Kyoto"
+     ],
+     "a": 0,
+     "e": "Le Protocole A/P.1/5/79 sur la libre circulation des personnes, le droit de résidence et d'établissement a été signé à Dakar le 29 mai 1979.",
+     "ed": [
+      null,
+      "Un code national des investissements ne peut pas régir la circulation entre plusieurs États.",
+      "Cette convention protège les réfugiés ; elle n'organise pas la libre circulation des ressortissants de la CEDEAO.",
+      "Le Protocole de Kyoto porte sur les gaz à effet de serre."
+     ],
+     "src": {
+      "t": "CEDEAO – Protocole A/P.1/5/79 sur la libre circulation des personnes, le droit de résidence et d'établissement (Dakar, 29 mai 1979)",
+      "u": "https://sgg-mali.ml/conventions/cedeao-protocole-1979-libre-circulation-personnes.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-07",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Une population croît de 2 % par an. En combien d'années environ double-t-elle, selon la règle de 70 ?",
+     "o": [
+      "Environ 20 ans",
+      "Environ 70 ans",
+      "Environ 50 ans",
+      "Environ 35 ans"
+     ],
+     "a": 3,
+     "e": "La règle de 70 donne le temps de doublement : 70 ÷ 2 = 35 ans. À 2,3 % par an, on retrouve environ 30 ans, le rythme des neuf pays qui doubleront entre 2024 et 2054.",
+     "ed": [
+      "20 ans correspondrait à une croissance d'environ 3,5 % par an (70 ÷ 20).",
+      "70 ans correspondrait à une croissance de 1 % par an.",
+      "50 ans correspondrait à une croissance d'environ 1,4 % par an (70 ÷ 50).",
+      null
+     ],
+     "verif": "calcul",
+     "calc": "70/2"
+    },
+    {
+     "id": "n20261224-cm08-08",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Lequel de ces pays fait partie, selon l'ONU (2024), des neuf pays dont la population devrait doubler entre 2024 et 2054 ?",
+     "o": [
+      "L'Allemagne",
+      "Le Brésil",
+      "Le Niger",
+      "La Chine"
+     ],
+     "a": 2,
+     "e": "L'ONU cite l'Angola, la République centrafricaine, la RD Congo, le Niger et la Somalie parmi les neuf pays dont la population doublera entre 2024 et 2054.",
+     "ed": [
+      "L'Allemagne a déjà dépassé son maximum de population.",
+      "Le Brésil devrait atteindre son maximum entre 2025 et 2054.",
+      null,
+      "La Chine a déjà dépassé son maximum de population."
+     ],
+     "src": {
+      "t": "ONU – Communiqué de presse World Population Prospects 2024 (11 juillet 2024)",
+      "u": "https://ined.fr/fichier/s_rubrique/34904/wpp.2024_press.release_pd_final_08_07_24.fr.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-09",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Le rapport de dépendance ivoirien passe de 83 % en 1998 à 69,2 % en 2021. De combien de points a-t-il baissé ?",
+     "o": [
+      "12,8 points",
+      "16,6 points",
+      "13,8 points",
+      "31,2 points"
+     ],
+     "a": 2,
+     "e": "83 − 69,2 = 13,8 points : chaque actif porte une charge plus légère qu'en 1998, ce qui ouvre la fenêtre du dividende démographique sans le garantir.",
+     "ed": [
+      "Erreur de soustraction : 83 − 69,2 donne 13,8 et non 12,8.",
+      "16,6 correspond à une baisse relative en pourcentage (13,8 ÷ 83), pas à un écart en points.",
+      null,
+      "31,2 est le complément de 69,2 à 100, sans rapport avec l'écart."
+     ],
+     "verif": "calcul",
+     "calc": "83-69.2"
+    },
+    {
+     "id": "n20261224-cm08-10",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Selon l'ONU, combien de mégapoles (10 millions d'habitants ou plus) compte-t-on en 2025 ?",
+     "o": [
+      "8",
+      "33",
+      "19",
+      "37"
+     ],
+     "a": 1,
+     "e": "Les mégapoles sont passées de 8 en 1975 à 33 en 2025, dont 19 en Asie, et devraient être 37 en 2050. Repère : « 8, 33, 37 ».",
+     "ed": [
+      "8 était le nombre de mégapoles en 1975.",
+      null,
+      "19 est le nombre de mégapoles situées en Asie en 2025.",
+      "37 est la projection pour 2050."
+     ],
+     "src": {
+      "t": "ONU DESA – World Urbanization Prospects 2025 : Key Messages",
+      "u": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-11",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Les sept pays cités par l'ONU apporteront plus de 500 millions des 986 millions de citadins supplémentaires d'ici 2050. Quelle part cela représente-t-il, arrondie à l'unité ?",
+     "o": [
+      "Environ 51 %",
+      "Environ 49 %",
+      "Environ 41 %",
+      "Environ 66 %"
+     ],
+     "a": 0,
+     "e": "500 ÷ 986 ≈ 0,507, soit environ 51 % : plus de la moitié de la croissance urbaine mondiale viendra de sept pays d'Asie du Sud et d'Afrique.",
+     "ed": [
+      null,
+      "49 % est inférieur à la moitié, alors que 500 dépasse la moitié de 986 (493).",
+      "41 % sous-estime le rapport 500 ÷ 986.",
+      "Deux tiers est la part de la croissance démographique mondiale qui aura lieu dans les villes, autre chiffre de l'ONU."
+     ],
+     "src": {
+      "t": "ONU DESA – World Urbanization Prospects 2025 : Key Messages",
+      "u": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-12",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Une commerçante ghanéenne entre en Côte d'Ivoire par un poste frontière officiel, avec un passeport et des certificats de vaccination valides. Selon le Protocole CEDEAO de 1979, que peut-elle faire ?",
+     "o": [
+      "S'établir immédiatement comme commerçante sans aucune formalité",
+      "Séjourner sans visa sans limite de durée",
+      "Entrer seulement avec un visa délivré à Accra",
+      "Séjourner sans visa jusqu'à 90 jours"
+     ],
+     "a": 3,
+     "e": "L'article 3 du Protocole permet d'entrer sans visa, avec un document de voyage et des certificats de vaccination valides, pour 90 jours au plus ; au-delà, une autorisation est nécessaire.",
+     "ed": [
+      "Le droit d'établissement est la troisième étape, distincte du droit d'entrée.",
+      "Au-delà de 90 jours, l'article 3 impose une autorisation des autorités compétentes.",
+      "Le premier objectif du Protocole est justement l'abolition du visa entre États membres.",
+      null
+     ],
+     "src": {
+      "t": "CEDEAO – Protocole A/P.1/5/79 sur la libre circulation des personnes, le droit de résidence et d'établissement (Dakar, 29 mai 1979)",
+      "u": "https://sgg-mali.ml/conventions/cedeao-protocole-1979-libre-circulation-personnes.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-13",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Les transferts de fonds des migrants passent de 128 milliards de dollars en 2000 à 831 milliards en 2022 (OIM). Par combien ont-ils été multipliés, environ ?",
+     "o": [
+      "Par 5,5",
+      "Par 8,3",
+      "Par 7,5",
+      "Par 6,5"
+     ],
+     "a": 3,
+     "e": "831 ÷ 128 ≈ 6,49 : les transferts ont été multipliés par environ 6,5, ce qui correspond à une hausse d'environ 549 %. Écrivez « multipliés par 6,5 ».",
+     "ed": [
+      "5,5 correspond à la hausse relative (environ +549 %), pas au coefficient multiplicateur.",
+      "8,3 confond le résultat avec les premiers chiffres de 831.",
+      "7,5 surestime le rapport 831 ÷ 128.",
+      null
+     ],
+     "src": {
+      "t": "ONU Info – Rapport 2024 de l'OIM sur l'état de la migration dans le monde (7 mai 2024)",
+      "u": "https://news.un.org/en/story/2024/05/1149426"
+     }
+    },
+    {
+     "id": "n20261224-cm08-14",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "En Côte d'Ivoire, la part des non-Ivoiriens dans la population est passée de 33 % en 1975 à 22 % en 2021. Laquelle de ces conclusions est juste ?",
+     "o": [
+      "Le nombre d'étrangers a forcément diminué",
+      "La part des étrangers a baissé de 11 %",
+      "La part des étrangers a baissé de 11 points",
+      "Les étrangers sont devenus majoritaires à Abidjan"
+     ],
+     "a": 2,
+     "e": "33 − 22 = 11 points de pourcentage. Une part qui baisse n'implique pas un nombre qui baisse : la population totale a fortement augmenté (RGPH 2021 : 6 435 835 non-Ivoiriens).",
+     "ed": [
+      "Une part peut baisser alors que le nombre augmente, si la population totale croît plus vite.",
+      "Une baisse de 11 points sur 33 représente une baisse relative d'un tiers, pas de 11 %.",
+      null,
+      "Le RGPH 2021 cité ne dit rien de tel ; c'est une affirmation sans fondement."
+     ],
+     "src": {
+      "t": "Abidjan.net – Résultats globaux définitifs du RGPH 2021",
+      "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+     }
+    },
+    {
+     "id": "n20261224-cm08-15",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Selon l'OIM (2024), combien de personnes sont déplacées dans le monde ?",
+     "o": [
+      "Environ 28 millions",
+      "Environ 117 millions",
+      "Environ 281 millions",
+      "Environ 831 millions"
+     ],
+     "a": 1,
+     "e": "Le rapport 2024 de l'OIM compte 117 millions de personnes déplacées, un niveau record, parmi environ 281 millions de migrants internationaux. Repère : « 281 – 3,6 – 117 ».",
+     "ed": [
+      "Ce chiffre ne figure pas dans le rapport de l'OIM pour les déplacés.",
+      null,
+      "281 millions est le nombre total de migrants internationaux.",
+      "831 est le montant des transferts de fonds en milliards de dollars (2022)."
+     ],
+     "src": {
+      "t": "ONU Info – Rapport 2024 de l'OIM sur l'état de la migration dans le monde (7 mai 2024)",
+      "u": "https://news.un.org/en/story/2024/05/1149426"
+     }
+    },
+    {
+     "id": "n20261224-cm08-16",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Un candidat écrit : « Avec 75,6 % de moins de 35 ans, la Côte d'Ivoire bénéficie automatiquement d'un dividende démographique. » Quelle est l'erreur ?",
+     "o": [
+      "Le dividende est seulement potentiel : il suppose éducation, santé et emplois",
+      "Le dividende ne concerne que les pays vieillissants",
+      "Le chiffre de 75,6 % est faux",
+      "Le dividende se mesure uniquement par le taux d'urbanisation"
+     ],
+     "a": 0,
+     "e": "L'UNFPA parle d'une croissance économique potentielle, qui exige des politiques adaptées : éducation de qualité, emploi, santé des jeunes. Repère : « Sans emplois, pas de dividende ».",
+     "ed": [
+      null,
+      "Le dividende concerne au contraire les pays où la part des actifs augmente.",
+      "Le RGPH 2021 donne bien 75,6 % de moins de 35 ans.",
+      "Le dividende dépend de la structure par âge, non du taux d'urbanisation."
+     ],
+     "src": {
+      "t": "UNFPA – Le dividende démographique",
+      "u": "https://www.unfpa.org/fr/le-dividende-d%C3%A9mographique"
+     }
+    },
+    {
+     "id": "n20261224-cm08-17",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Un journal titre : « L'ONU se contredit : 58 % ou 81 % d'urbains en 2025 ? ». Quelle explication est juste ?",
+     "o": [
+      "58 % additionne les définitions nationales, 81 % applique une méthode commune comptant villes et bourgs",
+      "L'un des deux chiffres est une erreur de frappe",
+      "58 % concerne l'Afrique et 81 % l'Europe",
+      "81 % est une projection pour 2050"
+     ],
+     "a": 0,
+     "e": "World Urbanization Prospects 2025 explique que l'addition des définitions nationales donne 58 %, alors que la méthode commune du degré d'urbanisation place 45 % en ville et 36 % dans les bourgs.",
+     "ed": [
+      null,
+      "Les deux chiffres sont publiés par l'ONU et s'expliquent par des méthodes différentes.",
+      "Les deux chiffres portent sur la population mondiale.",
+      "Les deux chiffres décrivent l'année 2025."
+     ],
+     "src": {
+      "t": "ONU DESA – World Urbanization Prospects 2025 : Key Messages",
+      "u": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-18",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Laquelle de ces affirmations sur l'urbanisation est FAUSSE ?",
+     "o": [
+      "L'Afrique subsaharienne est la seule région où la population rurale a fortement augmenté ces dernières décennies",
+      "Abidjan regroupe environ 21,5 % de la population ivoirienne",
+      "Le taux d'urbanisation ivoirien est passé de 50,3 % en 2014 à 52,5 % en 2021",
+      "Les mégapoles se trouvent en majorité en Europe"
+     ],
+     "a": 3,
+     "e": "Sur les 33 mégapoles de 2025, 19 se trouvent en Asie selon l'ONU : l'Europe n'en concentre pas la majorité. Les trois autres affirmations sont exactes.",
+     "ed": [
+      "C'est exact : l'ONU le souligne dans World Urbanization Prospects 2025.",
+      "C'est exact : le RGPH 2021 donne 21,5 % pour le district autonome d'Abidjan.",
+      "C'est exact : le taux passe de 50,3 % en 2014 à 52,5 % en 2021.",
+      null
+     ],
+     "src": {
+      "t": "ONU DESA – World Urbanization Prospects 2025 : Key Messages",
+      "u": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-19",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Lequel de ces pays a déjà dépassé son maximum de population, selon l'ONU (2024) ?",
+     "o": [
+      "Le Nigeria",
+      "L'Inde",
+      "La Russie",
+      "Le Pakistan"
+     ],
+     "a": 2,
+     "e": "L'ONU range la Fédération de Russie, avec la Chine, l'Allemagne et le Japon, parmi les 63 pays et territoires dont la population a déjà culminé.",
+     "ed": [
+      "Le Nigeria fait partie des 126 pays qui grandiront jusqu'en 2054.",
+      "L'Inde continuera de croître jusqu'en 2054.",
+      null,
+      "Le Pakistan continuera de croître jusqu'en 2054."
+     ],
+     "src": {
+      "t": "ONU – Communiqué de presse World Population Prospects 2024 (11 juillet 2024)",
+      "u": "https://ined.fr/fichier/s_rubrique/34904/wpp.2024_press.release_pd_final_08_07_24.fr.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cm08-20",
+     "m": "cmc",
+     "tag": "niv-cm08",
+     "q": "Barème +1 / 0 / −1 : où et quand a été signé du protocole CEDEAO sur la libre circulation. Quelle est la bonne réponse ?",
+     "o": [
+      "Abidjan, 29 mai 1979",
+      "Dakar, 29 mai 1979",
+      "Accra, 29 mai 1979",
+      "Dakar, 29 mai 1999"
+     ],
+     "a": 1,
+     "e": "Le protocole porte la mention « Fait à Dakar le 29 mai 1979 ». Repère : « Dakar 1979 : entrer, résider, s'établir ». Les distracteurs changent un seul élément : si vous hésitez entre deux lieux ou deux années, abstenez-vous plutôt que de perdre un point.",
+     "ed": [
+      "La date est juste, mais le lieu est faux : le protocole a été signé à Dakar.",
+      null,
+      "La date est juste, mais le protocole n'a pas été signé à Accra.",
+      "Le lieu est juste, mais l'année est fausse : 1979, et non 1999."
+     ],
+     "src": {
+      "t": "CEDEAO – Protocole A/P.1/5/79 sur la libre circulation des personnes, le droit de résidence et d'établissement (Dakar, 29 mai 1979)",
+      "u": "https://sgg-mali.ml/conventions/cedeao-protocole-1979-libre-circulation-personnes.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-01",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Selon l'article 3 de la loi ivoirienne n° 2019-572 relative à la minorité, quelle est la finalité de l'autorité parentale ?",
+     "o": [
+      "L'intérêt du père",
+      "L'intérêt de l'enfant",
+      "L'intérêt de la famille élargie",
+      "L'ordre public"
+     ],
+     "a": 1,
+     "e": "L'article 3 définit l'autorité parentale comme un ensemble de droits et d'obligations « ayant pour finalité l'intérêt » de l'enfant mineur. Repère : droits + devoirs, pour l'enfant.",
+     "ed": [
+      "La loi confie l'autorité parentale aux deux parents, dans l'intérêt de l'enfant et non du père.",
+      null,
+      "La famille élargie n'est pas la bénéficiaire désignée par l'article 3.",
+      "L'ordre public n'est pas la finalité énoncée par l'article 3."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-02",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Sur quoi porte l'autorité parentale selon la loi n° 2019-572 ?",
+     "o": [
+      "Sur la personne et les biens de l'enfant mineur",
+      "Sur les seuls biens de l'enfant",
+      "Sur la seule personne de l'enfant",
+      "Sur l'enfant jusqu'à ses 21 ans"
+     ],
+     "a": 0,
+     "e": "L'article 3 vise les droits et obligations des parents « sur la personne et les biens de leur enfant mineur ». Oublier les biens est une erreur classique.",
+     "ed": [
+      null,
+      "La définition légale inclut aussi la personne de l'enfant.",
+      "La définition légale inclut aussi les biens de l'enfant.",
+      "La minorité prend fin à 18 ans accomplis selon l'article 1er de la loi de 2019."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-03",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Comment l'autorité parentale est-elle exercée pendant le mariage ?",
+     "o": [
+      "Par le père seul",
+      "Par la mère seule",
+      "Par le chef de famille désigné par le conseil de famille",
+      "En commun par les père et mère, sauf décision judiciaire contraire"
+     ],
+     "a": 3,
+     "e": "L'article 5 dispose que, durant le mariage, l'autorité parentale est exercée en commun par les père et mère, sauf décision judiciaire contraire.",
+     "ed": [
+      "La loi de 2019 ne réserve pas l'autorité parentale au père.",
+      "La loi de 2019 ne réserve pas l'autorité parentale à la mère.",
+      "Le conseil de famille intervient dans la tutelle, pas dans l'exercice de l'autorité parentale des parents mariés.",
+      null
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-04",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Qui exerce l'autorité parentale lorsque les parents ne sont pas mariés et que la filiation est établie à l'égard des deux ?",
+     "o": [
+      "La mère seule",
+      "Le père seul",
+      "Les deux parents",
+      "Le juge des tutelles"
+     ],
+     "a": 2,
+     "e": "L'article 9 prévoit que l'autorité parentale est exercée par le parent à l'égard duquel la filiation est établie, et par les deux parents si elle l'est à l'égard des deux.",
+     "ed": [
+      "La mère n'exerce seule l'autorité parentale que si la filiation n'est établie qu'à son égard.",
+      "Le père n'exerce seul l'autorité parentale que si la filiation n'est établie qu'à son égard.",
+      null,
+      "Le juge tranche les désaccords mais n'exerce pas l'autorité parentale."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-05",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Quelle autorité reçoit la déclaration conjointe de délégation volontaire de l'autorité parentale ?",
+     "o": [
+      "Le maire",
+      "Le procureur de la République",
+      "Le juge des tutelles",
+      "Le notaire"
+     ],
+     "a": 2,
+     "e": "Selon l'article 14, la délégation volontaire s'opère par déclaration conjointe des parties intéressées, reçue par le juge des tutelles, qui statue aussi en cas de désaccord des parents.",
+     "ed": [
+      "Le maire n'est pas compétent pour recevoir la délégation de l'autorité parentale.",
+      "Le procureur peut saisir le juge, mais ne reçoit pas la déclaration de délégation.",
+      null,
+      "La loi confie la réception de la déclaration au juge des tutelles, non au notaire."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-06",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Selon l'article 20 de la Convention relative aux droits de l'enfant, laquelle de ces formes de protection de remplacement est expressément citée ?",
+     "o": [
+      "La détention préventive",
+      "La kafalah de droit islamique",
+      "Le service militaire anticipé",
+      "L'émancipation automatique"
+     ],
+     "a": 1,
+     "e": "L'article 20 de la CDE cite le placement dans une famille, la kafalah de droit islamique, l'adoption et, si nécessaire, le placement dans un établissement approprié.",
+     "ed": [
+      "La détention n'est pas une protection de remplacement ; elle relève de la justice pénale.",
+      null,
+      "Rien de tel n'existe dans la CDE ; elle protège au contraire l'enfant contre l'enrôlement.",
+      "L'émancipation n'est pas une protection de remplacement prévue par l'article 20."
+     ],
+     "src": {
+      "t": "Convention relative aux droits de l'enfant (1989), texte publié par le ministère français des Affaires étrangères",
+      "u": "https://www.diplomatie.gouv.fr/IMG/pdf/conv_droit_enfant_cle063354.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-07",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Fatou et Ibrahim, mariés, sont en désaccord sur l'opération chirurgicale de leur fille. Qui tranche ?",
+     "o": [
+      "Le juge, saisi par l'époux le plus diligent, selon l'intérêt de l'enfant",
+      "Le médecin",
+      "Le père, en tant que chef de famille",
+      "Le conseil de famille"
+     ],
+     "a": 0,
+     "e": "L'article 5 prévoit qu'en cas de désaccord entre parents mariés, le juge statue en considérant l'intérêt de l'enfant ; il est saisi par l'époux le plus diligent.",
+     "ed": [
+      null,
+      "Le médecin informe et soigne, mais ne tranche pas le désaccord parental.",
+      "La loi de 2019 n'accorde au père aucune voix prépondérante : l'exercice est commun.",
+      "Le conseil de famille intervient en matière de tutelle, pas entre parents mariés."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-08",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Le père d'Éric, 12 ans, décède. Ses parents étaient mariés. Que devient l'exercice de l'autorité parentale ?",
+     "o": [
+      "Il passe à l'oncle paternel",
+      "Il revient au conseil de famille",
+      "Une tutelle s'ouvre immédiatement",
+      "Il est dévolu uniquement à la mère"
+     ],
+     "a": 3,
+     "e": "Selon l'article 12, si l'un des parents décède, l'exercice de l'autorité parentale est dévolu uniquement à l'autre. Aucune tutelle n'est nécessaire tant qu'un parent peut l'exercer.",
+     "ed": [
+      "L'oncle n'a aucun droit légal d'exercer l'autorité parentale à la place de la mère survivante.",
+      "Le conseil de famille n'exerce pas l'autorité parentale quand un parent survit.",
+      "La tutelle s'ouvre notamment quand les deux parents sont décédés, pas un seul (art. 53).",
+      null
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-09",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Après leur divorce, la garde des enfants de Rose et Paul est confiée à Rose. Quel droit Paul conserve-t-il ?",
+     "o": [
+      "Aucun droit",
+      "Le droit d'administrer seul leurs biens",
+      "Le droit de fixer seul la résidence des enfants",
+      "Le droit de visite et de surveillance"
+     ],
+     "a": 3,
+     "e": "L'article 6 prévoit que l'autorité parentale est exercée par le parent gardien, l'autre conservant les droits de visite et de surveillance et le droit de consentir à l'adoption ou à l'émancipation.",
+     "ed": [
+      "La loi réserve au parent non gardien des droits précis.",
+      "L'exercice de l'autorité parentale revient au parent gardien, pas au parent non gardien.",
+      "Le parent non gardien n'exerce pas seul les attributs confiés au gardien.",
+      null
+     ],
+     "src": {
+      "t": "Ministère de la Femme, de la Famille et de l'Enfant – Projet de loi relatif à la minorité (texte et exposé des motifs)",
+      "u": "https://famille.gouv.ci/Tmffe/Loi-relative-a-la-minorite-2019WM.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-10",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "La garde d'Aya est confiée par le juge à sa grand-mère. Qui exerce les autres attributs de l'autorité parentale ?",
+     "o": [
+      "La grand-mère",
+      "Le juge des tutelles",
+      "Les père et mère",
+      "L'État"
+     ],
+     "a": 2,
+     "e": "Selon l'article 7, lorsque la garde est confiée à un tiers, les autres attributs de l'autorité parentale continuent d'être exercés par les père et mère.",
+     "ed": [
+      "La grand-mère ne reçoit que la garde : les autres attributs restent aux parents.",
+      "Le juge confie la garde mais n'exerce pas les attributs de l'autorité parentale.",
+      null,
+      "L'État n'intervient que lorsque la tutelle reste vacante (art. 61)."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-11",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Une commerçante recueille un enfant de 6 ans égaré au marché d'Adjamé, sans contact avec ses parents. Dans quel délai doit-elle le déclarer au juge des tutelles ?",
+     "o": [
+      "24 heures",
+      "72 heures",
+      "8 jours",
+      "3 mois"
+     ],
+     "a": 1,
+     "e": "L'article 16 impose de déclarer le recueil dans les soixante-douze heures au juge des tutelles, sous peine d'un à trois mois d'emprisonnement et d'une amende de 100 000 à 500 000 francs.",
+     "ed": [
+      "La loi prévoit soixante-douze heures, non vingt-quatre.",
+      null,
+      "Huit jours dépassent le délai légal de soixante-douze heures.",
+      "Trois mois est le délai après lequel la personne peut demander l'exercice de l'autorité parentale (art. 17)."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-12",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Une famille a déclaré le recueil d'un enfant ; les parents ne l'ont pas réclamé. Après combien de temps peut-elle demander que l'exercice de l'autorité parentale lui soit confié ?",
+     "o": [
+      "Trois mois",
+      "Un mois",
+      "72 heures",
+      "Un an"
+     ],
+     "a": 0,
+     "e": "L'article 17 permet à la personne qui a recueilli l'enfant de demander l'exercice de tout ou partie de l'autorité parentale si les parents ou le tuteur ne l'ont pas réclamé dans les trois mois suivant la déclaration.",
+     "ed": [
+      null,
+      "La loi fixe trois mois, non un mois.",
+      "72 heures est le délai de déclaration, pas celui de la demande d'autorité parentale.",
+      "Un an est le délai avant une nouvelle demande de restitution (art. 19) ou de restitution après retrait (art. 25)."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-13",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Depuis trois ans, Siaka ne s'occupe plus de son fils et ne donne aucune nouvelle, sans raison. Il n'a jamais été condamné. Quelle mesure peut viser Siaka ?",
+     "o": [
+      "Le retrait de l'article 22 pour désintérêt de plus d'un an",
+      "La déchéance de plein droit de l'article 21",
+      "La délégation volontaire de l'article 13",
+      "Aucune mesure n'est possible sans condamnation"
+     ],
+     "a": 0,
+     "e": "L'article 22 permet, en dehors de toute condamnation pénale, de retirer tout ou partie de l'autorité parentale, notamment en cas de désintérêt de plus d'un an sans justes motifs.",
+     "ed": [
+      null,
+      "La déchéance de plein droit suppose une condamnation pénale, absente ici.",
+      "La délégation est un acte volontaire des parents, pas une sanction.",
+      "L'article 22 prévoit justement des mesures en dehors de toute condamnation pénale."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-14",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Un parent veut confier temporairement son enfant à un ami. Lequel de ces droits ne peut en aucun cas être délégué ?",
+     "o": [
+      "Le droit de garde",
+      "Le droit de surveillance",
+      "Le droit d'éducation",
+      "Le droit de consentir à l'adoption"
+     ],
+     "a": 3,
+     "e": "L'article 18 de la loi n° 2019-572 dispose que le droit de consentir à l'adoption du mineur ne peut être délégué ; la garde, l'éducation et la surveillance peuvent l'être (art. 13).",
+     "ed": [
+      "La garde peut faire l'objet d'une délégation volontaire selon l'article 13.",
+      "La surveillance peut faire l'objet d'une délégation volontaire selon l'article 13.",
+      "L'éducation peut faire l'objet d'une délégation volontaire selon l'article 13.",
+      null
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-15",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Le juge doit retirer un enfant de son milieu habituel. Selon l'article 29, à qui ne peut-il PAS confier les droits de l'autorité parentale ?",
+     "o": [
+      "Au parent qui n'a pas la garde",
+      "À un autre membre de la famille",
+      "À une entreprise privée employeuse de l'enfant",
+      "À un tiers digne de confiance"
+     ],
+     "a": 2,
+     "e": "L'article 29 vise le parent qui n'a pas l'exercice du droit de garde, un autre membre de la famille ou un tiers digne de confiance, et un établissement public d'assistance sociale ou d'éducation.",
+     "ed": [
+      "Le parent non gardien est le premier destinataire cité par l'article 29.",
+      "Un autre membre de la famille est expressément cité par l'article 29.",
+      null,
+      "Le tiers digne de confiance est expressément cité par l'article 29."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-16",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Lequel de ces cas entraîne l'ouverture de la tutelle selon l'article 53 de la loi n° 2019-572 ?",
+     "o": [
+      "Le divorce des parents",
+      "La filiation de l'enfant non établie à l'égard de ses parents",
+      "Le départ de l'enfant en internat",
+      "Le remariage de la mère"
+     ],
+     "a": 1,
+     "e": "L'article 53 ouvre la tutelle notamment lorsque les deux parents sont décédés et lorsque la filiation de l'enfant n'est pas établie à l'égard de ses parents.",
+     "ed": [
+      "Après un divorce, l'autorité parentale est exercée par le parent gardien (art. 6) : pas de tutelle.",
+      null,
+      "L'internat ne prive pas les parents de leur autorité parentale.",
+      "Le remariage ne fait pas perdre l'autorité parentale à la mère."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-17",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Combien de membres compte le conseil de famille, non compris le juge des tutelles et le tuteur ?",
+     "o": [
+      "Deux à trois",
+      "Quatre à six",
+      "Sept à neuf",
+      "Dix au moins"
+     ],
+     "a": 1,
+     "e": "L'article 69 dispose que le conseil de famille est composé de quatre à six membres, non compris le juge des tutelles et le tuteur. C'est lui qui désigne le tuteur à défaut de choix des parents.",
+     "ed": [
+      "Ce nombre est inférieur au minimum légal de quatre membres.",
+      null,
+      "Ce nombre dépasse le maximum légal de six membres.",
+      "La loi fixe un maximum de six membres."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-18",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Délégation, déchéance et retrait de l'autorité parentale : laquelle de ces affirmations est FAUSSE ?",
+     "o": [
+      "Le parent qui délègue ses droits en garde l'exercice intégral",
+      "Le parent déchu reste tenu de l'entretien de l'enfant",
+      "La déchéance de l'article 21 vaut à l'égard de tous les enfants du parent",
+      "Un parent frappé d'un retrait peut demander la restitution après un an"
+     ],
+     "a": 0,
+     "e": "L'article 11 précise que celui qui consent une délégation de ses droits est provisoirement privé de leur exercice. Les trois autres affirmations reprennent exactement les articles 21 et 25.",
+     "ed": [
+      null,
+      "C'est exact : l'obligation d'entretien reste à la charge du parent déchu.",
+      "C'est exact : l'article 21 vise tous les enfants du parent condamné.",
+      "C'est exact : l'article 25 interdit d'agir avant l'expiration d'un an."
+     ],
+     "src": {
+      "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+      "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-19",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Selon l'article 21 de la Convention relative aux droits de l'enfant, quand l'adoption à l'étranger peut-elle être envisagée ?",
+     "o": [
+      "En priorité, avant toute solution nationale",
+      "Jamais : la CDE l'interdit",
+      "Seulement si les parents biologiques sont riches",
+      "Lorsque l'enfant ne peut être placé dans une famille nourricière ou adoptive dans son pays d'origine"
+     ],
+     "a": 3,
+     "e": "L'article 21 fait de l'intérêt supérieur de l'enfant la considération primordiale et ne prévoit l'adoption à l'étranger que comme un autre moyen, si l'enfant ne peut être placé dans une famille dans son pays d'origine.",
+     "ed": [
+      "La CDE fait de l'adoption internationale une solution subsidiaire, pas prioritaire.",
+      "La CDE encadre l'adoption internationale sans l'interdire.",
+      "La CDE ne pose aucune condition de fortune des parents biologiques.",
+      null
+     ],
+     "src": {
+      "t": "Convention relative aux droits de l'enfant (1989), texte publié par le ministère français des Affaires étrangères",
+      "u": "https://www.diplomatie.gouv.fr/IMG/pdf/conv_droit_enfant_cle063354.pdf"
+     }
+    },
+    {
+     "id": "n20261224-de06-20",
+     "m": "denf",
+     "tag": "niv-de06",
+     "q": "Un enfant est placé en établissement par décision de l'autorité compétente. Selon la CDE, quel droit lui est expressément reconnu ?",
+     "o": [
+      "Le droit de choisir son juge",
+      "Le droit de quitter l'établissement à tout moment",
+      "Le droit à un examen périodique de son placement",
+      "Le droit à une pension de l'État"
+     ],
+     "a": 2,
+     "e": "L'article 25 de la CDE reconnaît à l'enfant placé le droit à un examen périodique du traitement et de toute autre circonstance relative à son placement.",
+     "ed": [
+      "La CDE ne reconnaît pas à l'enfant le droit de choisir son juge.",
+      "La CDE ne prévoit pas un droit de sortie à tout moment.",
+      null,
+      "L'article 25 ne prévoit aucune pension : il garantit un examen périodique."
+     ],
+     "src": {
+      "t": "Convention relative aux droits de l'enfant (1989), texte publié par le ministère français des Affaires étrangères",
+      "u": "https://www.diplomatie.gouv.fr/IMG/pdf/conv_droit_enfant_cle063354.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cg-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon le rapport World Urbanization Prospects 2025 des Nations unies, quelle est la ville la plus peuplée du monde ?",
+     "o": [
+      "Tokyo",
+      "Le Caire",
+      "Jakarta",
+      "Lagos"
+     ],
+     "a": 2,
+     "e": "L'ONU indique que Jakarta (Indonésie) est actuellement la ville la plus peuplée du monde, avec près de 42 millions d'habitants, devant Dacca et Tokyo.",
+     "ed": [
+      "Tokyo arrive derrière Jakarta et Dacca dans le classement de l'ONU de 2025.",
+      "Le Caire est la seule ville hors d'Asie du top 10, mais n'en est pas la première.",
+      null,
+      "Lagos ne figure pas en tête du classement de l'ONU de 2025."
+     ],
+     "src": {
+      "t": "ONU DESA – World Urbanization Prospects 2025 : Key Messages",
+      "u": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cg-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "D'après l'ONU (novembre 2025), quelle est la seule ville située hors d'Asie parmi les dix villes les plus peuplées du monde ?",
+     "o": [
+      "Kinshasa",
+      "Le Caire",
+      "São Paulo",
+      "Mexico"
+     ],
+     "a": 1,
+     "e": "ONU Info rapporte que Le Caire, capitale de l'Égypte, est la seule ville hors d'Asie à figurer parmi les dix premières selon World Urbanization Prospects 2025.",
+     "ed": [
+      "Kinshasa ne figure pas dans le top 10 cité par l'ONU.",
+      null,
+      "São Paulo ne figure pas dans le top 10 cité par l'ONU.",
+      "Mexico ne figure pas dans le top 10 cité par l'ONU."
+     ],
+     "src": {
+      "t": "ONU Info – Cities now home to nearly half of humanity (18 novembre 2025)",
+      "u": "https://news.un.org/en/story/2025/11/1166395"
+     }
+    },
+    {
+     "id": "n20261224-cg-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon les Nations unies, quelle était l'espérance de vie moyenne à la naissance dans le monde en 2024 ?",
+     "o": [
+      "73,3 ans",
+      "70,9 ans",
+      "63,1 ans",
+      "80,2 ans"
+     ],
+     "a": 0,
+     "e": "World Population Prospects 2024 indique une espérance de vie mondiale de 73,3 ans en 2024, en hausse par rapport aux 70,9 ans enregistrés pendant la pandémie de Covid-19.",
+     "ed": [
+      null,
+      "70,9 ans était le niveau atteint pendant la pandémie, avant le rebond.",
+      "Ce niveau est très inférieur à la moyenne mondiale publiée par l'ONU pour 2024.",
+      "Ce niveau dépasse nettement la moyenne mondiale de 2024."
+     ],
+     "src": {
+      "t": "ONU – Communiqué de presse World Population Prospects 2024 (11 juillet 2024)",
+      "u": "https://ined.fr/fichier/s_rubrique/34904/wpp.2024_press.release_pd_final_08_07_24.fr.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cg-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon l'ONU (2024), lequel de ces pays européens figure parmi ceux qui ont une fécondité « ultra-basse », inférieure à 1,4 enfant par femme ?",
+     "o": [
+      "L'Islande",
+      "La France",
+      "L'Irlande",
+      "L'Italie"
+     ],
+     "a": 3,
+     "e": "Le communiqué de l'ONU sur World Population Prospects 2024 cite la Chine, l'Italie, la République de Corée et l'Espagne parmi les pays à fécondité ultra-basse (moins de 1,4 naissance par femme).",
+     "ed": [
+      "L'Islande n'est pas citée par l'ONU parmi les exemples de fécondité ultra-basse.",
+      "La France n'est pas citée par l'ONU parmi les exemples de fécondité ultra-basse.",
+      "L'Irlande n'est pas citée par l'ONU parmi les exemples de fécondité ultra-basse.",
+      null
+     ],
+     "src": {
+      "t": "ONU – Communiqué de presse World Population Prospects 2024 (11 juillet 2024)",
+      "u": "https://ined.fr/fichier/s_rubrique/34904/wpp.2024_press.release_pd_final_08_07_24.fr.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cg-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon l'ONU (2024), lequel de ces pays devrait voir sa population continuer à augmenter jusqu'en 2054 ?",
+     "o": [
+      "Le Japon",
+      "L'Allemagne",
+      "La Russie",
+      "Les États-Unis"
+     ],
+     "a": 3,
+     "e": "L'ONU range les États-Unis, avec l'Inde, l'Indonésie, le Nigeria et le Pakistan, parmi les 126 pays dont la population devrait augmenter jusqu'en 2054.",
+     "ed": [
+      "Le Japon a déjà dépassé son maximum de population selon l'ONU.",
+      "L'Allemagne a déjà dépassé son maximum de population selon l'ONU.",
+      "La Russie a déjà dépassé son maximum de population selon l'ONU.",
+      null
+     ],
+     "src": {
+      "t": "ONU – Communiqué de presse World Population Prospects 2024 (11 juillet 2024)",
+      "u": "https://ined.fr/fichier/s_rubrique/34904/wpp.2024_press.release_pd_final_08_07_24.fr.pdf"
+     }
+    },
+    {
+     "id": "n20261224-cg-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quelle organisation publie le « Rapport sur l'état de la migration dans le monde », dont l'édition 2024 compte environ 281 millions de migrants internationaux ?",
+     "o": [
+      "Le Haut-Commissariat des Nations unies pour les réfugiés (HCR)",
+      "L'Organisation internationale du travail (OIT)",
+      "L'Organisation internationale pour les migrations (OIM)",
+      "Le Fonds des Nations unies pour la population (UNFPA)"
+     ],
+     "a": 2,
+     "e": "Le World Migration Report 2024 est publié par l'Organisation internationale pour les migrations (OIM), comme le rapporte ONU Info le 7 mai 2024.",
+     "ed": [
+      "Le HCR publie des statistiques sur les réfugiés, mais ce rapport est celui de l'OIM.",
+      "L'OIT traite du travail ; ce rapport sur la migration est celui de l'OIM.",
+      null,
+      "L'UNFPA travaille sur la population ; ce rapport est publié par l'OIM."
+     ],
+     "src": {
+      "t": "ONU Info – Rapport 2024 de l'OIM sur l'état de la migration dans le monde (7 mai 2024)",
+      "u": "https://news.un.org/en/story/2024/05/1149426"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261224cm08",
+     "niv": "cm08",
+     "m": "cmc",
+     "titre": "Population, urbanisation et migrations : la transition démographique, la ville et la mobilité",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez expliquer pourquoi la population mondiale va encore croître jusqu'aux années 2080, ce qu'est le dividende démographique et à quelles conditions l'Afrique peut en profiter.",
+      "= Vous saurez aussi lire les nouveaux chiffres de l'urbanisation de l'ONU, situer les migrations internationales et la libre circulation dans la CEDEAO, puis construire un débat nuancé pour la dissertation.",
+      "## Ce que demande l'épreuve",
+      "L'épreuve de connaissance du monde contemporain est une dissertation. Sur la population, le jury attend un raisonnement, pas un catalogue de chiffres. Les sujets prennent la forme d'une assertion à discuter (« La croissance démographique est une bombe pour l'Afrique »), d'une question (« Les migrations appauvrissent-elles les pays de départ ? ») ou d'un thème (« La ville africaine au XXIe siècle »).",
+      "! Piège habituel : opposer « trop d'habitants » et « pas assez de développement » sans définir les mots. Une population nombreuse n'est ni une chance ni un fardeau en soi : tout dépend de sa structure par âge, de l'emploi et des politiques publiques.",
+      "## La méthode, pas à pas",
+      "- 1. Définissez les termes avec le vocabulaire des démographes : transition démographique, fécondité, dividende démographique, taux d'urbanisation, migrant international.",
+      "- 2. Changez d'échelle : le monde (Nations unies), l'Afrique, la Côte d'Ivoire (RGPH 2021), puis une ville ou une région.",
+      "- 3. Un chiffre ne vaut que s'il prouve une idée : citez l'année et l'organisme (« ONU, 2024 »).",
+      "- 4. Problématisez par une tension : nombre contre qualification, attraction des villes contre capacité d'accueil, départ des migrants contre envoi de fonds.",
+      "- 5. Concluez par les conditions : éducation, emploi, santé, aménagement du territoire.",
+      "~ Exemple résolu de problématique. Sujet : « La jeunesse de la population africaine est-elle un atout ? ». Étape 1 : définir l'atout comme une ressource qui produit de la richesse. Étape 2 : fait — en Côte d'Ivoire, 75,6 % des habitants ont moins de 35 ans (RGPH 2021). Étape 3 : problématique — à quelles conditions une population jeune devient-elle une force productive plutôt qu'une charge sociale ?"
+     ],
+     "fond": [
+      "> Méthode du jour, apprendre en enseignant : à la fin de chaque notion, fermez la leçon et expliquez-la à voix haute, en trois minutes, à un proche ou à une caméra de téléphone, sans vos notes. Dans les expériences de Fiorella et Mayer (2013, 2014), les étudiants qui avaient réellement enseigné la leçon en vidéo réussissaient le mieux le test passé une semaine plus tard ; se préparer à enseigner ne suffisait pas à long terme. Fiorella (2023) précise que l'effet est le plus fort quand on explique de mémoire, sans notes, et qu'il convient surtout aux notions à comprendre plutôt qu'aux listes de mots.",
+      "## Notion 1 : la transition démographique et les projections mondiales",
+      "Définition. La transition démographique est le passage de taux de fécondité et de mortalité élevés à des taux de fécondité et de mortalité faibles (UNFPA). La mortalité baisse d'abord ; la natalité baisse ensuite, avec retard. Entre les deux, la population augmente fortement.",
+      "Pourquoi la population continue-t-elle de croître quand la fécondité baisse ? Parce que les générations nombreuses nées hier deviennent parents aujourd'hui : c'est l'inertie démographique. Selon l'ONU (2024), la structure jeune des populations expliquera 79 % de la hausse de la population mondiale jusqu'en 2054.",
+      "Les chiffres clés de l'ONU (World Population Prospects 2024) : la population mondiale passe de 8,2 milliards en 2024 à environ 10,3 milliards au milieu des années 2080, puis revient à environ 10,2 milliards à la fin du siècle. La fécondité mondiale est de 2,3 naissances par femme, contre 3,3 en 1990.",
+      "Trois groupes de pays : 63 pays et territoires ont déjà dépassé leur maximum de population (dont la Chine, l'Allemagne et la Russie) ; 48 l'atteindront entre 2025 et 2054 (dont le Brésil et le Viet Nam) ; 126 continueront de croître jusqu'en 2054 (dont l'Inde, l'Indonésie, le Nigeria et le Pakistan). Dans neuf de ces derniers, dont l'Angola, la République démocratique du Congo, le Niger et la Somalie, la population doublera entre 2024 et 2054.",
+      "> Pour retenir : « 8,2 – 10,3 – 10,2 » (2024, milieu des années 2080, fin du siècle) et « 63 ont culminé, 48 culmineront, 126 grandissent ».",
+      "~ Exemple résolu chiffré : quel rythme annuel suppose un doublement en 30 ans ? Étape 1, la règle de 70 : une grandeur qui croît de r % par an double en environ 70 ÷ r années. Étape 2 : r ≈ 70 ÷ 30 ≈ 2,3 % par an. Étape 3, vérification : 1,023 puissance 30 ≈ 1,98, soit presque le double.",
+      "? Classez dans le bon groupe de l'ONU (2024) : le Japon, le Nigeria, la Somalie. || Le Japon a déjà passé son maximum de population : la fécondité y est basse depuis longtemps. Le Nigeria fait partie des 126 pays qui grandiront jusqu'en 2054. La Somalie appartient aux neuf pays dont la population doublera entre 2024 et 2054 : croissance très rapide.",
+      "! Piège : « la population mondiale va culminer » ne veut pas dire qu'elle cesse de croître partout dès maintenant. Le maximum mondial est attendu au milieu des années 2080, alors que de nombreux pays africains grandiront encore après 2054.",
+      "## Notion 2 : le dividende démographique, une chance sous conditions",
+      "Définition (UNFPA). Le dividende démographique est la croissance économique potentielle liée à l'évolution de la pyramide des âges, principalement lorsque la part des 15-64 ans dépasse celle des personnes qui ne sont pas ou plus en âge de travailler (14 ans et moins, 65 ans et plus).",
+      "Pourquoi « potentielle » ? Parce que des bras disponibles ne produisent de la richesse que s'ils trouvent un travail productif. L'UNFPA cite comme conditions l'accès à une éducation de qualité et à l'emploi, l'investissement dans la santé des jeunes, notamment la santé sexuelle et reproductive.",
+      "~ Exemple résolu : lire le rapport de dépendance ivoirien. Le RGPH 2021 donne 69,2 %, contre 83 % en 1998. Étape 1, sens : il y a 69,2 personnes d'âge inactif pour 100 personnes d'âge actif. Étape 2, écart : 83 − 69,2 = 13,8 points. Étape 3, conclusion : chaque actif porte une charge plus légère qu'en 1998, ce qui ouvre la fenêtre du dividende, sans le garantir.",
+      "? Un candidat écrit : « Avec 75,6 % de moins de 35 ans, la Côte d'Ivoire a déjà empoché son dividende démographique. » Corrigez. || La jeunesse n'est que la condition de départ. Selon la définition de l'UNFPA, le dividende est une croissance potentielle : il faut que les jeunes soient formés, en bonne santé et employés. Sans emplois, la même jeunesse se traduit par du chômage et des tensions.",
+      "> Pour retenir : « Dividende = jeunesse + baisse de la fécondité + emplois. Sans emplois, pas de dividende. »",
+      "## Notion 3 : l'urbanisation, une nouvelle mesure de l'ONU",
+      "Règle. Depuis World Urbanization Prospects 2025, l'ONU applique à tous les pays une même méthode, le « degré d'urbanisation », qui distingue les villes, les villes moyennes et bourgs (en anglais « towns ») et les zones rurales. En 2025, les villes abritent 45 % des 8,2 milliards d'humains (20 % en 1950), les bourgs 36 % et les zones rurales 19 %.",
+      "Pourquoi une nouvelle méthode ? Chaque pays avait sa propre définition de la ville, ce qui rendait les comparaisons fausses. En additionnant les définitions nationales, on obtient 58 % d'urbains en 2025 ; avec la méthode commune, villes et bourgs réunissent 81 % de la population. L'écart vient surtout de l'Asie centrale et du Sud et de l'Afrique subsaharienne.",
+      "Faits marquants : les mégapoles (10 millions d'habitants ou plus) sont passées de 8 en 1975 à 33 en 2025, dont 19 en Asie, et devraient être 37 en 2050. Sept pays, dont le Nigeria, la RD Congo, l'Égypte et l'Éthiopie, apporteront plus de 500 millions des 986 millions de citadins supplémentaires d'ici 2050. L'Afrique subsaharienne est la seule région où la population rurale a fortement augmenté ces dernières décennies.",
+      "En Côte d'Ivoire, le taux d'urbanisation passe de 32 % en 1975 à 50,3 % en 2014 et 52,5 % en 2021 ; Abidjan regroupe 21,5 % de la population nationale et environ 36 % de la population urbaine. Les géographes parlent de macrocéphalie : une capitale économique qui écrase le reste du réseau urbain.",
+      "> Pour retenir : « 45 – 36 – 19 » : villes, bourgs, campagnes en 2025 ; « 8, 33, 37 » : mégapoles en 1975, 2025, 2050.",
+      "~ Exemple résolu chiffré : quelle part de la hausse urbaine mondiale viendra des sept pays ? Étape 1 : 500 ÷ 986 ≈ 0,507. Étape 2 : environ 51 %, soit plus de la moitié. Étape 3, interprétation : la croissance des villes se joue en Asie du Sud et en Afrique, pas en Europe.",
+      "? Un journal titre : « L'ONU se contredit : 58 % ou 81 % d'urbains ? ». Expliquez. || Il n'y a pas de contradiction : les deux chiffres ne mesurent pas la même chose. 58 % additionne des définitions nationales différentes ; 81 % applique une méthode commune qui compte ensemble villes (45 %) et bourgs (36 %). En copie, précisez toujours la méthode avant de comparer.",
+      "## Notion 4 : migrations internationales et libre circulation ouest-africaine",
+      "Faits (OIM, rapport 2024) : environ 281 millions de personnes sont des migrants internationaux, soit à peu près 3,6 % de la population mondiale ; 117 millions de personnes sont déplacées, un niveau record. Les transferts de fonds des migrants sont passés de 128 milliards de dollars en 2000 à 831 milliards en 2022 ; 647 milliards vont aux pays à revenu faible et intermédiaire, où ils dépassent désormais les investissements directs étrangers.",
+      "En Afrique de l'Ouest, le Protocole A/P.1/5/79 de la CEDEAO, signé à Dakar le 29 mai 1979, organise la libre circulation en trois étapes : droit d'entrée et abolition du visa, droit de résidence, droit d'établissement, sur quinze ans au plus après son entrée en vigueur définitive. Son article 3 permet d'entrer sans visa par un point d'entrée officiel, avec un document de voyage et des certificats internationaux de vaccination valides, pour un séjour de 90 jours au plus.",
+      "En Côte d'Ivoire, les non-Ivoiriens représentent 22 % de la population en 2021 (6 435 835 personnes), contre 33 % en 1975, 28 % en 1988 et 26 % en 1998 (RGPH 2021).",
+      "> Pour retenir : « 281 – 3,6 – 117 » (migrants, pourcentage, déplacés) ; « Dakar 1979 : entrer, résider, s'établir ; 90 jours sans visa ».",
+      "~ Exemple résolu : lire correctement une hausse. La presse de l'ONU parle d'une hausse de « plus de 650 % » des transferts de 2000 à 2022. Étape 1 : 831 ÷ 128 ≈ 6,49 ; les transferts ont été multipliés par environ 6,5. Étape 2 : hausse = (831 − 128) ÷ 128 ≈ 5,49, soit environ +549 %. Étape 3 : en copie, écrivez « multipliés par 6,5 », formule exacte et plus parlante.",
+      "? Une commerçante malienne arrive à Abidjan par un poste frontière officiel, avec un passeport et un carnet de vaccination valides. Lui faut-il un visa ? Combien de temps peut-elle rester ? || D'après l'article 3 du Protocole de 1979, elle entre sans visa et peut séjourner jusqu'à 90 jours. Au-delà, elle doit obtenir une autorisation des autorités compétentes. Attention : le protocole permet aussi aux États de refuser les immigrants inadmissibles selon leurs lois (article 4).",
+      "! Piège : « migrant » ne veut pas dire « réfugié ». Les 281 millions de migrants internationaux comprennent les travailleurs, les étudiants et les familles ; les personnes déplacées (117 millions) ont fui des conflits ou des catastrophes.",
+      "## Notion 5 : le débat pour la dissertation",
+      "Arguments pour la population comme chance : une main-d'œuvre abondante, un marché intérieur qui s'élargit, des villes qui concentrent les talents, des transferts de fonds qui dépassent les investissements étrangers. Arguments contre : la pression sur l'emploi, l'école, le logement et la santé, la macrocéphalie, le départ des diplômés.",
+      "Synthèse réutilisable : le nombre n'est pas le problème, c'est l'adéquation entre la population et les capacités d'accueil (emplois, services, infrastructures) qui décide. C'est la logique même du dividende démographique.",
+      "? Proposez un plan en deux parties pour : « Les migrations sont-elles une chance pour l'Afrique ? ». || I. Une chance réelle : transferts de fonds massifs (831 milliards de dollars dans le monde en 2022), circulation des savoir-faire, intégration régionale permise par le Protocole CEDEAO de 1979. II. Mais une chance conditionnelle : départ des diplômés, dépendance aux transferts, drames des déplacés (117 millions). Conclusion : faire des migrations un choix organisé et non une fuite.",
+      "> Déjà tombé : aucun ancien sujet officiel de monde contemporain n'est encore enregistré dans l'application ; l'esprit des sujets ENA relevé de 2019 à 2026 place la jeunesse et l'emploi parmi les thèmes récurrents des écrits."
+     ],
+     "retenir": [
+      "Transition démographique : passage d'une fécondité et d'une mortalité élevées à une fécondité et une mortalité faibles ; la mortalité baisse la première.",
+      "ONU 2024 : 8,2 milliards d'humains en 2024, environ 10,3 milliards au milieu des années 2080, puis 10,2 milliards en 2100.",
+      "Fécondité mondiale : 2,3 naissances par femme en 2024, contre 3,3 en 1990 (ONU).",
+      "Dividende démographique (UNFPA) : croissance potentielle quand les 15-64 ans pèsent plus que les moins de 15 ans et les 65 ans et plus.",
+      "ONU 2025 : villes 45 %, bourgs 36 %, zones rurales 19 % de la population mondiale ; 33 mégapoles, dont 19 en Asie.",
+      "OIM 2024 : environ 281 millions de migrants internationaux (3,6 % de l'humanité) et 117 millions de personnes déplacées.",
+      "Protocole CEDEAO de Dakar (29 mai 1979) : entrée sans visa, résidence, établissement ; séjour sans visa de 90 jours au plus.",
+      "RGPH 2021 : 52,5 % d'urbains et 22 % de non-Ivoiriens en Côte d'Ivoire ; Abidjan regroupe 21,5 % de la population."
+     ],
+     "exo": {
+      "tag": "niv-cm08",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "ONU DESA – World Population Prospects 2024 : Key Messages",
+       "u": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf"
+      },
+      {
+       "t": "ONU – Communiqué de presse World Population Prospects 2024 (11 juillet 2024)",
+       "u": "https://ined.fr/fichier/s_rubrique/34904/wpp.2024_press.release_pd_final_08_07_24.fr.pdf"
+      },
+      {
+       "t": "UNFPA – Le dividende démographique",
+       "u": "https://www.unfpa.org/fr/le-dividende-d%C3%A9mographique"
+      },
+      {
+       "t": "ONU DESA – World Urbanization Prospects 2025 : Key Messages",
+       "u": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
+      },
+      {
+       "t": "ONU Info – Cities now home to nearly half of humanity (18 novembre 2025)",
+       "u": "https://news.un.org/en/story/2025/11/1166395"
+      },
+      {
+       "t": "ONU Info – Rapport 2024 de l'OIM sur l'état de la migration dans le monde (7 mai 2024)",
+       "u": "https://news.un.org/en/story/2024/05/1149426"
+      },
+      {
+       "t": "CEDEAO – Protocole A/P.1/5/79 sur la libre circulation des personnes, le droit de résidence et d'établissement (Dakar, 29 mai 1979)",
+       "u": "https://sgg-mali.ml/conventions/cedeao-protocole-1979-libre-circulation-personnes.pdf"
+      },
+      {
+       "t": "Abidjan.net – Résultats globaux définitifs du RGPH 2021",
+       "u": "https://news.abidjan.net/articles/710138/resultats-globaux-definitifs-du-rgph-2021-la-population-vivant-habituellement-sur-le-territoire-ivoirien-se-chiffre-a-29-389-150-habitants"
+      },
+      {
+       "t": "Fraternité Matin – La Côte d'Ivoire est devenue majoritairement urbaine",
+       "u": "https://www.fratmat.info/article/230578/economie/plan-national-de-developpement/developpement-et-population-la-cote-divoire-est-devenue-majoritairement-urbaine"
+      },
+      {
+       "t": "L. Fiorella, « Learning by Teaching », in In Their Own Words (APA Division 2, 2023)",
+       "u": "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-learning-by-teaching-fiorella.pdf"
+      },
+      {
+       "t": "L. Fiorella (UC Santa Barbara, 2013), The Cognitive Benefits of Learning by Teaching and Teaching Expectancy – résumé",
+       "u": "https://alexandria.ucsb.edu/lib/ark:/48907/f3ms3qvb"
+      }
+     ]
+    },
+    {
+     "id": "L20261224de06",
+     "niv": "de06",
+     "m": "denf",
+     "titre": "L'enfant dans la famille : autorité parentale, garde, délégation, placement et tutelle",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir l'autorité parentale, dire qui l'exerce selon la situation des parents (mariés, séparés, non mariés, décédés) et ce que devient la garde de l'enfant.",
+      "= Vous saurez aussi distinguer délégation, retrait et déchéance, décrire les mesures de placement et l'ouverture de la tutelle, en citant la loi n° 2019-572 du 26 juin 2019 relative à la minorité et la Convention relative aux droits de l'enfant (CDE).",
+      "## Ce que demande l'épreuve",
+      "L'épreuve de droits de l'enfant combine des questions de cours et des cas pratiques : un père décède, un couple divorce, une tante recueille un enfant, un parent maltraite son fils. Le correcteur attend la bonne règle, l'article exact et une solution motivée par l'intérêt de l'enfant.",
+      "! Piège habituel : confondre la garde, qui n'est qu'un attribut, avec l'autorité parentale tout entière. Le parent qui n'a pas la garde conserve des droits.",
+      "## La méthode du cas pratique, pas à pas",
+      "- 1. Qualifiez la situation familiale : parents mariés, divorcés ou séparés, non mariés, l'un décédé ou hors d'état de manifester sa volonté.",
+      "- 2. Cherchez qui exerce l'autorité parentale et qui a la garde (articles 5 à 12 de la loi de 2019).",
+      "- 3. Repérez la mesure demandée : délégation, retrait ou déchéance, placement, tutelle.",
+      "- 4. Nommez le juge compétent : le juge des tutelles, sauf exception.",
+      "- 5. Concluez par l'intérêt de l'enfant, finalité de l'autorité parentale (article 3) et considération primordiale de la CDE.",
+      "~ Exemple résolu de qualification. Énoncé : « Awa et Koffi, mariés, ne s'entendent pas sur l'école de leur fils. » Étape 1 : parents mariés. Étape 2 : article 5, l'autorité parentale est exercée en commun. Étape 3 : en cas de désaccord, le juge, saisi par l'époux le plus diligent, statue en considérant l'intérêt de l'enfant. Conclusion : aucun des deux ne peut imposer seul son choix ; le juge tranche."
+     ],
+     "fond": [
+      "> Méthode du jour, apprendre en enseignant : à la fin de chaque notion, fermez la leçon et expliquez à voix haute, sans notes, à un proche ou devant la caméra de votre téléphone, qui exerce l'autorité parentale dans chaque situation. Fiorella et Mayer (2013, 2014) ont observé que les étudiants qui avaient réellement enseigné réussissaient mieux un test passé une semaine plus tard ; Fiorella (2023) recommande d'expliquer de mémoire, sans notes.",
+      "## Notion 1 : l'autorité parentale, un pouvoir au service de l'enfant",
+      "Définition (article 3 de la loi n° 2019-572). L'autorité parentale est « l'ensemble des droits et obligations reconnus aux père et mère sur la personne et les biens de leur enfant mineur », et elle a « pour finalité l'intérêt de celui-ci ». L'article 4 en énumère les attributs, parmi lesquels le droit de consentir à son adoption ou à son émancipation.",
+      "Pourquoi « droits et obligations » ? Parce que l'autorité parentale n'est pas une propriété sur l'enfant : c'est une fonction exercée pour lui, jusqu'à ses 18 ans. La CDE va dans le même sens : selon son article 18, les deux parents ont une responsabilité commune pour élever l'enfant et assurer son développement ; son article 5 leur reconnaît le droit de donner à l'enfant l'orientation et les conseils appropriés.",
+      "> Pour retenir : « Autorité parentale = droits + devoirs, pour l'intérêt de l'enfant (art. 3). »",
+      "! Piège : l'autorité parentale porte sur la personne et sur les biens de l'enfant. Oublier les biens fait perdre des points dans une définition.",
+      "## Notion 2 : qui exerce l'autorité parentale ?",
+      "Parents mariés (article 5) : elle « est exercée en commun par les père et mère, sauf décision judiciaire contraire ». En cas de désaccord, le juge statue en considérant l'intérêt de l'enfant ; il est saisi par l'époux le plus diligent.",
+      "Parents non mariés (article 9) : elle est exercée par celui des père et mère à l'égard duquel la filiation est établie ; si elle l'est à l'égard des deux, les deux parents l'exercent.",
+      "Décès ou incapacité (articles 11 et 12) : perd l'exercice de l'autorité parentale celui qui est hors d'état de manifester sa volonté ; si l'un des parents décède ou se trouve dans cette situation, l'exercice est dévolu uniquement à l'autre.",
+      "~ Exemple résolu. Énoncé : « Mariam a eu une fille avec Yao, qui ne l'a jamais reconnue. » Étape 1 : parents non mariés. Étape 2 : la filiation n'est établie qu'à l'égard de la mère. Étape 3 : article 9, Mariam exerce seule l'autorité parentale. Si Yao reconnaît l'enfant, les deux parents l'exerceront.",
+      "? Brahima, père de deux enfants, est plongé dans le coma après un accident. Qui exerce l'autorité parentale ? || Brahima est hors d'état de manifester sa volonté : il en perd l'exercice (article 11). L'exercice est alors dévolu uniquement à l'autre parent, la mère (article 12). Il n'y a pas lieu d'ouvrir une tutelle, puisqu'un parent peut exercer l'autorité parentale.",
+      "## Notion 3 : la séparation des parents et la garde",
+      "Règle (article 6). Quand les parents sont divorcés, séparés de corps ou en résidence séparée, l'autorité parentale est exercée par celui à qui le juge a confié la garde ; l'autre conserve les droits de visite et de surveillance, ainsi que le droit de consentir à l'adoption ou à l'émancipation de l'enfant mineur.",
+      "Si la garde est confiée à un tiers (article 7), les autres attributs de l'autorité parentale continuent d'être exercés par les père et mère. Si le parent gardien décède (article 8), l'autorité parentale est dévolue de plein droit à l'autre parent ; mais, dans l'intérêt exclusif de l'enfant, le juge peut confier la garde à une autre personne, à la requête de tout intéressé.",
+      "Pourquoi cette règle ? La CDE (article 9) veut que l'enfant séparé de l'un de ses parents puisse entretenir régulièrement des relations personnelles et des contacts directs avec ses deux parents, sauf si c'est contraire à son intérêt supérieur.",
+      "> Pour retenir : « Garde à l'un, visite et surveillance à l'autre ; l'adoption exige toujours l'accord des deux. »",
+      "? Après le divorce d'Adjoua et de Serge, la garde de leur fils est confiée à Adjoua. Adjoua peut-elle consentir seule à l'adoption de l'enfant par son nouveau mari ? || Non. L'article 6 réserve au parent qui n'a pas la garde le droit de consentir à l'adoption ou à l'émancipation. Serge doit donc donner son consentement ; la garde ne transfère pas ce droit.",
+      "## Notion 4 : délégation, retrait et déchéance",
+      "Délégation volontaire (articles 13 et 14). Les parents peuvent, dans l'intérêt du mineur, déléguer volontairement et temporairement les droits de garde, d'éducation et de surveillance à une personne physique jouissant de ses droits civils, par déclaration conjointe reçue par le juge des tutelles. Le parent qui délègue est provisoirement privé de l'exercice de ces droits (article 11). Le droit de consentir à l'adoption ne peut jamais être délégué (article 18).",
+      "Recueil d'un enfant (articles 16, 17 et 19). Celui qui recueille un mineur sans l'intervention de ses parents ou de son tuteur doit le déclarer dans les soixante-douze heures au juge des tutelles, sous peine d'un à trois mois d'emprisonnement et d'une amende de 100 000 à 500 000 francs. Si personne ne réclame l'enfant dans les trois mois, il peut demander que l'exercice de tout ou partie de l'autorité parentale lui soit confié. Les parents peuvent ensuite demander que l'enfant leur soit rendu ; la décision du juge est susceptible d'appel.",
+      "Déchéance de plein droit (article 21). Les parents condamnés notamment pour proxénétisme sur leurs enfants, ou pour un crime ou un délit commis sur leur enfant, sont déchus de l'autorité parentale à l'égard de tous leurs enfants, par décision du juge des tutelles. Ils restent tenus de l'entretien de l'enfant.",
+      "Retrait (article 22). En dehors de toute condamnation pénale, le parent qui met en danger le plein épanouissement, la sécurité, la santé ou la moralité de l'enfant peut perdre tout ou partie de ses droits, par exemple par de mauvais traitements ou par un désintérêt de plus d'un an sans justes motifs. Il peut demander la restitution, mais pas avant un an (article 25).",
+      "> Pour retenir : « Délégation = volontaire et temporaire ; retrait = danger, sans condamnation ; déchéance = condamnation pénale, pour tous les enfants. »",
+      "~ Exemple résolu. Énoncé : « Depuis deux ans, Kouamé ne donne aucune nouvelle à sa fille et ne contribue à rien, sans raison. » Étape 1 : aucune condamnation pénale, donc pas l'article 21. Étape 2 : désintérêt de plus d'un an sans justes motifs, cas prévu par l'article 22. Étape 3 : le retrait de tout ou partie de l'autorité parentale peut être prononcé.",
+      "? Une tante recueille à Bouaké un neveu de 9 ans trouvé seul à la gare, sans pouvoir joindre ses parents. Que doit-elle faire ? || Elle doit déclarer le recueil dans les soixante-douze heures au juge des tutelles (article 16), sinon elle encourt un à trois mois d'emprisonnement et une amende. Si les parents ne réclament pas l'enfant dans les trois mois, elle pourra demander que l'exercice de l'autorité parentale lui soit confié (article 17).",
+      "## Notion 5 : placement, tutelle et adoption",
+      "Placement (articles 28 et 29). Chaque fois que c'est possible, le mineur doit être maintenu dans son milieu habituel de vie. S'il faut l'en retirer, le juge des tutelles peut confier tout ou partie des droits de l'autorité parentale au parent qui n'a pas la garde, à un autre membre de la famille ou à un tiers digne de confiance, ou à un établissement public d'assistance sociale ou d'éducation.",
+      "La CDE (article 20) prévoit, pour l'enfant privé de son milieu familial, une protection de remplacement : placement dans une famille, kafalah de droit islamique, adoption ou, si nécessaire, placement dans un établissement approprié. L'article 25 donne à l'enfant placé le droit à un examen périodique de son placement. En matière d'adoption, l'intérêt supérieur de l'enfant est la considération primordiale, et l'adoption à l'étranger n'est qu'un autre moyen lorsque l'enfant ne peut être placé dans une famille dans son pays d'origine (article 21).",
+      "Tutelle (articles 53, 57, 58, 61 et 69). Elle s'ouvre notamment lorsque les deux parents sont décédés ou lorsque la filiation n'est pas établie. Le dernier mourant des parents peut choisir un tuteur par testament ou déclaration spéciale ; à défaut, le conseil de famille, composé de quatre à six membres, désigne le tuteur. Si la tutelle reste vacante, le juge la défère à l'État.",
+      "Adoption. Le 26 juin 2019, le Conseil des ministres a adopté un projet de loi relatif à l'adoption pour garantir davantage les intérêts de l'enfant, avec un suivi par une autorité centrale, comme l'exige la convention internationale sur l'adoption.",
+      "> Pour retenir : « D'abord la famille (milieu habituel), puis un proche ou un tiers digne de confiance, enfin l'établissement. »",
+      "? Les deux parents d'Ange, 7 ans, décèdent sans avoir désigné de tuteur. Que se passe-t-il ? || La tutelle s'ouvre, puisque les deux parents sont décédés (article 53). Faute de tuteur choisi par le dernier mourant (article 57), le conseil de famille, de quatre à six membres, désigne le tuteur (articles 58 et 69). Si personne ne peut l'assumer, le juge des tutelles défère la tutelle à l'État (article 61)."
+     ],
+     "retenir": [
+      "Autorité parentale (art. 3, loi n° 2019-572) : droits et obligations des parents sur la personne et les biens de l'enfant mineur, dans son intérêt.",
+      "Pendant le mariage, l'autorité parentale est exercée en commun ; en cas de désaccord, le juge statue selon l'intérêt de l'enfant (art. 5).",
+      "Hors mariage, l'exerce le parent à l'égard duquel la filiation est établie ; les deux si elle l'est pour les deux (art. 9).",
+      "Parents divorcés ou séparés : le gardien exerce l'autorité parentale ; l'autre garde visite, surveillance et consentement à l'adoption (art. 6).",
+      "Le droit de consentir à l'adoption ne peut pas être délégué (art. 18).",
+      "Recueillir un mineur oblige à le déclarer au juge des tutelles dans les soixante-douze heures (art. 16).",
+      "Déchéance (art. 21) : suite à une condamnation pénale ; retrait (art. 22) : mise en danger, par exemple désintérêt de plus d'un an.",
+      "CDE, art. 20 : protection de remplacement par placement familial, kafalah, adoption ou, si nécessaire, établissement approprié."
+     ],
+     "exo": {
+      "tag": "niv-de06",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Journal officiel de Côte d'Ivoire, 16 juillet 2019 – Loi n° 2019-572 du 26 juin 2019 relative à la minorité",
+       "u": "https://www.oneci.ci/uploads/files/articles/1638789741-loi-n2019-572-573-575-du-26-juin-2019.pdf"
+      },
+      {
+       "t": "Ministère de la Femme, de la Famille et de l'Enfant – Projet de loi relatif à la minorité (texte et exposé des motifs)",
+       "u": "https://famille.gouv.ci/Tmffe/Loi-relative-a-la-minorite-2019WM.pdf"
+      },
+      {
+       "t": "Convention relative aux droits de l'enfant (1989), texte publié par le ministère français des Affaires étrangères",
+       "u": "https://www.diplomatie.gouv.fr/IMG/pdf/conv_droit_enfant_cle063354.pdf"
+      },
+      {
+       "t": "Gouvernement de Côte d'Ivoire – Communiqué du Conseil des ministres du 26 juin 2019",
+       "u": "https://www.gouv.ci/uploads/publications/1561573750COMMUNIQUE-DU-CONSEIL-DES-MINISTRES-DU-MERCREDI-26-JUIN-2019.pdf"
+      },
+      {
+       "t": "Koaci – Adoption : la procédure modifiée pour garantir les intérêts de l'enfant (26 juin 2019)",
+       "u": "https://www.koaci.com/article/2019/06/26/cote-divoire/societe/cote-divoire-adoption-la-procedure-actuelle-modifiee-en-vue-de-garantir-suffisamment-les-interets-de-lenfant_132345.html"
+      },
+      {
+       "t": "L. Fiorella, « Learning by Teaching », in In Their Own Words (APA Division 2, 2023)",
+       "u": "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-learning-by-teaching-fiorella.pdf"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "cmc",
+     "src": "original",
+     "ref": "Entraînement · 24 déc. 2026",
+     "t": "« En Afrique, la ville est devenue le lieu de toutes les promesses et de toutes les impasses. » Vous discuterez cette affirmation.",
+     "plan": [
+      "Introduction : définir la ville (méthode commune de l'ONU : villes, bourgs, campagnes), promesse (emploi, services, mobilité sociale) et impasse (chômage, logement précaire, saturation) ; fait d'accroche : l'Afrique subsaharienne compte parmi les régions où les villes petites et moyennes croissent le plus vite (ONU, 2025) ; problématique : la ville africaine est-elle condamnée à décevoir ?",
+      "I. Une promesse réelle : concentration des emplois, des écoles et des soins ; sept pays, dont le Nigeria, la RD Congo, l'Égypte et l'Éthiopie, apporteront plus de la moitié des nouveaux citadins d'ici 2050 ; en Côte d'Ivoire, 52,5 % d'urbains en 2021.",
+      "II. Des impasses fréquentes : croissance plus rapide que les emplois et les services ; macrocéphalie (Abidjan regroupe 21,5 % de la population et environ 36 % des urbains) ; jeunesse nombreuse sans dividende démographique garanti.",
+      "III. Dépasser l'alternative : renforcer les villes secondaires, planifier le logement et les transports, former et employer les jeunes pour transformer la croissance urbaine en dividende.",
+      "Conclusion : la ville n'est ni promesse ni impasse par nature ; elle devient l'une ou l'autre selon les politiques d'aménagement et d'emploi."
+     ]
+    }
+   ]
   }
  ]
 }
