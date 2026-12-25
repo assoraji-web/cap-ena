@@ -55768,6 +55768,1328 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "questions": [
+    {
+     "id": "n20261225-da09-01",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Selon l'article 1 de la loi n° 2023-892, à qui s'applique le Statut général de la Fonction publique ?",
+     "o": [
+      "Aux personnes nommées à titre permanent dans un emploi de l'État et titularisées après stage dans un grade",
+      "À toute personne rémunérée sur le budget de l'État, quel que soit son mode de recrutement",
+      "Aux seuls cadres de catégorie A des ministères",
+      "Aux agents engagés par contrat dans un cabinet ministériel"
+     ],
+     "a": 0,
+     "e": "L'article 1 réunit quatre éléments : nomination permanente, emploi dans l'Administration centrale, ses services extérieurs ou les établissements publics de l'État, titularisation après stage, grade. Moyen mnémotechnique : P.E.T.G.",
+     "ed": [
+      null,
+      "Être payé par l'État ne suffit pas : les contractuels sont rémunérés sans être fonctionnaires (articles 18 et 20).",
+      "Le statut couvre toutes les catégories ; la loi ne le réserve pas à la catégorie A.",
+      "Les agents de cabinet sont des non-fonctionnaires engagés par arrêté (article 18)."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre préliminaire : champ d'application (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-preliminaire-champ-dapplication-3/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48651/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-02",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Quelle situation juridique l'article 6 du Statut général reconnaît-il au fonctionnaire ?",
+     "o": [
+      "Une situation contractuelle de droit privé",
+      "Une situation de mandataire élu",
+      "Une situation statutaire et réglementaire",
+      "Une situation de prestataire de services"
+     ],
+     "a": 2,
+     "e": "L'article 6 place le fonctionnaire dans une situation statutaire et réglementaire : ses droits et obligations découlent de la loi et des règlements, non d'un contrat négocié.",
+     "ed": [
+      "Le fonctionnaire n'a pas de contrat de travail : seul le contractuel est lié par contrat.",
+      "Le fonctionnaire est nommé, il n'est pas élu ; le mandat électif relève d'un autre régime.",
+      null,
+      "Un prestataire exécute un marché ; le fonctionnaire occupe un emploi permanent dans un grade."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre I : le fonctionnaire (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-le-fonctionnaire/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48654/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-03",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Selon l'article 47 du Statut général, comment se fait normalement le recrutement des fonctionnaires ?",
+     "o": [
+      "Par entretien avec le chef de service",
+      "Par tirage au sort parmi les diplômés",
+      "Par cooptation des syndicats",
+      "Par concours ou, exceptionnellement, par décret"
+     ],
+     "a": 3,
+     "e": "L'article 47 prévoit le recrutement par voie de concours ou, exceptionnellement, par décret ; le concours donne une liste d'admis classés par ordre de mérite, conformément à l'égal accès de l'article 14 de la Constitution.",
+     "ed": [
+      "Un simple entretien avec le chef de service n'est pas une voie de recrutement prévue par l'article 47.",
+      "Le tirage au sort ignore le mérite, contraire à l'accès « en fonction des qualités et des compétences ».",
+      "Les syndicats défendent les intérêts professionnels ; ils ne recrutent pas les fonctionnaires.",
+      null
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-04",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Quelle est la durée du stage probatoire que doit accomplir toute personne nommée fonctionnaire ?",
+     "o": [
+      "Un an",
+      "Six mois",
+      "Trois mois",
+      "Deux ans d'emblée"
+     ],
+     "a": 0,
+     "e": "L'article 52 fixe le stage probatoire à un an ; une deuxième année ne peut être accordée qu'en cas de résultats non concluants.",
+     "ed": [
+      null,
+      "Six mois ne correspond pas au texte : l'article 52 prévoit un an.",
+      "Trois mois est bien trop court : le stage dure un an selon l'article 52.",
+      "Deux ans n'est possible qu'après une première année non concluante, non dès le départ."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-05",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Dans quels cas l'article 18 permet-il de recruter des agents non fonctionnaires ?",
+     "o": [
+      "Pour tout emploi de catégorie D, sans limite de durée",
+      "Pour des emplois de catégorie A lorsque les fonctions et les besoins le justifient, et pour un cabinet ministériel",
+      "Pour remplacer les fonctionnaires en grève",
+      "Uniquement pour les emplois des collectivités territoriales"
+     ],
+     "a": 1,
+     "e": "L'article 18 pose le principe : les emplois civils sont occupés par des fonctionnaires ; par exception, on peut engager des non-fonctionnaires en catégorie A (fonctions et besoins le justifiant) ou dans un cabinet ministériel.",
+     "ed": [
+      "L'exception vise la catégorie A, et le contrat est limité à deux ans renouvelable une fois.",
+      null,
+      "L'article 18 ne prévoit pas le remplacement de grévistes parmi les cas de recrutement.",
+      "L'article 18 vise les emplois civils de l'État et de ses établissements publics, et nomme le cabinet ministériel."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre IV : les agents contractuels (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-iv-les-agents-contractuels/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48662/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-06",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Complétez l'article 14 de la Constitution : « L'accès aux emplois publics ou privés est égal pour tous, … »",
+     "o": [
+      "en fonction de l'ancienneté de la famille dans la région",
+      "en fonction de l'appartenance à un parti",
+      "en fonction des qualités et des compétences",
+      "en fonction de l'âge seulement"
+     ],
+     "a": 2,
+     "e": "L'article 14 lie l'égal accès aux emplois publics aux qualités et aux compétences, et interdit les discriminations fondées notamment sur le sexe, l'ethnie ou les opinions.",
+     "ed": [
+      "L'origine régionale de la famille est un critère discriminatoire, contraire à l'esprit de l'article 14.",
+      "L'article 14 interdit précisément les discriminations fondées sur les opinions politiques.",
+      null,
+      "L'âge est une condition fixée par décret (article 4 du Statut), pas le critère d'égalité de l'article 14."
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261225-da09-07",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Un ingénieur est recruté par contrat de deux ans en catégorie A ; le contrat est renouvelé une fois. Au terme, il réclame un troisième contrat. Que dit la loi ?",
+     "o": [
+      "Le troisième contrat est de droit après quatre ans de service",
+      "Il devient automatiquement fonctionnaire titulaire",
+      "Le contrat peut être prolongé sans limite par simple lettre",
+      "C'est impossible : le contrat n'est renouvelable qu'une seule fois"
+     ],
+     "a": 3,
+     "e": "L'article 18 limite le contrat de catégorie A à deux ans, renouvelable une seule fois. Moyen mnémotechnique : « Contrat A : 2 ans + 1 renouvellement ».",
+     "ed": [
+      "Aucun article ne crée de droit à un troisième contrat ; la loi dit l'inverse.",
+      "L'article 20 précise que la nomination d'un contractuel ne confère pas la titularisation.",
+      "La durée est plafonnée par la loi : un simple courrier ne peut l'écarter.",
+      null
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre IV : les agents contractuels (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-iv-les-agents-contractuels/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48662/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-08",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Une contractuelle de cabinet ministériel affirme qu'après trois ans de service elle est devenue fonctionnaire titulaire. A-t-elle raison ?",
+     "o": [
+      "Non : la nomination d'un agent contractuel ne lui confère pas la titularisation",
+      "Oui, après trois ans de service continu",
+      "Oui, si son ministre signe une attestation",
+      "Oui, mais seulement en catégorie B"
+     ],
+     "a": 0,
+     "e": "L'article 20 est clair : la nomination d'un agent contractuel ne confère pas la titularisation dans un grade. Devenir fonctionnaire suppose un recrutement par concours (ou exceptionnellement par décret), un stage et une titularisation.",
+     "ed": [
+      null,
+      "Aucune durée de service ne transforme un contrat en titularisation (article 20).",
+      "Une attestation ministérielle ne remplace ni le concours ni le stage probatoire.",
+      "La loi ne prévoit aucune titularisation automatique, dans aucune catégorie."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre IV : les agents contractuels (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-iv-les-agents-contractuels/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48662/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-09",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Fatima, Ivoirienne, diplômée et apte, a été déchue de ses droits civiques. Peut-elle être recrutée comme fonctionnaire ?",
+     "o": [
+      "Oui, car le diplôme suffit",
+      "Non, car l'article 48 exige de jouir de ses droits civiques",
+      "Oui, si elle réussit le concours avec la meilleure note",
+      "Oui, à condition d'accepter un poste à l'intérieur du pays"
+     ],
+     "a": 1,
+     "e": "Les conditions de l'article 48 sont cumulatives : nationalité, âge, droits civiques et bonne moralité, aptitude, absence d'affection grave ou contagieuse. Sans droits civiques, pas de recrutement (moyen mnémotechnique : N.A.D.A.I.).",
+     "ed": [
+      "Le diplôme ouvre le concours, mais ne dispense pas des conditions de l'article 48.",
+      null,
+      "Le rang au concours ne fait pas disparaître une condition légale d'accès.",
+      "Le lieu d'affectation n'a aucun effet sur les conditions de recrutement."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-10",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Au terme de sa première année de stage, les résultats d'un fonctionnaire stagiaire ne sont pas concluants. Que prévoit l'article 52 ?",
+     "o": [
+      "Il est titularisé d'office malgré tout",
+      "Il est immédiatement licencié sans autre possibilité",
+      "Une deuxième année de stage peut lui être accordée",
+      "Il devient automatiquement agent contractuel"
+     ],
+     "a": 2,
+     "e": "Selon l'article 52, si les résultats ne sont pas concluants, une deuxième année de stage peut être accordée. La titularisation d'office ne vaut qu'en cas de résultats concluants.",
+     "ed": [
+      "La titularisation d'office suppose des résultats concluants, ce qui n'est pas le cas ici.",
+      "La loi prévoit d'abord une seconde chance : une deuxième année de stage.",
+      null,
+      "Le statut ne transforme pas un stagiaire en contractuel ; ce sont deux régimes distincts."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-11",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Un stagiaire échoue aussi à sa deuxième année de stage. Comment son engagement prend-il fin ?",
+     "o": [
+      "Par un jugement du tribunal du travail",
+      "Par un vote des collègues du service",
+      "Par une simple décision orale du chef de service",
+      "Par un arrêté du ministre chargé de la Fonction publique"
+     ],
+     "a": 3,
+     "e": "L'article 52 prévoit qu'après une deuxième année non concluante il est mis fin à l'engagement, ce que constate un arrêté du ministre chargé de la Fonction publique.",
+     "ed": [
+      "Le juge du travail n'intervient pas : l'acte est administratif, pris par le ministre.",
+      "Les collègues n'ont aucun pouvoir sur la carrière d'un stagiaire.",
+      "Une décision orale ne suffit pas : la loi exige un arrêté ministériel.",
+      null
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-12",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Un usager poursuit un agent du Trésor pour une erreur commise en traitant son dossier dans le service. Qui supporte les condamnations civiles ?",
+     "o": [
+      "La collectivité publique, sauf faute personnelle détachable du service",
+      "L'agent seul, sur son salaire",
+      "L'usager, qui aurait dû vérifier lui-même",
+      "Le syndicat de l'agent"
+     ],
+     "a": 0,
+     "e": "L'article 27 : en cas de poursuite d'un fonctionnaire par un tiers pour faute de service, la collectivité publique couvre les condamnations civiles prononcées contre lui, sauf faute personnelle détachable. Moyen mnémotechnique : « Faute du service : la collectivité paie ».",
+     "ed": [
+      null,
+      "L'agent ne paie seul qu'en cas de faute personnelle détachable, non pour une erreur de service.",
+      "La victime n'a pas à supporter la faute commise par le service.",
+      "Le syndicat défend les intérêts professionnels ; il ne paie pas les condamnations."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre V : droits et obligations des fonctionnaires (loidici)",
+      "u": "https://loidici.biz/?p=48665"
+     }
+    },
+    {
+     "id": "n20261225-da09-13",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Un chef de service inscrit dans le dossier individuel d'un agent la mention de sa confession religieuse. Cette pratique est-elle permise ?",
+     "o": [
+      "Oui, si l'agent ne s'y oppose pas par écrit",
+      "Non, l'article 22 interdit toute mention des opinions ou activités religieuses dans le dossier",
+      "Oui, pour faciliter l'organisation des congés",
+      "Oui, mais seulement pour les agents de catégorie A"
+     ],
+     "a": 1,
+     "e": "L'article 22 interdit de faire figurer dans le dossier, ou dans tout document administratif, les opinions ou activités politiques, syndicales, religieuses ou philosophiques du fonctionnaire.",
+     "ed": [
+      "L'interdiction ne dépend pas de l'absence d'opposition de l'agent.",
+      null,
+      "Aucun motif d'organisation ne justifie une mention interdite par l'article 22.",
+      "L'interdiction vaut pour tous les fonctionnaires, quelle que soit leur catégorie."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre V : droits et obligations des fonctionnaires (loidici)",
+      "u": "https://loidici.biz/?p=48665"
+     }
+    },
+    {
+     "id": "n20261225-da09-14",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "À un guichet de Bondoukou, un agent est injurié et bousculé par un usager. Quelle obligation pèse sur la collectivité publique ?",
+     "o": [
+      "Aucune, l'agent doit porter plainte seul et à ses frais",
+      "Sanctionner l'agent pour ne pas avoir calmé l'usager",
+      "Le protéger, réparer le préjudice et se retourner contre l'auteur",
+      "Muter l'agent dans un autre service"
+     ],
+     "a": 2,
+     "e": "L'article 28 oblige la collectivité à protéger le fonctionnaire contre les menaces, violences, voies de fait, injures ou outrages subis dans ses fonctions, à réparer le préjudice ; elle est subrogée dans ses droits et peut se constituer partie civile.",
+     "ed": [
+      "L'article 28 met cette protection à la charge de la collectivité, non de l'agent seul.",
+      "L'agent est victime : aucune faute ne lui est reprochée.",
+      null,
+      "Une mutation ne remplit pas l'obligation de protection et de réparation."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre V : droits et obligations des fonctionnaires (loidici)",
+      "u": "https://loidici.biz/?p=48665"
+     }
+    },
+    {
+     "id": "n20261225-da09-15",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Parmi ces conditions de recrutement, laquelle n'est PAS écrite dans l'article 48 du Statut général ?",
+     "o": [
+      "Avoir la nationalité ivoirienne",
+      "Jouir de ses droits civiques et être de bonne moralité",
+      "Remplir les conditions d'aptitude physique et mentale exigées",
+      "Être âgé d'au moins 25 ans révolus"
+     ],
+     "a": 3,
+     "e": "L'article 48 renvoie aux conditions d'âge fixées par décret pris en Conseil des ministres (article 4) ; il ne fixe aucun âge dans la loi. Les trois autres conditions y figurent.",
+     "ed": [
+      "La nationalité ivoirienne est bien la première condition de l'article 48.",
+      "Droits civiques et bonne moralité figurent à l'article 48.",
+      "L'aptitude physique et mentale exigée pour l'emploi figure à l'article 48.",
+      null
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-16",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Laquelle de ces exigences ne fait PAS partie des conditions du droit de grève prévues par l'article 24 ?",
+     "o": [
+      "L'autorisation écrite préalable du ministre de tutelle",
+      "Le respect de la liberté de travail",
+      "L'épuisement des possibilités de négociation",
+      "Un service minimum dans les secteurs fixés par décret"
+     ],
+     "a": 0,
+     "e": "L'article 24 reconnaît le droit de grève sous réserve du respect de la liberté de travail, de l'épuisement des négociations et d'un service minimum dans les secteurs fixés par décret. Aucune autorisation ministérielle n'est exigée.",
+     "ed": [
+      null,
+      "Le respect de la liberté de travail est bien une condition de l'article 24.",
+      "L'épuisement des négociations est bien exigé par l'article 24.",
+      "Le service minimum dans les secteurs fixés par décret figure à l'article 24."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre V : droits et obligations des fonctionnaires (loidici)",
+      "u": "https://loidici.biz/?p=48665"
+     }
+    },
+    {
+     "id": "n20261225-da09-17",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Un statut particulier peut-il accorder à un corps des conditions plus favorables que les principes du Statut général ?",
+     "o": [
+      "Oui, dans tous les domaines",
+      "Non, sauf en matière de rémunération",
+      "Oui, mais seulement pour les congés",
+      "Non, jamais, même pour la rémunération"
+     ],
+     "a": 1,
+     "e": "L'article 1 permet aux statuts particuliers de déroger à la loi, sans pouvoir accorder des conditions plus favorables que les principes du statut, sauf en matière de rémunération.",
+     "ed": [
+      "La dérogation favorable est limitée à la seule rémunération.",
+      null,
+      "Les congés ne font pas partie de l'exception : seule la rémunération en fait partie.",
+      "La loi admet justement l'exception de la rémunération."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre préliminaire : champ d'application (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-preliminaire-champ-dapplication-3/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48651/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-18",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Où sont publiés les actes de nomination des fonctionnaires selon l'article 50 ?",
+     "o": [
+      "Uniquement par affichage dans le service",
+      "Dans un quotidien national",
+      "Au Journal officiel de la République de Côte d'Ivoire",
+      "Sur la page d'un réseau social du ministère"
+     ],
+     "a": 2,
+     "e": "L'article 50 prévoit la publication des actes de nomination au Journal officiel de la République de Côte d'Ivoire, ce qui les rend opposables et vérifiables par tous.",
+     "ed": [
+      "L'affichage interne n'est pas la publicité prévue par l'article 50.",
+      "La presse peut relayer, mais la publication légale se fait au Journal officiel.",
+      null,
+      "Un réseau social n'est pas le support officiel prévu par la loi."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-19",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Que confère la titularisation au fonctionnaire selon l'article 51 ?",
+     "o": [
+      "Le droit de conserver à vie le même poste de travail",
+      "Un contrat à durée indéterminée régi par le Code du travail",
+      "L'exemption de toute évaluation",
+      "Un grade à titre permanent, les droits qui s'y attachent et la vocation à faire carrière"
+     ],
+     "a": 3,
+     "e": "L'article 51 : la titularisation confère un grade à titre permanent dans la hiérarchie administrative, les droits attachés à ce grade et la vocation à faire carrière dans la fonction publique.",
+     "ed": [
+      "La titularisation donne un grade et une carrière, pas la propriété d'un poste précis.",
+      "Le fonctionnaire n'a pas de contrat : il est en situation statutaire et réglementaire (article 6).",
+      "Le statut organise au contraire l'évaluation et l'avancement des fonctionnaires.",
+      null
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+     }
+    },
+    {
+     "id": "n20261225-da09-20",
+     "m": "da",
+     "tag": "niv-da09",
+     "q": "Des postes d'enseignants du supérieur de catégorie A sont vacants dans une université. Quel mécanisme particulier prévoit l'article 19 ?",
+     "o": [
+      "Un « contrat d'assimilation », autorisé par le ministre chargé de la Fonction publique saisi par celui de l'Enseignement supérieur",
+      "Une réquisition des enseignants du secondaire",
+      "Un stage probatoire de trois ans",
+      "Un contrat de droit privé régi par le seul Code du travail"
+     ],
+     "a": 0,
+     "e": "L'article 19 permet, en cas de postes vacants, au ministre chargé de la Fonction publique, saisi par le ministre de l'Enseignement supérieur, d'autoriser les universités à recruter des enseignants du supérieur de catégorie A par contrat d'assimilation.",
+     "ed": [
+      null,
+      "Aucune réquisition n'est prévue : l'article 19 organise un recrutement contractuel spécifique.",
+      "Le stage probatoire concerne les fonctionnaires nommés et dure un an (article 52).",
+      "L'article 19 crée un contrat propre, le contrat d'assimilation, et non un simple contrat de droit privé."
+     ],
+     "src": {
+      "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre IV : les agents contractuels (loidici)",
+      "u": "https://loidici.biz/2024/01/06/chapitre-iv-les-agents-contractuels/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48662/naty/"
+     }
+    },
+    {
+     "id": "n20261225-ec06-01",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Complétez l'article 44 de la Constitution ivoirienne : « Les biens publics sont … »",
+     "o": [
+      "inviolables",
+      "cessibles à tout citoyen",
+      "réservés aux fonctionnaires",
+      "la propriété du chef de quartier"
+     ],
+     "a": 0,
+     "e": "L'article 44 dispose : « Les biens publics sont inviolables » ; il ajoute que toute personne est tenue de les respecter et de les protéger.",
+     "ed": [
+      null,
+      "Un bien public ne peut être cédé librement par un particulier ; il est inviolable.",
+      "Les biens publics servent à toute la population, pas aux seuls agents publics.",
+      "Ils appartiennent à l'État ou aux collectivités, non à une autorité traditionnelle."
+     ],
+     "src": {
+      "t": "Constitution ivoirienne – Chapitre 2 : des devoirs (loidici)",
+      "u": "https://loidici.biz/?p=120"
+     }
+    },
+    {
+     "id": "n20261225-ec06-02",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Selon l'article 43 de la Constitution, que doit faire l'État en matière fiscale, en plus du devoir des résidents de payer l'impôt ?",
+     "o": [
+      "Exonérer les commerçants du secteur informel",
+      "Assurer le recouvrement de l'impôt et lutter contre l'évasion et la fraude fiscales",
+      "Laisser chaque commune fixer librement l'impôt",
+      "Rembourser l'impôt aux contribuables ponctuels"
+     ],
+     "a": 1,
+     "e": "L'article 43 pose le devoir de tout résident de s'acquitter de ses obligations fiscales, et confie à l'État le recouvrement de l'impôt et la lutte contre l'évasion et la fraude fiscales.",
+     "ed": [
+      "L'article 43 ne prévoit aucune exonération d'un secteur : il vise tout résident.",
+      null,
+      "L'article 43 ne parle pas d'une liberté fiscale des communes.",
+      "Payer à temps est un devoir, il ne donne pas droit au remboursement de l'impôt."
+     ],
+     "src": {
+      "t": "Constitution ivoirienne – Chapitre 2 : des devoirs (loidici)",
+      "u": "https://loidici.biz/?p=120"
+     }
+    },
+    {
+     "id": "n20261225-ec06-03",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Selon l'article 40 de la Constitution, la protection de l'environnement est un devoir pour qui ?",
+     "o": [
+      "Pour le seul ministère de l'Environnement",
+      "Pour les seules entreprises industrielles",
+      "Pour la communauté et pour chaque personne",
+      "Pour les seuls élus locaux"
+     ],
+     "a": 2,
+     "e": "L'article 40 dispose que la protection de l'environnement et la promotion de la qualité de la vie sont un devoir pour la communauté et pour chaque personne : chacun est concerné.",
+     "ed": [
+      "L'État agit, mais l'article 40 vise aussi chaque personne.",
+      "Les entreprises sont concernées, mais pas seules : chaque personne l'est aussi.",
+      null,
+      "Les élus ne sont pas les seuls : la Constitution parle de la communauté et de chaque personne."
+     ],
+     "src": {
+      "t": "Constitution ivoirienne – Chapitre 2 : des devoirs (loidici)",
+      "u": "https://loidici.biz/?p=120"
+     }
+    },
+    {
+     "id": "n20261225-ec06-04",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Quel droit l'article 27 de la Constitution reconnaît-il à tous sur l'ensemble du territoire national ?",
+     "o": [
+      "Le droit à un logement gratuit",
+      "Le droit de déverser ses déchets sur la voie publique",
+      "Le droit de circuler sans permis",
+      "Le droit à un environnement sain"
+     ],
+     "a": 3,
+     "e": "L'article 27 dispose : « Le droit à un environnement sain est reconnu à tous sur l'ensemble du territoire national. » Il réprime aussi le transit et le déversement de déchets toxiques.",
+     "ed": [
+      "La Constitution encourage l'accès au logement (article 38) mais ne promet pas sa gratuité.",
+      "C'est exactement le contraire : un tel geste porte atteinte à l'environnement sain.",
+      "La conduite suppose un permis ; ce n'est pas un droit constitutionnel.",
+      null
+     ],
+     "src": {
+      "t": "Constitution de la Côte d'Ivoire, version consolidée 2020 (Digithèque MJP)",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261225-ec06-05",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Depuis quelle date le permis à points est-il en vigueur en Côte d'Ivoire ?",
+     "o": [
+      "Le 1er mars 2023",
+      "Le 7 août 2020",
+      "Le 1er janvier 2016",
+      "Le 3 novembre 2021"
+     ],
+     "a": 0,
+     "e": "Le ministère des Transports a annoncé l'entrée en vigueur du permis à points le mercredi 1er mars 2023, après son adoption en Conseil des ministres le 18 janvier 2023.",
+     "ed": [
+      null,
+      "Le permis à points n'a pas démarré en 2020, mais le 1er mars 2023.",
+      "Le décret de référence date de 2016, mais le système n'a démarré qu'en 2023.",
+      "Le décret est du 3 novembre 2016, non 2021, et le permis à points a démarré le 1er mars 2023."
+     ],
+     "src": {
+      "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+      "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+     }
+    },
+    {
+     "id": "n20261225-ec06-06",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Quel capital de points est attribué à chaque permis de conduire dans le système ivoirien ?",
+     "o": [
+      "6 points",
+      "12 points",
+      "20 points",
+      "24 points"
+     ],
+     "a": 1,
+     "e": "Chaque permis reçoit un capital de 12 points depuis le 1er mars 2023 ; les infractions retirent 2, 3, 4 ou 6 points selon leur gravité.",
+     "ed": [
+      "6 points correspondent au retrait pour une alcoolémie supérieure à 0,8 g/l, pas au capital.",
+      null,
+      "20 points n'est pas le capital prévu : c'est 12.",
+      "24 points représentent le double du capital réel de 12 points."
+     ],
+     "src": {
+      "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+      "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+     }
+    },
+    {
+     "id": "n20261225-ec06-07",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Un conducteur a ses 12 points. Il est contrôlé téléphone tenu en main (−2 points), puis refuse d'obtempérer à un ordre d'arrêt (−3 points). Combien de points lui reste-t-il ?",
+     "o": [
+      "5 points",
+      "9 points",
+      "7 points",
+      "10 points"
+     ],
+     "a": 2,
+     "e": "Téléphone tenu en main : −2 ; refus d'obtempérer : −3. Calcul : 12 − 2 − 3 = 7 points. Vérification : 5 points perdus au total (repère « 2-3-4-6 »).",
+     "ed": [
+      "5 est le total des points perdus, non le solde restant.",
+      "9 points supposerait un seul retrait de 3 points.",
+      null,
+      "10 points ne tient compte que du téléphone et oublie le refus d'obtempérer."
+     ],
+     "src": {
+      "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+      "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+     },
+     "verif": "calcul",
+     "calc": "12-2-3"
+    },
+    {
+     "id": "n20261225-ec06-08",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Une conductrice n'a plus que 5 points. Elle suit un stage dans un centre agréé. Combien de points aura-t-elle à l'issue du stage ?",
+     "o": [
+      "12 points",
+      "5 points",
+      "8 points",
+      "9 points"
+     ],
+     "a": 3,
+     "e": "Un stage dans un centre agréé rend 4 points, à raison d'un stage par an au plus. Calcul : 5 + 4 = 9 points.",
+     "ed": [
+      "Le stage ne rétablit pas tout le capital : il rend 4 points.",
+      "Le stage rend bien des points : le solde ne reste pas à 5.",
+      "8 points correspondrait à 3 points rendus, alors que le stage en rend 4.",
+      null
+     ],
+     "src": {
+      "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+      "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+     },
+     "verif": "calcul",
+     "calc": "5+4"
+    },
+    {
+     "id": "n20261225-ec06-09",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Combien de points perd un conducteur dont l'alcoolémie dépasse 0,8 g par litre de sang ?",
+     "o": [
+      "6 points",
+      "2 points",
+      "3 points",
+      "4 points"
+     ],
+     "a": 0,
+     "e": "L'alcoolémie supérieure à 0,8 g/l est l'infraction la plus lourde du barème : 6 points, soit la moitié du capital de 12.",
+     "ed": [
+      null,
+      "2 points sanctionnent par exemple le téléphone tenu en main.",
+      "3 points sanctionnent par exemple le refus d'obtempérer.",
+      "4 points sanctionnent un excès de plus de 40 km/h hors agglomération."
+     ],
+     "src": {
+      "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+      "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+     }
+    },
+    {
+     "id": "n20261225-ec06-10",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Dans quel cas les points retirés sont-ils récupérés automatiquement, sans stage ?",
+     "o": [
+      "Pour tout retrait, au bout de six mois",
+      "Pour un retrait de 4 points au plus, après deux ans sans nouvelle infraction",
+      "Pour tout retrait, sur simple demande au commissariat",
+      "Jamais : seul le stage permet de récupérer des points"
+     ],
+     "a": 1,
+     "e": "Le ministère des Transports prévoit une récupération automatique, après un délai réglementaire de deux ans sans nouvelle infraction, pour un retrait inférieur ou égal à 4 points. Les autres cas passent par un stage.",
+     "ed": [
+      "Le délai est de deux ans et vaut seulement pour les retraits de 4 points au plus.",
+      null,
+      "Aucune récupération sur simple demande n'est prévue.",
+      "La récupération automatique existe bien pour les petits retraits."
+     ],
+     "src": {
+      "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+      "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+     }
+    },
+    {
+     "id": "n20261225-ec06-11",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Combien de stages de récupération de points un conducteur peut-il suivre au plus par an ?",
+     "o": [
+      "Trois",
+      "Deux",
+      "Un",
+      "Autant qu'il veut, s'il paie"
+     ],
+     "a": 2,
+     "e": "Selon le ministère des Transports, un stage (cinq jours au plus, 100 000 FCFA) rend 4 points, et on ne peut en suivre plus d'un par an.",
+     "ed": [
+      "Trois stages par an dépasseraient la limite d'un seul stage annuel.",
+      "Deux stages par an ne sont pas permis : la limite est d'un.",
+      null,
+      "Le paiement ne lève pas la limite d'un stage par an."
+     ],
+     "src": {
+      "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+      "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+     }
+    },
+    {
+     "id": "n20261225-ec06-12",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Quel texte interdit en Côte d'Ivoire la production, l'importation, la commercialisation, la détention et l'utilisation des sachets plastiques ?",
+     "o": [
+      "La loi n° 2023-892 du 23 novembre 2023",
+      "Le décret n° 2016-864 du 3 novembre 2016",
+      "L'article 44 de la Constitution",
+      "Le décret n° 2013-327 du 22 mai 2013"
+     ],
+     "a": 3,
+     "e": "Le décret n° 2013-327 du 22 mai 2013, signé par le Président de la République, interdit la production, l'importation, la commercialisation, la détention et l'utilisation des sachets plastiques.",
+     "ed": [
+      "La loi n° 2023-892 est le Statut général de la Fonction publique.",
+      "Le décret de 2016 réglemente l'usage des voies routières et le permis à points.",
+      "L'article 44 proclame l'inviolabilité des biens publics ; il n'interdit pas les sachets.",
+      null
+     ],
+     "src": {
+      "t": "Koaci – Interdiction de l'utilisation des sachets plastiques : respect du décret présidentiel (5 mars 2024)",
+      "u": "https://www.koaci.com/article/2024/03/05/cote-divoire/societe/cote-divoire-interdiction-de-lutilisation-des-sachets-plastiques-jacques-assahore-veut-contraindre-les-usines-au-respect-du-decret-presidentiel_176273.html"
+     }
+    },
+    {
+     "id": "n20261225-ec06-13",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Selon le PNUE, quelles peines encourent les contrevenants à l'interdiction des sachets plastiques en Côte d'Ivoire ?",
+     "o": [
+      "Jusqu'à six mois d'emprisonnement et une amende pouvant aller jusqu'à un million de FCFA",
+      "Un simple avertissement oral",
+      "Une amende fixe de 5 000 FCFA",
+      "La perte de 6 points sur le permis de conduire"
+     ],
+     "a": 0,
+     "e": "Le PNUE (2023) indique que les contrevenants risquent jusqu'à six mois d'emprisonnement et une amende pouvant aller jusqu'à un million de francs CFA.",
+     "ed": [
+      null,
+      "Les textes prévoient des sanctions pénales, pas un simple avertissement.",
+      "Aucune amende fixe de ce montant n'est indiquée ; le plafond est d'un million de FCFA.",
+      "Le permis à points sanctionne les infractions routières, pas l'usage de sachets."
+     ],
+     "src": {
+      "t": "PNUE – La Côte d'Ivoire veut en finir avec la pollution plastique (31 mai 2023)",
+      "u": "https://www.unep.org/fr/actualites-et-recits/recit/la-cote-divoire-veut-en-finir-avec-la-pollution-plastique"
+     }
+    },
+    {
+     "id": "n20261225-ec06-14",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "À Bouaké, des jeunes cassent les bancs d'un jardin public lors d'une fête. Quel devoir constitutionnel méconnaissent-ils d'abord ?",
+     "o": [
+      "Le devoir de payer l'impôt (article 43)",
+      "Le respect et la protection des biens publics (article 44)",
+      "Le devoir de défendre la Nation (article 39)",
+      "Le devoir des agents publics d'être neutres (article 45)"
+     ],
+     "a": 1,
+     "e": "Les bancs d'un jardin public sont des biens publics : l'article 44 les déclare inviolables et oblige toute personne à les respecter et à les protéger.",
+     "ed": [
+      "L'impôt finance ces bancs, mais le geste en cause est une dégradation de bien public.",
+      null,
+      "La défense de la Nation concerne l'intégrité du territoire, non le mobilier urbain.",
+      "L'article 45 vise les titulaires d'un emploi ou d'un mandat public, pas ces jeunes."
+     ],
+     "src": {
+      "t": "Constitution ivoirienne – Chapitre 2 : des devoirs (loidici)",
+      "u": "https://loidici.biz/?p=120"
+     }
+    },
+    {
+     "id": "n20261225-ec06-15",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Selon un article de 2024, quel emballage plastique est autorisé en Côte d'Ivoire depuis 2019 malgré l'interdiction de 2013 ?",
+     "o": [
+      "Les sachets d'eau en plastique fin",
+      "Les sachets plastiques des marchés",
+      "L'emballage plastique des sacs de ciment",
+      "Les sacs plastiques non biodégradables des supermarchés"
+     ],
+     "a": 2,
+     "e": "Koaci (2024) rappelle que, depuis 2019, l'utilisation de l'emballage plastique pour les sacs de ciment produits ou importés en Côte d'Ivoire est autorisée.",
+     "ed": [
+      "Les sachets fins entrent dans l'interdiction générale du décret de 2013.",
+      "Les sachets des marchés sont précisément visés par l'interdiction.",
+      null,
+      "Le PNUE cite les sacs plastiques non biodégradables parmi les produits interdits depuis 2013."
+     ],
+     "src": {
+      "t": "Koaci – Interdiction de l'utilisation des sachets plastiques : respect du décret présidentiel (5 mars 2024)",
+      "u": "https://www.koaci.com/article/2024/03/05/cote-divoire/societe/cote-divoire-interdiction-de-lutilisation-des-sachets-plastiques-jacques-assahore-veut-contraindre-les-usines-au-respect-du-decret-presidentiel_176273.html"
+     }
+    },
+    {
+     "id": "n20261225-ec06-16",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Un commerçant étranger installé à Abengourou affirme que seuls les citoyens ivoiriens doivent payer l'impôt. Que lui répondez-vous ?",
+     "o": [
+      "Il a raison : l'impôt est lié à la nationalité",
+      "Il a raison s'il ne vote pas",
+      "Il paiera seulement s'il devient Ivoirien",
+      "Il a tort : l'article 43 vise « tout résident »"
+     ],
+     "a": 3,
+     "e": "L'article 43 dispose que tout résident a le devoir de s'acquitter de ses obligations fiscales conformément à la loi : le devoir fiscal dépend de la résidence, non de la nationalité.",
+     "ed": [
+      "La Constitution vise les résidents, pas seulement les nationaux.",
+      "Le droit de vote n'a aucun lien avec le devoir fiscal de l'article 43.",
+      "La naturalisation n'est pas une condition : il est déjà résident.",
+      null
+     ],
+     "src": {
+      "t": "Constitution ivoirienne – Chapitre 2 : des devoirs (loidici)",
+      "u": "https://loidici.biz/?p=120"
+     }
+    },
+    {
+     "id": "n20261225-ec06-17",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Selon la Direction générale des Transports terrestres (2022), quelle part des accidents de la route était attribuée aux conducteurs ou aux usagers ?",
+     "o": [
+      "94 %",
+      "50 %",
+      "25 %",
+      "10 %"
+     ],
+     "a": 0,
+     "e": "Lors d'une conférence de presse de septembre 2022, la DGTTC a attribué 94 % des accidents aux conducteurs ou aux usagers ; d'où l'accent mis sur le civisme routier et le permis à points.",
+     "ed": [
+      null,
+      "50 % sous-estime fortement la part humaine annoncée (94 %).",
+      "25 % ne correspond pas au chiffre annoncé de 94 %.",
+      "10 % inverse la réalité : le facteur humain est très majoritaire."
+     ],
+     "src": {
+      "t": "Fraternité Matin – Sécurité routière : les nouvelles contraventions au code de la route présentées (28 septembre 2022)",
+      "u": "https://www.fratmat.info/article/223973/societe/securite-routiere-les-nouvelles-contraventions-au-code-de-la-route-presentees"
+     }
+    },
+    {
+     "id": "n20261225-ec06-18",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Quel décret, cité en 2022 par l'administration des transports, réglemente l'usage des voies routières et institue le permis à points ?",
+     "o": [
+      "Le décret n° 2013-327 du 22 mai 2013",
+      "Le décret n° 2016-864 du 3 novembre 2016",
+      "La loi n° 2023-892 du 23 novembre 2023",
+      "L'article 43 de la Constitution"
+     ],
+     "a": 1,
+     "e": "Fraternité Matin (2022) cite le décret n° 2016-864 du 3 novembre 2016 portant réglementation de l'usage des voies routières ouvertes à la circulation publique comme base du permis à points.",
+     "ed": [
+      "Le décret de 2013 interdit les sachets plastiques.",
+      null,
+      "La loi n° 2023-892 est le Statut général de la Fonction publique.",
+      "L'article 43 porte sur le devoir fiscal des résidents, non sur la route."
+     ],
+     "src": {
+      "t": "Fraternité Matin – Sécurité routière : les nouvelles contraventions au code de la route présentées (28 septembre 2022)",
+      "u": "https://www.fratmat.info/article/223973/societe/securite-routiere-les-nouvelles-contraventions-au-code-de-la-route-presentees"
+     }
+    },
+    {
+     "id": "n20261225-ec06-19",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Selon l'administration des transports (2022), quelle amende judiciaire accompagne les nouvelles contraventions au code de la route ?",
+     "o": [
+      "De 500 à 1 000 FCFA",
+      "De 1 à 2 millions de FCFA",
+      "De 20 000 à 360 000 FCFA",
+      "Aucune amende, seulement un retrait de points"
+     ],
+     "a": 2,
+     "e": "Fraternité Matin rapporte que ces contraventions sont punies d'une peine d'emprisonnement inférieure ou égale à deux mois et d'une amende judiciaire de 20 000 à 360 000 FCFA.",
+     "ed": [
+      "Ces montants sont bien inférieurs à la fourchette annoncée (20 000 à 360 000 FCFA).",
+      "Ces montants dépassent largement le plafond annoncé de 360 000 FCFA.",
+      null,
+      "Les contraventions sont bien assorties d'une amende, indépendamment des points."
+     ],
+     "src": {
+      "t": "Fraternité Matin – Sécurité routière : les nouvelles contraventions au code de la route présentées (28 septembre 2022)",
+      "u": "https://www.fratmat.info/article/223973/societe/securite-routiere-les-nouvelles-contraventions-au-code-de-la-route-presentees"
+     }
+    },
+    {
+     "id": "n20261225-ec06-20",
+     "m": "ecm",
+     "tag": "niv-ec06",
+     "q": "Selon le PNUE (2023), quelle part des déchets plastiques d'Abidjan est collectée pour le recyclage ?",
+     "o": [
+      "Près de la moitié",
+      "Plus de 90 %",
+      "Environ les trois quarts",
+      "Moins de 10 %"
+     ],
+     "a": 3,
+     "e": "Le PNUE indique qu'Abidjan produit plus de 280 tonnes de déchets plastiques par jour et que moins de 10 % sont collectés pour le recyclage ; le reste finit en décharge ou dans la nature.",
+     "ed": [
+      "La moitié est très au-dessus du chiffre cité (moins de 10 %).",
+      "Plus de 90 % inverse la réalité : c'est la part non recyclée.",
+      "Les trois quarts ne correspondent pas aux données du PNUE.",
+      null
+     ],
+     "src": {
+      "t": "PNUE – La Côte d'Ivoire veut en finir avec la pollution plastique (31 mai 2023)",
+      "u": "https://www.unep.org/fr/actualites-et-recits/recit/la-cote-divoire-veut-en-finir-avec-la-pollution-plastique"
+     }
+    },
+    {
+     "id": "n20261225-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "De quelle nationalité est Sidi Ould Tah, élu président du Groupe de la Banque africaine de développement en mai 2025 ?",
+     "o": [
+      "Sénégalaise",
+      "Mauritanienne",
+      "Nigériane",
+      "Tchadienne"
+     ],
+     "a": 1,
+     "e": "Sidi Ould Tah, de nationalité mauritanienne, ancien ministre de l'Économie et des Finances de la Mauritanie, a été élu le 29 mai 2025 neuvième président du Groupe de la BAD.",
+     "ed": [
+      "Il n'est pas sénégalais : la BAD le présente comme mauritanien.",
+      null,
+      "Il n'est pas nigérian : la BAD le présente comme mauritanien.",
+      "Il n'est pas tchadien : il est mauritanien."
+     ],
+     "src": {
+      "t": "AllAfrica / BAD – Sidi Ould Tah élu neuvième président du Groupe de la Banque africaine de développement (29 mai 2025)",
+      "u": "https://fr.allafrica.com/stories/202505300260.html"
+     }
+    },
+    {
+     "id": "n20261225-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville a été élu, le 29 mai 2025, le neuvième président du Groupe de la Banque africaine de développement ?",
+     "o": [
+      "Abidjan",
+      "Dakar",
+      "Addis-Abeba",
+      "Nairobi"
+     ],
+     "a": 0,
+     "e": "L'élection s'est tenue lors des Assemblées annuelles de la BAD à Abidjan, en Côte d'Ivoire, le 29 mai 2025.",
+     "ed": [
+      null,
+      "Dakar n'a pas accueilli ces Assemblées annuelles de 2025.",
+      "Addis-Abeba est le siège de l'Union africaine, pas le lieu de cette élection.",
+      "Nairobi n'a pas accueilli l'élection de 2025."
+     ],
+     "src": {
+      "t": "AllAfrica / BAD – Sidi Ould Tah élu neuvième président du Groupe de la Banque africaine de développement (29 mai 2025)",
+      "u": "https://fr.allafrica.com/stories/202505300260.html"
+     }
+    },
+    {
+     "id": "n20261225-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quelle institution Sidi Ould Tah dirigeait-il pendant dix ans avant son élection à la tête de la BAD ?",
+     "o": [
+      "La BCEAO",
+      "La Banque mondiale",
+      "La Banque arabe pour le développement économique en Afrique (BADEA)",
+      "Le Fonds monétaire international"
+     ],
+     "a": 2,
+     "e": "La BAD rappelle que Sidi Ould Tah a présidé la BADEA pendant dix ans, à partir de 2015, avant d'être élu à la tête du Groupe de la BAD.",
+     "ed": [
+      "La BCEAO est la banque centrale de l'UMOA ; il ne l'a pas dirigée.",
+      "Il n'a pas présidé la Banque mondiale.",
+      null,
+      "Il n'a pas dirigé le FMI."
+     ],
+     "src": {
+      "t": "AllAfrica / BAD – Sidi Ould Tah élu neuvième président du Groupe de la Banque africaine de développement (29 mai 2025)",
+      "u": "https://fr.allafrica.com/stories/202505300260.html"
+     }
+    },
+    {
+     "id": "n20261225-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quand Sidi Ould Tah a-t-il pris ses fonctions de président de la BAD, et pour quelle durée de mandat ?",
+     "o": [
+      "Le 1er septembre 2025, pour cinq ans",
+      "Le 29 mai 2025, pour quatre ans",
+      "Le 1er janvier 2026, pour sept ans",
+      "Le 1er juillet 2025, pour trois ans"
+     ],
+     "a": 0,
+     "e": "Selon la BAD, Sidi Ould Tah devait prendre ses fonctions le 1er septembre 2025, pour un mandat de cinq ans.",
+     "ed": [
+      null,
+      "Le 29 mai 2025 est la date de l'élection ; le mandat est de cinq ans.",
+      "Ni la date ni la durée ne correspondent : 1er septembre 2025, cinq ans.",
+      "La date et la durée sont fausses : 1er septembre 2025, cinq ans."
+     ],
+     "src": {
+      "t": "AllAfrica / BAD – Sidi Ould Tah élu neuvième président du Groupe de la Banque africaine de développement (29 mai 2025)",
+      "u": "https://fr.allafrica.com/stories/202505300260.html"
+     }
+    },
+    {
+     "id": "n20261225-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville et quel pays s'est tenue la COP30 sur le climat, en novembre 2025 ?",
+     "o": [
+      "Bakou, Azerbaïdjan",
+      "Belém, Brésil",
+      "Dubaï, Émirats arabes unis",
+      "Charm el-Cheikh, Égypte"
+     ],
+     "a": 1,
+     "e": "La COP30 s'est tenue à Belém, dans l'État du Pará, au Brésil, en novembre 2025, aux portes de l'Amazonie.",
+     "ed": [
+      "La COP30 ne s'est pas tenue à Bakou mais à Belém, au Brésil.",
+      null,
+      "La COP30 ne s'est pas tenue à Dubaï mais à Belém, au Brésil.",
+      "La COP30 ne s'est pas tenue en Égypte mais à Belém, au Brésil."
+     ],
+     "src": {
+      "t": "OMC – COP30, Belém (Brésil), novembre 2025",
+      "u": "https://www.wto.org/french/tratop_f/envir_f/cop30_f/wto_cop30_f.htm"
+     }
+    },
+    {
+     "id": "n20261225-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel nom porte la principale décision politique adoptée à la COP30 de Belém ?",
+     "o": [
+      "L'Accord de Paris",
+      "Le Protocole de Kyoto",
+      "La décision « Mutirão »",
+      "Le Pacte de Glasgow"
+     ],
+     "a": 2,
+     "e": "Le Bulletin des négociations de la Terre (IISD) indique que la COP30 a adopté la décision « Mutirão », dont les références à la sortie des combustibles fossiles ont été retirées.",
+     "ed": [
+      "L'Accord de Paris n'est pas le nom de la décision adoptée à Belém selon l'IISD.",
+      "Le Protocole de Kyoto n'est pas une décision de la COP30.",
+      null,
+      "Le Pacte de Glasgow n'est pas la décision adoptée à Belém."
+     ],
+     "src": {
+      "t": "IISD, Bulletin des négociations de la Terre – Résumé de la Conférence de Belém sur les changements climatiques (COP30)",
+      "u": "https://enb.iisd.org/fr/belem-un-climate-change-conference-cop30-summary"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261225da09",
+     "niv": "da09",
+     "m": "da",
+     "titre": "La fonction publique en droit administratif : qui est fonctionnaire, comment le devient-on, quels droits et quelles obligations",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez dire si un agent de l'État est fonctionnaire ou contractuel, en citant les quatre éléments de l'article 1 de la loi n° 2023-892 du 23 novembre 2023 portant Statut général de la Fonction publique.",
+      "= Vous saurez aussi décrire l'accès à la fonction publique (concours, conditions, stage, titularisation), classer droits et obligations, et distinguer faute de service et faute personnelle détachable.",
+      "## Ce que demande l'épreuve",
+      "En droit administratif, la fonction publique arrive sous deux formes. D'abord la question de cours : « le fonctionnaire et l'agent contractuel », « la situation statutaire du fonctionnaire ». Ensuite le cas pratique : un stagiaire non titularisé, un contractuel qui se croit titulaire, un agent poursuivi par un usager. Le correcteur attend une qualification exacte, l'article précis et une conclusion nette.",
+      "! Piège habituel : croire que toute personne payée par l'État est fonctionnaire. Le contractuel travaille pour l'État, mais il n'est ni titularisé ni placé dans un grade (article 20).",
+      "## La méthode du cas pratique, pas à pas",
+      "- 1. [Qualifier] Fonctionnaire ou non ? Vérifiez les quatre éléments de l'article 1 : nomination permanente, emploi de l'État, titularisation après stage, grade.",
+      "- 2. [Situer] Fonctionnaire : situation statutaire et réglementaire (article 6). Contractuel : contrat à durée déterminée (article 18).",
+      "- 3. [Chercher la règle] Accès (articles 46 à 52), droits (articles 21 à 31), obligations (articles 32 à 37), responsabilité (articles 27 et 28).",
+      "- 4. [Conclure] Répondez à la question posée, en une phrase qui cite l'article.",
+      "~ Exemple résolu de qualification. Énoncé : « Aya a réussi le concours d'attaché administratif ; elle est nommée en mars et accomplit son stage au ministère du Commerce. Est-elle déjà fonctionnaire titulaire ? » [Qualifier] Elle est nommée dans un emploi de l'État, mais la titularisation n'intervient qu'après le stage probatoire (article 1). [Chercher la règle] L'article 52 fixe ce stage à un an. [Conclure] Aya est stagiaire ; elle sera titularisée d'office si les résultats du stage sont concluants."
+     ],
+     "fond": [
+      "> Méthode du jour, l'effet de génération : produisez la réponse au lieu de la relire. Bertsch, Pesta, Wiscott et McDaniel (Memory & Cognition, 2007) ont réuni 86 études et 445 mesures : ce qu'on génère soi-même (compléter une phrase, trouver le mot manquant, faire un calcul) est mieux retenu que ce qu'on lit, avec un gain moyen de 0,40 écart-type, plus net quand le test a lieu plus d'un jour après. Chaque encadré « Complétez » ci-dessous est une phrase à trous : couvrez la fin, dites le mot manquant à voix haute, puis vérifiez.",
+      "## Notion 1 : le fonctionnaire, défini par quatre éléments",
+      "Définition (article 1). Le statut s'applique aux personnes qui, nommées à titre permanent pour occuper un emploi dans l'Administration centrale de l'État, dans les services extérieurs qui en dépendent et dans les établissements publics de l'État, ont été titularisées après un stage probatoire dans un grade de la hiérarchie administrative. L'article 2 leur donne la qualité de fonctionnaire.",
+      "Pourquoi ces quatre éléments ? Ils séparent l'agent qui fait carrière au service de l'État de celui qui vient pour une mission limitée. La permanence et le grade garantissent la continuité du service public, quels que soient les changements de gouvernement.",
+      "> Pour retenir : « P.E.T.G. » : Permanent, Emploi de l'État, Titularisé après stage, Grade.",
+      "Les statuts particuliers (article 1). Certains corps ont un statut particulier qui déroge à la loi. Mais cette dérogation ne peut pas leur accorder des conditions plus favorables que les principes du statut général, sauf en matière de rémunération.",
+      "~ Exemple résolu. Énoncé : « Un projet de statut particulier accorde à un corps de techniciens une prime spéciale et un congé annuel plus long que celui du statut général. » [Qualifier] Un statut particulier peut déroger à la loi. [Chercher la règle] La dérogation ne peut être plus favorable que les principes du statut, sauf pour la rémunération (article 1). [Conclure] La prime est possible ; l'avantage de congé, non.",
+      "> Complétez : « Un statut particulier ne peut être plus favorable que le statut général, sauf en matière de … » (réponse : rémunération).",
+      "## Notion 2 : situation statutaire et contrat, deux liens différents avec l'État",
+      "Règle. Selon l'article 6, le fonctionnaire est placé « dans une situation statutaire et réglementaire ». Ses droits et ses obligations viennent de la loi et des décrets, et non d'une négociation individuelle avec son chef.",
+      "Pourquoi ? Les règles sont générales : deux attachés de même grade relèvent des mêmes textes. Ce lien statutaire assure l'égalité entre agents et la neutralité du service.",
+      "L'agent contractuel (articles 18 à 20). En principe, les emplois civils de l'État sont occupés par des fonctionnaires. Par exception, on peut recruter des agents non fonctionnaires pour des emplois de catégorie A, lorsque la nature des fonctions et les besoins des services le justifient, ou pour exercer des fonctions dans un cabinet ministériel. Le contrat de catégorie A ne peut excéder deux ans et n'est renouvelable qu'une seule fois ; l'agent de cabinet est engagé par arrêté du ministre chargé de la Fonction publique. L'article 19 prévoit aussi un « contrat d'assimilation » pour les enseignants du supérieur de catégorie A lorsque des postes sont vacants dans les universités. Enfin, la nomination d'un contractuel ne lui confère pas la titularisation (article 20).",
+      "> Pour retenir : « Contrat A : 2 ans + 1 renouvellement, jamais la titularisation. »",
+      "! Piège : le contractuel de catégorie A ne peut pas enchaîner trois contrats ; le contrat n'est renouvelable « qu'une seule fois ».",
+      "? Le ministère de l'Hydraulique recrute un hydrogéologue par contrat de deux ans en catégorie A, puis renouvelle ce contrat. Au terme du second contrat, l'agent demande un troisième contrat et sa titularisation. Que répondez-vous ? || [Qualifier] L'agent est un contractuel de catégorie A (article 18). [Chercher la règle] Le contrat ne peut excéder deux ans et n'est renouvelable qu'une seule fois ; la nomination d'un contractuel ne confère pas la titularisation (article 20). [Conclure] Ni troisième contrat ni titularisation : pour devenir fonctionnaire, il doit réussir un concours.",
+      "## Notion 3 : entrer dans la fonction publique",
+      "Égalité d'accès. Selon l'article 14 de la Constitution, l'accès aux emplois publics ou privés est égal pour tous, en fonction des qualités et des compétences ; toute discrimination fondée sur le sexe, l'ethnie ou les opinions politiques, religieuses ou philosophiques est prohibée.",
+      "Le concours (articles 46 et 47). On recrute selon les besoins de l'État, dans la limite des moyens disponibles. Le recrutement se fait par concours ou, exceptionnellement, par décret ; le concours aboutit à une liste des candidats admis classés par ordre de mérite.",
+      "Les conditions (article 48) : avoir la nationalité ivoirienne ; remplir les conditions d'âge, fixées par décret pris en Conseil des ministres (article 4) ; jouir de ses droits civiques et être de bonne moralité ; remplir les conditions d'aptitude physique et mentale exigées pour l'emploi ; être reconnu indemne de toute affection grave ou contagieuse, selon une liste fixée par décret.",
+      "Du stage à la titularisation (articles 50 à 52). Les actes de nomination sont publiés au Journal officiel. Le fonctionnaire nommé accomplit un stage probatoire d'un an. Si les résultats sont concluants, il est titularisé d'office ; sinon, une deuxième année de stage peut être accordée ; si elle échoue aussi, il est mis fin à l'engagement par arrêté du ministre chargé de la Fonction publique. La titularisation confère un grade à titre permanent et la vocation à faire carrière.",
+      "> Pour retenir : « N.A.D.A.I. » pour les cinq conditions : Nationalité, Âge, Droits civiques et moralité, Aptitude, Indemne de maladie grave ou contagieuse.",
+      "? Fatou, Ivoirienne, diplômée, a été déchue de ses droits civiques par une décision de justice. Elle s'inscrit au concours d'entrée dans un corps administratif. Peut-elle être recrutée ? || Non. L'article 48 exige de jouir de ses droits civiques et d'être de bonne moralité. Le diplôme et la nationalité ne suffisent pas : les conditions sont cumulatives.",
+      "## Notion 4 : droits, obligations et responsabilité",
+      "Les droits (articles 21 à 31) : liberté d'opinion, exprimée hors du service avec réserve (article 21) ; aucune mention des opinions dans le dossier (article 22) ; droit syndical (article 23) ; droit de grève, sous réserve de la liberté du travail, de l'épuisement des négociations et d'un service minimum dans les secteurs fixés par décret (article 24) ; protection, congés, bilan de santé annuel, formation continue et promotion (articles 27 à 29).",
+      "Les obligations (articles 32 à 37) : servir avec loyauté, dignité, intégrité et dévouement ; absence d'intérêts dans une entreprise en relation avec son administration ; refus des dons liés aux fonctions ; secret et discrétion professionnels ; information du public ; responsabilité de ses tâches. Tout manquement est une faute disciplinaire (article 38).",
+      "Faute de service ou faute personnelle (articles 27 et 28). Quand un tiers poursuit un fonctionnaire pour une faute de service, la collectivité publique couvre les condamnations civiles prononcées contre lui, sauf si une faute personnelle détachable du service lui est imputable. La collectivité protège aussi l'agent contre les menaces, violences, injures ou outrages subis dans ses fonctions ; elle est subrogée dans ses droits contre l'auteur et peut se constituer partie civile.",
+      "Pourquoi ? L'agent qui agit pour le service ne doit pas craindre de payer seul ; mais l'agent qui poursuit un but purement personnel doit répondre de sa faute.",
+      "> Pour retenir : « Faute du service : la collectivité paie ; faute détachable : l'agent répond. »",
+      "? À San-Pédro, un agent du guichet unique est giflé et injurié par un usager mécontent ; le même mois, un autre usager poursuit devant le juge un agent pour une erreur commise en traitant son dossier. Que doit faire l'administration dans chaque cas ? || Premier cas : article 28, elle protège l'agent, répare le préjudice, puis se retourne contre l'auteur de la gifle, au besoin comme partie civile. Second cas : article 27, l'erreur de traitement est une faute de service ; la collectivité couvre les condamnations civiles, sauf faute personnelle détachable imputable à l'agent."
+     ],
+     "retenir": [
+      "Article 1 : le fonctionnaire est nommé à titre permanent dans un emploi de l'État et titularisé après stage probatoire dans un grade.",
+      "Article 6 : le fonctionnaire est dans une situation statutaire et réglementaire, non contractuelle.",
+      "Contractuel de catégorie A : contrat de deux ans au plus, renouvelable une seule fois, sans titularisation (articles 18 et 20).",
+      "Recrutement par concours ou, exceptionnellement, par décret ; liste des admis par ordre de mérite (article 47).",
+      "Conditions d'accès : nationalité ivoirienne, âge fixé par décret, droits civiques et moralité, aptitude, absence d'affection grave ou contagieuse (article 48).",
+      "Stage probatoire d'un an, une seconde année possible, puis fin de l'engagement par arrêté si l'échec persiste (article 52).",
+      "Faute de service : la collectivité couvre les condamnations civiles de l'agent, sauf faute personnelle détachable (article 27).",
+      "Tout manquement aux obligations des articles 32 à 37 constitue une faute disciplinaire (article 38)."
+     ],
+     "exo": {
+      "tag": "niv-da09",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre préliminaire : champ d'application (loidici)",
+       "u": "https://loidici.biz/2024/01/06/chapitre-preliminaire-champ-dapplication-3/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48651/naty/"
+      },
+      {
+       "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre I : le fonctionnaire (loidici)",
+       "u": "https://loidici.biz/2024/01/06/chapitre-i-le-fonctionnaire/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48654/naty/"
+      },
+      {
+       "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre IV : les agents contractuels (loidici)",
+       "u": "https://loidici.biz/2024/01/06/chapitre-iv-les-agents-contractuels/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48662/naty/"
+      },
+      {
+       "t": "Loidici – Des agents non fonctionnaires peuvent-ils être recrutés à la Fonction publique ? (article 18)",
+       "u": "https://loidici.biz/?p=49005"
+      },
+      {
+       "t": "Statut général de la Fonction publique (loi n° 2023-892) – Recrutement et titularisation (loidici)",
+       "u": "https://loidici.biz/2024/01/06/chapitre-i-recrutement-et-titularisation-2023/lois-article-par-article/autres-professions/le-statut-de-la-fonction-publique/48669/naty/"
+      },
+      {
+       "t": "Statut général de la Fonction publique (loi n° 2023-892) – Chapitre V : droits et obligations des fonctionnaires (loidici)",
+       "u": "https://loidici.biz/?p=48665"
+      },
+      {
+       "t": "Constitution de la Côte d'Ivoire, version consolidée 2020 (Digithèque MJP)",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "Bertsch, Pesta, Wiscott et McDaniel, « The generation effect: A meta-analytic review », Memory & Cognition, 35 (2), 2007",
+       "u": "https://mcdaniel97.github.io/Publications/Bertsch%20et%20al.%202007.pdf"
+      }
+     ]
+    },
+    {
+     "id": "L20261225ec06",
+     "niv": "ec06",
+     "m": "ecm",
+     "titre": "Le civisme au quotidien : biens publics, code de la route, impôt et salubrité",
+     "min": 45,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir le civisme et le relier à quatre devoirs concrets de la Constitution : respecter les lois (article 47), protéger les biens publics (article 44), payer l'impôt (article 43), préserver l'environnement (articles 27 et 40).",
+      "= Vous saurez aussi appliquer les règles du permis à points et de l'interdiction des sachets plastiques à des situations vécues, et rédiger un exemple précis dans un sujet de réflexion.",
+      "## Ce que demande l'épreuve",
+      "L'éducation civique et morale combine des questions de cours (« Que dit l'article 44 de la Constitution ? ») et des sujets de réflexion (« Le civisme commence-t-il au bord de la route ? »). Le correcteur attend l'article exact, un exemple concret tiré de la vie ivoirienne et une conclusion qui montre le lien entre comportement individuel et intérêt général.",
+      "! Piège habituel : réciter des valeurs vagues (« il faut être un bon citoyen ») sans citer de règle. Une réponse notée haut nomme le texte, le chiffre et le geste.",
+      "## La méthode pas à pas",
+      "- 1. [Identifier] Quel domaine ? bien public, route, impôt ou salubrité.",
+      "- 2. [Citer] Le texte : article de la Constitution, décret ou règle du permis à points.",
+      "- 3. [Expliquer] Pourquoi la règle existe : qui en profite, quel dommage elle évite.",
+      "- 4. [Illustrer] Un exemple ivoirien précis, puis une proposition concrète.",
+      "~ Exemple résolu. Question : « Un commerçant d'Adjamé jette ses déchets dans le caniveau. Quel devoir méconnaît-il ? » [Identifier] Salubrité et environnement. [Citer] L'article 40 de la Constitution fait de la protection de l'environnement et de la promotion de la qualité de la vie un devoir pour la communauté et pour chaque personne. [Expliquer] Le caniveau bouché provoque inondations et maladies pour tout le quartier. [Illustrer] Il doit utiliser les bacs de collecte : son geste individuel protège tous les riverains."
+     ],
+     "fond": [
+      "> Méthode du jour, l'effet de génération : produisez la réponse au lieu de la relire. Bertsch, Pesta, Wiscott et McDaniel (Memory & Cognition, 2007) ont réuni 86 études et 445 mesures : ce qu'on génère soi-même (compléter une phrase, trouver le mot manquant, faire un calcul) est mieux retenu que ce qu'on lit, avec un gain moyen de 0,40 écart-type, plus net quand le test a lieu plus d'un jour après. Chaque encadré « Complétez » ci-dessous est une phrase à trous : couvrez la fin, dites le mot manquant à voix haute, puis vérifiez.",
+      "## Notion 1 : le civisme, ou l'intérêt général dans les gestes de tous les jours",
+      "Définition. Le civisme est l'attitude du citoyen qui respecte les règles de la vie collective et fait passer l'intérêt général avant sa commodité personnelle. Il ne se limite pas au vote : il se voit au carrefour, au marché, devant le guichet des impôts.",
+      "Fondement. L'article 47 de la Constitution impose à toute personne vivant sur le territoire national de respecter la Constitution, les lois et les règlements. Le mot « toute personne » vise aussi les étrangers résidents : le civisme n'est pas réservé aux électeurs.",
+      "Pourquoi ? Une règle commune n'a d'effet que si chacun la suit. Un seul automobiliste qui grille le feu met en danger tous les autres usagers.",
+      "> Complétez : « Toute personne vivant sur le territoire national doit respecter la Constitution, les lois et les … » (réponse : règlements, article 47).",
+      "## Notion 2 : les biens publics sont inviolables",
+      "Règle (article 44). « Les biens publics sont inviolables. » Toute personne est tenue de les respecter et de les protéger. Un bien public appartient à l'État ou à une collectivité : école, lampadaire, banc de jardin public, abribus, forage du village.",
+      "Pourquoi ? Ces biens sont payés par l'impôt de tous. Les dégrader, c'est priver la communauté d'un service et l'obliger à payer deux fois.",
+      "~ Exemple résolu. Énoncé : « À Korhogo, des jeunes démontent des câbles de l'éclairage public pour revendre le cuivre. » [Identifier] Bien public. [Citer] Article 44 : les biens publics sont inviolables ; toute personne doit les respecter et les protéger. [Expliquer] La rue plongée dans le noir favorise les accidents et l'insécurité. [Illustrer] Le citoyen témoin a le devoir de protéger ce bien : il alerte la mairie ou les forces de l'ordre.",
+      "! Piège : le devoir de l'article 44 n'est pas seulement de ne pas abîmer ; c'est aussi de « protéger ». Rester indifférent devant un saccage n'est pas un comportement civique.",
+      "? Un élève de Daloa grave son nom au couteau sur sa table-banc et dit : « Ce n'est pas grave, c'est l'État qui paie. » Répondez-lui en citant la Constitution. || L'article 44 rend les biens publics inviolables et oblige toute personne à les respecter et à les protéger. « L'État qui paie », c'est l'argent de l'impôt, donc celui de tous les parents : la table abîmée prive les élèves suivants d'un équipement correct.",
+      "## Notion 3 : la route, lieu de civisme et de sécurité",
+      "Le cadre. Le décret n° 2016-864 du 3 novembre 2016 réglemente l'usage des voies routières ouvertes à la circulation publique ; il institue le permis à points, entré en vigueur le 1er mars 2023. Chaque permis reçoit un capital de 12 points.",
+      "Le barème, selon le ministère des Transports : 2 points pour l'usage d'un téléphone tenu en main en conduisant ; 3 points pour le refus d'obtempérer à un ordre d'arrêt ; 4 points pour un excès de plus de 40 km/h hors agglomération ; 6 points pour une alcoolémie supérieure à 0,8 g par litre de sang.",
+      "La récupération. Un retrait de 4 points au plus est récupéré automatiquement après un délai de deux ans sans nouvelle infraction. Sinon, un stage dans un centre agréé (100 000 FCFA, cinq jours au plus) rend 4 points, une seule fois par an.",
+      "Pourquoi ? En 2021, environ 14 000 accidents ont fait près de 1 500 morts et 23 000 blessés, et 94 % des accidents étaient attribués aux conducteurs ou aux usagers (Direction générale des Transports terrestres, 2022). Le comportement humain est donc la première cause.",
+      "> Pour retenir : « 2-3-4-6 » : téléphone 2, refus d'obtempérer 3, gros excès 4, alcool 6 ; capital 12, stage +4.",
+      "~ Exemple résolu de calcul. Énoncé : « Koffi, 12 points, est flashé téléphone en main, puis refuse d'obtempérer à un contrôle. Combien lui reste-t-il de points ? » Étape 1 : téléphone, −2, soit 10. Étape 2 : refus d'obtempérer, −3, soit 7. Vérification : 2 + 3 = 5 points perdus, et 12 − 5 = 7.",
+      "? Awa n'a plus que 6 points après une alcoolémie à 0,9 g/l. Elle suit un stage agréé. Combien de points retrouve-t-elle et peut-elle refaire un stage le mois suivant ? || L'alcoolémie au-dessus de 0,8 g/l coûte 6 points : 12 − 6 = 6. Le stage rend 4 points : 6 + 4 = 10. Elle ne peut pas refaire un stage le mois suivant, car un seul stage est permis par an.",
+      "## Notion 4 : payer l'impôt, un devoir constitutionnel",
+      "Règle (article 43). Tout résident a le devoir de s'acquitter de ses obligations fiscales conformément à la loi ; l'État assure le recouvrement de l'impôt et lutte contre l'évasion et la fraude fiscales.",
+      "Pourquoi ? L'impôt finance l'école, le dispensaire, la route et le salaire des agents publics. Celui qui fraude fait payer sa part aux autres et réduit les services de tous.",
+      "! Piège : l'article 43 dit « tout résident », et non « tout citoyen ». Un commerçant étranger installé à Abengourou doit aussi payer ses impôts.",
+      "> Complétez : « Tout résident a le devoir de s'acquitter de ses obligations … conformément à la loi. » (réponse : fiscales, article 43).",
+      "## Notion 5 : salubrité et environnement",
+      "Règles. L'article 27 de la Constitution reconnaît à tous le droit à un environnement sain sur l'ensemble du territoire national ; l'article 40 fait de la protection de l'environnement un devoir pour la communauté et pour chaque personne. Le décret n° 2013-327 du 22 mai 2013 interdit la production, l'importation, la commercialisation, la détention et l'utilisation des sachets plastiques ; depuis 2019, l'emballage plastique des sacs de ciment est autorisé.",
+      "Pourquoi ? Selon le PNUE (2023), Abidjan produit plus de 280 tonnes de déchets plastiques par jour, et moins de 10 % sont collectés pour le recyclage. Les contrevenants à l'interdiction risquent jusqu'à six mois d'emprisonnement et une amende pouvant atteindre un million de FCFA.",
+      "? Une vendeuse de Treichville emballe ses beignets dans des sachets plastiques fins. Un client lui dit : « Seule l'usine qui les fabrique est en faute. » A-t-il raison ? || Non. Le décret de 2013 interdit non seulement la production et l'importation, mais aussi la commercialisation, la détention et l'utilisation des sachets plastiques. La vendeuse, qui les détient et les utilise, est aussi concernée ; l'exception ne vise que les sacs de ciment."
+     ],
+     "retenir": [
+      "Article 47 : toute personne vivant sur le territoire national doit respecter la Constitution, les lois et les règlements.",
+      "Article 44 : les biens publics sont inviolables ; toute personne est tenue de les respecter et de les protéger.",
+      "Article 43 : tout résident doit s'acquitter de ses obligations fiscales ; l'État lutte contre l'évasion et la fraude fiscales.",
+      "Article 40 : la protection de l'environnement est un devoir pour la communauté et pour chaque personne.",
+      "Permis à points depuis le 1er mars 2023 : capital de 12 points ; un stage agréé rend 4 points, une fois par an.",
+      "Retraits de points : téléphone en main 2, refus d'obtempérer 3, alcoolémie supérieure à 0,8 g/l 6.",
+      "Le décret n° 2013-327 du 22 mai 2013 interdit production, importation, commercialisation, détention et utilisation des sachets plastiques."
+     ],
+     "exo": {
+      "tag": "niv-ec06",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Constitution de la Côte d'Ivoire, version consolidée 2020 (Digithèque MJP)",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "Constitution ivoirienne – Chapitre 2 : des devoirs (loidici)",
+       "u": "https://loidici.biz/?p=120"
+      },
+      {
+       "t": "Ministère des Transports – Sécurité routière : le permis à points démarre ce mercredi 1er mars (2023)",
+       "u": "https://www.transports.gouv.ci/actualites/securite-routiere-le-permis-points-demarre-ce-mercredi-1er-mars"
+      },
+      {
+       "t": "Fraternité Matin – Sécurité routière : les nouvelles contraventions au code de la route présentées (28 septembre 2022)",
+       "u": "https://www.fratmat.info/article/223973/societe/securite-routiere-les-nouvelles-contraventions-au-code-de-la-route-presentees"
+      },
+      {
+       "t": "PNUE – La Côte d'Ivoire veut en finir avec la pollution plastique (31 mai 2023)",
+       "u": "https://www.unep.org/fr/actualites-et-recits/recit/la-cote-divoire-veut-en-finir-avec-la-pollution-plastique"
+      },
+      {
+       "t": "Koaci – Interdiction de l'utilisation des sachets plastiques : respect du décret présidentiel (5 mars 2024)",
+       "u": "https://www.koaci.com/article/2024/03/05/cote-divoire/societe/cote-divoire-interdiction-de-lutilisation-des-sachets-plastiques-jacques-assahore-veut-contraindre-les-usines-au-respect-du-decret-presidentiel_176273.html"
+      },
+      {
+       "t": "Bertsch, Pesta, Wiscott et McDaniel, « The generation effect: A meta-analytic review », Memory & Cognition, 35 (2), 2007",
+       "u": "https://mcdaniel97.github.io/Publications/Bertsch%20et%20al.%202007.pdf"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "da",
+     "src": "original",
+     "ref": "Entraînement · 25 déc. 2026",
+     "t": "Le fonctionnaire et l'agent contractuel dans la fonction publique ivoirienne : deux statuts, un même service public.",
+     "plan": [
+      "Introduction : définir le fonctionnaire (article 1 de la loi n° 2023-892 : nomination permanente, emploi de l'État, titularisation après stage, grade) et l'agent contractuel (article 18) ; rappeler l'égal accès aux emplois publics (article 14 de la Constitution) ; problématique : pourquoi l'État recourt-il à deux régimes pour un même service ?",
+      "I. Deux liens juridiques différents : A. Le fonctionnaire en situation statutaire et réglementaire (article 6), recruté par concours (article 47), titularisé après un stage d'un an (articles 51 et 52). B. Le contractuel, exception encadrée : catégorie A ou cabinet ministériel, contrat de deux ans renouvelable une fois, sans titularisation (articles 18 et 20).",
+      "II. Un même service public : A. Des obligations de loyauté, d'intégrité et de discrétion (articles 32 à 37) et la protection de l'agent (articles 27 et 28). B. Les limites du recours aux contractuels : précarité, continuité du service, d'où le principe du recrutement de fonctionnaires.",
+      "Conclusion : le contrat apporte souplesse et compétences rares, mais le statut reste la règle ; ouverture sur la qualité du service public que l'article 42 de la Constitution charge l'État de garantir."
+     ]
+    }
+   ]
   }
  ]
 }
