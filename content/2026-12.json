@@ -60502,6 +60502,1982 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "questions": [
+    {
+     "id": "n20261228-cm10-01",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Selon l'UIT, combien de personnes utilisent Internet dans le monde en 2025 ?",
+     "o": [
+      "Environ 4 milliards",
+      "Environ 5 milliards",
+      "Environ 6 milliards",
+      "Environ 7 milliards"
+     ],
+     "a": 2,
+     "e": "L'UIT estime à environ 6 milliards le nombre d'internautes en 2025, soit à peu près trois quarts de la population mondiale (« 6 – 2,2 – 36 »).",
+     "ed": [
+      "4 milliards est très en dessous de l'estimation 2025 de l'UIT.",
+      "5 milliards est inférieur même à l'estimation révisée de 2024 (5,8 milliards).",
+      null,
+      "7 milliards dépasserait presque toute l'humanité : or 2,2 milliards restent hors ligne."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261228-cm10-02",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Combien de personnes restent hors ligne dans le monde en 2025, selon l'UIT ?",
+     "o": [
+      "2,2 milliards",
+      "800 millions",
+      "1,2 milliard",
+      "3,5 milliards"
+     ],
+     "a": 0,
+     "e": "L'UIT compte 2,2 milliards de personnes hors ligne en 2025, contre 2,3 milliards (estimation révisée) en 2024.",
+     "ed": [
+      null,
+      "800 millions sous-estime fortement le nombre de personnes non connectées.",
+      "1,2 milliard est environ deux fois trop faible.",
+      "3,5 milliards correspondrait à une humanité à moitié déconnectée, ce qui n'est plus le cas."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261228-cm10-03",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Quelle part de la population africaine utilise Internet en 2025, en moyenne, selon l'UIT ?",
+     "o": [
+      "74 %",
+      "58 %",
+      "50 %",
+      "36 %"
+     ],
+     "a": 3,
+     "e": "L'UIT indique une moyenne de 36 % pour l'Afrique en 2025, la plus faible des régions, bien loin des 74 % mondiaux.",
+     "ed": [
+      "74 % est la moyenne mondiale, pas africaine.",
+      "58 % est le taux des zones rurales dans le monde.",
+      "50 % surestime la connexion africaine en 2025.",
+      null
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : Internet use",
+      "u": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"
+     }
+    },
+    {
+     "id": "n20261228-cm10-04",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Que désigne l'expression « fracture numérique » ?",
+     "o": [
+      "La panne générale d'un réseau de télécommunications",
+      "L'écart entre ceux qui ont accès aux outils numériques et savent s'en servir, et ceux qui en sont privés",
+      "La séparation entre logiciels gratuits et logiciels payants",
+      "La rupture d'un câble sous-marin Internet"
+     ],
+     "a": 1,
+     "e": "La fracture numérique est un écart d'accès et d'usage : l'UIT la mesure par exemple entre villes et campagnes ou entre pays riches et pauvres.",
+     "ed": [
+      "Une panne est un incident technique, pas une inégalité durable entre groupes.",
+      null,
+      "Le prix des logiciels ne définit pas la fracture, qui oppose des populations.",
+      "Un câble rompu est un accident matériel ponctuel."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261228-cm10-05",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Quelle autorité la loi ivoirienne n° 2013-450 désigne-t-elle pour protéger les données personnelles ?",
+     "o": [
+      "La CNIL",
+      "Le Conseil national des droits de l'homme",
+      "L'ARTCI",
+      "La Cour des comptes"
+     ],
+     "a": 2,
+     "e": "La loi n° 2013-450 désigne l'ARTCI (Autorité de régulation des télécommunications/TIC de Côte d'Ivoire) comme autorité de protection des données personnelles.",
+     "ed": [
+      "La CNIL est l'autorité française, sans compétence en Côte d'Ivoire.",
+      "Le CNDH protège les droits humains en général, il n'est pas l'autorité désignée par la loi de 2013.",
+      null,
+      "La Cour des comptes contrôle les finances publiques, pas les données personnelles."
+     ],
+     "src": {
+      "t": "Conseil de l'Europe (Octopus) – Côte d'Ivoire : politiques en matière de cybercriminalité",
+      "u": "https://www.coe.int/fr/web/octopus/-/cote-ivoire"
+     }
+    },
+    {
+     "id": "n20261228-cm10-06",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "En quelle année les 193 États membres de l'UNESCO ont-ils adopté la Recommandation sur l'éthique de l'intelligence artificielle ?",
+     "o": [
+      "2019",
+      "2021",
+      "2023",
+      "2024"
+     ],
+     "a": 1,
+     "e": "La Recommandation a été adoptée le 25 novembre 2021 par les 193 États membres : c'est le premier cadre normatif mondial sur l'éthique de l'IA.",
+     "ed": [
+      "2019 précède l'adoption : la Recommandation date de 2021.",
+      null,
+      "2023 est postérieur : le texte était déjà adopté depuis deux ans.",
+      "2024 est l'année de l'AI Act européen et de la stratégie de l'UA, pas de la Recommandation UNESCO."
+     ],
+     "src": {
+      "t": "ONU Info – 193 pays adoptent le premier accord mondial sur l'éthique de l'IA (25 novembre 2021)",
+      "u": "https://news.un.org/en/story/2021/11/1106612"
+     }
+    },
+    {
+     "id": "n20261228-cm10-07",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Selon l'UIT, quel écart sépare les citadins et les ruraux connectés dans le monde en 2025 ?",
+     "o": [
+      "58 % en ville contre 85 % à la campagne",
+      "74 % en ville contre 36 % à la campagne",
+      "94 % en ville contre 23 % à la campagne",
+      "85 % en ville contre 58 % à la campagne"
+     ],
+     "a": 3,
+     "e": "L'UIT relève que 85 % des habitants des zones urbaines sont en ligne contre 58 % en zone rurale : c'est la dimension géographique de la fracture.",
+     "ed": [
+      "Les chiffres sont inversés : la ville est plus connectée que la campagne.",
+      "74 % et 36 % sont la moyenne mondiale et la moyenne africaine.",
+      "94 % et 23 % opposent pays à revenu élevé et pays à revenu faible.",
+      null
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261228-cm10-08",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Une association veut montrer que la fracture numérique suit le revenu. Quel couple de chiffres de l'UIT (2025) doit-elle citer ?",
+     "o": [
+      "77 % contre 71 %",
+      "94 % contre 23 %",
+      "82 % contre 72 %",
+      "85 % contre 58 %"
+     ],
+     "a": 1,
+     "e": "94 % des habitants des pays à revenu élevé utilisent Internet, contre 23 % dans les pays à revenu faible : l'écart suit directement le niveau de revenu.",
+     "ed": [
+      "77 % contre 71 % compare les hommes et les femmes.",
+      null,
+      "82 % contre 72 % compare les jeunes de 15 à 24 ans au reste de la population.",
+      "85 % contre 58 % compare les villes et les campagnes."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261228-cm10-09",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Une entreprise d'Abidjan publie sur Internet la liste des numéros de téléphone de ses clients sans leur accord. Quelle règle de la loi n° 2013-450 est méconnue ?",
+     "o": [
+      "Le consentement exprès et préalable de la personne concernée",
+      "L'obligation de déclarer ses bénéfices au fisc",
+      "La liberté de la presse",
+      "Le droit de grève"
+     ],
+     "a": 0,
+     "e": "L'article 14 de la loi n° 2013-450 exige que la personne donne expressément son consentement préalable : un numéro de téléphone est une donnée personnelle.",
+     "ed": [
+      null,
+      "Les obligations fiscales n'ont pas de lien avec la publication de données de clients.",
+      "La liberté de la presse ne couvre pas la diffusion de données personnelles sans accord.",
+      "Le droit de grève concerne les travailleurs, pas les données personnelles."
+     ],
+     "src": {
+      "t": "AFAPDP – Loi ivoirienne relative à la protection des données à caractère personnel",
+      "u": "https://www.afapdp.org/wp-content/uploads/2018/05/Cote-Ivoire-LOI-SUR-LA-PROTECTION-DES-DONNEES-A-CARACTERE-PERSONNEL.pdf"
+     }
+    },
+    {
+     "id": "n20261228-cm10-10",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Selon la loi ivoirienne sur les données personnelles, lequel de ces éléments n'est PAS une qualité exigée du consentement ?",
+     "o": [
+      "Libre",
+      "Spécifique",
+      "Informé",
+      "Oral"
+     ],
+     "a": 3,
+     "e": "La loi définit le consentement comme une manifestation de volonté expresse, non équivoque, libre, spécifique et informée (« ENLSI ») : la forme orale n'est pas une qualité exigée.",
+     "ed": [
+      "« Libre » figure dans la définition légale.",
+      "« Spécifique » figure dans la définition légale.",
+      "« Informé » figure dans la définition légale.",
+      null
+     ],
+     "src": {
+      "t": "AFAPDP – Loi ivoirienne relative à la protection des données à caractère personnel",
+      "u": "https://www.afapdp.org/wp-content/uploads/2018/05/Cote-Ivoire-LOI-SUR-LA-PROTECTION-DES-DONNEES-A-CARACTERE-PERSONNEL.pdf"
+     }
+    },
+    {
+     "id": "n20261228-cm10-11",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Un agent conversationnel répond aux usagers d'un service en ligne. Quelle obligation l'AI Act européen lui impose-t-il ?",
+     "o": [
+      "Aucune, car tout système d'IA est libre",
+      "Il est interdit sur le territoire européen",
+      "Informer clairement l'usager qu'il échange avec une machine",
+      "Être remplacé par un agent humain"
+     ],
+     "a": 2,
+     "e": "L'AI Act range les agents conversationnels dans le risque de transparence spécifique : ils doivent dire clairement à l'usager qu'il interagit avec une machine.",
+     "ed": [
+      "L'absence d'obligation vise le risque minimal (filtres anti-spam), pas les agents conversationnels.",
+      "L'interdiction vise le risque inacceptable, comme la notation sociale.",
+      null,
+      "Le texte n'impose pas de remplacer la machine par un humain, mais d'informer."
+     ],
+     "src": {
+      "t": "Commission européenne – Entrée en vigueur de l'AI Act (1er août 2024)",
+      "u": "https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en"
+     }
+    },
+    {
+     "id": "n20261228-cm10-12",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Selon l'AI Act, quel usage de l'IA relève du risque « inacceptable » et est donc interdit ?",
+     "o": [
+      "Les filtres anti-spam",
+      "La notation sociale des personnes",
+      "Les jeux vidéo dotés d'IA",
+      "Les agents conversationnels"
+     ],
+     "a": 1,
+     "e": "La Commission européenne cite la notation sociale comme exemple d'IA à risque inacceptable, interdite au sommet de la pyramide « Minimal, Transparence, Élevé, Inacceptable ».",
+     "ed": [
+      "Les filtres anti-spam sont l'exemple type du risque minimal, sans obligation.",
+      null,
+      "Les jeux vidéo dotés d'IA sont classés en risque minimal.",
+      "Les agents conversationnels relèvent du risque de transparence spécifique."
+     ],
+     "src": {
+      "t": "Commission européenne – Entrée en vigueur de l'AI Act (1er août 2024)",
+      "u": "https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en"
+     }
+    },
+    {
+     "id": "n20261228-cm10-13",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Où le Conseil exécutif de l'Union africaine a-t-il entériné la Stratégie continentale sur l'IA en juillet 2024 ?",
+     "o": [
+      "À Addis-Abeba",
+      "À Kigali",
+      "À Abidjan",
+      "À Accra"
+     ],
+     "a": 3,
+     "e": "Le Conseil exécutif de l'UA a entériné la Stratégie continentale sur l'IA lors de sa 45e session ordinaire, à Accra (Ghana), en juillet 2024.",
+     "ed": [
+      "Addis-Abeba est le siège de l'UA, mais la session de juillet 2024 s'est tenue à Accra.",
+      "Kigali n'est pas le lieu de cette session.",
+      "Abidjan n'a pas accueilli cette session du Conseil exécutif.",
+      null
+     ],
+     "src": {
+      "t": "Union africaine – Engagement pour les capacités en IA (28 août 2024)",
+      "u": "https://au.int/en/pressreleases/20240828/african-union-committed-developing-ai-capabilities-africa"
+     }
+    },
+    {
+     "id": "n20261228-cm10-14",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Quels sont les trois piliers de la Stratégie nationale de l'IA présentée en Côte d'Ivoire le 14 mai 2025 ?",
+     "o": [
+      "Investissement, inclusion et gouvernance",
+      "Sécurité, défense et souveraineté",
+      "Recherche, brevets et exportations",
+      "Formation, sport et culture"
+     ],
+     "a": 0,
+     "e": "Fraternité Matin rapporte que trois piliers structurent la stratégie : l'investissement, l'inclusion et la gouvernance (« I-I-G »).",
+     "ed": [
+      null,
+      "Ces thèmes ne sont pas les piliers annoncés lors de la présentation.",
+      "La stratégie n'est pas structurée autour des brevets et des exportations.",
+      "Le sport et la culture ne figurent pas parmi les trois piliers."
+     ],
+     "src": {
+      "t": "Fraternité Matin – Stratégies nationales de l'IA et de la gouvernance des données présentées au secteur privé",
+      "u": "https://www.fratmat.info/article/2633904/economie/strategies-nationales-de-lia-et-de-la-gouvernance-des-donnees-les-deux-outils-presentes-au-secteur-prive"
+     }
+    },
+    {
+     "id": "n20261228-cm10-15",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Combien de cas d'usage prioritaires de l'IA la conférence IMPACT IA 2026 a-t-elle retenus à Abidjan ?",
+     "o": [
+      "17",
+      "77",
+      "177",
+      "1 500"
+     ],
+     "a": 1,
+     "e": "La deuxième conférence nationale IMPACT IA 2026, clôturée le 11 septembre 2026, a retenu un portefeuille de 77 cas d'usage prioritaires.",
+     "ed": [
+      "17 est bien en dessous du portefeuille annoncé.",
+      null,
+      "177 dépasse le nombre de cas d'usage retenus.",
+      "Plus de 1 500 est le nombre d'Ivoiriens associés à l'élaboration de la stratégie de 2025."
+     ],
+     "src": {
+      "t": "AllAfrica / Fraternité Matin – Impact IA 2026 : 77 cas d'usage prioritaires",
+      "u": "https://fr.allafrica.com/stories/202609130169.html"
+     }
+    },
+    {
+     "id": "n20261228-cm10-16",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Un candidat écrit : « L'AI Act a été adopté par l'UNESCO en 2021. » Où est l'erreur ?",
+     "o": [
+      "Il n'y a pas d'erreur",
+      "L'AI Act date de 2016",
+      "L'AI Act est une loi ivoirienne",
+      "Il confond deux textes : l'UNESCO a adopté une recommandation en 2021, l'AI Act est un règlement de l'Union européenne en vigueur depuis le 1er août 2024"
+     ],
+     "a": 3,
+     "e": "La Recommandation sur l'éthique de l'IA est un texte de l'UNESCO (2021) ; l'AI Act est un acte de l'Union européenne entré en vigueur le 1er août 2024.",
+     "ed": [
+      "La phrase mélange deux institutions et deux textes : elle est fausse.",
+      "2016 ne correspond à aucun des deux textes.",
+      "L'AI Act est européen ; la Côte d'Ivoire a une stratégie nationale, pas l'AI Act.",
+      null
+     ],
+     "src": {
+      "t": "Commission européenne – Entrée en vigueur de l'AI Act (1er août 2024)",
+      "u": "https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en"
+     }
+    },
+    {
+     "id": "n20261228-cm10-17",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Parmi ces affirmations sur la fracture numérique en 2025 (UIT), laquelle est FAUSSE ?",
+     "o": [
+      "Les hommes sont plus connectés que les femmes",
+      "Les jeunes de 15 à 24 ans sont plus connectés que le reste de la population",
+      "La plupart des personnes hors ligne vivent dans des pays à revenu élevé",
+      "Les citadins sont plus connectés que les ruraux"
+     ],
+     "a": 2,
+     "e": "C'est l'inverse : 96 % des personnes hors ligne vivent dans des pays à revenu faible ou intermédiaire, selon l'UIT.",
+     "ed": [
+      "Exact : 77 % des hommes contre 71 % des femmes.",
+      "Exact : 82 % des 15-24 ans contre 72 % du reste de la population.",
+      null,
+      "Exact : 85 % en ville contre 58 % en zone rurale."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261228-cm10-18",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Classez du plus ancien au plus récent : (a) AI Act en vigueur ; (b) Recommandation de l'UNESCO ; (c) loi ivoirienne n° 2013-451 sur la cybercriminalité.",
+     "o": [
+      "b, c, a",
+      "c, b, a",
+      "a, b, c",
+      "c, a, b"
+     ],
+     "a": 1,
+     "e": "Loi n° 2013-451 (19 juin 2013), puis Recommandation de l'UNESCO (25 novembre 2021), puis AI Act en vigueur (1er août 2024).",
+     "ed": [
+      "La loi ivoirienne de 2013 est antérieure à la Recommandation de 2021.",
+      null,
+      "L'AI Act (2024) est le plus récent, il ne peut pas venir en premier.",
+      "L'AI Act (2024) est postérieur à la Recommandation (2021)."
+     ],
+     "src": {
+      "t": "Conseil de l'Europe (Octopus) – Côte d'Ivoire : politiques en matière de cybercriminalité",
+      "u": "https://www.coe.int/fr/web/octopus/-/cote-ivoire"
+     }
+    },
+    {
+     "id": "n20261228-cm10-19",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Quelle interdiction la Recommandation de l'UNESCO sur l'éthique de l'IA pose-t-elle explicitement ?",
+     "o": [
+      "L'usage de l'IA pour la notation sociale et la surveillance de masse",
+      "Toute recherche sur l'IA dans les universités",
+      "L'usage de l'IA dans l'agriculture",
+      "La vente de téléphones portables"
+     ],
+     "a": 0,
+     "e": "ONU Info rapporte que la Recommandation exclut l'usage des systèmes d'IA pour la notation sociale et la surveillance de masse.",
+     "ed": [
+      null,
+      "La Recommandation encadre la recherche, elle ne l'interdit pas.",
+      "Aucune interdiction ne vise l'agriculture, domaine où l'IA est encouragée.",
+      "La vente de téléphones n'est pas l'objet de la Recommandation."
+     ],
+     "src": {
+      "t": "ONU Info – 193 pays adoptent le premier accord mondial sur l'éthique de l'IA (25 novembre 2021)",
+      "u": "https://news.un.org/en/story/2021/11/1106612"
+     }
+    },
+    {
+     "id": "n20261228-cm10-20",
+     "m": "cmc",
+     "tag": "niv-cm10",
+     "q": "Un sujet affirme : « Le numérique profite d'abord aux jeunes. » Quel chiffre de l'UIT (2025) appuie le mieux cette idée ?",
+     "o": [
+      "2,2 milliards de personnes hors ligne",
+      "36 % d'internautes en Afrique",
+      "82 % des 15-24 ans en ligne contre 72 % du reste de la population",
+      "94 % d'internautes dans les pays à revenu élevé"
+     ],
+     "a": 2,
+     "e": "L'UIT relève que 82 % des jeunes de 15 à 24 ans sont en ligne contre 72 % du reste de la population : c'est le chiffre qui porte sur l'âge.",
+     "ed": [
+      "Ce chiffre mesure l'exclusion globale, sans rien dire de l'âge.",
+      "Ce chiffre porte sur un continent, pas sur une tranche d'âge.",
+      null,
+      "Ce chiffre oppose des pays selon le revenu, pas des générations."
+     ],
+     "src": {
+      "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+      "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+     }
+    },
+    {
+     "id": "n20261228-dv06-01",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Quelles sont les trois conditions cumulatives de la responsabilité civile délictuelle ?",
+     "o": [
+      "Un contrat, une faute et un délai",
+      "Un fait générateur, un dommage et un lien de causalité",
+      "Une plainte, un jugement et une peine",
+      "Une faute, une intention et un témoin"
+     ],
+     "a": 1,
+     "e": "La responsabilité délictuelle suppose la réunion de trois conditions cumulatives : un fait générateur, un dommage et un lien de causalité (« Faute + Dommage + Lien »).",
+     "ed": [
+      "Le contrat relève de la responsabilité contractuelle, pas délictuelle.",
+      null,
+      "La plainte, le jugement et la peine relèvent de la procédure pénale.",
+      "L'intention n'est pas exigée : une simple imprudence suffit (article 1383)."
+     ],
+     "src": {
+      "t": "Gdroit – Causes d'exonération : cause étrangère et force majeure",
+      "u": "https://gdroit.fr/droit-des-obligations/causes-dexoneration-cause-etrangere-et-force-majeure/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-02",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Selon l'article 1383 du Code civil, de quoi est-on aussi responsable, en plus de son fait volontaire ?",
+     "o": [
+      "Du dommage causé par sa négligence ou par son imprudence",
+      "Uniquement des dommages causés avec intention de nuire",
+      "Des seuls dommages prévus par un contrat",
+      "Des dommages causés par les catastrophes naturelles"
+     ],
+     "a": 0,
+     "e": "L'article 1383 étend la responsabilité au dommage causé « par sa négligence ou par son imprudence » : l'intention de nuire n'est pas nécessaire.",
+     "ed": [
+      null,
+      "C'est l'inverse : l'article 1383 vise justement les fautes non intentionnelles.",
+      "La responsabilité délictuelle joue en dehors de tout contrat.",
+      "Une catastrophe naturelle peut constituer une force majeure, qui exonère au lieu d'engager."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-03",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Quels sont les trois caractères du préjudice réparable ?",
+     "o": [
+      "Grave, public et immédiat",
+      "Prévisible, contractuel et chiffré",
+      "Certain, personnel et légitime",
+      "Moral, collectif et ancien"
+     ],
+     "a": 2,
+     "e": "Le préjudice réparable doit être certain, personnel et légitime (« C-P-L ») : sinon, il ne répond pas aux exigences de la réparation.",
+     "ed": [
+      "La gravité et le caractère public ne sont pas exigés ; un petit préjudice se répare aussi.",
+      "Ces critères ne sont pas ceux du préjudice réparable en matière délictuelle.",
+      null,
+      "Le préjudice doit être personnel à la victime, pas collectif ; l'ancienneté n'est pas un critère."
+     ],
+     "src": {
+      "t": "Gdroit – Causes d'exonération : cause étrangère et force majeure",
+      "u": "https://gdroit.fr/droit-des-obligations/causes-dexoneration-cause-etrangere-et-force-majeure/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-04",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Qui est le « gardien » d'une chose au sens de l'article 1384, alinéa 1er ?",
+     "o": [
+      "Toujours celui qui l'a fabriquée",
+      "Celui qui en a l'usage, la direction et le contrôle",
+      "Le dernier acheteur, même s'il ne l'a jamais eue en main",
+      "L'assureur de la chose"
+     ],
+     "a": 1,
+     "e": "Le gardien est celui qui exerce sur la chose les pouvoirs d'usage, de direction et de contrôle (« UDC ») ; la garde peut être transférée avec ces pouvoirs.",
+     "ed": [
+      "Le fabricant n'est pas gardien s'il n'a plus la maîtrise de la chose.",
+      null,
+      "La garde suppose une maîtrise effective, pas un simple titre d'achat.",
+      "L'assureur paie l'indemnité, mais il n'a pas la garde de la chose."
+     ],
+     "src": {
+      "t": "Cours d'appel (France) – Responsabilité délictuelle, recueil de jurisprudence",
+      "u": "https://www.cours-appel.justice.fr/sites/default/files/2019-12/Responsabilit%C3%A9%20d%C3%A9lictuelle.pdf"
+     }
+    },
+    {
+     "id": "n20261228-dv06-05",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Selon l'article 1386, de quel dommage le propriétaire d'un bâtiment est-il responsable ?",
+     "o": [
+      "De tout dommage survenu à proximité du bâtiment",
+      "Des vols commis dans le bâtiment",
+      "Du dommage causé par la ruine du bâtiment due à un défaut d'entretien ou à un vice de construction",
+      "Des dettes de ses locataires"
+     ],
+     "a": 2,
+     "e": "L'article 1386 rend le propriétaire responsable du dommage causé par la ruine de son bâtiment, lorsqu'elle vient d'un défaut d'entretien ou d'un vice de construction.",
+     "ed": [
+      "Le texte vise la ruine du bâtiment, pas tout dommage voisin.",
+      "Les vols commis par des tiers ne relèvent pas de l'article 1386.",
+      null,
+      "Les dettes des locataires relèvent de leurs contrats, pas de la responsabilité délictuelle."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-06",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Quel texte organise l'indemnisation des victimes d'accidents causés par un véhicule terrestre à moteur en Côte d'Ivoire ?",
+     "o": [
+      "Le Code CIMA",
+      "Le Code du travail",
+      "L'Acte uniforme OHADA sur les sociétés commerciales",
+      "Le Code électoral"
+     ],
+     "a": 0,
+     "e": "La Côte d'Ivoire est membre de la CIMA ; l'article 225 du Code CIMA applique ses règles d'indemnisation aux victimes d'un accident causé par un véhicule terrestre à moteur.",
+     "ed": [
+      null,
+      "Le Code du travail régit les relations de travail, pas l'indemnisation des accidents de la route.",
+      "Cet Acte uniforme régit les sociétés, pas les accidents de la circulation.",
+      "Le Code électoral organise les élections."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code CIMA, chapitre 4 : indemnisation des victimes (art. 225 et suivants)",
+      "u": "https://loidici.biz/2018/08/23/chapitre-4-indemnisation-des-victimes/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-07",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Un enfant de 9 ans, en classe, blesse un camarade pendant le cours. La victime veut agir contre l'instituteur. Que doit-elle prouver ?",
+     "o": [
+      "Rien : l'instituteur est présumé responsable",
+      "La faute de l'instituteur, conformément au droit commun",
+      "Seulement le contrat de travail de l'instituteur",
+      "Que l'instituteur était propriétaire de l'école"
+     ],
+     "a": 1,
+     "e": "L'article 1384 précise que les fautes reprochées aux instituteurs doivent être prouvées par le demandeur, conformément au droit commun : il n'y a pas de présomption contre eux.",
+     "ed": [
+      "C'est le piège : contrairement aux père et mère, l'instituteur n'est pas présumé responsable.",
+      null,
+      "Le contrat de travail n'établit pas la responsabilité de l'instituteur.",
+      "La propriété de l'école est sans rapport avec la responsabilité de l'instituteur."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-08",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Le chauffeur d'une entreprise de transport, en pleine livraison, renverse le kiosque d'une commerçante. Sur quel fondement la commerçante peut-elle agir contre l'entreprise ?",
+     "o": [
+      "L'article 1386, responsabilité du fait des bâtiments",
+      "L'article 1385, responsabilité du fait des animaux",
+      "L'article 1384, responsabilité des commettants du fait de leurs préposés",
+      "Aucun : seul le chauffeur peut être poursuivi"
+     ],
+     "a": 2,
+     "e": "L'article 1384 rend les commettants responsables du dommage causé par leurs préposés « dans les fonctions auxquelles ils les ont employés » : la livraison en fait partie.",
+     "ed": [
+      "L'article 1386 vise la ruine d'un bâtiment, pas un accident causé par un salarié.",
+      "L'article 1385 vise les animaux.",
+      null,
+      "La victime peut agir contre le commettant, qui répond de son préposé."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-09",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Un vendeur réclame réparation parce qu'un concurrent « risque peut-être un jour » de lui prendre des clients. Pourquoi sa demande échoue-t-elle ?",
+     "o": [
+      "Parce que le préjudice n'est pas certain, il est seulement éventuel",
+      "Parce que le préjudice n'est pas moral",
+      "Parce que la concurrence est un crime",
+      "Parce que le délai de cinq ans est expiré"
+     ],
+     "a": 0,
+     "e": "Le préjudice réparable doit être certain : un dommage simplement éventuel (« peut-être un jour ») ne peut pas être indemnisé.",
+     "ed": [
+      null,
+      "Le préjudice moral n'est pas le seul réparable : un préjudice matériel certain le serait aussi.",
+      "La concurrence est en principe libre ; le problème est l'absence de préjudice certain.",
+      "Le délai de cinq ans concerne les accidents de la circulation (Code CIMA), sans rapport ici."
+     ],
+     "src": {
+      "t": "Gdroit – Causes d'exonération : cause étrangère et force majeure",
+      "u": "https://gdroit.fr/droit-des-obligations/causes-dexoneration-cause-etrangere-et-force-majeure/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-10",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Selon la théorie de l'équivalence des conditions, quel événement est une cause du dommage ?",
+     "o": [
+      "Seulement l'événement le plus récent",
+      "Seulement l'événement qui provoque normalement ce type de dommage",
+      "Seulement la faute la plus grave",
+      "Tout événement sans lequel le dommage ne se serait pas produit"
+     ],
+     "a": 3,
+     "e": "Pour l'équivalence des conditions, toute condition sans laquelle le dommage ne serait pas survenu en est une cause (« sans lui, pas de dommage »).",
+     "ed": [
+      "La date de l'événement n'est pas le critère de cette théorie.",
+      "C'est la définition de la causalité adéquate, l'autre théorie.",
+      "La gravité de la faute n'est pas le critère de l'équivalence des conditions.",
+      null
+     ],
+     "src": {
+      "t": "Office québécois de la langue française – Grand dictionnaire terminologique : causalité (droit des obligations)",
+      "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17030015/causalite"
+     }
+    },
+    {
+     "id": "n20261228-dv06-11",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Une tempête annoncée depuis plusieurs jours arrache un toit mal fixé. Pourquoi le propriétaire ne peut-il pas facilement invoquer la force majeure ?",
+     "o": [
+      "Parce que la force majeure n'existe pas en droit civil",
+      "Parce que l'événement était raisonnablement prévisible et que ses effets pouvaient être évités",
+      "Parce que la tempête est un fait d'un tiers",
+      "Parce que la victime a commis une faute"
+     ],
+     "a": 1,
+     "e": "La force majeure suppose un événement qui n'a pas pu être raisonnablement prévu et qui était irrésistible ; une tempête annoncée frappant un toit mal fixé ne remplit pas ces conditions.",
+     "ed": [
+      "La force majeure est une cause d'exonération reconnue.",
+      null,
+      "Une tempête est un événement naturel, pas le fait d'une personne tierce.",
+      "Rien n'indique une faute de la victime dans l'énoncé."
+     ],
+     "src": {
+      "t": "Gdroit – Causes d'exonération : cause étrangère et force majeure",
+      "u": "https://gdroit.fr/droit-des-obligations/causes-dexoneration-cause-etrangere-et-force-majeure/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-12",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Quel est l'effet de la faute de la victime qui ne présente pas les caractères de la force majeure ?",
+     "o": [
+      "Elle exonère partiellement le défendeur",
+      "Elle exonère toujours totalement le défendeur",
+      "Elle n'a aucun effet",
+      "Elle transforme l'affaire en procès pénal"
+     ],
+     "a": 0,
+     "e": "La faute de la victime exonère partiellement le défendeur de sa responsabilité : le juge partage la charge du dommage.",
+     "ed": [
+      null,
+      "L'exonération totale est réservée à la force majeure.",
+      "La faute de la victime a bien un effet : elle réduit la réparation.",
+      "Elle ne change pas la nature civile de l'action."
+     ],
+     "src": {
+      "t": "Gdroit – Causes d'exonération : cause étrangère et force majeure",
+      "u": "https://gdroit.fr/droit-des-obligations/causes-dexoneration-cause-etrangere-et-force-majeure/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-13",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Un piéton est renversé par une voiture. Le conducteur invoque le fait d'un autre automobiliste qui l'a forcé à dévier. Selon l'article 226 du Code CIMA, cet argument peut-il être opposé au piéton ?",
+     "o": [
+      "Oui, il exonère totalement le conducteur",
+      "Oui, mais seulement pour moitié",
+      "Non, le fait d'un tiers n'est pas opposable aux victimes",
+      "Seulement si le piéton était mineur"
+     ],
+     "a": 2,
+     "e": "L'article 226 du Code CIMA prévoit que les victimes ne peuvent se voir opposer la force majeure ou le fait d'un tiers.",
+     "ed": [
+      "En droit commun, le fait d'un tiers peut exonérer ; le Code CIMA l'écarte pour les victimes.",
+      "Le partage par moitié concerne les conducteurs quand les responsabilités ne peuvent être établies (article 227).",
+      null,
+      "L'âge du piéton n'entre pas dans la règle de l'article 226."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code CIMA, chapitre 4 : indemnisation des victimes (art. 225 et suivants)",
+      "u": "https://loidici.biz/2018/08/23/chapitre-4-indemnisation-des-victimes/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-14",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Dans quel délai maximum l'assureur doit-il présenter une offre d'indemnisation à la victime d'un accident de la circulation, selon l'article 231 du Code CIMA ?",
+     "o": [
+      "Trois mois",
+      "Six mois",
+      "Douze mois",
+      "Cinq ans"
+     ],
+     "a": 2,
+     "e": "L'article 231 du Code CIMA fixe un délai maximum de douze mois à compter de l'accident pour l'offre (« 12 mois pour l'offre, 5 ans pour agir »).",
+     "ed": [
+      "Trois mois est plus court que le délai fixé par le Code CIMA.",
+      "Six mois ne correspond pas au délai maximum de l'article 231.",
+      null,
+      "Cinq ans est le délai de prescription de l'action (article 256), pas celui de l'offre."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code CIMA, chapitre 4 : indemnisation des victimes (art. 225 et suivants)",
+      "u": "https://loidici.biz/2018/08/23/chapitre-4-indemnisation-des-victimes/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-15",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Selon l'article 228 du Code CIMA, dans quel cas peut-on opposer sa propre faute à une victime non conductrice, pour ses dommages corporels ?",
+     "o": [
+      "Si elle traversait hors d'un passage pour piétons",
+      "Si elle avait volontairement recherché le dommage subi",
+      "Si elle était âgée de plus de 60 ans",
+      "Si elle n'avait pas de permis de conduire"
+     ],
+     "a": 1,
+     "e": "Les victimes non conductrices sont indemnisées sans qu'on puisse leur opposer leur faute, sauf si elles ont volontairement recherché les dommages subis (article 228).",
+     "ed": [
+      "Une simple imprudence de piéton ne suffit pas à lui opposer sa faute.",
+      null,
+      "L'âge n'est pas l'exception prévue par l'article 228.",
+      "Une victime non conductrice n'a pas besoin de permis : ce n'est pas un critère."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code CIMA, chapitre 4 : indemnisation des victimes (art. 225 et suivants)",
+      "u": "https://loidici.biz/2018/08/23/chapitre-4-indemnisation-des-victimes/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-16",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Un candidat écrit : « Pour engager la responsabilité du gardien d'une chose, la victime doit prouver sa faute. » Que faut-il répondre ?",
+     "o": [
+      "C'est exact, comme pour l'article 1382",
+      "C'est faux : sur l'article 1384, alinéa 1er, la victime n'a pas à prouver la faute du gardien, mais le rôle de la chose",
+      "C'est exact, mais seulement pour les animaux",
+      "C'est faux, car le gardien n'est jamais responsable"
+     ],
+     "a": 1,
+     "e": "L'article 1384, alinéa 1er, rend responsable du fait des choses que l'on a sous sa garde : la victime établit le rôle de la chose, sans démontrer une faute.",
+     "ed": [
+      "L'article 1382 exige une faute, mais pas l'article 1384, alinéa 1er.",
+      null,
+      "Pour les animaux, l'article 1385 joue aussi sans preuve de faute.",
+      "Le gardien est bien responsable : c'est l'objet de l'article 1384, alinéa 1er."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-17",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Parmi ces affirmations, laquelle est FAUSSE ?",
+     "o": [
+      "La force majeure doit être imprévisible et irrésistible",
+      "Le préjudice réparable doit être personnel",
+      "Le fait d'un tiers peut exonérer totalement ou partiellement en droit commun",
+      "La responsabilité civile a pour but premier de punir l'auteur"
+     ],
+     "a": 3,
+     "e": "La responsabilité civile répare le dommage : l'article 1382 oblige l'auteur « à le réparer ». La punition relève du droit pénal.",
+     "ed": [
+      "Vrai : ce sont deux caractères classiques de la force majeure.",
+      "Vrai : le préjudice doit être subi par la victime elle-même.",
+      "Vrai : en droit commun, l'exonération par le fait d'un tiers est totale ou partielle.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-18",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Le chien d'un commerçant mord un client dans la boutique. Quel article fonde l'action du client ?",
+     "o": [
+      "L'article 1385",
+      "L'article 1386",
+      "L'article 1384, alinéa sur les instituteurs",
+      "L'article 231 du Code CIMA"
+     ],
+     "a": 0,
+     "e": "L'article 1385 rend le propriétaire d'un animal, ou celui qui s'en sert, responsable du dommage que l'animal a causé.",
+     "ed": [
+      null,
+      "L'article 1386 vise la ruine des bâtiments.",
+      "L'alinéa sur les instituteurs vise les dommages causés par les élèves.",
+      "L'article 231 du Code CIMA concerne l'offre d'indemnisation après un accident de la circulation."
+     ],
+     "src": {
+      "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+      "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+     }
+    },
+    {
+     "id": "n20261228-dv06-19",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Pourquoi la théorie de la causalité adéquate écarterait-elle un retard de taxi comme cause de l'accident d'un client qui traverse ensuite sans regarder ?",
+     "o": [
+      "Parce que le chauffeur n'a pas de permis",
+      "Parce qu'un retard n'est pas, normalement, de nature à provoquer un accident de piéton",
+      "Parce que le client est toujours responsable",
+      "Parce que la causalité adéquate retient toutes les conditions"
+     ],
+     "a": 1,
+     "e": "La causalité adéquate ne retient que l'événement qui, normalement, est de nature à provoquer le dommage : un retard ne provoque pas normalement un accident.",
+     "ed": [
+      "Le permis du chauffeur n'est pas évoqué dans l'énoncé.",
+      null,
+      "La théorie ne pose aucune présomption contre la victime.",
+      "Retenir toutes les conditions est le propre de l'équivalence des conditions."
+     ],
+     "src": {
+      "t": "Office québécois de la langue française – Grand dictionnaire terminologique : causalité (droit des obligations)",
+      "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17030015/causalite"
+     }
+    },
+    {
+     "id": "n20261228-dv06-20",
+     "m": "dciv",
+     "tag": "niv-dv06",
+     "q": "Dans combien de temps se prescrivent les actions en indemnisation des victimes d'accidents de la circulation, selon l'article 256 du Code CIMA ?",
+     "o": [
+      "Un an",
+      "Deux ans",
+      "Dix ans",
+      "Cinq ans à compter de l'accident"
+     ],
+     "a": 3,
+     "e": "L'article 256 du Code CIMA fixe un délai maximum de cinq ans à compter de l'accident pour agir.",
+     "ed": [
+      "Un an est bien plus court que le délai prévu.",
+      "Deux ans ne correspond pas au délai de l'article 256.",
+      "Dix ans dépasse le délai maximum fixé par le Code CIMA.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Code CIMA, chapitre 4 : indemnisation des victimes (art. 225 et suivants)",
+      "u": "https://loidici.biz/2018/08/23/chapitre-4-indemnisation-des-victimes/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-01",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Quelle juridiction est la plus haute de l'ordre judiciaire en Côte d'Ivoire ?",
+     "o": [
+      "Le Conseil d'État",
+      "La Cour des comptes",
+      "La Cour de cassation",
+      "La cour d'appel d'Abidjan"
+     ],
+     "a": 2,
+     "e": "L'article 2 de la loi organique n° 2020-967 dispose que la Cour de cassation est la plus haute juridiction de l'ordre judiciaire.",
+     "ed": [
+      "Le Conseil d'État est au sommet de l'ordre administratif.",
+      "La Cour des comptes est la juridiction des finances publiques.",
+      null,
+      "Une cour d'appel est une juridiction du second degré, soumise au contrôle de la Cour de cassation."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour de cassation, titre I : dispositions générales (art. 2 à 6)",
+      "u": "https://loidici.biz/2022/04/20/titre-1-dispositions-generales-2/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-02",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Quelle loi organique est relative au Conseil d'État ?",
+     "o": [
+      "La loi organique n° 2020-968 du 17 décembre 2020",
+      "La loi organique n° 2020-967 du 17 décembre 2020",
+      "La loi organique n° 2018-979 du 27 décembre 2018",
+      "La loi n° 2013-450"
+     ],
+     "a": 0,
+     "e": "Le Conseil d'État est organisé par la loi organique n° 2020-968 du 17 décembre 2020 (« 967 casse, 968 conseille »).",
+     "ed": [
+      null,
+      "La loi n° 2020-967 concerne la Cour de cassation.",
+      "La loi n° 2018-979 concerne la Cour des comptes.",
+      "La loi n° 2013-450 protège les données personnelles."
+     ],
+     "src": {
+      "t": "Loi d'ici – Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État",
+      "u": "https://loidici.biz/2022/04/20/23756/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-03",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Où est fixé le siège de la Cour de cassation ?",
+     "o": [
+      "À Yamoussoukro",
+      "À Bouaké",
+      "À Daloa",
+      "À Abidjan"
+     ],
+     "a": 3,
+     "e": "L'article 4 de la loi organique n° 2020-967 fixe le siège de la Cour de cassation à Abidjan.",
+     "ed": [
+      "Yamoussoukro est la capitale politique, mais le siège de la Cour de cassation est à Abidjan.",
+      "Bouaké accueille une cour d'appel, pas la Cour de cassation.",
+      "Daloa accueille une cour d'appel, pas la Cour de cassation.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour de cassation, titre I : dispositions générales (art. 2 à 6)",
+      "u": "https://loidici.biz/2022/04/20/titre-1-dispositions-generales-2/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-04",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Selon l'article 5 de la loi n° 2020-967, quelle est la mission de la Cour de cassation ?",
+     "o": [
+      "Juger les comptes des comptables publics",
+      "Veiller à l'application de la loi par les juridictions de l'ordre judiciaire",
+      "Donner son avis sur les lois de finances",
+      "Contrôler la constitutionnalité des lois"
+     ],
+     "a": 1,
+     "e": "La Cour de cassation veille à l'application de la loi par les juridictions de l'ordre judiciaire : elle garantit une interprétation uniforme.",
+     "ed": [
+      "Juger les comptes publics est le rôle de la Cour des comptes.",
+      null,
+      "L'assistance pour les lois de finances relève de la Cour des comptes.",
+      "Le contrôle de constitutionnalité relève du Conseil constitutionnel."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour de cassation, titre I : dispositions générales (art. 2 à 6)",
+      "u": "https://loidici.biz/2022/04/20/titre-1-dispositions-generales-2/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-05",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Quelles attributions la Cour des comptes reçoit-elle de l'article 9 de la loi organique n° 2018-979 ?",
+     "o": [
+      "Uniquement des attributions consultatives",
+      "Des attributions législatives et réglementaires",
+      "Des attributions juridictionnelles, de contrôle et de consultation",
+      "Des attributions électorales"
+     ],
+     "a": 2,
+     "e": "L'article 9 dispose que la Cour des comptes a des attributions juridictionnelles, de contrôle et de consultation (« Juger, Contrôler, Conseiller »).",
+     "ed": [
+      "Elle a aussi des attributions juridictionnelles et de contrôle.",
+      "Faire la loi relève du Parlement, pas de la Cour des comptes.",
+      null,
+      "Le contentieux électoral ne relève pas de la Cour des comptes."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour des comptes, titre II : attributions (art. 9 à 21)",
+      "u": "https://loidici.biz/2019/06/23/titre-ii-attributions-de-la-cour-des-comptes/lois-article-par-article/les-institutions-de-la-rep/la-cour-des-comptes-2018/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-06",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Quel texte la loi organique n° 2020-968 abroge-t-elle ?",
+     "o": [
+      "La loi n° 2018-978 du 27 décembre 2018 relative au Conseil d'État",
+      "La loi organique sur la Cour des comptes",
+      "La Constitution de 2016",
+      "Le Code civil"
+     ],
+     "a": 0,
+     "e": "L'article 142 de la loi n° 2020-968 abroge les dispositions de la loi n° 2018-978 du 27 décembre 2018 relative au Conseil d'État.",
+     "ed": [
+      null,
+      "La loi organique n° 2018-979 sur la Cour des comptes n'est pas abrogée par ce texte.",
+      "Une loi organique ne peut pas abroger la Constitution.",
+      "Le Code civil n'a aucun lien avec cette loi."
+     ],
+     "src": {
+      "t": "Loi d'ici – Conseil d'État, titre VI : dispositions diverses, transitoires et finales (art. 141 à 143)",
+      "u": "https://loidici.biz/2022/04/20/titre-vi-dispositions-diverses-transitoires-et-finales-3/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-07",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Un justiciable estime que la cour d'appel a mal appliqué la loi dans l'arrêt qui le condamne à payer une dette. Quelle voie doit-il emprunter ?",
+     "o": [
+      "Un recours pour excès de pouvoir devant le Conseil d'État",
+      "Un appel devant la Cour des comptes",
+      "Un pourvoi en cassation devant la Cour de cassation",
+      "Une demande d'avis au Président de la République"
+     ],
+     "a": 2,
+     "e": "L'article 14 de la loi n° 2020-967 confie à la Cour de cassation les pourvois en cassation dirigés contre les arrêts et jugements de l'ordre judiciaire.",
+     "ed": [
+      "L'excès de pouvoir vise les actes administratifs, pas un arrêt civil.",
+      "La Cour des comptes ne juge pas les litiges entre particuliers.",
+      null,
+      "Le Président de la République ne juge pas les affaires civiles."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour de cassation, titre II : attributions (art. 13 à 15)",
+      "u": "https://loidici.biz/2022/04/20/titre-ii-attributions-de-la-cour-de-cassation-3/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/23690/naty/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-08",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Un candidat conteste un arrêté du ministre de la Fonction publique annulant un concours national. Quelle juridiction juge son recours en annulation, en premier et dernier ressort ?",
+     "o": [
+      "Le tribunal de première instance",
+      "Le Conseil d'État",
+      "La Cour de cassation",
+      "La cour d'appel"
+     ],
+     "a": 1,
+     "e": "L'article 13 de la loi n° 2020-968 confie au Conseil d'État, en premier et dernier ressort, les recours pour excès de pouvoir contre les décisions des autorités administratives centrales.",
+     "ed": [
+      "Le tribunal de première instance juge les litiges judiciaires, pas l'acte d'un ministre.",
+      null,
+      "La Cour de cassation est le sommet de l'ordre judiciaire, pas administratif.",
+      "La cour d'appel judiciaire n'a pas compétence pour annuler l'acte d'un ministre."
+     ],
+     "src": {
+      "t": "Loi d'ici – Conseil d'État, attributions contentieuses (art. 13 et 14)",
+      "u": "https://loidici.biz/2022/04/20/chapitre-1-attributions-contentieuses/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-09",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Un comptable public est condamné par une chambre régionale des comptes. Devant qui peut-il faire appel ?",
+     "o": [
+      "La Cour des comptes",
+      "La Cour de cassation",
+      "Le Conseil constitutionnel",
+      "Le tribunal administratif"
+     ],
+     "a": 0,
+     "e": "L'article 10 de la loi n° 2018-979 dispose que la Cour des comptes connaît en appel des jugements rendus par les chambres régionales des comptes.",
+     "ed": [
+      null,
+      "La Cour de cassation ne juge pas les jugements des chambres régionales des comptes.",
+      "Le Conseil constitutionnel contrôle la constitutionnalité, il ne juge pas les comptes.",
+      "Le tribunal administratif ne connaît pas des jugements des juridictions financières."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour des comptes, titre II : attributions (art. 9 à 21)",
+      "u": "https://loidici.biz/2019/06/23/titre-ii-attributions-de-la-cour-des-comptes/lois-article-par-article/les-institutions-de-la-rep/la-cour-des-comptes-2018/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-10",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "À la demande de qui la Cour de cassation émet-elle des avis sur les questions de droit, selon l'article 15 de la loi n° 2020-967 ?",
+     "o": [
+      "De tout citoyen",
+      "Du Président de la République ou du Gouvernement",
+      "Des seuls avocats",
+      "Des partis politiques"
+     ],
+     "a": 1,
+     "e": "L'article 15 prévoit que la Cour de cassation émet des avis sur les questions de droit de sa compétence, à la demande du Président de la République ou du Gouvernement.",
+     "ed": [
+      "Un citoyen saisit la Cour par un pourvoi, pas par une demande d'avis.",
+      null,
+      "Les avocats forment des pourvois pour leurs clients, ils ne demandent pas d'avis.",
+      "Les partis politiques ne figurent pas parmi les autorités prévues."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour de cassation, titre II : attributions (art. 13 à 15)",
+      "u": "https://loidici.biz/2022/04/20/titre-ii-attributions-de-la-cour-de-cassation-3/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/23690/naty/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-11",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Selon l'article 12 de la loi n° 2020-968, que juge le Conseil d'État ?",
+     "o": [
+      "La légalité des actes administratifs et la responsabilité des personnes publiques",
+      "Les crimes et délits",
+      "Les comptes des comptables publics",
+      "Les élections législatives"
+     ],
+     "a": 0,
+     "e": "L'article 12 dispose que le Conseil d'État juge la légalité des actes administratifs et la responsabilité des personnes publiques.",
+     "ed": [
+      null,
+      "Les crimes et délits relèvent des juridictions répressives de l'ordre judiciaire.",
+      "Les comptes des comptables publics relèvent de la Cour des comptes.",
+      "Le contentieux des élections législatives n'est pas confié au Conseil d'État par cet article."
+     ],
+     "src": {
+      "t": "Loi d'ici – Conseil d'État, titre II : attributions (art. 12)",
+      "u": "https://loidici.biz/2022/04/20/titre-ii-attributions-4/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-12",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Quels documents la Cour des comptes juge-t-elle, selon l'article 11 de la loi n° 2018-979 ?",
+     "o": [
+      "Les comptes des partis politiques uniquement",
+      "Les comptes des comptables publics, des comptables de fait et les fautes de gestion",
+      "Les bilans des sociétés privées cotées",
+      "Les déclarations d'impôt des particuliers"
+     ],
+     "a": 1,
+     "e": "L'article 11 dispose que la Cour des comptes juge les comptes des comptables publics, les comptes des comptables de fait et les fautes de gestion.",
+     "ed": [
+      "L'article 11 ne se limite pas aux partis politiques.",
+      null,
+      "Les sociétés privées ne relèvent pas de ce jugement des comptes publics.",
+      "Les déclarations d'impôt relèvent de l'administration fiscale."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour des comptes, titre II : attributions (art. 9 à 21)",
+      "u": "https://loidici.biz/2019/06/23/titre-ii-attributions-de-la-cour-des-comptes/lois-article-par-article/les-institutions-de-la-rep/la-cour-des-comptes-2018/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-13",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Un candidat écrit : « Depuis 2020, les recours contre les actes administratifs se portent devant la chambre administrative de la Cour suprême. » Que faut-il corriger ?",
+     "o": [
+      "Rien, la phrase est exacte",
+      "La Cour suprême juge désormais seulement les crimes",
+      "Le Conseil d'État, institué par la loi organique n° 2020-968, est désormais la plus haute juridiction de l'ordre administratif",
+      "Les actes administratifs ne peuvent plus être contestés"
+     ],
+     "a": 2,
+     "e": "Depuis la loi organique n° 2020-968, le Conseil d'État est la plus haute juridiction de l'ordre administratif ; les membres de l'ancien Conseil d'État de la Cour suprême en sont devenus membres de plein droit (article 141).",
+     "ed": [
+      "La phrase décrit une organisation dépassée depuis la réforme de 2020.",
+      "La Cour suprême n'a pas été transformée en juridiction criminelle.",
+      null,
+      "Les actes administratifs restent contestables, notamment par l'excès de pouvoir."
+     ],
+     "src": {
+      "t": "Loi d'ici – Conseil d'État, titre VI : dispositions diverses, transitoires et finales (art. 141 à 143)",
+      "u": "https://loidici.biz/2022/04/20/titre-vi-dispositions-diverses-transitoires-et-finales-3/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-14",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Parmi ces affirmations sur le Conseil d'État, laquelle est FAUSSE ?",
+     "o": [
+      "Il a des attributions contentieuses et consultatives",
+      "Son siège est fixé à Abidjan",
+      "Il émet des avis sur les projets de textes que lui soumet le Président de la République",
+      "Il est la plus haute juridiction de l'ordre judiciaire"
+     ],
+     "a": 3,
+     "e": "Le Conseil d'État est la plus haute juridiction de l'ordre administratif (article 2 de la loi n° 2020-968) ; le sommet de l'ordre judiciaire est la Cour de cassation.",
+     "ed": [
+      "Exact : article 12 de la loi n° 2020-968.",
+      "Exact : article 4 de la loi n° 2020-968.",
+      "Exact : article 15 de la loi n° 2020-968.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Conseil d'État, titre I : dispositions générales",
+      "u": "https://loidici.biz/2022/04/20/titre-1-dispositions-generales-3/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-15",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Qui peut demander un avis contentieux au Conseil d'État, selon l'article 14 de la loi n° 2020-968 ?",
+     "o": [
+      "Les tribunaux administratifs et les cours administratives d'appel",
+      "Les tribunaux de commerce",
+      "Les chambres régionales des comptes",
+      "Les maires"
+     ],
+     "a": 0,
+     "e": "L'article 14 permet aux tribunaux administratifs et aux cours administratives d'appel de solliciter l'avis contentieux du Conseil d'État.",
+     "ed": [
+      null,
+      "Les tribunaux de commerce relèvent de l'ordre judiciaire.",
+      "Les chambres régionales des comptes relèvent de l'ordre financier, sous la Cour des comptes.",
+      "Un maire est une autorité administrative, non une juridiction qui solliciterait un avis contentieux."
+     ],
+     "src": {
+      "t": "Loi d'ici – Conseil d'État, attributions contentieuses (art. 13 et 14)",
+      "u": "https://loidici.biz/2022/04/20/chapitre-1-attributions-contentieuses/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-16",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Quelle décision du Conseil constitutionnel a déclaré conforme à la Constitution la loi organique sur la Cour des comptes ?",
+     "o": [
+      "La décision du 17 décembre 2020",
+      "La décision n° CI-2019-002/DCC du 13 février 2019",
+      "La décision du 17 mars 2020",
+      "La décision du 27 décembre 2018"
+     ],
+     "a": 1,
+     "e": "Par sa décision n° CI-2019-002/DCC du 13 février 2019, le Conseil constitutionnel a déclaré la loi organique sur la Cour des comptes conforme à la Constitution.",
+     "ed": [
+      "Le 17 décembre 2020 est la date des lois organiques sur la Cour de cassation et le Conseil d'État.",
+      null,
+      "Le 17 mars 2020 est la date d'adoption de la loi de révision constitutionnelle n° 2020-348.",
+      "Le 27 décembre 2018 est la date de la loi organique elle-même, pas de la décision."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel de Côte d'Ivoire – Décision n° CI-2019-002/DCC du 13 février 2019 (loi organique sur la Cour des comptes)",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_002-loi_organique_cour_des_comptes_-_conseiller_assi.pdf"
+     }
+    },
+    {
+     "id": "n20261228-oj06-17",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Quelle loi de révision a modifié en 2020 les articles de la Constitution consacrés aux juridictions ?",
+     "o": [
+      "La loi n° 2020-967",
+      "La loi n° 2013-451",
+      "La loi n° 2020-348, adoptée le 17 mars 2020",
+      "La loi n° 2018-979"
+     ],
+     "a": 2,
+     "e": "La loi de révision constitutionnelle n° 2020-348, adoptée le 17 mars 2020, modifie notamment les articles 143, 144 et 146 à 151 de la Constitution.",
+     "ed": [
+      "La loi n° 2020-967 est une loi organique sur la Cour de cassation, pas une révision constitutionnelle.",
+      "La loi n° 2013-451 porte sur la cybercriminalité.",
+      null,
+      "La loi n° 2018-979 est la loi organique sur la Cour des comptes."
+     ],
+     "src": {
+      "t": "Digithèque MJP – Constitution de la Côte d'Ivoire, version consolidée 2020",
+      "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+     }
+    },
+    {
+     "id": "n20261228-oj06-18",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Une demande tend à retirer une affaire à un tribunal pour la confier à un autre. Selon l'article 14 de la loi n° 2020-967, qui en connaît ?",
+     "o": [
+      "La Cour des comptes",
+      "Le Conseil d'État",
+      "Le ministre de la Justice",
+      "La Cour de cassation"
+     ],
+     "a": 3,
+     "e": "L'article 14 confie à la Cour de cassation les demandes de renvoi d'une juridiction à une autre, ainsi que les règlements de juges et les récusations.",
+     "ed": [
+      "La Cour des comptes ne connaît pas des procédures de l'ordre judiciaire.",
+      "Le Conseil d'État est le juge suprême administratif.",
+      "Un ministre ne peut pas dessaisir une juridiction : le pouvoir judiciaire est indépendant.",
+      null
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour de cassation, titre II : attributions (art. 13 à 15)",
+      "u": "https://loidici.biz/2022/04/20/titre-ii-attributions-de-la-cour-de-cassation-3/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/23690/naty/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-19",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "À qui la Cour des comptes présente-t-elle son rapport public annuel, selon l'article 19 de la loi n° 2018-979 ?",
+     "o": [
+      "Au Parlement",
+      "Au Conseil d'État",
+      "À la BCEAO",
+      "À l'Union africaine"
+     ],
+     "a": 0,
+     "e": "L'article 19 prévoit la présentation au Parlement du rapport public annuel de la Cour des comptes, qui assiste aussi le Parlement dans le contrôle des lois de finances.",
+     "ed": [
+      null,
+      "Le Conseil d'État n'est pas le destinataire du rapport public.",
+      "La BCEAO est la banque centrale régionale, sans lien avec ce rapport.",
+      "L'Union africaine n'est pas le destinataire du rapport public annuel."
+     ],
+     "src": {
+      "t": "Loi d'ici – Cour des comptes, titre II : attributions (art. 9 à 21)",
+      "u": "https://loidici.biz/2019/06/23/titre-ii-attributions-de-la-cour-des-comptes/lois-article-par-article/les-institutions-de-la-rep/la-cour-des-comptes-2018/"
+     }
+    },
+    {
+     "id": "n20261228-oj06-20",
+     "m": "oj",
+     "tag": "niv-oj06",
+     "q": "Classez les trois lois organiques de la plus ancienne à la plus récente : Cour des comptes, Cour de cassation, Conseil d'État.",
+     "o": [
+      "Cour de cassation, Conseil d'État, Cour des comptes",
+      "Conseil d'État, Cour des comptes, Cour de cassation",
+      "Cour des comptes, puis Cour de cassation et Conseil d'État le même jour",
+      "Les trois datent du même jour"
+     ],
+     "a": 2,
+     "e": "La loi n° 2018-979 sur la Cour des comptes date du 27 décembre 2018 ; les lois n° 2020-967 et 2020-968 datent toutes deux du 17 décembre 2020.",
+     "ed": [
+      "La loi sur la Cour des comptes (2018) est la plus ancienne, elle ne peut pas être la dernière.",
+      "Le Conseil d'État (2020) ne précède pas la Cour des comptes (2018).",
+      null,
+      "La loi sur la Cour des comptes date de 2018, pas de 2020."
+     ],
+     "src": {
+      "t": "Loi d'ici – Loi organique n° 2018-979 du 27 décembre 2018 sur la Cour des comptes",
+      "u": "https://loidici.biz/2019/06/23/la-cour-des-comptes/lois-article-par-article/les-institutions-de-la-rep/15161/naty/"
+     }
+    },
+    {
+     "id": "n20261228-cgl-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "En quelle année le traité de Rarotonga, qui crée une zone exempte d'armes nucléaires dans le Pacifique Sud, est-il entré en vigueur ?",
+     "o": [
+      "1979",
+      "1986",
+      "1995",
+      "2009"
+     ],
+     "a": 1,
+     "e": "Ouvert à la signature le 6 août 1985, le traité de Rarotonga est entré en vigueur le 11 décembre 1986, selon le Bureau des affaires de désarmement de l'ONU.",
+     "ed": [
+      "1979 précède l'ouverture du traité à la signature (1985) : impossible.",
+      null,
+      "1995 est près de dix ans trop tard : le traité est en vigueur depuis 1986.",
+      "2009 est l'année d'entrée en vigueur du traité d'Asie centrale, pas de celui de Rarotonga."
+     ],
+     "src": {
+      "t": "ONU – Zones exemptes d'armes nucléaires : traité de Rarotonga",
+      "u": "https://www.un.org/nwfz/node/654"
+     }
+    },
+    {
+     "id": "n20261228-cgl-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quelle région du monde le traité de Rarotonga (1985) déclare-t-il exempte d'armes nucléaires ?",
+     "o": [
+      "L'Amérique latine",
+      "L'Asie centrale",
+      "Le Pacifique Sud",
+      "L'Afrique"
+     ],
+     "a": 2,
+     "e": "Le traité de Rarotonga couvre le Pacifique Sud, de la côte ouest de l'Australie jusqu'à la zone latino-américaine, et de l'équateur au 60e parallèle sud.",
+     "ed": [
+      "L'Amérique latine a sa propre zone : celle de Rarotonga s'arrête à sa limite, à l'est.",
+      "L'Asie centrale relève du traité signé à Semipalatinsk en 2006.",
+      null,
+      "L'Afrique n'est pas dans la zone de Rarotonga, qui va de l'Australie à l'est du Pacifique."
+     ],
+     "src": {
+      "t": "ONU – Zones exemptes d'armes nucléaires : traité de Rarotonga",
+      "u": "https://www.un.org/nwfz/node/654"
+     }
+    },
+    {
+     "id": "n20261228-cgl-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Où le traité créant une zone exempte d'armes nucléaires en Asie centrale a-t-il été signé le 8 septembre 2006 ?",
+     "o": [
+      "Sur l'ancien site d'essais nucléaires de Semipalatinsk, au Kazakhstan",
+      "À Tachkent, en Ouzbékistan",
+      "À Genève, en Suisse",
+      "À New York, au siège de l'ONU"
+     ],
+     "a": 0,
+     "e": "L'ONU précise que le traité a été signé le 8 septembre 2006 sur l'ancien site d'essais nucléaires de Semipalatinsk, au Kazakhstan, d'où son nom usuel.",
+     "ed": [
+      null,
+      "Tachkent est la capitale d'un État partie, mais le traité n'y a pas été signé.",
+      "Genève accueille des négociations de désarmement, pas cette signature.",
+      "New York n'est pas le lieu de signature de ce traité régional."
+     ],
+     "src": {
+      "t": "ONU – Traité sur une zone exempte d'armes nucléaires en Asie centrale",
+      "u": "https://www.un.org/nwfz/node/663"
+     }
+    },
+    {
+     "id": "n20261228-cgl-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Lequel de ces pays n'est PAS partie au traité sur la zone exempte d'armes nucléaires en Asie centrale, entré en vigueur le 21 mars 2009 ?",
+     "o": [
+      "Le Kirghizistan",
+      "Le Tadjikistan",
+      "Le Turkménistan",
+      "L'Afghanistan"
+     ],
+     "a": 3,
+     "e": "Les cinq États parties sont le Kazakhstan, le Kirghizistan, le Tadjikistan, le Turkménistan et l'Ouzbékistan : l'Afghanistan n'en fait pas partie.",
+     "ed": [
+      "Le Kirghizistan est l'un des cinq États parties.",
+      "Le Tadjikistan est l'un des cinq États parties.",
+      "Le Turkménistan est l'un des cinq États parties.",
+      null
+     ],
+     "src": {
+      "t": "ONU – Traité sur une zone exempte d'armes nucléaires en Asie centrale",
+      "u": "https://www.un.org/nwfz/node/663"
+     }
+    },
+    {
+     "id": "n20261228-cgl-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Lequel de ces États ne figure PAS parmi les membres fondateurs de la Ligue des États arabes en 1945 ?",
+     "o": [
+      "Le Maroc",
+      "Le Liban",
+      "L'Irak",
+      "L'Arabie saoudite"
+     ],
+     "a": 0,
+     "e": "Les fondateurs de 1945 sont l'Égypte, la Syrie, le Liban, l'Irak, la Transjordanie, l'Arabie saoudite et le Yémen : le Maroc n'en fait pas partie.",
+     "ed": [
+      null,
+      "Le Liban est l'un des sept fondateurs de 1945.",
+      "L'Irak est l'un des sept fondateurs de 1945.",
+      "L'Arabie saoudite est l'une des sept fondateurs de 1945."
+     ],
+     "src": {
+      "t": "Larousse – Ligue arabe ou Ligue des États arabes",
+      "u": "https://www.larousse.fr/encyclopedie/divers/Ligue_arabe/105875"
+     }
+    },
+    {
+     "id": "n20261228-cgl-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville le secrétariat général de l'Union du Maghreb arabe a-t-il été installé de façon permanente en 1992 ?",
+     "o": [
+      "Tunis",
+      "Alger",
+      "Rabat",
+      "Nouakchott"
+     ],
+     "a": 2,
+     "e": "Selon le répertoire du FMI, le secrétariat général de l'UMA a été établi de façon permanente à Rabat (Maroc) en 1992.",
+     "ed": [
+      "Tunis n'accueille pas le secrétariat général de l'UMA.",
+      "Alger n'accueille pas le secrétariat général de l'UMA.",
+      null,
+      "Nouakchott n'accueille pas le secrétariat général de l'UMA."
+     ],
+     "src": {
+      "t": "FMI – Directory of Economic, Commodity and Development Organizations : Arab Maghreb Union",
+      "u": "https://www.imf.org/external/np/sec/decdo/amu.htm"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20261228cm10",
+     "niv": "cm10",
+     "m": "cmc",
+     "titre": "Le numérique et les mutations de la société : connexion, fracture numérique, données personnelles et intelligence artificielle",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez mesurer la fracture numérique avec les chiffres de l'UIT, citer les textes qui protègent les données en Côte d'Ivoire et présenter les trois grandes régulations de l'intelligence artificielle (UNESCO, Union européenne, Union africaine).",
+      "= Vous saurez aussi construire un paragraphe argumenté « pour et contre » sur le numérique, réutilisable en dissertation.",
+      "## Ce que demande l'épreuve",
+      "Le numérique est un thème classique des sujets sur la jeunesse, l'emploi et la gouvernance. Le jury attend des faits précis : une institution, une date, un chiffre. Écrire « Internet se développe en Afrique » ne rapporte rien. Écrire « selon l'Union internationale des télécommunications (UIT), seulement 36 % des Africains utilisent Internet en 2025, contre 74 % de la population mondiale » montre une vraie maîtrise.",
+      "! Piège habituel : confondre adoption et entrée en vigueur, ou mélanger les régulateurs. La recommandation de l'UNESCO (2021) n'est pas une loi européenne ; l'AI Act est un règlement de l'Union européenne (en vigueur le 1er août 2024) ; la stratégie continentale est celle de l'Union africaine (2024).",
+      "## La méthode, pas à pas",
+      "- 1. Définir le mot clé du sujet (numérique, fracture, donnée personnelle, intelligence artificielle).",
+      "- 2. Donner un chiffre mondial, puis un chiffre africain : l'écart fait la démonstration.",
+      "- 3. Citer la règle qui répond au problème : loi ivoirienne, recommandation, règlement ou stratégie.",
+      "- 4. Peser le pour et le contre, puis conclure sur une condition (« à condition que… »).",
+      "> Pour retenir : « Définir, Chiffrer, Encadrer, Peser » — quatre verbes, quatre étapes.",
+      "- En QCM noté +1 / 0 / −1 : les chiffres de l'UIT sont proches les uns des autres (74 %, 71 %, 77 %). Associez chaque chiffre à son groupe (monde, femmes, hommes) avant de répondre ; si deux chiffres restent possibles et que vous ne savez pas lequel, abstenez-vous.",
+      "> Méthode du jour, l'effet de référence à soi : pour chaque notion, posez-vous la question « qu'est-ce que cela change pour moi, dans ma vie ou mon travail ? » et notez une réponse en une ligne. Rogers, Kuiper et Kirker (1977) ont comparé plusieurs façons de traiter un mot : son aspect, sa rime, son sens, ou la question « ce mot me décrit-il ? ». Les mots rapportés à soi étaient mieux retenus que ceux traités pour leur seul sens. La méta-analyse de Symons et Johnson (Psychological Bulletin, 1997) confirme cet effet : le soi est une structure riche et souvent utilisée, qui favorise l'élaboration et l'organisation de l'information. Limite honnête : l'avantage est plus faible quand on le compare au fait de penser à une autre personne ; et il ne remplace pas l'auto-test, il le prépare."
+     ],
+     "fond": [
+      "## Notion 1 : la révolution numérique et la fracture numérique",
+      "Définition : le numérique désigne l'ensemble des outils qui traitent l'information sous forme de données (téléphones, ordinateurs, Internet, applications). La fracture numérique est l'écart entre ceux qui ont accès à ces outils et savent s'en servir, et ceux qui en sont privés.",
+      "Les faits : selon le rapport Facts and Figures 2025 de l'UIT, environ 6 milliards de personnes utilisent Internet en 2025, soit 74 % de la population mondiale. Mais 2,2 milliards restent hors ligne, et 96 % d'entre elles vivent dans des pays à revenu faible ou intermédiaire. L'Afrique est le continent le moins connecté : 36 % de sa population en moyenne.",
+      "Pourquoi cet écart ? Parce que la connexion suppose des antennes, de l'électricité, des appareils et un abonnement abordables. Là où ces conditions manquent, la population reste à l'écart, même si le reste du monde avance vite.",
+      "La fracture a plusieurs visages. Elle est géographique : 85 % des citadins sont en ligne, contre 58 % des ruraux. Elle est économique : 94 % dans les pays à revenu élevé, 23 % dans les pays à revenu faible. Elle touche aussi le genre : 77 % des hommes, 71 % des femmes. Les jeunes de 15 à 24 ans sont plus connectés (82 %) que le reste de la population (72 %).",
+      "> Pour retenir : « 6 – 2,2 – 36 » : 6 milliards en ligne, 2,2 milliards hors ligne, 36 % en Afrique.",
+      "~ Exemple résolu : un sujet demande « La fracture numérique est-elle d'abord une fracture sociale ? ». Étape 1, définir : la fracture numérique est l'écart d'accès et d'usage. Étape 2, chiffrer : 94 % des habitants des pays riches sont en ligne contre 23 % dans les pays pauvres (UIT, 2025). Étape 3, interpréter : l'écart suit le revenu, donc la fracture numérique prolonge les inégalités sociales. Étape 4, nuancer : elle crée aussi un écart propre, celui des compétences. Vous tenez votre première partie.",
+      "! Piège : « 2,2 milliards hors ligne » ne veut pas dire « 2,2 milliards d'Africains ». Le chiffre est mondial.",
+      "? Un camarade écrit : « En 2025, trois quarts des Africains utilisent Internet. » Corrigez-le en citant la bonne source. || Erreur de niveau géographique. Les trois quarts (74 %) concernent la population mondiale. Pour l'Afrique, l'UIT donne une moyenne de 36 % en 2025, soit à peine plus d'un tiers.",
+      "## Notion 2 : réseaux sociaux et données personnelles",
+      "Définition : une donnée à caractère personnel est, selon la loi ivoirienne, toute information, quelle que soit sa nature et son support, relative à une personne physique identifiée ou identifiable. Un nom, un numéro de téléphone, une photo ou une localisation en font partie.",
+      "Pourquoi protéger ces données ? Les réseaux sociaux et les applications vivent des informations que nous publions. Sans règle, ces données peuvent être revendues, piratées ou utilisées pour nous surveiller.",
+      "Le cadre ivoirien repose sur trois lois de 2013 : la loi n° 2013-450 relative à la protection des données à caractère personnel, la loi n° 2013-451 du 19 juin 2013 relative à la lutte contre la cybercriminalité, et la loi n° 2013-546 relative aux transactions électroniques. La loi n° 2013-450 désigne l'ARTCI (Autorité de régulation des télécommunications/TIC de Côte d'Ivoire) comme autorité de protection des données personnelles.",
+      "La règle centrale est le consentement. L'article 14 de la loi ne rend un traitement légitime que si la personne concernée « donne expressément son consentement préalable ». La loi définit le consentement comme une manifestation de volonté « expresse, non équivoque, libre, spécifique et informée ».",
+      "> Pour retenir : les cinq qualités du consentement forment « ENLSI » : Exprès, Non équivoque, Libre, Spécifique, Informé.",
+      "~ Exemple résolu : une boutique d'Abidjan affiche les numéros de téléphone de ses clients sur sa page Facebook pour « prouver son succès ». Étape 1, qualifier : un numéro de téléphone est une donnée personnelle, car il permet d'identifier une personne. Étape 2, chercher la règle : il faut un consentement exprès et préalable (article 14). Étape 3, appliquer : les clients n'ont pas consenti à cette publication. Étape 4, conclure : le traitement est illégitime ; la plainte relève de l'ARTCI, autorité de protection.",
+      "? Une application de transport demande, à l'inscription, une case « J'accepte tout » déjà cochée. Le consentement est-il valable au regard de la loi ivoirienne ? || Non. La loi exige un consentement exprès, libre, spécifique et informé. Une case précochée n'est pas une manifestation de volonté expresse, et « tout » n'est pas spécifique : l'utilisateur ne sait pas à quoi il consent.",
+      "## Notion 3 : l'intelligence artificielle et sa régulation mondiale",
+      "Définition : l'intelligence artificielle (IA) regroupe les systèmes informatiques capables d'accomplir des tâches qui demandent d'ordinaire l'intelligence humaine : reconnaître une image, traduire, rédiger, prédire.",
+      "Pourquoi réguler ? Une IA peut décider à grande échelle, sans visage et parfois avec des erreurs. Les États veulent en garder les avantages sans les dérives : surveillance de masse, discrimination, manipulation.",
+      "Trois textes structurent le débat. 1) Le 25 novembre 2021, les 193 États membres de l'UNESCO adoptent la Recommandation sur l'éthique de l'IA, premier cadre normatif mondial : elle exclut l'usage de l'IA pour la notation sociale et la surveillance de masse. 2) Le 1er août 2024, l'AI Act de l'Union européenne entre en vigueur. Il classe les systèmes selon le risque : minimal (filtres anti-spam, sans obligation), transparence spécifique (un agent conversationnel doit dire qu'il est une machine), élevé (exigences strictes) et inacceptable (interdit, comme la notation sociale). 3) L'Union africaine adopte sa Stratégie continentale sur l'IA : les ministres des TIC l'approuvent à l'unanimité en juin 2024, puis le Conseil exécutif l'entérine lors de sa 45e session ordinaire, à Accra (Ghana), en juillet 2024.",
+      "> Pour retenir : la pyramide de l'AI Act se lit de bas en haut : « Minimal, Transparence, Élevé, Inacceptable ».",
+      "~ Exemple résolu : à quelle catégorie de l'AI Act appartient un agent conversationnel de service client ? Étape 1 : il n'est ni interdit ni utilisé pour une décision lourde. Étape 2 : il dialogue avec des personnes qui pourraient croire parler à un humain. Étape 3 : il relève donc du risque de transparence spécifique ; il doit informer l'usager qu'il échange avec une machine.",
+      "? Classez du plus ancien au plus récent : AI Act en vigueur, Recommandation de l'UNESCO, Stratégie continentale entérinée à Accra. || Recommandation de l'UNESCO (25 novembre 2021), Stratégie continentale entérinée à Accra (juillet 2024), AI Act en vigueur (1er août 2024). Attention : les deux derniers sont séparés de quelques jours seulement.",
+      "## Notion 4 : la Côte d'Ivoire face à l'IA",
+      "Le 14 mai 2025, au siège de la CGECI, au Plateau, le ministère chargé de la Transition numérique présente au secteur privé la Stratégie nationale de l'IA et la Stratégie nationale de gouvernance des données. La stratégie de l'IA repose sur trois piliers : l'investissement, l'inclusion et la gouvernance. Elle a été élaborée avec plus de 1 500 Ivoiriens et prévoit des projets pilotes dans l'agriculture, la santé, l'éducation et l'administration publique.",
+      "En septembre 2026, la deuxième conférence nationale IMPACT IA 2026, à Abidjan, retient un portefeuille de 77 cas d'usage prioritaires et un pacte signé par les acteurs publics et privés.",
+      "Pourquoi une stratégie nationale ? Sans plan, un pays consomme les outils conçus ailleurs ; avec un plan, il oriente l'IA vers ses propres besoins (récoltes, soins, services publics) et forme ses talents.",
+      "> Pour retenir : « I-I-G » : Investissement, Inclusion, Gouvernance.",
+      "## Notion 5 : le débat, pour et contre",
+      "Pour : le numérique ouvre l'accès au savoir, aux services publics en ligne et à l'emploi des jeunes ; l'IA peut améliorer le diagnostic médical ou le conseil agricole. Contre : la fracture numérique exclut les ruraux, les pauvres et une partie des femmes ; les données personnelles sont exposées ; l'IA peut surveiller ou discriminer. Synthèse : le numérique est un levier de développement à condition d'investir dans l'accès, les compétences et la régulation.",
+      "? Rédigez la phrase de synthèse d'un paragraphe sur « le numérique, chance ou menace pour la jeunesse ivoirienne », en utilisant un chiffre de l'UIT. || Exemple de réponse : « Le numérique est une chance pour la jeunesse, la plus connectée du monde (82 % des 15-24 ans sont en ligne selon l'UIT), à condition que l'État réduise l'écart entre villes et campagnes (85 % contre 58 %) et protège les données personnelles, comme le prévoit la loi n° 2013-450. » La phrase associe un fait, une condition et une règle."
+     ],
+     "retenir": [
+      "Selon l'UIT, environ 6 milliards de personnes, soit 74 % de l'humanité, utilisent Internet en 2025 ; 2,2 milliards restent hors ligne.",
+      "En 2025, seulement 36 % de la population africaine utilise Internet, d'après l'UIT.",
+      "Fracture numérique en 2025 : 85 % des citadins en ligne contre 58 % des ruraux ; 94 % dans les pays riches contre 23 % dans les pays pauvres.",
+      "La loi ivoirienne n° 2013-450 protège les données personnelles et désigne l'ARTCI comme autorité de protection.",
+      "Un traitement de données n'est légitime que si la personne donne expressément son consentement préalable (article 14 de la loi n° 2013-450).",
+      "La Recommandation de l'UNESCO sur l'éthique de l'IA est adoptée le 25 novembre 2021 par 193 États.",
+      "L'AI Act européen, en vigueur le 1er août 2024, classe les IA en quatre niveaux de risque : minimal, transparence, élevé, inacceptable.",
+      "La Stratégie continentale de l'UA sur l'IA est entérinée par le Conseil exécutif à Accra en juillet 2024."
+     ],
+     "exo": {
+      "tag": "niv-cm10",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "UIT – Facts and Figures 2025 : communiqué du 17 novembre 2025",
+       "u": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+      },
+      {
+       "t": "UIT – Facts and Figures 2025 : Internet use",
+       "u": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"
+      },
+      {
+       "t": "AFAPDP – Loi ivoirienne relative à la protection des données à caractère personnel",
+       "u": "https://www.afapdp.org/wp-content/uploads/2018/05/Cote-Ivoire-LOI-SUR-LA-PROTECTION-DES-DONNEES-A-CARACTERE-PERSONNEL.pdf"
+      },
+      {
+       "t": "Conseil de l'Europe (Octopus) – Côte d'Ivoire : politiques en matière de cybercriminalité",
+       "u": "https://www.coe.int/fr/web/octopus/-/cote-ivoire"
+      },
+      {
+       "t": "ONU Info – 193 pays adoptent le premier accord mondial sur l'éthique de l'IA (25 novembre 2021)",
+       "u": "https://news.un.org/en/story/2021/11/1106612"
+      },
+      {
+       "t": "Commission européenne – Entrée en vigueur de l'AI Act (1er août 2024)",
+       "u": "https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en"
+      },
+      {
+       "t": "Union africaine – Les ministres africains adoptent la Stratégie continentale sur l'IA (17 juin 2024)",
+       "u": "https://www.au.int/en/pressreleases/20240617/african-ministers-adopt-landmark-continental-artificial-intelligence-strategy"
+      },
+      {
+       "t": "Union africaine – Engagement pour les capacités en IA (28 août 2024)",
+       "u": "https://au.int/en/pressreleases/20240828/african-union-committed-developing-ai-capabilities-africa"
+      },
+      {
+       "t": "Fraternité Matin – Stratégies nationales de l'IA et de la gouvernance des données présentées au secteur privé",
+       "u": "https://www.fratmat.info/article/2633904/economie/strategies-nationales-de-lia-et-de-la-gouvernance-des-donnees-les-deux-outils-presentes-au-secteur-prive"
+      },
+      {
+       "t": "AllAfrica / Fraternité Matin – Impact IA 2026 : 77 cas d'usage prioritaires",
+       "u": "https://fr.allafrica.com/stories/202609130169.html"
+      },
+      {
+       "t": "Symons et Johnson (1997), The Self-Reference Effect in Memory: A Meta-Analysis, Psychological Bulletin",
+       "u": "https://core.ac.uk/download/194456453.pdf"
+      },
+      {
+       "t": "Serbun, Shih et Gutchess (2011), Memory for Details with Self-Referencing, Memory (PMC)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3226761"
+      }
+     ]
+    },
+    {
+     "id": "L20261228dv06",
+     "niv": "dv06",
+     "m": "dciv",
+     "titre": "La responsabilité civile : faute, dommage, lien de causalité, fait des choses et d'autrui, accidents de la circulation",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez vérifier, dans un cas pratique, les trois conditions de la responsabilité civile délictuelle (fait générateur, dommage, lien de causalité) et citer l'article du Code civil applicable.",
+      "= Vous saurez aussi reconnaître les cas où l'on répond du fait d'une chose ou d'une autre personne, les causes d'exonération et le régime particulier des accidents de la circulation (Code CIMA).",
+      "## Ce que demande l'épreuve",
+      "En droit civil, le sujet le plus fréquent est le cas pratique : un dommage est survenu, qui doit le réparer ? Le correcteur attend la méthode du syllogisme : les faits, la qualification, la règle, la solution. L'erreur classique est de conclure « il est responsable » sans vérifier les trois conditions une par une, ou sans citer l'article.",
+      "! Piège habituel : appliquer l'article 1382 (faute prouvée) alors que le dommage vient d'une chose (article 1384, alinéa 1er) ou d'un véhicule (Code CIMA). Le bon texte change ce que la victime doit prouver.",
+      "## La méthode, pas à pas",
+      "- 1. Repérer le fait à l'origine du dommage : une faute personnelle, une chose, un animal, un bâtiment, une personne dont on répond, un véhicule.",
+      "- 2. Choisir le texte : article 1382 ou 1383, 1384, 1385, 1386, ou Code CIMA.",
+      "- 3. Vérifier le dommage : est-il certain, personnel et légitime ?",
+      "- 4. Vérifier le lien de causalité entre le fait et le dommage.",
+      "- 5. Examiner les causes d'exonération : force majeure, faute de la victime, fait d'un tiers.",
+      "> Pour retenir : « Fait, Texte, Dommage, Lien, Exonération » : F-T-D-L-E, « Fais Tes Devoirs Le Soir… et Exonère-toi si tu peux ».",
+      "> Méthode du jour, l'effet de référence à soi : pour chaque notion, posez-vous la question « qu'est-ce que cela change pour moi, dans ma vie ou mon travail ? » et notez une réponse en une ligne. Rogers, Kuiper et Kirker (1977) ont comparé plusieurs façons de traiter un mot : son aspect, sa rime, son sens, ou la question « ce mot me décrit-il ? ». Les mots rapportés à soi étaient mieux retenus que ceux traités pour leur seul sens. La méta-analyse de Symons et Johnson (Psychological Bulletin, 1997) confirme cet effet : le soi est une structure riche et souvent utilisée, qui favorise l'élaboration et l'organisation de l'information. Limite honnête : l'avantage est plus faible quand on le compare au fait de penser à une autre personne ; et il ne remplace pas l'auto-test, il le prépare."
+     ],
+     "fond": [
+      "## Notion 1 : le principe et les trois conditions",
+      "Règle : selon l'article 1382 du Code civil, tout fait de l'homme qui cause à autrui un dommage « oblige celui par la faute duquel il est arrivé à le réparer ». L'article 1383 ajoute qu'on répond aussi du dommage causé « par sa négligence ou par son imprudence ».",
+      "Pourquoi ? La responsabilité civile ne punit pas : elle répare. Celui qui a causé un tort par sa faute doit remettre la victime, autant que possible, dans la situation où elle se trouvait. La faute peut être volontaire ou non : une simple imprudence suffit.",
+      "La responsabilité délictuelle suppose la réunion de trois conditions cumulatives : un fait générateur (ici, la faute), un dommage et un lien de causalité entre les deux. Si une seule manque, la victime n'obtient rien sur ce fondement.",
+      "> Pour retenir : « Faute + Dommage + Lien = Réparation ». Une case vide, et l'équation tombe.",
+      "~ Exemple résolu : à Bouaké, Koffi brûle des herbes sèches dans sa cour par grand vent ; le feu passe la clôture et détruit le hangar de son voisin Yao. [Faits] Un feu allumé par vent fort détruit un bien voisin. [Qualification] Allumer un feu par grand vent est une imprudence, donc une faute au sens de l'article 1383. [Dommage] Le hangar détruit est un dommage certain subi par Yao. [Lien] Sans le feu de Koffi, le hangar n'aurait pas brûlé. [Solution] Koffi doit réparer le dommage sur le fondement des articles 1382 et 1383.",
+      "? Awa, distraite par son téléphone, heurte dans un couloir de bureau un collègue qui chute et casse ses lunettes. Quelles conditions faut-il vérifier pour qu'Awa doive réparer, et sur quel texte ? || Il faut une faute (l'inattention est une négligence, article 1383), un dommage (les lunettes cassées, certain et personnel au collègue) et un lien de causalité (la chute vient du choc). Les trois conditions sont réunies : Awa doit réparer sur le fondement des articles 1382 et 1383.",
+      "## Notion 2 : le dommage réparable",
+      "Définition : le dommage est la lésion subie ; le préjudice est la conséquence de cette lésion pour la victime. C'est à la victime de prouver l'existence de son préjudice.",
+      "Pour être réparé, le préjudice doit être certain, personnel et légitime. Certain : il existe ou se produira sûrement, il n'est pas hypothétique. Personnel : c'est la victime elle-même qui le subit. Légitime : il porte sur un intérêt protégé par le droit.",
+      "On distingue couramment le préjudice matériel (un bien détruit, une perte d'argent), le préjudice corporel (une atteinte au corps) et le préjudice moral (une souffrance, une atteinte aux sentiments).",
+      "Pourquoi ces exigences ? Le juge ne peut pas indemniser un dommage imaginaire, ni enrichir quelqu'un qui n'a rien perdu.",
+      "> Pour retenir : « C-P-L », comme un « Code Pénal Légal » : Certain, Personnel, Légitime.",
+      "! Piège : un dommage futur peut être certain. Ce qui est exclu, c'est le dommage simplement éventuel.",
+      "? Un commerçant de Yamoussoukro réclame des dommages-intérêts parce qu'un voisin bruyant « pourrait un jour faire fuir ses clients », sans avoir perdu un seul client. Sa demande peut-elle aboutir ? || Non, en l'état. Le préjudice doit être certain ; ici, il est seulement éventuel (« pourrait un jour »). Le commerçant devra prouver une perte réelle, par exemple une baisse de chiffre d'affaires liée au bruit.",
+      "## Notion 3 : le lien de causalité",
+      "Définition : le lien de causalité est le lien de cause à effet entre la faute d'une personne, ou le rôle d'une chose, et le préjudice subi.",
+      "Deux théories, d'origine allemande, s'opposent. L'équivalence des conditions : tout événement sans lequel le dommage ne se serait pas produit en est une cause, et chacune est à l'origine de tout le dommage. La causalité adéquate : seul compte l'événement qui, normalement, est de nature à provoquer le dommage considéré.",
+      "Pourquoi deux théories ? La première protège mieux la victime (plus de responsables possibles) ; la seconde évite de remonter à l'infini la chaîne des causes.",
+      "> Pour retenir : équivalence = « sans lui, pas de dommage » ; adéquate = « normalement, il produit ce dommage ».",
+      "~ Exemple résolu : un taxi dépose un client en retard ; pressé, le client traverse sans regarder et se fait renverser. Étape 1, équivalence des conditions : sans le retard du taxi, le client n'aurait pas traversé à ce moment ; le retard est donc une condition du dommage. Étape 2, causalité adéquate : un retard ne provoque pas normalement un accident ; la cause adéquate est la traversée imprudente et le choc du véhicule. Étape 3 : la seconde théorie écarte le chauffeur de taxi.",
+      "## Notion 4 : la responsabilité sans faute prouvée : choses, animaux, bâtiments, autrui",
+      "Règle : selon l'article 1384, alinéa 1er, on est responsable non seulement du dommage causé par son propre fait, mais encore « de celui qui est causé par le fait des personnes dont on doit répondre, ou des choses que l'on a sous sa garde ».",
+      "Le gardien est celui qui a l'usage, la direction et le contrôle de la chose. La victime n'a pas à prouver une faute du gardien : elle prouve le rôle de la chose dans le dommage.",
+      "Le même article organise la responsabilité du fait d'autrui : les père et mère répondent du dommage causé par leurs enfants mineurs habitant avec eux ; les maîtres et commettants, du dommage causé par leurs domestiques et préposés « dans les fonctions auxquelles ils les ont employés » ; les instituteurs et artisans, du dommage causé par leurs élèves et apprentis « pendant le temps qu'ils sont sous leur surveillance ». Les père et mère et les artisans s'exonèrent s'ils prouvent qu'ils n'ont pu empêcher le fait ; pour les instituteurs, la faute doit être prouvée par le demandeur.",
+      "Deux régimes spéciaux complètent : l'article 1385 rend le propriétaire, ou celui qui s'en sert, responsable du dommage causé par l'animal ; l'article 1386 rend le propriétaire d'un bâtiment responsable du dommage causé par sa ruine, lorsqu'elle vient d'un défaut d'entretien ou d'un vice de construction.",
+      "Pourquoi ? Celui qui tire profit d'une chose, d'un animal ou de l'activité d'un préposé doit en assumer les risques ; la victime, elle, aurait souvent du mal à prouver une faute.",
+      "> Pour retenir : « UDC » pour le gardien : Usage, Direction, Contrôle.",
+      "! Piège : pour un instituteur, pas de présomption : la victime doit prouver sa faute, conformément au droit commun.",
+      "~ Exemple résolu : à Daloa, le chauffeur-livreur d'une société de distribution renverse un étal pendant sa tournée. Étape 1 : le chauffeur est un préposé de la société. Étape 2 : le dommage survient pendant la livraison, donc dans les fonctions auxquelles il est employé. Étape 3 : l'article 1384 rend le commettant, la société, responsable. Étape 4 : la victime peut demander réparation à la société, plus solvable que le chauffeur.",
+      "? Le mur de clôture d'une vieille maison s'effondre sur une voiture garée ; l'expert relève que le mur n'était plus entretenu depuis des années. Qui est responsable et sur quel texte ? || Le propriétaire du bâtiment, sur le fondement de l'article 1386 : la ruine du mur vient d'un défaut d'entretien. La victime n'a pas à démontrer une faute précise : elle établit la ruine et sa cause.",
+      "## Notion 5 : les causes d'exonération",
+      "Règle : l'auteur du dommage peut se libérer en prouvant une cause étrangère qui rompt, totalement ou partiellement, le lien de causalité.",
+      "La force majeure exonère totalement. Classiquement, l'événement doit être irrésistible (on ne pouvait pas l'empêcher), imprévisible (il ne pouvait pas être raisonnablement prévu) et extérieur (il n'est pas imputable à l'auteur du dommage). La faute de la victime exonère partiellement le défendeur. Le fait d'un tiers peut exonérer totalement ou seulement partiellement.",
+      "> Pour retenir : la force majeure est « 3 I » : Irrésistible, Imprévisible, extérIeure.",
+      "? Une tempête d'une violence annoncée depuis trois jours par la météo arrache le toit mal fixé d'un entrepôt, qui blesse un passant. Le propriétaire peut-il invoquer la force majeure ? || Difficilement. L'événement était annoncé, donc raisonnablement prévisible, et un toit bien fixé aurait pu résister : la tempête n'était ni imprévisible ni irrésistible. L'exonération totale par la force majeure doit être écartée.",
+      "## Notion 6 : les accidents de la circulation et le Code CIMA",
+      "La Côte d'Ivoire est membre de la Conférence interafricaine des marchés d'assurances (CIMA). Le Code CIMA organise l'indemnisation des victimes d'un accident causé par un véhicule terrestre à moteur (article 225).",
+      "Ses règles sont protectrices. La force majeure et le fait d'un tiers ne peuvent pas être opposés aux victimes (article 226). Les victimes qui ne conduisaient pas sont indemnisées de leurs dommages corporels sans qu'on puisse leur opposer leur propre faute, sauf si elles ont volontairement recherché le dommage (article 228). La faute du conducteur victime peut limiter ou exclure son indemnisation (article 227).",
+      "L'assureur doit présenter une offre d'indemnisation dans un délai maximum de douze mois à compter de l'accident (article 231). Les actions se prescrivent par cinq ans à compter de l'accident (article 256). Quand le responsable est inconnu ou non assuré, le Fonds de garantie automobile intervient ; en Côte d'Ivoire, il a été mis en place par le décret n° 2009-107 du 2 avril 2009.",
+      "Pourquoi un régime spécial ? Les accidents de la route sont fréquents et graves ; obliger chaque piéton à prouver une faute du conducteur le laisserait souvent sans indemnisation.",
+      "> Pour retenir : « 12 mois pour l'offre, 5 ans pour agir » (articles 231 et 256 du Code CIMA)."
+     ],
+     "retenir": [
+      "Article 1382 du Code civil : celui par la faute duquel un dommage est arrivé à autrui doit le réparer.",
+      "Article 1383 : on répond aussi du dommage causé par sa négligence ou son imprudence.",
+      "La responsabilité délictuelle exige trois conditions cumulatives : un fait générateur, un dommage et un lien de causalité.",
+      "Le préjudice réparable doit être certain, personnel et légitime ; la victime doit en prouver l'existence.",
+      "Le gardien d'une chose (article 1384, alinéa 1er) est celui qui en a l'usage, la direction et le contrôle.",
+      "La force majeure exonère totalement ; la faute de la victime exonère seulement partiellement le défendeur.",
+      "Code CIMA, article 226 : la force majeure et le fait d'un tiers ne sont pas opposables aux victimes d'accidents de la circulation.",
+      "Code CIMA : l'assureur doit faire une offre dans les douze mois ; l'action se prescrit par cinq ans à compter de l'accident."
+     ],
+     "exo": {
+      "tag": "niv-dv06",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Loi d'ici – Code civil, chapitre 2 : des délits et des quasi-délits (art. 1382 à 1386)",
+       "u": "https://loidici.biz/2018/08/19/chapitre-2-des-delits-et-des-quasi-delits/"
+      },
+      {
+       "t": "Portail universitaire du droit (UNJF) – La responsabilité civile : le délit et le quasi-délit",
+       "u": "https://univ-droit.fr/unjf-cours/10616-responsabilite-civile-le-delit-et-le-quasi-delit"
+      },
+      {
+       "t": "Gdroit – Causes d'exonération : cause étrangère et force majeure",
+       "u": "https://gdroit.fr/droit-des-obligations/causes-dexoneration-cause-etrangere-et-force-majeure/"
+      },
+      {
+       "t": "Office québécois de la langue française – Grand dictionnaire terminologique : causalité (droit des obligations)",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17030015/causalite"
+      },
+      {
+       "t": "Cours d'appel (France) – Responsabilité délictuelle, recueil de jurisprudence",
+       "u": "https://www.cours-appel.justice.fr/sites/default/files/2019-12/Responsabilit%C3%A9%20d%C3%A9lictuelle.pdf"
+      },
+      {
+       "t": "Loi d'ici – Code CIMA, chapitre 4 : indemnisation des victimes (art. 225 et suivants)",
+       "u": "https://loidici.biz/2018/08/23/chapitre-4-indemnisation-des-victimes/"
+      },
+      {
+       "t": "CIMA – Les États membres",
+       "u": "https://cima-afrique.org/les-etats-membres"
+      },
+      {
+       "t": "Village de la Justice – La réparation du dommage par le Fonds de garantie automobile",
+       "u": "https://www.village-justice.com/articles/reparation-dommage-par-fonds-garanti-automobile,55436.html"
+      },
+      {
+       "t": "Symons et Johnson (1997), The Self-Reference Effect in Memory: A Meta-Analysis, Psychological Bulletin",
+       "u": "https://core.ac.uk/download/194456453.pdf"
+      },
+      {
+       "t": "Serbun, Shih et Gutchess (2011), Memory for Details with Self-Referencing, Memory (PMC)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3226761"
+      }
+     ]
+    },
+    {
+     "id": "L20261228oj06",
+     "niv": "oj06",
+     "m": "oj",
+     "titre": "Les juridictions suprêmes : Cour de cassation, Conseil d'État et Cour des comptes, rôle et saisine",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez situer chacune des trois juridictions suprêmes dans son ordre (judiciaire, administratif, financier), citer sa loi organique et dire comment on la saisit.",
+      "= Vous saurez aussi distinguer leurs attributions contentieuses et consultatives, et éviter les confusions entre cassation, appel et premier et dernier ressort.",
+      "## Ce que demande l'épreuve",
+      "En organisation judiciaire, les juridictions suprêmes reviennent dans les sujets de cours (« Les juridictions suprêmes en Côte d'Ivoire ») et dans les QCM. Le correcteur attend trois choses : la place de chaque juridiction au sommet de son ordre, le texte qui l'organise, et la voie par laquelle un justiciable ou une autorité la saisit.",
+      "! Piège habituel : croire que la Cour suprême existe toujours. Depuis la révision constitutionnelle de 2020 et les lois organiques du 17 décembre 2020, la Cour de cassation et le Conseil d'État sont des institutions distinctes ; les anciens membres du Conseil d'État de la Cour suprême sont devenus de plein droit membres du nouveau Conseil d'État.",
+      "## La méthode, pas à pas",
+      "- 1. Identifier l'ordre en cause : litige entre particuliers ou pénal (judiciaire), litige avec l'administration (administratif), argent public (financier).",
+      "- 2. Nommer la juridiction suprême de cet ordre et sa loi organique.",
+      "- 3. Dire si elle intervient au contentieux (elle juge) ou en consultation (elle donne un avis).",
+      "- 4. Préciser la voie de saisine : pourvoi en cassation, recours pour excès de pouvoir, appel, demande d'avis.",
+      "> Pour retenir : « Ordre, Juridiction, Fonction, Saisine » : O-J-F-S, « On Juge Finement les Saisines ».",
+      "> Méthode du jour, l'effet de référence à soi : pour chaque notion, posez-vous la question « qu'est-ce que cela change pour moi, dans ma vie ou mon travail ? » et notez une réponse en une ligne. Rogers, Kuiper et Kirker (1977) ont comparé plusieurs façons de traiter un mot : son aspect, sa rime, son sens, ou la question « ce mot me décrit-il ? ». Les mots rapportés à soi étaient mieux retenus que ceux traités pour leur seul sens. La méta-analyse de Symons et Johnson (Psychological Bulletin, 1997) confirme cet effet : le soi est une structure riche et souvent utilisée, qui favorise l'élaboration et l'organisation de l'information. Limite honnête : l'avantage est plus faible quand on le compare au fait de penser à une autre personne ; et il ne remplace pas l'auto-test, il le prépare."
+     ],
+     "fond": [
+      "## Notion 1 : trois sommets pour trois ordres",
+      "Règle : la loi de révision constitutionnelle n° 2020-348, adoptée le 17 mars 2020, a réorganisé le pouvoir judiciaire. Trois lois organiques fixent aujourd'hui les juridictions suprêmes : la loi organique n° 2020-967 du 17 décembre 2020 pour la Cour de cassation, la loi organique n° 2020-968 du même jour pour le Conseil d'État, et la loi organique n° 2018-979 du 27 décembre 2018 pour la Cour des comptes.",
+      "Pourquoi trois sommets ? Parce que les litiges sont de nature différente. Un divorce, un vol ou une dette commerciale relèvent de l'ordre judiciaire. Une décision d'un ministre ou d'une mairie relève de l'ordre administratif. La gestion de l'argent public relève du contrôle financier. Chaque ordre a besoin d'un juge suprême qui unifie l'interprétation du droit.",
+      "La Cour de cassation est « la plus haute juridiction de l'ordre judiciaire » (article 2 de la loi n° 2020-967). Le Conseil d'État est « la plus haute juridiction de l'ordre administratif » (article 2 de la loi n° 2020-968). Toutes deux ont leur siège à Abidjan (article 4 de chacune des deux lois) ; le Conseil d'État peut siéger ailleurs sur le territoire si les circonstances l'exigent.",
+      "> Pour retenir : « 967 casse, 968 conseille » : les deux lois organiques jumelles du 17 décembre 2020.",
+      "! Piège : la loi n° 2020-968 abroge la loi n° 2018-978 du 27 décembre 2018 relative au Conseil d'État (article 142). Ne citez pas un texte abrogé.",
+      "~ Exemple résolu : un fonctionnaire conteste son affectation d'office décidée par un ministre ; un autre conteste le jugement qui l'a condamné à payer un loyer. [Ordre] Le premier litige oppose un agent à une autorité administrative : ordre administratif ; le second oppose deux particuliers : ordre judiciaire. [Sommet] Le premier peut finir devant le Conseil d'État, le second devant la Cour de cassation. [Texte] Loi n° 2020-968 pour l'un, loi n° 2020-967 pour l'autre.",
+      "? Classez ces litiges selon l'ordre de juridiction et la juridiction suprême compétente : (a) un comptable public dont les comptes présentent un déficit ; (b) un commerçant condamné à rembourser une dette ; (c) une association qui conteste un arrêté d'un ministre. || (a) Ordre financier : Cour des comptes, qui juge les comptes des comptables publics (article 11 de la loi n° 2018-979). (b) Ordre judiciaire : Cour de cassation. (c) Ordre administratif : Conseil d'État, qui juge la légalité des actes administratifs.",
+      "## Notion 2 : la Cour de cassation",
+      "Règle : selon l'article 5 de la loi n° 2020-967, la Cour de cassation « veille à l'application de la loi par les juridictions de l'ordre judiciaire ». Elle a des attributions contentieuses et consultatives (article 13).",
+      "Au contentieux, elle statue souverainement sur les pourvois en cassation dirigés contre les arrêts et jugements des juridictions de l'ordre judiciaire (article 14). Elle connaît aussi des demandes de renvoi d'une juridiction à une autre, des règlements de juges et des récusations. En consultation, elle émet des avis sur les questions de droit de sa compétence, à la demande du Président de la République ou du Gouvernement (article 15).",
+      "Pourquoi un tel juge ? Si chaque cour d'appel interprétait la loi à sa façon, deux justiciables placés dans la même situation n'obtiendraient pas la même solution. La Cour de cassation contrôle l'application de la loi pour garantir l'égalité devant la justice.",
+      "> Pour retenir : la Cour de cassation ne rejuge pas le procès, elle vérifie que la loi a été bien appliquée.",
+      "~ Exemple résolu : la cour d'appel de Bouaké a confirmé la condamnation de Konan en appliquant un texte qui, selon son avocat, ne visait pas son cas. Étape 1 : la décision est un arrêt d'une juridiction de l'ordre judiciaire. Étape 2 : le grief porte sur l'application de la loi. Étape 3 : la voie ouverte est le pourvoi en cassation devant la Cour de cassation (article 14). Étape 4 : la Cour vérifie l'application du texte ; elle ne réentend pas les témoins.",
+      "! Piège : « renvoi d'une juridiction à une autre » (article 14) est une demande pour dessaisir une juridiction au profit d'une autre ; ce n'est pas une voie de recours contre un jugement.",
+      "## Notion 3 : le Conseil d'État",
+      "Règle : le Conseil d'État juge la légalité des actes administratifs et la responsabilité des personnes publiques ; il exerce des attributions contentieuses et consultatives (article 12 de la loi n° 2020-968).",
+      "Au contentieux (article 13), il statue souverainement sur les recours en cassation contre les décisions rendues par les juridictions administratives. Il juge aussi en premier et dernier ressort les recours en annulation pour excès de pouvoir formés contre les décisions des autorités administratives centrales ou des organismes à compétence nationale. Les tribunaux administratifs et les cours administratives d'appel peuvent lui demander des avis contentieux (article 14).",
+      "En consultation, il émet des avis sur tout projet de texte que lui soumet le Président de la République (article 15) et donne son avis sur les projets de textes pour lesquels son intervention est prévue (article 16).",
+      "Pourquoi « premier et dernier ressort » pour les décisions centrales ? Une décision d'un ministre s'applique à tout le pays : on la soumet directement au juge le plus élevé, pour trancher vite et une seule fois.",
+      "> Pour retenir : « central = direct au Conseil d'État ; local = d'abord le tribunal administratif ».",
+      "? Un candidat recalé conteste un arrêté du ministre de la Fonction publique qui annule un concours national. Devant quelle juridiction et par quelle voie ? || L'arrêté émane d'une autorité administrative centrale. Le candidat forme un recours en annulation pour excès de pouvoir, jugé en premier et dernier ressort par le Conseil d'État (article 13 de la loi n° 2020-968). Il n'y aura pas d'appel.",
+      "## Notion 4 : la Cour des comptes",
+      "Règle : la Cour des comptes a des attributions juridictionnelles, de contrôle et de consultation (article 9 de la loi organique n° 2018-979). Elle juge les comptes des comptables publics, les comptes des comptables de fait et les fautes de gestion (article 11). Elle connaît en premier et dernier ressort des litiges non dévolus aux chambres régionales des comptes, et en appel des jugements de ces chambres (article 10).",
+      "Elle contrôle aussi la gestion des services de l'État (article 12) et assiste le Parlement et le Gouvernement dans le contrôle de l'exécution des lois de finances (article 18). Elle présente un rapport public annuel au Parlement (article 19) et peut être consultée par le Gouvernement et le Parlement (article 21).",
+      "Pourquoi ? L'argent public appartient à tous. Un juge spécialisé vérifie que chaque franc dépensé ou encaissé l'a été régulièrement, et informe les représentants du peuple.",
+      "Le Conseil constitutionnel a déclaré cette loi organique conforme à la Constitution par sa décision n° CI-2019-002/DCC du 13 février 2019 ; il a admis que le parquet général près la Cour des comptes soit placé sous l'autorité du ministre de la Justice.",
+      "> Pour retenir : « Juger, Contrôler, Conseiller » : les trois verbes de l'article 9.",
+      "~ Exemple résolu : une chambre régionale des comptes condamne un comptable public à rembourser un déficit de caisse ; il conteste. Étape 1 : la décision est un jugement d'une chambre régionale des comptes. Étape 2 : l'article 10 donne à la Cour des comptes la connaissance en appel de ces jugements. Étape 3 : le comptable fait appel devant la Cour des comptes.",
+      "? Vrai ou faux : « La Cour des comptes est une simple administration qui n'a aucun pouvoir de juger. » || Faux. L'article 9 de la loi n° 2018-979 lui donne des attributions juridictionnelles : elle juge les comptes des comptables publics et les fautes de gestion (article 11), et statue en appel sur les jugements des chambres régionales des comptes (article 10)."
+     ],
+     "retenir": [
+      "La Cour de cassation, plus haute juridiction de l'ordre judiciaire, est organisée par la loi organique n° 2020-967 du 17 décembre 2020.",
+      "Le Conseil d'État, plus haute juridiction de l'ordre administratif, est organisé par la loi organique n° 2020-968 du 17 décembre 2020.",
+      "La Cour de cassation veille à l'application de la loi et statue souverainement sur les pourvois en cassation (articles 5 et 14).",
+      "Le Conseil d'État juge en premier et dernier ressort l'excès de pouvoir contre les décisions des autorités administratives centrales.",
+      "Le Conseil d'État émet des avis sur les projets de textes que lui soumet le Président de la République.",
+      "La Cour des comptes (loi organique n° 2018-979) a des attributions juridictionnelles, de contrôle et de consultation.",
+      "La Cour des comptes juge les comptes des comptables publics et statue en appel sur les jugements des chambres régionales des comptes.",
+      "La Cour de cassation et le Conseil d'État ont leur siège à Abidjan."
+     ],
+     "exo": {
+      "tag": "niv-oj06",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Digithèque MJP – Constitution de la Côte d'Ivoire, version consolidée 2020",
+       "u": "https://mjp.univ-perp.fr/constit/ci2020.htm"
+      },
+      {
+       "t": "Loi d'ici – Loi organique n° 2020-967 du 17 décembre 2020 sur la Cour de cassation (sommaire)",
+       "u": "https://loidici.biz/2022/04/20/la-cour-de-cassation-2020/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/"
+      },
+      {
+       "t": "Loi d'ici – Cour de cassation, titre I : dispositions générales (art. 2 à 6)",
+       "u": "https://loidici.biz/2022/04/20/titre-1-dispositions-generales-2/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/"
+      },
+      {
+       "t": "Loi d'ici – Cour de cassation, titre II : attributions (art. 13 à 15)",
+       "u": "https://loidici.biz/2022/04/20/titre-ii-attributions-de-la-cour-de-cassation-3/lois-article-par-article/les-institutions-de-la-rep/la-cour-de-cassation/23690/naty/"
+      },
+      {
+       "t": "Loi d'ici – Loi organique n° 2020-968 du 17 décembre 2020 relative au Conseil d'État",
+       "u": "https://loidici.biz/2022/04/20/23756/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+      },
+      {
+       "t": "Loi d'ici – Conseil d'État, titre I : dispositions générales",
+       "u": "https://loidici.biz/2022/04/20/titre-1-dispositions-generales-3/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+      },
+      {
+       "t": "Loi d'ici – Conseil d'État, titre II : attributions (art. 12)",
+       "u": "https://loidici.biz/2022/04/20/titre-ii-attributions-4/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+      },
+      {
+       "t": "Loi d'ici – Conseil d'État, attributions contentieuses (art. 13 et 14)",
+       "u": "https://loidici.biz/2022/04/20/chapitre-1-attributions-contentieuses/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+      },
+      {
+       "t": "Loi d'ici – Conseil d'État, attributions consultatives (art. 15 et 16)",
+       "u": "https://loidici.biz/2022/04/20/chapitre-2-attributions-consultatives-2/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+      },
+      {
+       "t": "Loi d'ici – Conseil d'État, titre VI : dispositions diverses, transitoires et finales (art. 141 à 143)",
+       "u": "https://loidici.biz/2022/04/20/titre-vi-dispositions-diverses-transitoires-et-finales-3/lois-article-par-article/les-institutions-de-la-rep/le-conseil-detat/"
+      },
+      {
+       "t": "Loi d'ici – Loi organique n° 2018-979 du 27 décembre 2018 sur la Cour des comptes",
+       "u": "https://loidici.biz/2019/06/23/la-cour-des-comptes/lois-article-par-article/les-institutions-de-la-rep/15161/naty/"
+      },
+      {
+       "t": "Loi d'ici – Cour des comptes, titre II : attributions (art. 9 à 21)",
+       "u": "https://loidici.biz/2019/06/23/titre-ii-attributions-de-la-cour-des-comptes/lois-article-par-article/les-institutions-de-la-rep/la-cour-des-comptes-2018/"
+      },
+      {
+       "t": "Conseil constitutionnel de Côte d'Ivoire – Décision n° CI-2019-002/DCC du 13 février 2019 (loi organique sur la Cour des comptes)",
+       "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_002-loi_organique_cour_des_comptes_-_conseiller_assi.pdf"
+      },
+      {
+       "t": "Symons et Johnson (1997), The Self-Reference Effect in Memory: A Meta-Analysis, Psychological Bulletin",
+       "u": "https://core.ac.uk/download/194456453.pdf"
+      },
+      {
+       "t": "Serbun, Shih et Gutchess (2011), Memory for Details with Self-Referencing, Memory (PMC)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3226761"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "cmc",
+     "src": "original",
+     "ref": "Entraînement · 28 déc. 2026",
+     "t": "« L'intelligence artificielle sera une chance pour l'Afrique, à condition de ne pas creuser la fracture numérique. » Commentez et discutez cette affirmation.",
+     "plan": [
+      "Introduction : définir l'intelligence artificielle et la fracture numérique ; fait d'accroche : en 2025, 36 % des Africains utilisent Internet contre 74 % de la population mondiale (UIT) ; problématique : l'IA peut-elle servir le développement africain sans exclure ceux qui ne sont pas connectés ?",
+      "I. Une chance réelle : A. Des usages au service du développement (agriculture, santé, éducation, administration : projets pilotes de la stratégie ivoirienne de 2025, 77 cas d'usage retenus par IMPACT IA 2026). B. Un cadre qui se construit : Recommandation de l'UNESCO (2021), Stratégie continentale de l'UA (Accra, 2024).",
+      "II. Mais une chance sous condition : A. Le risque d'exclusion : 85 % de citadins connectés contre 58 % de ruraux, 94 % dans les pays riches contre 23 % dans les pays pauvres (UIT, 2025). B. Les leviers : infrastructures, formation des jeunes, protection des données (loi n° 2013-450, ARTCI), régulation par les risques sur le modèle de l'AI Act.",
+      "Conclusion : l'IA n'est une chance que si l'accès et les compétences progressent avec elle ; ouverture sur le rôle des collectivités et de la jeunesse dans l'inclusion numérique."
+     ]
+    }
+   ]
   }
  ]
 }
