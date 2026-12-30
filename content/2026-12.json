@@ -66781,6 +66781,97 @@
        "u": "https://en.wikipedia.org/wiki/Hypercorrection_(psychology)"
       }
      ]
+    },
+    {
+     "id": "L20261202lo17",
+     "niv": "lo17",
+     "m": "log",
+     "titre": "Problèmes à contraintes avancés",
+     "min": 65,
+     "verif": "methode",
+     "tech": [
+      "= À la fin de cette leçon, vous saurez résoudre les problèmes d'organisation à plusieurs critères : grilles croisées à deux attributs, tables rondes de 6 ou 8 places, plannings et classements.",
+      "= Vous saurez aussi raisonner par hypothèse (« un seul dit la vérité »), tester un suspect après l'autre, et distinguer ce qui doit être vrai, ce qui peut être vrai et ce qu'on ne peut pas déterminer.",
+      "## Ce que demande l'épreuve",
+      "En présélection de logique, le barème est +2 / 0 / −2 : une erreur efface une bonne réponse. Un problème à contraintes donne quelques indices (on dit aussi « contraintes » : des conditions que la solution doit toutes respecter) sur des personnes, des places, des jours ou des services, puis pose une seule question. Ces problèmes sont longs : il faut une méthode rapide, et savoir s'arrêter dès que la case demandée est certaine. Le piège favori est la question « Laquelle doit être vraie ? » posée sur un énoncé qui admet plusieurs solutions.",
+      "## La méthode, pas à pas",
+      "- 1. Lisez d'abord la question : vous saurez quelle case chercher et vous pourrez vous arrêter dès qu'elle est remplie.",
+      "- 2. Dessinez avant de réfléchir : tableau (personnes × attributs), cercle numéroté ou frise des jours.",
+      "- 3. Placez les indices absolus (« Sery est à Agboville »), puis barrez les négations (« Tanoh n'est pas au Patrimoine »).",
+      "- 4. Traitez les indices relatifs (« juste après », « en face de », « à côté de ») en testant les rares places possibles.",
+      "- 5. Bloqué ? Faites une hypothèse et cherchez une contradiction.",
+      "- 6. Vérifiez votre solution contre chaque indice, puis relisez la question : doit, peut ou ne peut pas ?",
+      "> Pour retenir les six étapes : « Question, Dessin, Absolus, Relatifs, Hypothèse, Vérif » — QDARHV, « Que Doit-on Absolument Rayer ? Hypothèse, Vérif ! ».",
+      "~ Exemple résolu (grille à deux attributs). Trois agents, Sery, Tanoh et Yéo, travaillent à Abengourou, Agboville et Aboisso, chacun dans une direction : Budget, Personnel, Patrimoine. Indices : Sery est à Agboville ; l'agent d'Abengourou s'occupe du Patrimoine ; Tanoh n'est pas au Patrimoine ; Sery n'est pas au Budget. Étape 1 : Sery = Agboville. Étape 2 : Abengourou = Patrimoine ; Tanoh n'est pas au Patrimoine, donc pas à Abengourou : Tanoh = Aboisso, Yéo = Abengourou = Patrimoine. Étape 3 : Sery n'est pas au Budget, donc Personnel ; Tanoh = Budget. Vérification : les quatre indices sont respectés.",
+      "> Méthode du jour, l'exemple qu'on s'explique puis qu'on complète : quand on découvre un type de problème, étudier une solution détaillée est plus efficace que chercher seul, à condition de s'expliquer chaque étape (« pourquoi cette étape ? »). Ensuite, on retire peu à peu l'aide : vous résolvez vous-même de plus en plus d'étapes (MIT Open Learning, « Worked and faded examples »). Cette leçon suit cet ordre : exemple complet, exemple à compléter, exercice seul.",
+      "> Effet de production : lisez chaque indice à mi-voix au moment où vous le reportez dans votre tableau, et rayez-le aussitôt. MacLeod et Bodner (2017) montrent qu'un élément prononcé se retient mieux qu'un élément lu en silence, surtout quand on ne prononce qu'une partie du texte : ne dites que les indices. Le jour de l'épreuve, articulez sans bruit."
+     ],
+     "fond": [
+      "## Notion 1 : la grille croisée",
+      "Règle : quand chaque personne a deux attributs (une ville et un service), faites un tableau à trois blocs : personnes × villes, personnes × services, villes × services. Un « oui » dans une case barre toute sa ligne et toute sa colonne dans le même bloc.",
+      "Pourquoi ? Chaque attribut n'appartient qu'à une personne : savoir qu'une case est vraie élimine d'un coup toutes les autres possibilités de sa ligne et de sa colonne.",
+      "> Pour retenir : « Un OUI barre sa croix ». Un indice qui relie deux attributs (« l'agent d'Abengourou est au Patrimoine ») se note dans le bloc villes × services.",
+      "! Piège : l'indice « l'agent d'Abengourou s'occupe du Patrimoine » ne dit pas qui est cet agent. Ne le placez pas chez une personne avant d'en avoir la preuve.",
+      "? Rokia, Salif et Tiémoko portent chacun un projet (riz, maraîchage, commerce) dans une ville différente (Abengourou, Bondoukou, Agnibilékrou). Rokia ne fait pas de commerce ; le projet rizicole est à Bondoukou ; Salif est à Abengourou ; Tiémoko ne fait pas de riz ; Salif ne fait pas de maraîchage. Qui porte quel projet, et où ? || Salif est à Abengourou ; le riz est à Bondoukou, donc Salif ne fait pas de riz ; il ne fait pas de maraîchage : Salif = commerce. Rokia ne fait pas de commerce et Tiémoko pas de riz : Rokia = riz, donc Bondoukou ; Tiémoko = maraîchage, à Agnibilékrou. Vérifiez : les cinq indices sont respectés.",
+      "Comment remplir la grille, concrètement : écrivez « O » (oui) ou « X » (non) dans chaque case. Dès qu'une ligne d'un bloc ne contient plus qu'une case libre, cette case est un « O » : c'est la règle de la dernière case.",
+      "~ Exemple à compléter (l'aide diminue). Akissi, Bintou et Clarisse préparent chacune un concours différent (ENA, INFJ, Fonction publique) et habitent Daloa, Korhogo ou Man. Indices : Akissi habite Man ; celle de Korhogo prépare l'INFJ ; Bintou ne prépare pas l'INFJ ; Akissi ne prépare pas l'ENA. Étape 1 (faite) : Akissi = Man. Étape 2 (faite) : bloc villes × concours, Korhogo = INFJ. Étape 3 (à vous) : Bintou ne prépare pas l'INFJ, donc elle n'habite pas Korhogo ; il lui reste Daloa ; Clarisse = Korhogo = INFJ. Étape 4 (à vous) : Akissi n'est ni à l'ENA ni à l'INFJ : Fonction publique ; Bintou = ENA. Cachez les étapes 3 et 4 et retrouvez-les avant de lire.",
+      "## Notion 2 : la table ronde",
+      "Règle : numérotez les places de 1 à n dans le sens des aiguilles d'une montre et placez d'abord une personne à la place 1. Autour d'une table de 6, la place en face de la place p est p + 3 (on retire 6 si l'on dépasse 6) : 1 ↔ 4, 2 ↔ 5, 3 ↔ 6.",
+      "Pourquoi ? Autour d'une table ronde, faire tourner tout le monde d'une place ne change pas la disposition. Fixer une personne supprime ces rotations : il reste moins de cas à tester.",
+      "> Pour retenir : « Fixer, numéroter, +3 pour l'en-face ». Les voisins de la place 1 sont les places 2 et 6.",
+      "~ Exemple résolu. Six personnes autour d'une table ronde. Gnagne est à la place 1 ; Irié est en face de Gnagne ; Koné occupe la place qui suit celle de Gnagne dans le sens des aiguilles d'une montre ; Lago est en face de Koné ; Hien est à côté d'Irié mais pas de Gnagne ; Mel occupe la place restante. Étape 1 : Irié = 4 (1 + 3). Étape 2 : Koné = 2, donc Lago = 5. Étape 3 : les voisins d'Irié sont 3 et 5 ; 5 est prise : Hien = 3. Étape 4 : Mel = 6.",
+      "? Adou est à la place 1 d'une table ronde de six places ; Brou est en face d'Adou ; Coffie est à la place 2 ; Essoh est à côté de Brou mais pas de Coffie ; Fanny est à côté de Coffie. Où est assis Djé ? || Brou = 4. Les voisins de Brou sont 3 et 5 ; la place 3 touche Coffie (2), donc Essoh = 5. Les voisins de Coffie sont 1 et 3 ; 1 est prise, donc Fanny = 3. Il reste la place 6 pour Djé.",
+      "Généralisation : autour d'une table de n places (n pair), l'en-face de la place p est p + n/2, en retirant n si l'on dépasse n. À 8 places : 1 ↔ 5, 2 ↔ 6, 3 ↔ 7, 4 ↔ 8.",
+      "! Piège : « à gauche de » dépend du sens dans lequel on regarde. Si l'énoncé ne précise pas le sens, ne tranchez pas au hasard : utilisez seulement « à côté de » ou le sens des aiguilles d'une montre quand il est donné.",
+      "? Huit personnes autour d'une table ronde de huit places. Amani est à la place 1 ; Bamba est en face d'Amani ; Diallo occupe la place qui suit celle de Bamba dans le sens des aiguilles d'une montre ; Ehui est en face de Diallo ; Fofana est à côté d'Amani mais pas d'Ehui ; Goli est en face de Fofana ; Hamed est assis entre Ehui et Goli ; Inza prend la place restante. Qui est en face de Hamed ? || À 8 places, l'en-face est p + 4. Bamba = 5 ; Diallo = 6 ; Ehui = 6 + 4 − 8 = 2. Les voisins d'Amani sont 2 et 8 ; 2 est Ehui, donc Fofana = 8 ; Goli = 8 + 4 − 8 = 4. La place 3 touche 2 (Ehui) et 4 (Goli) : Hamed = 3. Inza = 7, et 3 + 4 = 7 : Inza est en face de Hamed.",
+      "## Notion 3 : plannings et classements",
+      "Règle : dessinez une frise (lundi → vendredi, ou 1er → 5e). « Juste après » ou « le lendemain » forme un bloc de deux cases collées : cherchez où ce bloc peut tenir. « Avant » ou « après » sans « juste » laisse un écart possible.",
+      "Pourquoi ? Un bloc de deux cases a peu de positions possibles ; une fois les cases fixes placées, il n'en reste souvent qu'une.",
+      "> Pour retenir : « JUSTE = collé ; AVANT = quelque part à gauche ».",
+      "~ Exemple résolu. Une tournée visite cinq villes, une par jour, du lundi au vendredi : Abengourou, Agnibilékrou, Bettié, Niablé, Zaranou. Abengourou est visitée le lundi ou le vendredi, mais pas le lundi ; Niablé le lendemain d'Agnibilékrou ; Zaranou le mercredi ; Bettié après Zaranou. Étape 1 : Abengourou = vendredi, Zaranou = mercredi. Étape 2 : Bettié après mercredi : il ne reste que jeudi. Étape 3 : le bloc Agnibilékrou-Niablé tient seulement lundi-mardi.",
+      "? Cinq dossiers P, Q, R, S et T sont traités l'un après l'autre. R est traité avant P ; T juste après Q ; S en 3e position ; P n'est pas le dernier ; Q n'est pas le premier. Donnez l'ordre. || Le bloc Q-T ne peut pas commencer en 1 (Q n'est pas premier) ni en 2 (il chevaucherait S en 3) : Q = 4, T = 5. Restent les places 1 et 2 pour R et P, avec R avant P : R = 1, P = 2. Ordre : R, P, S, Q, T.",
+      "? Quatre réunions (Audit, Budget, Marchés, Personnel) ont lieu du lundi au jeudi, une par jour. L'Audit a lieu juste avant le Budget ; les Marchés ont lieu après le Budget ; le Personnel n'a lieu ni le lundi ni le jeudi. Donnez le planning. || Le bloc Audit-Budget peut être lundi-mardi, mardi-mercredi ou mercredi-jeudi. Mercredi-jeudi : impossible, il ne resterait pas de jour après le Budget pour les Marchés. Mardi-mercredi : Marchés = jeudi, Personnel = lundi, interdit. Reste lundi-mardi : le Personnel ne peut pas être le jeudi, donc mercredi, et Marchés = jeudi. Planning : Audit lundi, Budget mardi, Personnel mercredi, Marchés jeudi.",
+      "## Notion 4 : le raisonnement par hypothèse",
+      "Règle : quand les indices ne suffisent plus, supposez un cas et déroulez les conséquences. Une contradiction élimine le cas. Dans les énigmes « un seul dit la vérité » ou « un seul ment », cherchez d'abord deux affirmations contraires : l'une des deux est forcément vraie.",
+      "Pourquoi ? Deux phrases contraires ne peuvent pas être vraies ensemble ni fausses ensemble : elles « consomment » à elles deux exactement une vérité.",
+      "~ Exemple résolu. Qui a laissé la fenêtre ouverte ? Gisèle : « C'est Habib. » Habib : « C'est Inza. » Inza : « Ce n'est pas moi. » Josiane : « Ce n'est pas Gisèle. » Une seule dit la vérité. Étape 1 : Habib et Inza se contredisent, l'un des deux dit vrai. Étape 2 : donc Gisèle et Josiane mentent. Étape 3 : Josiane ment, donc c'est Gisèle. Vérification : seule Inza dit vrai.",
+      "? Kader : « C'est Lou. » Lou : « Ce n'est pas moi. » Mamadou : « C'est Lou. » Un seul ment. Qui est le coupable ? || Kader et Mamadou disent la même chose : ils sont vrais ensemble ou faux ensemble. Faux ensemble ferait deux menteurs : impossible. Ils disent vrai, donc c'est Lou ; Lou est le seul menteur.",
+      "Deuxième technique : tester chaque suspect. Quand les affirmations ne se contredisent pas deux à deux, supposez tour à tour que chaque personne est coupable et comptez les affirmations vraies. Seul le suspect qui donne le bon compte est retenu.",
+      "> Pour retenir : « Un suspect par ligne, je compte les vrais ». Un petit tableau suspects × affirmations, avec V ou F dans chaque case, suffit.",
+      "~ Exemple résolu. Un des trois agents a perdu la clé du bureau. Abou : « Ce n'est pas moi. » Ben : « C'est Abou. » Coulibaly : « Ce n'est pas Ben. » Exactement une affirmation est vraie. Si c'est Abou : Abou F, Ben V, Coulibaly V, soit 2 vraies, rejeté. Si c'est Ben : Abou V, Ben F, Coulibaly F, soit 1 vraie, retenu. Si c'est Coulibaly : Abou V, Ben F, Coulibaly V, soit 2 vraies, rejeté. Le coupable est Ben.",
+      "## Notion 5 : lire la question et gérer le barème",
+      "- « Doit être vrai » : vrai dans toutes les solutions possibles. « Peut être vrai » : vrai dans au moins une. « Ne peut pas être vrai » : vrai dans aucune.",
+      "- Si l'énoncé laisse plusieurs solutions, la réponse « on ne peut pas le déterminer » peut être la bonne : ne la rejetez pas par réflexe.",
+      "! Piège : au barème +2 / 0 / −2, répondre au hasard entre trois propositions restantes fait perdre en moyenne 2/3 de point. Ne répondez que si votre tableau tranche ; sinon, passez et revenez-y.",
+      "~ Exemple résolu (le calcul du risque). Une question a quatre propositions, une seule juste, notées +2 / 0 / −2. Au hasard sur les 4 : espérance = (1 × 2 − 3 × 2) / 4 = −1 point. Après en avoir éliminé une : (2 − 4) / 3 ≈ −0,67. Après en avoir éliminé deux : (2 − 2) / 2 = 0. Conclusion : avec deux propositions restantes, répondre ne fait ni gagner ni perdre en moyenne ; avec trois ou quatre, on perd.",
+      "? Cinq dossiers occupent les places 1 à 5. X est en 1 ; W est en 3 ; Y est traité avant Z (pas forcément juste avant) ; V n'est pas en 5. Laquelle doit être vraie : (a) Y est en 2 ; (b) V est en 4 ; (c) Z est en 5 ; (d) Y est juste avant Z ? || Restent les places 2, 4 et 5 pour Y, Z et V. V n'est pas en 5. Si V = 2 : Y = 4, Z = 5. Si V = 4 : Y = 2, Z = 5. Deux solutions. Z est en 5 dans les deux : (c) doit être vraie. (a), (b) et (d) ne sont vraies que dans une des deux solutions : elles peuvent être vraies, sans plus.",
+      "? Dao : « C'est Ehui. » Ehui : « C'est Fadiga. » Fadiga : « Ce n'est pas moi. » Un seul des trois est coupable et une seule affirmation est vraie. Peut-on désigner le coupable ? || Testez chaque suspect. Dao coupable : Dao F, Ehui F, Fadiga V, soit 1 vraie, possible. Ehui coupable : Dao V, Ehui F, Fadiga V, soit 2, rejeté. Fadiga coupable : Dao F, Ehui V, Fadiga F, soit 1, possible. Deux solutions : on ne peut pas désigner le coupable. En revanche, « Ehui est innocent » doit être vrai."
+     ],
+     "retenir": [
+      "Ordre de traitement : lire la question, dessiner, placer les absolus, barrer les négations, traiter les relatifs, puis hypothèse et vérification.",
+      "Dans une grille, un « oui » barre toute sa ligne et toute sa colonne dans le même bloc.",
+      "Table ronde de n places : fixez une personne à la place 1 ; l'en-face de la place p est p + n/2.",
+      "« Juste après » forme un bloc de deux cases collées ; « après » seul laisse un écart possible.",
+      "Un seul dit vrai : deux affirmations contraires contiennent à elles deux l'unique vérité.",
+      "Sans contradiction évidente, testez chaque suspect et comptez les affirmations vraies.",
+      "« Doit être vrai » : dans toutes les solutions ; « peut être vrai » : dans au moins une.",
+      "Au barème +2 / 0 / −2 avec quatre propositions, le hasard coûte −1 point en moyenne, zéro s'il n'en reste que deux."
+     ],
+     "exo": {
+      "tag": "niv-lo17",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "MacLeod et Bodner (2017), The Production Effect in Memory, Current Directions in Psychological Science",
+       "u": "https://uwaterloo.ca/memory-attention-cognition-lab/sites/default/files/uploads/files/macleodbodner_cdps17_0.pdf"
+      },
+      {
+       "t": "MIT Open Learning, Worked and faded examples",
+       "u": "https://openlearning.mit.edu/mit-faculty/research-based-learning-findings/worked-and-faded-examples"
+      }
+     ],
+     "rev": 2
     }
    ],
    "sujets": [
