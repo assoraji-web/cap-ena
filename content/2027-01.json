@@ -1,0 +1,1866 @@
+{
+ "month": "2027-01",
+ "days": [
+  {
+   "date": "2027-01-01",
+   "questions": [
+    {
+     "id": "n20270101-da13-01",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Selon l'article 9 du décret ivoirien n° 2014-416 portant règlement général sur la comptabilité publique, qui est ordonnateur ?",
+     "o": [
+      "L'agent habilité à manier, à titre exclusif, les fonds publics",
+      "Toute personne ayant qualité pour prescrire l'exécution des recettes ou des dépenses inscrites au budget",
+      "Le seul ministre chargé des finances, pour toutes les dépenses de l'État",
+      "Le juge financier chargé de contrôler les comptes publics"
+     ],
+     "a": 1,
+     "e": "L'article 9 définit l'ordonnateur comme toute personne ayant qualité, au nom de l'État ou d'une autre personne publique, pour prescrire l'exécution des recettes ou des dépenses inscrites au budget.",
+     "ed": [
+      "C'est la définition du comptable public (article 16), pas celle de l'ordonnateur.",
+      null,
+      "Chaque ministre est ordonnateur principal des crédits de son ministère (article 9) ; le ministre des finances n'est ordonnateur unique que pour les recettes (article 10).",
+      "Le juge financier contrôle les comptes ; il ne prescrit aucune recette ni dépense."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-02",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Qui est, selon le décret n° 2014-416, l'ordonnateur principal unique des recettes du budget général de l'État ?",
+     "o": [
+      "Le Président de la République",
+      "Chaque ministre, pour les recettes de son secteur",
+      "Le ministre chargé des finances",
+      "Le directeur général du Trésor, comptable principal"
+     ],
+     "a": 2,
+     "e": "L'article 10 du décret fait du ministre chargé des finances l'ordonnateur principal unique des recettes du budget général, des comptes spéciaux du Trésor et des opérations de trésorerie.",
+     "ed": [
+      "Le décret ne confie pas cette qualité au chef de l'État.",
+      "Les ministres sont ordonnateurs principaux de leurs crédits (dépenses), mais pas des recettes du budget général.",
+      null,
+      "L'article 10 réserve cette qualité au ministre chargé des finances ; de plus, un comptable ne peut jamais être ordonnateur (article 6)."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-03",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Comment le décret n° 2014-416 définit-il le comptable public ?",
+     "o": [
+      "L'agent public habilité à effectuer, à titre exclusif, les opérations de recettes, de dépenses ou de maniement de titres",
+      "L'agent qui engage juridiquement l'État envers ses fournisseurs",
+      "Tout fonctionnaire du ministère chargé des finances",
+      "L'expert-comptable agréé qui certifie les comptes de l'État"
+     ],
+     "a": 0,
+     "e": "Selon l'article 16, le comptable public est l'agent public habilité à effectuer, à titre exclusif, au nom de l'État ou d'un organisme public, des opérations de recettes, de dépenses ou de maniement de titres.",
+     "ed": [
+      null,
+      "Engager l'État est une phase administrative réservée à l'ordonnateur (articles 12 et 46).",
+      "Tout fonctionnaire des finances n'est pas comptable : il faut un titre légal et une habilitation (articles 7 et 16).",
+      "Un expert-comptable privé n'est pas un agent public ; il n'exécute pas les opérations de l'État."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-04",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Quel est l'ordre exact des phases d'exécution d'une dépense publique selon l'article 45 du décret n° 2014-416 ?",
+     "o": [
+      "Liquidation, engagement, paiement, ordonnancement",
+      "Engagement, ordonnancement, liquidation, paiement",
+      "Ordonnancement, engagement, liquidation, paiement",
+      "Engagement, liquidation, ordonnancement, paiement"
+     ],
+     "a": 3,
+     "e": "Les dépenses sont engagées, liquidées et ordonnancées avant d'être payées (article 45). Moyen mnémotechnique : « Elo paie » (E-L-O pour l'ordonnateur, P pour le comptable).",
+     "ed": [
+      "On ne peut pas liquider une dette qui n'a pas été créée par un engagement.",
+      "On ordonnance le paiement d'un montant déjà arrêté : la liquidation vient avant l'ordonnancement.",
+      "L'ordre de payer ne peut précéder ni l'engagement ni la liquidation.",
+      null
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-05",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Laquelle de ces phases relève du comptable public et non de l'ordonnateur ?",
+     "o": [
+      "L'engagement",
+      "Le paiement",
+      "La liquidation",
+      "L'ordonnancement"
+     ],
+     "a": 1,
+     "e": "L'engagement, la liquidation et l'ordonnancement forment la phase administrative, conduite par l'ordonnateur (articles 12 et 45 à 49). Le paiement, acte par lequel l'État se libère de sa dette, revient au comptable (article 50).",
+     "ed": [
+      "L'engagement est fait par l'ordonnateur (article 46).",
+      null,
+      "La liquidation est faite par l'ordonnateur et ses services liquidateurs (article 47).",
+      "L'ordonnancement est l'ordre de payer donné par l'ordonnateur au comptable (article 48)."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-06",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Dans la procédure de recette, comment s'appelle la phase qui identifie et évalue la matière imposable ?",
+     "o": [
+      "La constatation",
+      "La liquidation",
+      "Le recouvrement",
+      "La prise en charge"
+     ],
+     "a": 0,
+     "e": "L'article 38 du décret définit la constatation comme l'identification et l'évaluation de la matière imposable. Bloc ordonnateur : constater, liquider, ordonnancer.",
+     "ed": [
+      null,
+      "La liquidation détermine le montant de la créance, après la constatation (article 38).",
+      "Le recouvrement est l'encaissement par le comptable, en fin de procédure (articles 40 et 41).",
+      "La prise en charge est l'inscription par le comptable du titre notifié par l'ordonnateur (article 39)."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-07",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Un hôpital commande 20 fauteuils roulants à 85 000 FCFA l'unité ; seuls 16 sont livrés conformes. Quel montant doit être liquidé ?",
+     "o": [
+      "1 700 000 FCFA",
+      "1 360 000 FCFA",
+      "1 445 000 FCFA",
+      "340 000 FCFA"
+     ],
+     "a": 1,
+     "e": "La liquidation arrête le montant exact de la dette au vu du service fait (article 47) : 16 × 85 000 = 1 360 000 FCFA. Les 4 fauteuils non livrés ne sont pas dus.",
+     "ed": [
+      "1 700 000 FCFA correspond aux 20 fauteuils commandés (montant engagé), pas au service fait.",
+      null,
+      "1 445 000 FCFA correspondrait à 17 fauteuils : le calcul est faux.",
+      "340 000 FCFA est la valeur des 4 fauteuils non livrés, qui ne sont justement pas dus."
+     ],
+     "verif": "calcul",
+     "calc": "16*85000"
+    },
+    {
+     "id": "n20270101-da13-08",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Le ministre des Transports signe un marché de réfection de routes. Quelle phase de la dépense accomplit-il par cette signature ?",
+     "o": [
+      "La liquidation",
+      "Le paiement",
+      "L'engagement juridique",
+      "L'ordonnancement"
+     ],
+     "a": 2,
+     "e": "L'engagement juridique est l'acte par lequel l'organisme public crée ou constate une obligation génératrice de charge (article 46). Signer le marché crée cette obligation.",
+     "ed": [
+      "La liquidation vient après le service fait, pour arrêter le montant dû (article 47).",
+      "Le paiement est fait par le comptable, pas par le ministre (article 50).",
+      null,
+      "L'ordonnancement est l'ordre de payer donné plus tard, une fois la dette liquidée (article 48)."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-09",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Le maire d'une commune veut nommer son fils agent comptable de la commune. Que dit l'article 6 du décret n° 2014-416 ?",
+     "o": [
+      "C'est permis si le fils a le grade requis",
+      "C'est permis si le conseil municipal l'autorise",
+      "C'est interdit seulement si le fils vit chez son père",
+      "C'est interdit : les descendants d'un ordonnateur ne peuvent être comptables de l'organisme où il exerce"
+     ],
+     "a": 3,
+     "e": "L'article 6, alinéa 2, interdit aux conjoints, ascendants et descendants des ordonnateurs d'être comptables des organismes où ces ordonnateurs exercent leurs fonctions.",
+     "ed": [
+      "Le grade ne lève pas l'incompatibilité familiale de l'article 6.",
+      "Aucune autorisation du conseil ne peut écarter une incompatibilité posée par le décret.",
+      "Le texte ne pose aucune condition de résidence : le lien de descendance suffit.",
+      null
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-10",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Laquelle de ces personnes N'EST PAS visée par l'interdiction familiale de l'article 6 du décret n° 2014-416 ?",
+     "o": [
+      "Le conjoint de l'ordonnateur",
+      "Le père de l'ordonnateur",
+      "Le frère de l'ordonnateur",
+      "La fille de l'ordonnateur"
+     ],
+     "a": 2,
+     "e": "L'article 6, alinéa 2, vise seulement les conjoints, ascendants et descendants. Le frère est un collatéral : il n'est pas visé par ce texte (un texte réglementaire peut étendre les incompatibilités, art. 6, al. 3).",
+     "ed": [
+      "Le conjoint est expressément visé par l'article 6.",
+      "Le père est un ascendant, expressément visé.",
+      null,
+      "La fille est une descendante, expressément visée."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-11",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Parmi ces vérifications, laquelle fait partie des contrôles que le comptable exerce sur une dépense selon l'article 26 du décret n° 2014-416 ?",
+     "o": [
+      "L'opportunité politique de la dépense",
+      "La qualité de l'ordonnateur ou de son délégué",
+      "Le choix du fournisseur le moins cher",
+      "La popularité du programme financé"
+     ],
+     "a": 1,
+     "e": "L'article 26 impose au comptable de contrôler la qualité de l'ordonnateur, la disponibilité des crédits, la validité de la créance et le caractère libératoire du règlement. Il contrôle la régularité, jamais l'opportunité.",
+     "ed": [
+      "Le comptable ne juge pas l'opportunité : c'est le rôle de l'ordonnateur et du Parlement.",
+      null,
+      "Le choix du fournisseur relève de l'ordonnateur et des règles des marchés publics, pas du contrôle du comptable.",
+      "La popularité d'un programme n'est pas un critère juridique de contrôle."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-12",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Dans quel délai une dépense payée avant ordonnancement doit-elle être régularisée selon l'article 45 du décret ivoirien n° 2014-416 ?",
+     "o": [
+      "Dans les 60 jours suivant le paiement",
+      "Dans les 15 jours suivant le paiement",
+      "Avant la fin du mois suivant",
+      "Dans l'année qui suit le paiement"
+     ],
+     "a": 0,
+     "e": "L'article 45, alinéa 2, permet de payer avant ordonnancement certaines dépenses énumérées par décret pris en Conseil des ministres, avec un ordonnancement de régularisation dans les 60 jours suivant le paiement.",
+     "ed": [
+      null,
+      "Le décret fixe 60 jours, pas 15.",
+      "Le décret ne fixe pas l'échéance à la fin du mois suivant, mais à 60 jours.",
+      "Un délai d'un an n'est pas prévu : c'est 60 jours."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-13",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Un comptable reçoit un mandat de paiement pour des travaux dont le service fait n'est pas justifié. Que doit-il faire ?",
+     "o": [
+      "Payer, puisque le mandat est signé par l'ordonnateur",
+      "Payer la moitié et attendre la fin des travaux",
+      "Suspendre le paiement et refuser son visa par une déclaration écrite et motivée",
+      "Transmettre directement le dossier au procureur"
+     ],
+     "a": 2,
+     "e": "En cas d'irrégularité, le comptable refuse son visa par une déclaration écrite et motivée adressée à l'ordonnateur et au ministre des finances (article 51). Le service fait fait partie des contrôles de la validité de la créance (article 26).",
+     "ed": [
+      "La signature de l'ordonnateur ne dispense pas le comptable de ses contrôles (article 26).",
+      "Aucun texte ne permet un paiement partiel d'une créance non liquidée.",
+      null,
+      "Le décret prévoit d'abord un refus de visa motivé, pas une saisine pénale."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-14",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Dans la procédure de recette, qui a seul l'initiative d'émettre le titre de perception ?",
+     "o": [
+      "Le comptable public",
+      "L'ordonnateur",
+      "Le redevable",
+      "La juridiction financière"
+     ],
+     "a": 1,
+     "e": "L'article 38 précise que l'ordonnancement des recettes, ou émission du titre, est fait par l'ordonnateur, qui en a seul l'initiative. Le comptable prend ensuite le titre en charge et le recouvre.",
+     "ed": [
+      "Le comptable prend en charge et recouvre le titre ; il ne l'émet pas (article 39).",
+      null,
+      "Le redevable paie ; il n'émet pas le titre qui le vise.",
+      "La juridiction financière juge les comptes ; elle n'émet pas de titres de perception."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-15",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Un ordonnateur réquisitionne régulièrement un comptable qui avait rejeté une dépense pour une pièce justificative mal présentée. Qui devient responsable de la dépense payée ?",
+     "o": [
+      "Le comptable, qui reste seul responsable",
+      "Le fournisseur payé",
+      "Le ministre chargé des finances",
+      "L'ordonnateur principal, dont la responsabilité se substitue à celle du comptable"
+     ],
+     "a": 3,
+     "e": "En cas de réquisition, la responsabilité de l'ordonnateur principal se substitue à celle du comptable (article 30). Le motif du rejet ne figure pas parmi les trois cas où la réquisition est impossible (article 51).",
+     "ed": [
+      "Le comptable réquisitionné régulièrement est déchargé : c'est le but de la réquisition (article 30).",
+      "Le fournisseur n'a commis aucune faute ; il n'est pas responsable de la procédure.",
+      "Le ministre des finances donne un avis sur la réquisition ; il n'en prend pas la responsabilité.",
+      null
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-16",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Dans lequel de ces cas le comptable doit-il REFUSER de déférer à une réquisition, selon l'article 51 du décret n° 2014-416 ?",
+     "o": [
+      "Les crédits de la dépense ne sont pas disponibles",
+      "La facture comporte une erreur de présentation",
+      "La dépense lui semble peu utile",
+      "L'ordonnateur est en mission à l'étranger"
+     ],
+     "a": 0,
+     "e": "L'article 51, alinéa 3, interdit de déférer à la réquisition quand le refus est motivé par l'indisponibilité des crédits, l'absence de justification du service fait ou le caractère non libératoire du règlement (« CSL »).",
+     "ed": [
+      null,
+      "Une erreur de présentation n'est pas l'un des trois cas ; la réquisition peut alors couvrir le paiement.",
+      "L'utilité de la dépense est une question d'opportunité, que le comptable ne contrôle pas.",
+      "L'absence de l'ordonnateur n'est pas un motif légal de refus de réquisition."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-17",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Un comptable a payé deux fois la même facture de 2 400 000 FCFA. Quelle conséquence prévoit l'article 29 du décret n° 2014-416 ?",
+     "o": [
+      "Aucune, l'erreur étant purement matérielle",
+      "Une simple mutation dans un autre poste",
+      "Il doit verser de ses deniers personnels une somme égale à la dépense payée à tort",
+      "Le fournisseur est automatiquement poursuivi pour escroquerie"
+     ],
+     "a": 2,
+     "e": "Le comptable est personnellement et pécuniairement responsable : il doit verser de ses deniers personnels une somme égale à la dépense payée à tort (article 29), et peut être mis en débet (article 31).",
+     "ed": [
+      "Le décret ne fait pas d'exception pour l'erreur matérielle de paiement.",
+      "Une mutation n'est pas la conséquence prévue par l'article 29.",
+      null,
+      "L'article 29 vise la responsabilité du comptable, pas une poursuite automatique du fournisseur."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-18",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Dans quel cas le comptable N'engage PAS sa responsabilité selon l'article 29 du décret n° 2014-416 ?",
+     "o": [
+      "Un déficit de caisse dans son poste",
+      "Une erreur d'assiette ou de liquidation des produits à recouvrer",
+      "Une dépense payée sans vérifier la qualité de l'ordonnateur",
+      "Un paiement fait à une personne qui n'était pas le créancier"
+     ],
+     "a": 1,
+     "e": "L'article 29, alinéa 3, exclut la responsabilité du comptable pour les erreurs d'assiette et de liquidation des produits à recouvrer : ces phases relèvent de l'ordonnateur.",
+     "ed": [
+      "Le déficit de caisse engage au contraire sa responsabilité (article 29, alinéa 2).",
+      null,
+      "Vérifier la qualité de l'ordonnateur est un contrôle obligatoire (article 26) : le manquement engage sa responsabilité.",
+      "Un paiement non libératoire est l'un des manquements que le comptable doit éviter (article 26)."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-19",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Selon l'article 54 de la directive n° 07/2009/CM/UEMOA, au bout de combien de temps les créances de tiers sur l'État non payées sont-elles prescrites ?",
+     "o": [
+      "Deux ans",
+      "Dix ans",
+      "Trente ans",
+      "Quatre ans à partir du premier jour de l'année suivant celle où les droits ont été acquis"
+     ],
+     "a": 3,
+     "e": "L'article 54 de la directive prévoit que les créances de tiers non payées dans un délai de quatre ans, à partir du premier jour de l'année suivant celle où les droits ont été acquis, sont prescrites au profit de l'État.",
+     "ed": [
+      "La directive fixe quatre ans, pas deux.",
+      "Dix ans ne correspond pas au délai de la directive.",
+      "Trente ans ne correspond pas au délai de la directive.",
+      null
+     ],
+     "src": {
+      "t": "Directive n° 07/2009/CM/UEMOA portant règlement général sur la comptabilité publique au sein de l'UEMOA",
+      "u": "https://informationsanitaire.sec.gouv.sn/dataset/85ff71e8-9530-4c20-a733-c42994554368/resource/41fe2eed-b4cb-4978-adae-cefd9d9521a7/download/directive_07_2009_cm_uemoa.pdf"
+     }
+    },
+    {
+     "id": "n20270101-da13-20",
+     "m": "da",
+     "tag": "niv-da13",
+     "q": "Laquelle de ces affirmations sur la comptabilité publique ivoirienne est FAUSSE ?",
+     "o": [
+      "Le comptable produit ses comptes à la juridiction financière au plus tard le 30 juin de l'année suivante",
+      "Celui qui manie des deniers publics sans titre est un comptable de fait",
+      "Le comptable peut payer une dépense avant que l'ordonnateur l'ait engagée, s'il la juge urgente",
+      "L'ordonnateur engage sa responsabilité personnelle pour ses actes"
+     ],
+     "a": 2,
+     "e": "C'est faux : les dépenses sont engagées, liquidées et ordonnancées avant d'être payées (article 45) ; seules des dépenses énumérées par décret peuvent être payées avant ordonnancement, jamais sur la seule appréciation du comptable.",
+     "ed": [
+      "C'est exact : l'article 28 fixe le 30 juin de l'exercice suivant.",
+      "C'est exact : articles 16 et 29 du décret.",
+      null,
+      "C'est exact : l'article 14 prévoit la responsabilité personnelle de l'ordonnateur."
+     ],
+     "src": {
+      "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+      "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-01",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Un étudiant affirme que le traité fondateur de l'OHADA est né à Québec. Il confond avec la révision. Où et quand le traité initial a-t-il réellement été signé ?",
+     "o": [
+      "À Québec (Canada), le 17 octobre 2008",
+      "À Port-Louis (Île Maurice), le 17 octobre 1993",
+      "À Abidjan (Côte d'Ivoire), le 17 octobre 1993",
+      "À Yaoundé (Cameroun), le 17 octobre 1995"
+     ],
+     "a": 1,
+     "e": "Le traité OHADA a été signé le 17 octobre 1993 à Port-Louis, puis révisé à Québec le 17 octobre 2008. Repère : même jour, quinze ans d'écart.",
+     "ed": [
+      "Québec, en 2008, est le lieu et l'année de la révision, pas de la signature.",
+      null,
+      "Abidjan accueille la CCJA, mais le traité n'y a pas été signé.",
+      "Yaoundé est le siège de l'OHADA, pas le lieu de signature du traité."
+     ],
+     "src": {
+      "t": "Traité OHADA : signature à Port-Louis et révision à Québec (ohada.com)",
+      "u": "https://www.ohada.com/textes-ohada/traite-ohada.html"
+     }
+    },
+    {
+     "id": "n20270101-dv07-02",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Combien d'États sont membres de l'OHADA ?",
+     "o": [
+      "14",
+      "15",
+      "17",
+      "19"
+     ],
+     "a": 2,
+     "e": "L'OHADA compte 17 États membres, de l'Afrique de l'Ouest et du Centre aux Comores ; 14 États avaient signé le traité initial.",
+     "ed": [
+      "14 est le nombre d'États signataires du traité initial, pas celui des membres actuels.",
+      "15 est inférieur au nombre réel : l'OHADA compte 17 États membres.",
+      null,
+      "19 ne correspond pas au nombre d'États membres de l'OHADA."
+     ],
+     "src": {
+      "t": "OHADA : présentation de l'OHADA (ohada.com)",
+      "u": "https://www.ohada.com/l-ohada/presentation-de-l-ohada.html"
+     }
+    },
+    {
+     "id": "n20270101-dv07-03",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Quel est le dernier État à avoir rejoint l'OHADA, le traité y étant entré en vigueur le 12 septembre 2012 ?",
+     "o": [
+      "La Guinée-Bissau",
+      "Les Comores",
+      "La Guinée équatoriale",
+      "La République démocratique du Congo"
+     ],
+     "a": 3,
+     "e": "Selon le tableau des ratifications de l'OHADA, la RD Congo a ratifié en juin 2012 et le traité y est entré en vigueur le 12 septembre 2012 : c'est le dernier État membre.",
+     "ed": [
+      "La Guinée-Bissau est membre depuis bien plus longtemps.",
+      "Les Comores font partie des États pour lesquels le traité est entré en vigueur en 1995.",
+      "La Guinée équatoriale a adhéré avant la RD Congo.",
+      null
+     ],
+     "src": {
+      "t": "OHADA : présentation de l'OHADA (ohada.com)",
+      "u": "https://www.ohada.com/l-ohada/presentation-de-l-ohada.html"
+     }
+    },
+    {
+     "id": "n20270101-dv07-04",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Dans quelle ville la Cour commune de justice et d'arbitrage (CCJA) de l'OHADA a-t-elle son siège ?",
+     "o": [
+      "Abidjan",
+      "Yaoundé",
+      "Porto-Novo",
+      "Dakar"
+     ],
+     "a": 0,
+     "e": "La CCJA a son siège à Abidjan (elle peut siéger ailleurs sur le territoire des États membres). Repère : « Yaoundé administre, Abidjan juge, Porto-Novo forme ».",
+     "ed": [
+      null,
+      "Yaoundé est le siège de l'OHADA et de son Secrétariat permanent, pas de la CCJA.",
+      "Porto-Novo accueille l'ERSUMA, l'école de formation, pas la Cour.",
+      "Dakar n'accueille aucune institution de l'OHADA."
+     ],
+     "src": {
+      "t": "OHADA : Common Court of Justice and Arbitration (CCJA) at a glance",
+      "u": "https://www.ohada.org/en/ccja-at-a-glance/"
+     }
+    },
+    {
+     "id": "n20270101-dv07-05",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Que prévoit l'article 10 du traité OHADA ?",
+     "o": [
+      "Les actes uniformes doivent être transposés par une loi nationale dans un délai de deux ans",
+      "Les actes uniformes ne s'appliquent qu'aux litiges entre sociétés de deux États différents",
+      "Les actes uniformes sont directement applicables et obligatoires, nonobstant toute disposition contraire de droit interne, antérieure ou postérieure",
+      "Les actes uniformes s'appliquent seulement à défaut de loi nationale contraire"
+     ],
+     "a": 2,
+     "e": "L'article 10 rend les actes uniformes directement applicables et obligatoires dans les États parties, nonobstant toute disposition contraire de droit interne, antérieure ou postérieure.",
+     "ed": [
+      "Aucune transposition n'est nécessaire : l'applicabilité est directe.",
+      "L'article 10 ne pose aucune condition d'extranéité : les actes uniformes s'appliquent dans chaque État partie, y compris aux litiges internes.",
+      null,
+      "C'est l'inverse : ils l'emportent sur la loi nationale contraire, même postérieure."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-06",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Quelle institution adopte les actes uniformes de l'OHADA ?",
+     "o": [
+      "La Conférence des chefs d'État et de gouvernement",
+      "Le Conseil des ministres",
+      "La CCJA",
+      "Le Secrétariat permanent"
+     ],
+     "a": 1,
+     "e": "Les actes uniformes sont délibérés et adoptés par le Conseil des ministres, après avis de la CCJA (article 6), à l'unanimité des États présents et votants (article 8).",
+     "ed": [
+      "La Conférence statue sur les questions relatives au traité, mais n'adopte pas les actes uniformes.",
+      null,
+      "La CCJA donne seulement un avis sur le projet d'acte uniforme (articles 6 et 7).",
+      "Le Secrétariat permanent prépare les projets ; il ne les adopte pas."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-07",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Lors du vote d'un acte uniforme, 13 États sont représentés ; 12 votent pour et 1 s'abstient. L'acte est-il adopté ?",
+     "o": [
+      "Non, il faut l'unanimité des 17 États membres",
+      "Non, une abstention vaut vote contre",
+      "Oui, car la majorité des deux tiers est atteinte",
+      "Oui : le quorum des deux tiers est atteint et l'abstention ne fait pas obstacle à l'unanimité des présents et votants"
+     ],
+     "a": 3,
+     "e": "L'article 8 exige l'unanimité des États présents et votants, avec au moins deux tiers des États représentés ; l'abstention ne fait pas obstacle à l'adoption. 13 représentés sur 17 dépassent les deux tiers (2/3 de 17 ≈ 11,3).",
+     "ed": [
+      "L'unanimité porte sur les présents et votants, pas sur tous les membres.",
+      "L'article 8 précise que l'abstention ne fait pas obstacle à l'adoption.",
+      "La règle n'est pas la majorité des deux tiers mais l'unanimité des votants ; les deux tiers sont le quorum.",
+      null
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-08",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Combien de temps après sa publication au Journal officiel de l'OHADA un acte uniforme devient-il applicable, sauf disposition particulière ?",
+     "o": [
+      "30 jours",
+      "60 jours",
+      "90 jours",
+      "Un an"
+     ],
+     "a": 2,
+     "e": "L'article 9 révisé prévoit que les actes uniformes sont applicables 90 jours après leur publication au Journal officiel de l'OHADA, sauf modalités particulières prévues par l'acte.",
+     "ed": [
+      "30 jours ne figure pas à l'article 9.",
+      "60 jours est le délai de publication après l'adoption, pas le délai d'application.",
+      null,
+      "Le traité ne fixe pas un délai d'un an."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-09",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Combien de juges le traité OHADA révisé en 2008 prévoit-il pour la CCJA, et combien la Cour en compte-t-elle depuis le 10 avril 2015 ?",
+     "o": [
+      "9 prévus par le traité, 13 depuis 2015",
+      "7 prévus par le traité, 9 depuis 2015",
+      "13 prévus par le traité, 17 depuis 2015",
+      "9 prévus par le traité, 17 depuis 2015"
+     ],
+     "a": 0,
+     "e": "L'article 31 fixe neuf juges, le Conseil des ministres pouvant en fixer un nombre supérieur ; selon l'OHADA, la CCJA compte treize juges depuis le 10 avril 2015.",
+     "ed": [
+      null,
+      "Sept est la durée du mandat en années, pas le nombre de juges.",
+      "Le traité prévoit neuf juges, non treize ; et la Cour n'en compte pas 17.",
+      "Le traité prévoit bien neuf juges, mais la Cour en compte treize, pas 17 (chiffre des États membres)."
+     ],
+     "src": {
+      "t": "OHADA : Common Court of Justice and Arbitration (CCJA) at a glance",
+      "u": "https://www.ohada.org/en/ccja-at-a-glance/"
+     }
+    },
+    {
+     "id": "n20270101-dv07-10",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Quelle est la durée du mandat des juges de la CCJA selon l'article 31 du traité révisé ?",
+     "o": [
+      "Cinq ans renouvelables une fois",
+      "Sept ans non renouvelables",
+      "Six ans renouvelables",
+      "Quatre ans renouvelables une fois"
+     ],
+     "a": 1,
+     "e": "L'article 31 prévoit que les juges de la CCJA sont élus pour un mandat de sept ans non renouvelable, gage de leur indépendance.",
+     "ed": [
+      "Le traité ne prévoit ni cinq ans ni renouvellement pour les juges.",
+      null,
+      "Le mandat est de sept ans et n'est pas renouvelable.",
+      "Quatre ans renouvelable une fois est la règle du Secrétaire permanent (article 40), pas des juges."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-11",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Dans quelle ville se trouve l'École régionale supérieure de la magistrature (ERSUMA) de l'OHADA ?",
+     "o": [
+      "Porto-Novo",
+      "Abidjan",
+      "Yaoundé",
+      "Ouagadougou"
+     ],
+     "a": 0,
+     "e": "L'ERSUMA, établissement de formation rattaché au Secrétariat permanent (article 41), est installée à Porto-Novo, au Bénin. Repère : « Porto-Novo forme ».",
+     "ed": [
+      null,
+      "Abidjan est le siège de la CCJA.",
+      "Yaoundé est le siège de l'OHADA.",
+      "Ouagadougou n'accueille pas l'ERSUMA."
+     ],
+     "src": {
+      "t": "OHADA : Common Court of Justice and Arbitration (CCJA) at a glance",
+      "u": "https://www.ohada.org/en/ccja-at-a-glance/"
+     }
+    },
+    {
+     "id": "n20270101-dv07-12",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Une cour d'appel ivoirienne statue sur un litige portant sur l'application de l'acte uniforme relatif aux sociétés commerciales. Devant quelle juridiction le pourvoi en cassation est-il porté ?",
+     "o": [
+      "La Cour de cassation ivoirienne, exclusivement",
+      "Le Conseil constitutionnel",
+      "La CCJA",
+      "La Cour de justice de la CEDEAO"
+     ],
+     "a": 2,
+     "e": "L'article 14 donne compétence à la CCJA pour juger en cassation les décisions rendues en appel dans les affaires soulevant des questions d'application des actes uniformes (hors sanctions pénales).",
+     "ed": [
+      "La Cour de cassation nationale n'est pas compétente sur l'application des actes uniformes ; saisie, elle renvoie à la CCJA (article 15).",
+      "Le Conseil constitutionnel ne juge pas les litiges commerciaux.",
+      null,
+      "La Cour de justice de la CEDEAO n'est pas le juge de cassation du droit OHADA."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-13",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Que fait la CCJA lorsqu'elle casse une décision rendue en appel dans une affaire de droit OHADA ?",
+     "o": [
+      "Elle renvoie l'affaire devant la cour d'appel d'origine",
+      "Elle renvoie l'affaire devant la Cour de cassation nationale",
+      "Elle transmet le dossier au Conseil des ministres",
+      "Elle évoque et statue sur le fond"
+     ],
+     "a": 3,
+     "e": "Selon l'article 14, en cas de cassation, la CCJA évoque et statue sur le fond : elle tranche elle-même le litige, ce qui garantit une interprétation unique.",
+     "ed": [
+      "L'article 14 n'organise pas de renvoi : la Cour évoque.",
+      "Il n'y a pas de renvoi vers la juridiction nationale de cassation.",
+      "Le Conseil des ministres est un organe normatif ; il ne juge pas les litiges.",
+      null
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-14",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Laquelle de ces décisions échappe à la compétence de cassation de la CCJA selon l'article 14 du traité ?",
+     "o": [
+      "Un arrêt d'appel sur une saisie-attribution",
+      "Un arrêt d'appel sur la nullité d'une société anonyme",
+      "Une décision appliquant une sanction pénale",
+      "Un jugement rendu en dernier ressort sur une injonction de payer"
+     ],
+     "a": 2,
+     "e": "L'article 14 exclut les décisions appliquant des sanctions pénales ; les autres décisions d'appel ou de dernier ressort sur l'application des actes uniformes relèvent de la CCJA.",
+     "ed": [
+      "La saisie-attribution relève de l'acte uniforme sur les voies d'exécution : compétence de la CCJA.",
+      "La nullité d'une société relève de l'acte uniforme sur les sociétés : compétence de la CCJA.",
+      null,
+      "Une décision en dernier ressort sur l'injonction de payer applique un acte uniforme : compétence de la CCJA."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-15",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Quelle affirmation sur le rôle de la CCJA en matière d'arbitrage est exacte ?",
+     "o": [
+      "Elle tranche elle-même le différend en formation de trois juges",
+      "Elle ne tranche pas elle-même les différends ; elle nomme ou confirme les arbitres et examine les projets de sentence",
+      "Elle ne peut intervenir qu'après l'annulation de la sentence par un juge national",
+      "Elle désigne toujours un arbitre unique choisi parmi ses juges"
+     ],
+     "a": 1,
+     "e": "L'article 21 du traité précise que la CCJA ne tranche pas elle-même les différends : elle administre l'arbitrage (nomination ou confirmation des arbitres, suivi de l'instance, examen des projets de sentence).",
+     "ed": [
+      "C'est précisément ce que l'article 21 exclut.",
+      null,
+      "La CCJA intervient dès la mise en place de l'arbitrage, pas seulement après une annulation.",
+      "Le litige est tranché par un ou trois arbitres (article 22) ; ils ne sont pas choisis parmi les juges de la Cour."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-16",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Où et quand l'acte uniforme relatif à la médiation a-t-il été adopté ?",
+     "o": [
+      "À Abidjan, le 11 mars 1999",
+      "À Québec, le 17 octobre 2008",
+      "À Conakry, le 23 novembre 2017",
+      "À Lomé, le 15 décembre 2010"
+     ],
+     "a": 2,
+     "e": "Le dixième acte uniforme, relatif à la médiation, a été adopté par le Conseil des ministres de l'OHADA réuni à Conakry le 23 novembre 2017, le même jour que la révision de l'acte uniforme sur l'arbitrage.",
+     "ed": [
+      "Le 11 mars 1999 est la date de l'acte uniforme relatif à l'arbitrage.",
+      "Québec, 2008, est la révision du traité.",
+      null,
+      "Le 15 décembre 2010 est la date d'adoption d'autres actes uniformes (droit commercial général, sûretés, coopératives), pas de la médiation."
+     ],
+     "src": {
+      "t": "Le 10e acte uniforme de l'OHADA sur la médiation (ohada.com)",
+      "u": "https://www.ohada.com/uploads/actualite/4355/le-10eme-acte-uniforme-de-l-ohada-sur-la-mediation.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-17",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Lequel de ces textes N'EST PAS un acte uniforme de l'OHADA ?",
+     "o": [
+      "L'acte uniforme relatif au droit des sociétés coopératives",
+      "L'acte uniforme relatif aux contrats de transport de marchandises par route",
+      "L'acte uniforme portant organisation des sûretés",
+      "L'acte uniforme relatif au droit de la consommation"
+     ],
+     "a": 3,
+     "e": "Les dix actes uniformes portent sur : droit commercial général, sociétés commerciales et GIE, sûretés, recouvrement et voies d'exécution, procédures collectives, arbitrage, droit comptable, transport de marchandises par route, sociétés coopératives, médiation. Il n'y a pas d'acte uniforme sur la consommation.",
+     "ed": [
+      "Les sociétés coopératives ont leur acte uniforme, adopté le 15 décembre 2010.",
+      "Le transport de marchandises par route a son acte uniforme, adopté le 22 mars 2003.",
+      "Les sûretés ont leur acte uniforme (1997, profondément remanié en 2010).",
+      null
+     ],
+     "src": {
+      "t": "OHADA : présentation de l'OHADA (ohada.com)",
+      "u": "https://www.ohada.com/l-ohada/presentation-de-l-ohada.html"
+     }
+    },
+    {
+     "id": "n20270101-dv07-18",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Quelles sont les langues de travail de l'OHADA selon l'article 42 du traité révisé ?",
+     "o": [
+      "Le français seulement",
+      "Le français, l'anglais, l'espagnol et le portugais",
+      "Le français et l'anglais",
+      "Le français, l'anglais et l'arabe"
+     ],
+     "a": 1,
+     "e": "L'article 42 révisé fixe quatre langues de travail : français, anglais, espagnol et portugais ; en cas de divergence entre traductions, la version française fait foi.",
+     "ed": [
+      "Depuis la révision de 2008, le français n'est plus la seule langue de travail, même s'il fait foi.",
+      null,
+      "L'espagnol et le portugais s'ajoutent au français et à l'anglais.",
+      "L'arabe n'est pas une langue de travail de l'OHADA."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-19",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Laquelle de ces affirmations sur les arrêts de la CCJA est exacte ?",
+     "o": [
+      "Ils doivent recevoir l'exequatur de la Cour suprême de chaque État",
+      "Ils n'ont qu'une valeur consultative",
+      "Ils ont l'autorité de la chose jugée et la force exécutoire",
+      "Ils peuvent être réformés par la Cour de cassation nationale"
+     ],
+     "a": 2,
+     "e": "Selon l'article 20, les arrêts de la CCJA ont l'autorité de la chose jugée et la force exécutoire ; ils sont exécutés dans chaque État comme les décisions des juridictions nationales.",
+     "ed": [
+      "L'article 20 les rend exécutoires dans les mêmes conditions que les décisions nationales, sans contrôle d'une cour suprême.",
+      "Seuls les avis rendus dans la fonction consultative sont des avis ; les arrêts sont obligatoires.",
+      null,
+      "Aucune décision contraire à un arrêt de la CCJA ne peut être exécutée dans la même affaire (article 20)."
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dv07-20",
+     "m": "dciv",
+     "tag": "niv-dv07",
+     "q": "Laquelle de ces affirmations sur les institutions de l'OHADA est FAUSSE ?",
+     "o": [
+      "Le Conseil des ministres réunit les ministres chargés de la Justice et des Finances",
+      "Le Secrétaire permanent est nommé pour quatre ans renouvelables une fois",
+      "La CCJA peut donner des avis à la demande d'une juridiction nationale",
+      "Le siège de l'OHADA est fixé à Abidjan"
+     ],
+     "a": 3,
+     "e": "C'est faux : selon l'article 3 du traité révisé, le siège de l'OHADA est fixé à Yaoundé ; Abidjan est le siège de la CCJA.",
+     "ed": [
+      "C'est exact : article 27 du traité.",
+      "C'est exact : article 40 du traité.",
+      "C'est exact : la fonction consultative s'exerce aussi à la demande des juridictions nationales (article 14).",
+      null
+     ],
+     "src": {
+      "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+      "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-01",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Comment l'article 378 du code pénal ivoirien définit-il le meurtre ?",
+     "o": [
+      "L'homicide commis volontairement",
+      "L'homicide commis avec préméditation",
+      "Tout décès causé par une imprudence",
+      "Les coups mortels portés sans intention de tuer"
+     ],
+     "a": 0,
+     "e": "L'article 378, 1° définit le meurtre comme l'homicide commis volontairement ; l'intention de tuer est l'élément décisif.",
+     "ed": [
+      null,
+      "L'homicide commis avec préméditation est l'assassinat (article 378, 2°).",
+      "Le décès causé par imprudence est un homicide involontaire (article 392).",
+      "Les coups mortels sans intention de tuer relèvent de l'article 381, 1°, pas du meurtre."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-02",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Quelle peine le code pénal ivoirien prévoit-il pour un meurtre simple, sans circonstance aggravante ?",
+     "o": [
+      "Cinq à dix ans d'emprisonnement",
+      "L'emprisonnement à vie",
+      "Dix à vingt ans d'emprisonnement",
+      "La peine de mort"
+     ],
+     "a": 2,
+     "e": "L'article 380, alinéa 1, punit de dix à vingt ans d'emprisonnement quiconque commet un meurtre ; l'emprisonnement à vie est réservé au meurtre aggravé et à l'assassinat.",
+     "ed": [
+      "Cinq à dix ans ne correspond pas au meurtre simple.",
+      "L'emprisonnement à vie vise l'assassinat (article 379) ou le meurtre aggravé (article 380, al. 2).",
+      null,
+      "Le code pénal de 2019 ne prévoit pas la peine de mort ; la peine la plus lourde est l'emprisonnement à vie."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-03",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Qu'est-ce qui distingue l'assassinat du meurtre selon l'article 378 du code pénal ?",
+     "o": [
+      "L'usage d'une arme à feu",
+      "La préméditation",
+      "Le nombre de victimes",
+      "La qualité de la victime"
+     ],
+     "a": 1,
+     "e": "L'assassinat est le meurtre commis avec préméditation (article 378, 2°) : le dessein formé avant l'action d'attenter à une personne déterminée. Repère : « vouloir tuer + y avoir pensé avant ».",
+     "ed": [
+      "L'arme utilisée ne change pas la qualification de meurtre en assassinat.",
+      null,
+      "Le nombre de victimes n'est pas le critère de l'assassinat.",
+      "La qualité de la victime peut aggraver le meurtre (article 380) ou caractériser le parricide, mais ne définit pas l'assassinat."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-04",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Comment s'appelle le meurtre de son père, de sa mère, d'un parent adoptif ou de tout autre ascendant ?",
+     "o": [
+      "L'infanticide",
+      "Le parricide",
+      "L'assassinat",
+      "Le fratricide"
+     ],
+     "a": 1,
+     "e": "L'article 378, 3° appelle parricide le meurtre des père ou mère, des parents adoptifs ou de tout autre ascendant ; il est puni de l'emprisonnement à vie (article 379).",
+     "ed": [
+      "L'infanticide est le meurtre d'un enfant dans l'année de sa naissance (article 420).",
+      null,
+      "L'assassinat suppose la préméditation, quelle que soit la victime.",
+      "Le fratricide n'est pas une qualification du code pénal ivoirien."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-05",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Selon l'article 420 du code pénal, qu'est-ce que l'infanticide ?",
+     "o": [
+      "Le meurtre d'un mineur de moins de 18 ans",
+      "Le meurtre d'un enfant de moins de cinq ans",
+      "Le meurtre d'un enfant dans l'année de sa naissance",
+      "La mort d'un enfant causée par négligence"
+     ],
+     "a": 2,
+     "e": "L'article 420 définit l'infanticide comme le meurtre d'un enfant dans l'année de sa naissance et le punit de l'emprisonnement à vie.",
+     "ed": [
+      "Le critère n'est pas la minorité mais l'année suivant la naissance.",
+      "Le texte ne fixe pas un seuil de cinq ans.",
+      null,
+      "La négligence relève de l'homicide involontaire ; l'infanticide est un meurtre, donc volontaire."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-06",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Quelle est la peine de l'assassinat, du parricide et de l'empoisonnement selon l'article 379 du code pénal ?",
+     "o": [
+      "Vingt ans d'emprisonnement",
+      "L'emprisonnement à vie",
+      "Dix à vingt ans d'emprisonnement",
+      "Cinq à vingt ans d'emprisonnement"
+     ],
+     "a": 1,
+     "e": "L'article 379 punit de l'emprisonnement à vie quiconque commet un assassinat, un parricide ou un empoisonnement.",
+     "ed": [
+      "Vingt ans est le maximum du meurtre simple, pas la peine de l'article 379.",
+      null,
+      "Dix à vingt ans est la peine du meurtre simple (article 380).",
+      "Cinq à vingt ans vise les violences ayant entraîné la mort sans intention de la donner (article 381, 1°)."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-07",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Kouamé guette pendant une semaine, à la sortie de son bureau, un collègue qu'il a décidé de tuer, puis l'abat. Quelle qualification retenir ?",
+     "o": [
+      "Meurtre simple",
+      "Violences ayant entraîné la mort",
+      "Assassinat",
+      "Homicide involontaire"
+     ],
+     "a": 2,
+     "e": "Attendre une personne déterminée pendant un certain temps dans un lieu caractérise la préméditation (article 378, 2°) : le meurtre devient assassinat, puni de l'emprisonnement à vie (article 379).",
+     "ed": [
+      "La préméditation écarte la qualification de meurtre simple.",
+      "Kouamé voulait tuer : ce ne sont pas des violences sans intention de donner la mort.",
+      null,
+      "L'acte est intentionnel, il ne peut pas être involontaire."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-08",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Une femme verse un poison mortel dans la boisson de son associé, qui survit après un lavage d'estomac. Quelle est la qualification ?",
+     "o": [
+      "Tentative de coups et blessures",
+      "Empoisonnement",
+      "Aucune infraction, faute de décès",
+      "Violences volontaires sans incapacité"
+     ],
+     "a": 1,
+     "e": "L'empoisonnement est « tout attentat à la vie d'une personne, par l'effet d'une substance qui peut donner la mort » (article 378, 4°) : la survie de la victime n'efface pas l'infraction.",
+     "ed": [
+      "Le poison visait la vie : la qualification adaptée est l'empoisonnement, pas des coups.",
+      null,
+      "L'article 378, 4° n'exige pas la mort ; l'attentat suffit.",
+      "La nature de la substance et l'atteinte à la vie font retenir l'empoisonnement, puni à vie."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-09",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Un voleur tue le gardien d'une boutique pour pouvoir s'enfuir avec la caisse. Quelle peine encourt-il pour ce meurtre ?",
+     "o": [
+      "Dix à vingt ans d'emprisonnement",
+      "L'emprisonnement à vie",
+      "Cinq à dix ans d'emprisonnement",
+      "Un à cinq ans d'emprisonnement"
+     ],
+     "a": 1,
+     "e": "Le meurtre commis pour faciliter ou exécuter un délit, ou assurer l'impunité de son auteur, est puni de l'emprisonnement à vie (article 380, al. 2).",
+     "ed": [
+      "Dix à vingt ans vise le meurtre simple ; ici, le lien avec le vol aggrave le meurtre.",
+      null,
+      "Cinq à dix ans ne correspond à aucun cas de meurtre.",
+      "Un à cinq ans vise des violences avec plus de dix jours d'incapacité, pas un meurtre."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-10",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Parmi ces circonstances, laquelle N'EST PAS une circonstance aggravante du meurtre à l'article 380 du code pénal ?",
+     "o": [
+      "La victime est une femme enceinte dont la grossesse était apparente",
+      "Le meurtre est commis en bande organisée",
+      "La victime est le conjoint de l'auteur",
+      "Le meurtre est commis un jour férié"
+     ],
+     "a": 3,
+     "e": "L'article 380, alinéa 2, vise notamment la victime vulnérable (dont la grossesse apparente ou connue), le conjoint ou concubin et la bande organisée ; le jour de commission n'est pas une circonstance aggravante.",
+     "ed": [
+      "La grossesse apparente ou connue rend la victime vulnérable au sens de l'article 380.",
+      "La bande organisée figure à l'article 380, al. 2, 7°.",
+      "Le conjoint ou concubin figure à l'article 380, al. 2.",
+      null
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-11",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Lors d'une bagarre, Traoré donne un coup de poing à un jeune homme qui chute et meurt ; il n'avait pas l'intention de le tuer. Quelle peine prévoit l'article 381 ?",
+     "o": [
+      "Cinq à vingt ans d'emprisonnement",
+      "L'emprisonnement à vie",
+      "Trois mois à trois ans d'emprisonnement",
+      "Dix à vingt ans d'emprisonnement"
+     ],
+     "a": 0,
+     "e": "L'article 381, 1° punit de cinq à vingt ans d'emprisonnement les violences volontaires qui ont occasionné la mort, même sans intention de la donner. Bloc 2 : « je veux frapper, pas tuer ».",
+     "ed": [
+      null,
+      "L'emprisonnement à vie suppose un assassinat ou un meurtre aggravé, donc l'intention de tuer.",
+      "Trois mois à trois ans vise l'homicide involontaire ; or le coup de poing était volontaire.",
+      "Dix à vingt ans est la peine du meurtre, qui suppose l'intention de tuer."
+     ],
+     "src": {
+      "t": "Loi n° 2021-893 du 21 décembre 2021 modifiant la loi n° 2019-574 portant code pénal (Loi d'ici)",
+      "u": "https://loidici.biz/2022/02/08/loi-n-2021-893-du-21-decembre-2021-modifiant-la-loi-n2019-574-du-26-juin-2019-portant-code-penal/lois-article-par-article/codes/le-code-penal/"
+     }
+    },
+    {
+     "id": "n20270101-dp07-12",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Des violences volontaires entraînent une incapacité totale de travail de 15 jours. Quelle peine d'emprisonnement prévoit l'article 381 du code pénal ?",
+     "o": [
+      "Un mois à un an",
+      "Un à cinq ans",
+      "Cinq à dix ans",
+      "Trois mois à trois ans"
+     ],
+     "a": 1,
+     "e": "Au-delà de dix jours d'incapacité totale de travail, l'article 381, 3° prévoit un à cinq ans d'emprisonnement et une amende de 100 000 à 1 000 000 de francs.",
+     "ed": [
+      "Un mois à un an vise dix jours d'incapacité au plus (article 381, 4°) ; 15 jours dépassent ce seuil.",
+      null,
+      "Cinq à dix ans vise l'infirmité permanente (article 381, 2°).",
+      "Trois mois à trois ans est la peine de l'homicide involontaire (article 392)."
+     ],
+     "src": {
+      "t": "Loi n° 2021-893 du 21 décembre 2021 modifiant la loi n° 2019-574 portant code pénal (Loi d'ici)",
+      "u": "https://loidici.biz/2022/02/08/loi-n-2021-893-du-21-decembre-2021-modifiant-la-loi-n2019-574-du-26-juin-2019-portant-code-penal/lois-article-par-article/codes/le-code-penal/"
+     }
+    },
+    {
+     "id": "n20270101-dp07-13",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Un coup de machette volontaire fait perdre un œil à la victime. Quelle qualification de l'article 381 s'applique ?",
+     "o": [
+      "Violences ayant entraîné une infirmité permanente",
+      "Violences avec incapacité de plus de dix jours",
+      "Violences sans incapacité",
+      "Tentative de meurtre dans tous les cas"
+     ],
+     "a": 0,
+     "e": "L'article 381, 2° vise la mutilation, l'amputation, la cécité, la perte d'un œil ou toute autre infirmité permanente : cinq à dix ans d'emprisonnement et amende de 100 000 à 1 000 000 de francs.",
+     "ed": [
+      null,
+      "La perte d'un œil est expressément une infirmité permanente, palier plus grave que l'incapacité temporaire.",
+      "Il y a un dommage grave et durable : le palier de base est écarté.",
+      "La tentative de meurtre suppose la preuve de l'intention de tuer, qui n'est pas établie ici."
+     ],
+     "src": {
+      "t": "Loi n° 2021-893 du 21 décembre 2021 modifiant la loi n° 2019-574 portant code pénal (Loi d'ici)",
+      "u": "https://loidici.biz/2022/02/08/loi-n-2021-893-du-21-decembre-2021-modifiant-la-loi-n2019-574-du-26-juin-2019-portant-code-penal/lois-article-par-article/codes/le-code-penal/"
+     }
+    },
+    {
+     "id": "n20270101-dp07-14",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Un fils frappe volontairement sa mère, qui en meurt sans qu'il ait voulu la tuer. Quelle peine prévoit l'article 383 du code pénal ?",
+     "o": [
+      "Cinq à vingt ans d'emprisonnement",
+      "Dix à vingt ans d'emprisonnement",
+      "L'emprisonnement à vie",
+      "Un à trois ans d'emprisonnement"
+     ],
+     "a": 2,
+     "e": "L'article 383, 1° punit de l'emprisonnement à vie les violences sur un ascendant, le conjoint ou le concubin dans le cas de l'article 381, 1° (mort occasionnée).",
+     "ed": [
+      "Cinq à vingt ans est la peine de droit commun de l'article 381, 1° ; la qualité de la victime l'aggrave ici.",
+      "Dix à vingt ans est la peine du meurtre simple, qui suppose l'intention de tuer.",
+      null,
+      "Un à trois ans vise, à l'article 383, les autres cas, les moins graves."
+     ],
+     "src": {
+      "t": "Loi n° 2021-893 du 21 décembre 2021 modifiant la loi n° 2019-574 portant code pénal (Loi d'ici)",
+      "u": "https://loidici.biz/2022/02/08/loi-n-2021-893-du-21-decembre-2021-modifiant-la-loi-n2019-574-du-26-juin-2019-portant-code-penal/lois-article-par-article/codes/le-code-penal/"
+     }
+    },
+    {
+     "id": "n20270101-dp07-15",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Un automobiliste roulant trop vite renverse et tue un piéton. Quelle qualification retenir ?",
+     "o": [
+      "Meurtre",
+      "Violences ayant entraîné la mort",
+      "Homicide involontaire",
+      "Omission de porter secours"
+     ],
+     "a": 2,
+     "e": "L'article 392 réprime l'homicide commis par maladresse, imprudence, inattention, négligence ou inobservation des règlements : trois mois à trois ans d'emprisonnement et amende de 100 000 à 1 000 000 de francs.",
+     "ed": [
+      "Le meurtre suppose la volonté de tuer, absente ici.",
+      "L'article 381 suppose des violences volontaires ; l'accident ne l'est pas.",
+      null,
+      "L'omission de porter secours sanctionne une abstention, pas le fait d'avoir causé l'accident."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-16",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Selon l'article 392 du code pénal, à partir de quelle durée d'incapacité totale de travail les blessures involontaires sont-elles punies d'un mois à un an d'emprisonnement ?",
+     "o": [
+      "Plus de trois jours",
+      "Plus de six jours",
+      "Plus de dix jours",
+      "Plus de trente jours"
+     ],
+     "a": 1,
+     "e": "L'article 392, alinéa 2, vise l'incapacité totale de travail personnel de plus de six jours : un mois à un an d'emprisonnement et amende de 50 000 à 500 000 francs. Piège : plus de dix jours est le seuil des violences volontaires.",
+     "ed": [
+      "Trois jours n'est pas le seuil retenu par l'article 392.",
+      null,
+      "Plus de dix jours est le seuil des violences volontaires (article 381, 3°), pas des blessures involontaires.",
+      "Trente jours n'est pas le seuil retenu par l'article 392."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-17",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Un passant voit un enfant se noyer dans une piscine peu profonde ; il pouvait le sortir de l'eau sans aucun risque mais s'en va. Quelle infraction commet-il ?",
+     "o": [
+      "Homicide involontaire",
+      "Aucune, personne n'est obligé d'intervenir",
+      "Omission de porter secours",
+      "Meurtre par omission"
+     ],
+     "a": 2,
+     "e": "L'article 391 punit de trois mois à cinq ans d'emprisonnement et d'une amende de 50 000 à 500 000 francs celui qui s'abstient volontairement de porter à une personne en péril l'assistance qu'il pouvait prêter sans risque.",
+     "ed": [
+      "Le passant n'a pas causé la noyade : il s'est abstenu d'aider, ce que vise l'article 391.",
+      "L'article 391 impose justement d'assister une personne en péril quand c'est possible sans risque.",
+      null,
+      "Le code pénal sanctionne cette abstention par l'infraction spécifique de l'article 391, pas comme un meurtre."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-18",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Un sauveteur de plage professionnel refuse, sans aucun risque pour lui, de secourir un baigneur en péril. Quelle est la conséquence prévue par l'article 391 ?",
+     "o": [
+      "Les peines de l'omission de porter secours sont doublées",
+      "Il n'encourt qu'une amende",
+      "Il est poursuivi pour meurtre",
+      "Il n'encourt rien s'il n'était pas en service officiel"
+     ],
+     "a": 0,
+     "e": "L'article 391 double les peines lorsque l'auteur avait une obligation professionnelle ou contractuelle d'assistance, ce qui est le cas d'un sauveteur.",
+     "ed": [
+      null,
+      "L'article 391 prévoit emprisonnement et amende, et les double ici.",
+      "Sans intention de tuer, il n'y a pas meurtre : l'infraction est l'omission de porter secours.",
+      "L'obligation générale de l'article 391 s'applique à tous ; l'obligation professionnelle ne fait qu'aggraver les peines."
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-dp07-19",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Selon l'article 3 du code pénal, des violences punies d'un à cinq ans d'emprisonnement constituent :",
+     "o": [
+      "Un crime",
+      "Une contravention",
+      "Un délit",
+      "Une infraction disciplinaire"
+     ],
+     "a": 2,
+     "e": "Est un délit l'infraction punie d'une peine privative de liberté inférieure ou égale à dix ans et supérieure à deux mois (article 3). Cinq ans entrent dans cette fourchette.",
+     "ed": [
+      "Le crime suppose une peine privative de liberté supérieure à dix ans.",
+      "La contravention suppose au plus deux mois d'emprisonnement.",
+      null,
+      "Le code pénal classe les infractions en crimes, délits et contraventions ; l'infraction disciplinaire n'en fait pas partie."
+     ],
+     "src": {
+      "t": "Loi n° 2021-893 du 21 décembre 2021 modifiant la loi n° 2019-574 portant code pénal (Loi d'ici)",
+      "u": "https://loidici.biz/2022/02/08/loi-n-2021-893-du-21-decembre-2021-modifiant-la-loi-n2019-574-du-26-juin-2019-portant-code-penal/lois-article-par-article/codes/le-code-penal/"
+     }
+    },
+    {
+     "id": "n20270101-dp07-20",
+     "m": "dpen",
+     "tag": "niv-dp07",
+     "q": "Laquelle de ces affirmations sur les atteintes à la vie en droit pénal ivoirien est FAUSSE ?",
+     "o": [
+      "Le meurtre simple est un crime",
+      "L'empoisonnement est constitué même si la victime survit",
+      "La préméditation peut consister à attendre la victime dans un ou divers lieux",
+      "L'homicide involontaire est puni de l'emprisonnement à vie en cas d'excès de vitesse"
+     ],
+     "a": 3,
+     "e": "C'est faux : l'homicide involontaire est puni de trois mois à trois ans d'emprisonnement et d'une amende (article 392) ; l'emprisonnement à vie est réservé aux atteintes volontaires les plus graves.",
+     "ed": [
+      "C'est exact : dix à vingt ans d'emprisonnement dépassent le seuil de dix ans du crime (articles 3 et 380).",
+      "C'est exact : l'article 378, 4° vise l'attentat à la vie, pas le décès.",
+      "C'est exact : l'article 378, 2° le prévoit.",
+      null
+     ],
+     "src": {
+      "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+      "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+     }
+    },
+    {
+     "id": "n20270101-cg-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quel organe des Nations Unies a demandé à la Cour internationale de justice, par sa résolution 63/3 du 8 octobre 2008, un avis sur la déclaration d'indépendance du Kosovo ?",
+     "o": [
+      "Le Conseil de sécurité",
+      "Le Secrétaire général",
+      "Le Conseil des droits de l'homme",
+      "L'Assemblée générale"
+     ],
+     "a": 3,
+     "e": "Le 8 octobre 2008, par sa résolution 63/3, l'Assemblée générale des Nations Unies a décidé de demander à la CIJ un avis consultatif sur la conformité au droit international de la déclaration d'indépendance du Kosovo.",
+     "ed": [
+      "Le Conseil de sécurité n'est pas l'auteur de la résolution 63/3, qui est une résolution de l'Assemblée générale.",
+      "Le Secrétaire général ne peut pas demander d'avis consultatif à la CIJ.",
+      "Le Conseil des droits de l'homme n'a pas saisi la Cour dans cette affaire.",
+      null
+     ],
+     "src": {
+      "t": "CIJ, Conformité au droit international de la déclaration unilatérale d'indépendance relative au Kosovo (affaire 141)",
+      "u": "https://icj-cij.org/fr/affaire/141"
+     }
+    },
+    {
+     "id": "n20270101-cg-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Qu'a conclu la Cour internationale de justice dans son avis consultatif du 22 juillet 2010 sur la déclaration d'indépendance du Kosovo du 17 février 2008 ?",
+     "o": [
+      "Que la déclaration n'avait pas violé le droit international",
+      "Que la déclaration était nulle et devait être retirée",
+      "Qu'elle n'était pas compétente pour répondre",
+      "Que le Kosovo devait organiser un référendum sous contrôle de l'ONU"
+     ],
+     "a": 0,
+     "e": "Dans son avis du 22 juillet 2010, la CIJ a conclu que la déclaration d'indépendance du Kosovo adoptée le 17 février 2008 n'avait pas violé le droit international.",
+     "ed": [
+      null,
+      "La Cour n'a pas déclaré la déclaration nulle : elle a conclu à l'absence de violation du droit international.",
+      "La Cour a bien rendu un avis sur le fond de la question posée.",
+      "L'avis ne prescrit aucun référendum."
+     ],
+     "src": {
+      "t": "CIJ, résumé de l'avis consultatif du 22 juillet 2010 (affaire 141)",
+      "u": "https://icj-cij.org/fr/affaire/141/resumes"
+     }
+    },
+    {
+     "id": "n20270101-cg-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "À quelle date la Namibie est-elle devenue indépendante, au terme du processus accompagné par le Groupe d'assistance des Nations Unies pour la période de transition (GANUPT/UNTAG) ?",
+     "o": [
+      "Le 17 février 1988",
+      "Le 21 mars 1990",
+      "Le 27 avril 1994",
+      "Le 24 mai 1993"
+     ],
+     "a": 1,
+     "e": "Selon les Nations Unies, la Namibie est devenue indépendante le 21 mars 1990, après les élections de l'Assemblée constituante de novembre 1989 organisées avec l'UNTAG.",
+     "ed": [
+      "Le 17 février 1988 ne correspond pas à l'indépendance de la Namibie, intervenue après les élections de novembre 1989.",
+      null,
+      "Le 27 avril 1994 est postérieur de quatre ans à l'indépendance namibienne, proclamée le 21 mars 1990.",
+      "Le 24 mai 1993 ne correspond pas : la Namibie était déjà indépendante depuis le 21 mars 1990."
+     ],
+     "src": {
+      "t": "Nations Unies, maintien de la paix : UNTAG, historique (Namibie)",
+      "u": "https://peacekeeping.un.org/mission/past/untagS.htm"
+     }
+    },
+    {
+     "id": "n20270101-cg-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Par quelle résolution le Conseil de sécurité a-t-il approuvé le plan des Nations Unies pour la Namibie et décidé de créer l'UNTAG ?",
+     "o": [
+      "La résolution 242",
+      "La résolution 1325",
+      "La résolution 435 (1978)",
+      "La résolution 678"
+     ],
+     "a": 2,
+     "e": "Par la résolution 435 (1978), le Conseil de sécurité a approuvé le plan des Nations Unies pour la Namibie et décidé de créer le Groupe d'assistance des Nations Unies pour la période de transition (UNTAG).",
+     "ed": [
+      "La résolution 242 n'est pas celle qui a approuvé le plan pour la Namibie ; c'est la résolution 435 (1978).",
+      "La résolution 1325 est bien postérieure à 1978 et ne crée pas l'UNTAG.",
+      null,
+      "La résolution 678 n'a pas créé l'UNTAG ; le plan pour la Namibie a été approuvé par la résolution 435 (1978)."
+     ],
+     "src": {
+      "t": "Nations Unies, maintien de la paix : UNTAG, historique (Namibie)",
+      "u": "https://peacekeeping.un.org/mission/past/untagS.htm"
+     }
+    },
+    {
+     "id": "n20270101-cg-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Lors de la consultation populaire organisée par l'ONU au Timor oriental le 30 août 1999, quelle proportion des votants a rejeté l'autonomie spéciale proposée au sein de l'Indonésie ?",
+     "o": [
+      "21,5 %",
+      "51,2 %",
+      "64,3 %",
+      "78,5 %"
+     ],
+     "a": 3,
+     "e": "Selon les Nations Unies, 78,5 % des votants (344 580 voix) ont rejeté l'autonomie spéciale proposée, exprimant leur souhait d'engager une transition vers l'indépendance ; 21,5 % l'ont acceptée.",
+     "ed": [
+      "21,5 % est la part des votants qui ont accepté l'autonomie proposée.",
+      "51,2 % ne correspond pas aux résultats publiés par l'ONU.",
+      "64,3 % ne correspond pas aux résultats publiés par l'ONU.",
+      null
+     ],
+     "src": {
+      "t": "Nations Unies, SG/SM/7119 du 3 septembre 1999 : résultats de la consultation populaire au Timor oriental",
+      "u": "https://press.un.org/en/1999/19990903.sgsm7119.html"
+     }
+    },
+    {
+     "id": "n20270101-cg-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quelle mission des Nations Unies a organisé la consultation populaire du 30 août 1999 au Timor oriental ?",
+     "o": [
+      "La Mission des Nations Unies au Timor oriental (MINUTO, en anglais UNAMET)",
+      "La Force de protection des Nations Unies (FORPRONU)",
+      "L'Opération des Nations Unies en Côte d'Ivoire (ONUCI)",
+      "Le Groupe d'assistance des Nations Unies pour la période de transition (UNTAG)"
+     ],
+     "a": 0,
+     "e": "La consultation du 30 août 1999 a été organisée par la Mission des Nations Unies au Timor oriental (UNAMET), qui a inscrit 451 792 électeurs au Timor oriental et dans le monde.",
+     "ed": [
+      null,
+      "La FORPRONU n'a pas organisé ce scrutin ; selon l'ONU, c'est l'UNAMET.",
+      "L'ONUCI est une opération en Côte d'Ivoire, sans lien avec le scrutin timorais de 1999.",
+      "L'UNTAG a accompagné la transition de la Namibie (élections de novembre 1989), pas le Timor oriental."
+     ],
+     "src": {
+      "t": "Nations Unies, SC/6721 du 3 septembre 1999 : le Conseil de sécurité et la consultation au Timor oriental",
+      "u": "https://press.un.org/en/1999/19990903.sc6721.html"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20270101da13",
+     "niv": "da13",
+     "m": "da",
+     "titre": "Recettes, dépenses et comptabilité publique : ordonnateur, comptable et phases de la dépense",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez définir l'ordonnateur et le comptable public, expliquer pourquoi leurs fonctions sont incompatibles, et dérouler dans l'ordre les phases d'exécution d'une recette et d'une dépense publiques.",
+      "= Vous saurez aussi dire ce que le comptable contrôle avant de payer, quand il peut être réquisitionné et pourquoi il paie de ses propres deniers en cas d'erreur.",
+      "## Ce que demande l'épreuve",
+      "Le programme de droit administratif de l'ENA comprend les finances publiques de base. Les sujets portent sur une notion (« l'ordonnateur et le comptable », « la procédure d'exécution de la dépense publique ») ou sur un petit cas : un directeur veut payer lui-même un fournisseur, un comptable refuse un mandat, un ministre le réquisitionne. Le correcteur attend le bon texte, les phases dans l'ordre exact et le « pourquoi » de la séparation.",
+      "Deux textes suffisent : la directive n° 07/2009/CM/UEMOA portant règlement général sur la comptabilité publique (RGCP), et sa transposition ivoirienne, le décret n° 2014-416 du 9 juillet 2014 portant RGCP. Les articles cités ici sont ceux du décret ivoirien, sauf mention contraire.",
+      "! Piège habituel : croire que le comptable « autorise » la dépense. Il ne décide rien : il vérifie la régularité, puis paie. C'est l'ordonnateur qui engage, liquide et ordonnance.",
+      "## La méthode, pas à pas",
+      "- 1. Identifier l'acteur : qui décide (ordonnateur) et qui manie les fonds (comptable) ?",
+      "- 2. Situer l'opération : recette ou dépense ? phase administrative ou phase comptable ?",
+      "- 3. Nommer la phase exacte et son article (engagement, art. 46 ; liquidation, art. 47 ; ordonnancement, art. 48 ; paiement, art. 50).",
+      "- 4. Vérifier les contrôles du comptable (art. 26) et, s'il refuse, la possibilité de réquisition (art. 51).",
+      "- 5. Conclure sur la responsabilité : personnelle pour l'ordonnateur (art. 14), personnelle et pécuniaire pour le comptable (art. 29).",
+      "> Méthode du jour, le regroupement en blocs (en anglais « chunking ») : Nelson Cowan (Université du Missouri, Current Directions in Psychological Science, 2010) montre que la mémoire de travail d'un jeune adulte ne retient qu'environ 3 à 5 éléments porteurs de sens à la fois. Mais la limite porte sur des « blocs », pas sur des mots : des paires de mots apprises ensemble deviennent un seul nouveau bloc. Donc : ne retenez jamais une liste de 7 ou 8 éléments à plat ; découpez-la en 2 à 4 blocs qui ont un sens (ici : « ce que fait l'ordonnateur » / « ce que fait le comptable »), apprenez chaque bloc, puis l'ordre des blocs."
+     ],
+     "fond": [
+      "## Notion 1 : l'ordonnateur décide, le comptable exécute",
+      "Règle : est ordonnateur « toute personne ayant qualité » pour prescrire, au nom de l'État ou d'une autre personne publique, l'exécution des recettes ou des dépenses inscrites au budget (art. 9). Les ministres et les présidents d'institutions constitutionnelles sont ordonnateurs principaux des crédits de leur ministère ou de leur institution ; les directeurs d'établissements publics nationaux le sont pour leur établissement. Pour les recettes, un seul ordonnateur principal : le ministre chargé des finances, ordonnateur principal unique des recettes du budget général, des comptes spéciaux du Trésor et des opérations de trésorerie (art. 10).",
+      "Le comptable public est l'agent public habilité à effectuer, « à titre exclusif », au nom de l'État ou d'un organisme public, les opérations de recettes, de dépenses ou de maniement de titres (art. 16). Celui qui manie des deniers publics sans en avoir le titre est un comptable de fait, soumis aux mêmes obligations (art. 16 et 29).",
+      "Pourquoi deux personnages ? Parce que l'argent public appartient à tous : la décision revient à l'autorité responsable de la politique, le maniement des fonds à un professionnel indépendant qui vérifie avant de payer.",
+      "> Pour retenir : « L'ordonnateur ordonne, le comptable compte. » Le premier dit quoi payer ; le second paie, s'il n'y a pas d'irrégularité.",
+      "~ Exemple résolu, qui est qui ? Le ministre de la Santé signe une commande de médicaments ; le payeur du Trésor règle la facture. Étape 1 : le ministre prescrit une dépense de son ministère, il est ordonnateur principal (art. 9). Étape 2 : le payeur manie les fonds à titre exclusif, il est comptable public (art. 16). Étape 3 : conclusion, deux rôles distincts pour une seule dépense.",
+      "? Le directeur général d'un établissement public national perçoit lui-même en espèces les droits d'inscription et les garde dans son bureau. Quel problème ? || Il est ordonnateur de son établissement (art. 9), pas comptable. En maniant des deniers publics sans titre, il devient comptable de fait (art. 16) : il est soumis aux obligations et à la responsabilité d'un comptable et peut être condamné à une amende (art. 29 et 31).",
+      "## Notion 2 : la séparation des fonctions",
+      "Règle : « les fonctions d'ordonnateur et celles de comptable public sont incompatibles » (art. 6, al. 1 ; art. 5 de la directive). De plus, les conjoints, ascendants et descendants des ordonnateurs ne peuvent être comptables des organismes où ces ordonnateurs exercent (art. 6, al. 2).",
+      "Pourquoi ? Si la même personne pouvait décider d'une dépense et la payer, personne ne la contrôlerait. La séparation crée un double regard : chacun surveille l'autre.",
+      "! Piège : l'interdiction familiale vise le conjoint, les ascendants et les descendants. Un frère ou un cousin n'est pas visé par l'article 6, même si un texte réglementaire peut étendre les incompatibilités (art. 6, al. 3).",
+      "? La fille du maire d'une commune est nommée agent comptable de cette commune. Est-ce régulier au regard de l'article 6 ? || Non. Le maire est ordonnateur de la commune ; sa fille est sa descendante. L'article 6, alinéa 2, interdit aux descendants d'un ordonnateur d'être comptables de l'organisme où il exerce ses fonctions.",
+      "## Notion 3 : les phases de la recette",
+      "Règle : les recettes sont constatées, liquidées et ordonnancées avant d'être prises en charge et recouvrées (art. 38). La constatation identifie et évalue la matière imposable. La liquidation détermine le montant de la créance. L'ordonnancement, ou émission du titre, est l'acte par lequel l'ordonnateur, qui en a seul l'initiative, émet un titre de perception ou un ordre de recette. Le comptable prend alors en charge le titre (art. 39) et le recouvre (art. 40 et 41).",
+      "Pourquoi cet ordre ? On ne peut pas encaisser ce qu'on n'a pas chiffré, ni chiffrer ce qu'on n'a pas repéré.",
+      "> Pour retenir, deux blocs : bloc ordonnateur « Constater, Liquider, Ordonnancer » ; bloc comptable « Prendre en charge, Recouvrer ».",
+      "## Notion 4 : les quatre phases de la dépense",
+      "Règle : les dépenses sont engagées, liquidées et ordonnancées avant d'être payées (art. 45). L'engagement est l'acte qui crée ou constate une obligation génératrice de charge (engagement juridique) et qui réserve les crédits correspondants (engagement comptable) (art. 46). La liquidation vérifie la réalité de la dette et arrête le montant exact, au vu des titres ; elle suppose la constatation du service fait (art. 47). L'ordonnancement est l'acte administratif par lequel l'ordonnateur donne au comptable assignataire l'ordre de payer (art. 48). Le paiement est l'acte par lequel l'État se libère de sa dette (art. 50).",
+      "Les trois premières phases forment la phase administrative (ordonnateur) ; le paiement est la phase comptable (comptable).",
+      "> Pour retenir, deux blocs : « E-L-O » pour l'ordonnateur (Engager, Liquider, Ordonnancer), puis « P » pour le comptable (Payer). Astuce : « Elo paie ».",
+      "~ Exemple résolu chiffré : un centre de santé de Korhogo commande 12 lits médicaux à 275 000 FCFA l'unité. Étape 1, engagement : bon de commande et réservation des crédits, 12 × 275 000 = 3 300 000 FCFA. Étape 2, livraison : le fournisseur n'apporte que 10 lits. Étape 3, liquidation au vu du service fait : 10 × 275 000 = 2 750 000 FCFA, et non 3 300 000. Étape 4, ordonnancement : mandat de 2 750 000 FCFA adressé au comptable. Étape 5, paiement par le comptable après contrôle.",
+      "! Exception : certaines dépenses, énumérées limitativement par décret pris en Conseil des ministres, peuvent être payées avant ordonnancement ; elles font l'objet d'un ordonnancement de régularisation dans les 60 jours suivant le paiement (art. 45, al. 2).",
+      "? Un fournisseur présente une facture de 900 000 FCFA pour des chaises commandées mais pas encore livrées. À quelle phase l'ordonnateur doit-il s'arrêter, et pourquoi ? || Il s'arrête avant la liquidation. L'article 47 interdit d'arrêter les droits du créancier avant la constatation du service fait (sauf avances autorisées). Sans livraison, la dette n'est pas réelle : ni liquidation, ni ordonnancement, ni paiement.",
+      "## Notion 5 : les contrôles du comptable, la réquisition et la responsabilité",
+      "Règle : avant de payer, le comptable contrôle la qualité de l'ordonnateur, la disponibilité des crédits, la validité de la créance (service fait, pièces justificatives, prescription) et le caractère libératoire du règlement (art. 26). En cas d'irrégularité, il refuse son visa par écrit motivé (art. 51). L'ordonnateur principal peut alors, après avis du ministre des finances, le réquisitionner : le comptable paie, et la responsabilité de l'ordonnateur se substitue à la sienne (art. 30 et 51).",
+      "Mais le comptable doit refuser la réquisition si son rejet est motivé par l'indisponibilité des crédits, l'absence de justification du service fait (sauf avances et subventions) ou le caractère non libératoire du règlement (art. 51, al. 3).",
+      "Pourquoi une responsabilité si lourde ? Le comptable est le dernier verrou. S'il paie à tort, il doit verser de ses deniers personnels une somme égale à la dépense payée à tort ou au déficit (art. 29) ; il peut être mis en débet par arrêté du ministre ou par arrêt de la juridiction financière (art. 31). Les comptes sont produits à la juridiction financière au plus tard le 30 juin de l'année suivante (art. 28).",
+      "> Pour retenir, les trois refus absolus : « Crédits, Service fait, Libératoire » (CSL) : aucune réquisition ne peut les couvrir.",
+      "? Un ministre réquisitionne le comptable pour payer une dépense rejetée faute de crédits disponibles. Que doit faire le comptable ? || Il doit refuser de déférer. L'indisponibilité des crédits fait partie des trois motifs pour lesquels la réquisition est sans effet (art. 51, al. 3). S'il payait, il engagerait sa responsabilité personnelle et pécuniaire (art. 29)."
+     ],
+     "retenir": [
+      "L'ordonnateur prescrit l'exécution des recettes et des dépenses (art. 9 du décret n° 2014-416) ; le comptable public les exécute à titre exclusif (art. 16).",
+      "Les fonctions d'ordonnateur et de comptable public sont incompatibles (art. 6 du décret ivoirien, art. 5 de la directive n° 07/2009/CM/UEMOA).",
+      "Recette : constatation, liquidation, ordonnancement (émission du titre), puis prise en charge et recouvrement par le comptable.",
+      "Dépense : engagement, liquidation, ordonnancement (phase administrative, ordonnateur), puis paiement (phase comptable, comptable).",
+      "Pas de liquidation avant la constatation du service fait, sauf avances ou paiements préalables autorisés (art. 47).",
+      "Le ministre chargé des finances est l'ordonnateur principal unique des recettes du budget général (art. 10).",
+      "Réquisition impossible en cas d'indisponibilité des crédits, d'absence de service fait ou de règlement non libératoire (art. 51).",
+      "Le comptable qui paie à tort verse de ses deniers personnels la somme correspondante : responsabilité personnelle et pécuniaire (art. 29)."
+     ],
+     "exo": {
+      "tag": "niv-da13",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Décret n° 2014-416 du 9 juillet 2014 portant règlement général sur la comptabilité publique (Direction générale du Trésor, Côte d'Ivoire)",
+       "u": "https://igt.tresor.gouv.ci/t/wp-content/uploads/2019/05/DECRET-PORTANT-REGLEMENT-GENERAL-SUR-COMPTABILITE-PUBLIQUE.pdf"
+      },
+      {
+       "t": "Directive n° 07/2009/CM/UEMOA portant règlement général sur la comptabilité publique au sein de l'UEMOA",
+       "u": "https://informationsanitaire.sec.gouv.sn/dataset/85ff71e8-9530-4c20-a733-c42994554368/resource/41fe2eed-b4cb-4978-adae-cefd9d9521a7/download/directive_07_2009_cm_uemoa.pdf"
+      },
+      {
+       "t": "N. Cowan, « The Magical Mystery Four: How is Working Memory Capacity Limited, and Why? », Current Directions in Psychological Science, 2010 (PMC)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034"
+      }
+     ]
+    },
+    {
+     "id": "L20270101dv07",
+     "niv": "dv07",
+     "m": "dciv",
+     "titre": "Le droit OHADA : traité, institutions, actes uniformes et Cour commune de justice et d'arbitrage",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez expliquer pourquoi l'OHADA a été créée, citer ses institutions et leur siège, et dire comment un acte uniforme est adopté et s'impose au droit ivoirien.",
+      "= Vous saurez surtout déterminer, dans un cas pratique, quelle juridiction juge en cassation un litige de droit des affaires : la Cour de cassation ivoirienne ou la CCJA d'Abidjan.",
+      "## Ce que demande l'épreuve",
+      "Le droit OHADA est le cœur du droit commercial applicable en Côte d'Ivoire. Les épreuves de droit civil et commercial (concours de l'INFJ notamment) l'abordent par des questions de cours (« les actes uniformes », « la CCJA ») et par des cas pratiques où il faut identifier le texte applicable et le juge compétent. Le correcteur attend des dates exactes, l'article 10 du traité cité correctement et la distinction entre la fonction juridictionnelle et la fonction arbitrale de la CCJA.",
+      "! Piège habituel : confondre le siège de l'OHADA (Yaoundé), celui de la CCJA (Abidjan) et celui de l'ERSUMA (Porto-Novo).",
+      "## La méthode, pas à pas",
+      "- 1. Qualifier la matière : relève-t-elle du droit des affaires au sens de l'article 2 du traité ?",
+      "- 2. Identifier l'acte uniforme applicable (sociétés, sûretés, recouvrement…).",
+      "- 3. Appliquer l'article 10 : l'acte uniforme l'emporte sur toute disposition contraire de droit interne, antérieure ou postérieure.",
+      "- 4. Déterminer le juge : juridictions nationales au fond, CCJA en cassation (articles 14 et 15).",
+      "- 5. Vérifier si un mode alternatif (arbitrage, médiation) a été prévu par les parties.",
+      "> Méthode du jour, le regroupement en blocs (en anglais « chunking ») : selon Nelson Cowan (Université du Missouri, 2010), la mémoire de travail d'un jeune adulte ne tient qu'environ 3 à 5 éléments porteurs de sens ; mais cette limite compte des « blocs », pas des mots, et des éléments appris ensemble forment un seul bloc. Donc : ne mémorisez pas les dix actes uniformes à plat. Rangez-les en trois blocs qui ont un sens : l'entreprise (droit commercial général, sociétés commerciales, coopératives, comptabilité), la créance (sûretés, recouvrement et voies d'exécution, procédures collectives), le litige et l'échange (arbitrage, médiation, transport de marchandises par route)."
+     ],
+     "fond": [
+      "## Notion 1 : un traité pour un droit des affaires commun",
+      "Règle : l'Organisation pour l'harmonisation en Afrique du droit des affaires (OHADA) est née du traité signé le 17 octobre 1993 à Port-Louis (Île Maurice), révisé à Québec (Canada) le 17 octobre 2008. Selon son article 1er, le traité « a pour objet l'harmonisation du droit des affaires dans les États parties », par des règles communes simples et modernes, des procédures judiciaires appropriées et l'encouragement de l'arbitrage.",
+      "Pourquoi ? Un investisseur hésite à s'installer là où les règles changent à chaque frontière. Un droit unique, interprété par une cour unique, rend les affaires plus sûres et plus prévisibles.",
+      "L'OHADA compte 17 États membres : Bénin, Burkina Faso, Cameroun, Comores, Congo, Côte d'Ivoire, Gabon, Guinée, Guinée-Bissau, Guinée équatoriale, Mali, Niger, République centrafricaine, République démocratique du Congo, Sénégal, Tchad, Togo. Quatorze États ont signé le traité initial ; le dernier arrivé est la RD Congo, pour qui le traité est entré en vigueur le 12 septembre 2012. L'adhésion est ouverte aux États membres de l'Union africaine (article 53).",
+      "> Pour retenir : « 93 à Port-Louis, 2008 à Québec, 17 États ». Même jour, 17 octobre, quinze ans d'écart.",
+      "## Notion 2 : les actes uniformes et l'article 10",
+      "Règle : les règles communes prennent la forme d'actes uniformes. Ils sont préparés par le Secrétariat permanent avec les gouvernements, soumis pour avis à la CCJA (qui répond dans les 60 jours), puis adoptés par le Conseil des ministres à l'unanimité des représentants des États parties présents et votants ; il faut que les deux tiers au moins des États soient représentés, et l'abstention n'empêche pas l'adoption (articles 6 à 8). Publiés au Journal officiel de l'OHADA, ils s'appliquent 90 jours après cette publication, sauf disposition particulière (article 9).",
+      "L'article 10 est la clé : « Les actes uniformes sont directement applicables et obligatoires dans les États parties, nonobstant toute disposition contraire de droit interne, antérieure ou postérieure. » Aucune loi ivoirienne de transposition n'est nécessaire, et une loi votée après l'acte uniforme ne peut pas le contredire.",
+      "On compte dix actes uniformes : droit commercial général ; sociétés commerciales et groupement d'intérêt économique ; sûretés ; procédures simplifiées de recouvrement et voies d'exécution ; procédures collectives d'apurement du passif ; arbitrage ; droit comptable et information financière ; contrats de transport de marchandises par route ; sociétés coopératives ; médiation.",
+      "~ Exemple résolu, cas d'école : supposons qu'une loi nationale fixe pour une société commerciale une règle contraire à l'acte uniforme relatif aux sociétés commerciales. Étape 1, matière : le droit des sociétés entre dans le droit des affaires (article 2). Étape 2, texte : l'acte uniforme s'applique directement, sans transposition (article 10). Étape 3, conflit : « nonobstant toute disposition contraire de droit interne, antérieure ou postérieure ». Conclusion : la règle nationale contraire est écartée, même si elle est plus récente.",
+      "! Piège : l'unanimité porte sur les États « présents et votants ». Un État absent ou qui s'abstient ne bloque pas l'adoption, pourvu que le quorum des deux tiers soit atteint.",
+      "? Un juge d'Abidjan hésite : l'acte uniforme portant sur les sûretés doit-il d'abord être repris dans une loi ivoirienne pour s'appliquer ? || Non. L'article 10 du traité rend les actes uniformes directement applicables et obligatoires dans les États parties. Ils s'appliquent 90 jours après leur publication au Journal officiel de l'OHADA (article 9), sans loi nationale de transposition.",
+      "## Notion 3 : les institutions et leurs sièges",
+      "Règle : selon l'article 3 révisé, l'OHADA comprend la Conférence des chefs d'État et de gouvernement, le Conseil des ministres, la Cour commune de justice et d'arbitrage (CCJA) et le Secrétariat permanent ; le siège de l'OHADA est fixé à Yaoundé (Cameroun). Le Conseil des ministres réunit les ministres chargés de la Justice et des Finances (article 27). Le Secrétariat permanent, organe exécutif, est dirigé par un Secrétaire permanent nommé pour quatre ans, renouvelable une fois (article 40). L'École régionale supérieure de la magistrature (ERSUMA), rattachée au Secrétariat permanent, forme les professionnels du droit (article 41) ; elle est installée à Porto-Novo (Bénin).",
+      "Pourquoi associer Justice et Finances ? Parce que le droit des affaires touche à la fois les tribunaux et l'économie.",
+      "> Pour retenir, trois villes : « Yaoundé administre, Abidjan juge, Porto-Novo forme ».",
+      "## Notion 4 : la CCJA, juge de cassation du droit OHADA",
+      "Règle : la CCJA siège à Abidjan. Installée en 1998, elle a rendu ses premières décisions en 2001. Le traité révisé prévoit neuf juges élus pour sept ans non renouvelables (article 31), le Conseil des ministres pouvant fixer un nombre supérieur : depuis le 10 avril 2015, la Cour compte treize juges. Elle exerce trois fonctions : juridictionnelle, consultative et arbitrale.",
+      "Fonction juridictionnelle : la CCJA assure l'interprétation et l'application communes du traité et des actes uniformes. Elle juge en cassation les décisions rendues en appel ou en dernier ressort dans les affaires soulevant des questions d'application des actes uniformes, sauf celles qui appliquent des sanctions pénales ; en cas de cassation, elle évoque et statue sur le fond (article 14). Elle est saisie directement par une partie ou sur renvoi d'une juridiction nationale statuant en cassation (article 15). Ses arrêts ont l'autorité de la chose jugée et la force exécutoire (article 20).",
+      "Pourquoi évoquer ? Pour éviter un renvoi devant un juge national qui pourrait interpréter différemment : la CCJA tranche elle-même et unifie le droit.",
+      "~ Exemple résolu : la société Kossou Transport conteste devant la cour d'appel d'Abidjan une saisie pratiquée selon l'acte uniforme sur les voies d'exécution, et perd. Étape 1, décision : arrêt d'appel. Étape 2, question : application d'un acte uniforme. Étape 3, juge du pourvoi : la CCJA (article 14), et non la Cour de cassation ivoirienne. Étape 4, si la CCJA casse, elle juge elle-même le fond.",
+      "Fonction consultative : elle donne des avis à la demande d'un État partie, du Conseil des ministres ou d'une juridiction nationale (article 14).",
+      "? Un commerçant condamné pour une infraction pénale prévue par un acte uniforme veut se pourvoir devant la CCJA contre la peine prononcée. Est-ce possible ? || Non. L'article 14 exclut de la compétence de cassation de la CCJA les décisions appliquant des sanctions pénales. Le pourvoi contre la peine relève de la juridiction nationale de cassation.",
+      "## Notion 5 : arbitrage, médiation et langues",
+      "Règle : en matière d'arbitrage, « la CCJA ne tranche pas elle-même les différends » (article 21) : elle nomme ou confirme les arbitres, suit l'instance et examine les projets de sentence. L'acte uniforme relatif au droit de l'arbitrage, du 11 mars 1999, a été révisé le 23 novembre 2017. Le même jour, à Conakry, le Conseil des ministres a adopté le dixième acte uniforme, relatif à la médiation : un tiers aide les parties à parvenir à un règlement amiable de leur différend, dans le respect de la volonté des parties, de l'indépendance et de l'impartialité du médiateur et de la confidentialité (article 8).",
+      "Les langues de travail de l'OHADA sont le français, l'anglais, l'espagnol et le portugais ; en cas de divergence entre les traductions, la version française fait foi (article 42).",
+      "! Piège : dans l'arbitrage CCJA, ce sont les arbitres qui jugent, pas les juges de la Cour. Ne dites jamais que « la CCJA rend la sentence ».",
+      "? Deux sociétés ivoirienne et gabonaise ont prévu dans leur contrat un arbitrage selon le règlement de la CCJA. Qui tranchera leur litige, et quel est le rôle de la Cour ? || Le litige sera tranché par un arbitre unique ou trois arbitres (article 22). La CCJA ne tranche pas elle-même le différend (article 21) : elle nomme ou confirme les arbitres, est informée du déroulement de l'instance et examine les projets de sentence."
+     ],
+     "retenir": [
+      "Le traité OHADA a été signé à Port-Louis le 17 octobre 1993 et révisé à Québec le 17 octobre 2008.",
+      "L'OHADA compte 17 États membres ; la RD Congo est le dernier État à l'avoir rejointe (2012).",
+      "Article 10 : les actes uniformes sont directement applicables et obligatoires, nonobstant toute disposition contraire de droit interne, antérieure ou postérieure.",
+      "Les actes uniformes sont adoptés par le Conseil des ministres à l'unanimité des États présents et votants, après avis de la CCJA.",
+      "Sièges : OHADA à Yaoundé, CCJA à Abidjan, ERSUMA à Porto-Novo.",
+      "La CCJA juge en cassation les affaires d'application des actes uniformes, sauf sanctions pénales, et évoque en cas de cassation (article 14).",
+      "En arbitrage, la CCJA ne tranche pas elle-même le différend : elle administre la procédure (article 21).",
+      "Le dixième acte uniforme, relatif à la médiation, a été adopté à Conakry le 23 novembre 2017."
+     ],
+     "exo": {
+      "tag": "niv-dv07",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Traité OHADA : signature à Port-Louis et révision à Québec (ohada.com)",
+       "u": "https://www.ohada.com/textes-ohada/traite-ohada.html"
+      },
+      {
+       "t": "OHADA : présentation de l'OHADA (ohada.com)",
+       "u": "https://www.ohada.com/l-ohada/presentation-de-l-ohada.html"
+      },
+      {
+       "t": "Traité relatif à l'harmonisation du droit des affaires en Afrique, modifié par le traité de Québec (texte, SGG Mali)",
+       "u": "https://sgg-mali.ml/conventions/ohada-traite-modifie-2008.pdf"
+      },
+      {
+       "t": "OHADA : Common Court of Justice and Arbitration (CCJA) at a glance",
+       "u": "https://www.ohada.org/en/ccja-at-a-glance/"
+      },
+      {
+       "t": "OHADA : CCJA, tasks and responsibilities",
+       "u": "https://www.ohada.org/en/ccja-tasks-and-responsibilities/"
+      },
+      {
+       "t": "Le 10e acte uniforme de l'OHADA sur la médiation (ohada.com)",
+       "u": "https://www.ohada.com/uploads/actualite/4355/le-10eme-acte-uniforme-de-l-ohada-sur-la-mediation.pdf"
+      },
+      {
+       "t": "OHADA, communiqué du 14 mars 2018 : droit de l'arbitrage et de la médiation, textes adoptés le 23 novembre 2017",
+       "u": "https://www.ohada.com/actualite/4083/droit-de-larbitrage-et-de-la-mediation-les-nouveaux-textes-sont-disponibles-dans-toutes-les-langues-officielles-de-lohada.html?langue=fr"
+      },
+      {
+       "t": "N. Cowan, « The Magical Mystery Four: How is Working Memory Capacity Limited, and Why? », Current Directions in Psychological Science, 2010 (PMC)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034"
+      }
+     ]
+    },
+    {
+     "id": "L20270101dp07",
+     "niv": "dp07",
+     "m": "dpen",
+     "titre": "Les infractions contre les personnes : meurtre, assassinat, violences volontaires, homicide involontaire et omission de porter secours",
+     "min": 55,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez qualifier une atteinte à la vie ou à l'intégrité physique selon le code pénal ivoirien (loi n° 2019-574 du 26 juin 2019), en distinguant le meurtre de l'assassinat, les violences volontaires de l'homicide involontaire.",
+      "= Vous saurez aussi retrouver la peine encourue et dire si l'infraction est un crime ou un délit.",
+      "## Ce que demande l'épreuve",
+      "L'épreuve de droit pénal (concours de l'INFJ notamment) pose des cas pratiques : une bagarre qui tourne mal, un chauffard, un passant qui ne porte pas secours. Le correcteur attend la qualification exacte, fondée sur l'article, puis la peine. Tout se joue sur l'élément moral : que voulait l'auteur ?",
+      "! Piège habituel : qualifier de « meurtre » des coups mortels. Si l'auteur voulait frapper sans vouloir tuer, ce n'est pas un meurtre : ce sont des violences ayant entraîné la mort sans intention de la donner (article 381, 1°).",
+      "## La méthode, pas à pas",
+      "- 1. Le résultat : mort, infirmité permanente, incapacité de travail (combien de jours ?), aucune blessure ?",
+      "- 2. L'intention : voulait-il tuer ? frapper seulement ? n'a-t-il rien voulu (imprudence) ?",
+      "- 3. Les circonstances : préméditation, qualité de la victime (ascendant, conjoint, mineur), autre crime associé ?",
+      "- 4. L'article et la peine.",
+      "- 5. La classification : crime si la peine privative de liberté dépasse dix ans (article 3).",
+      "Les articles sont ceux de la loi n° 2019-574 ; les articles 3, 381 et 383 sont cités dans leur rédaction issue de la loi n° 2021-893 du 21 décembre 2021.",
+      "> Méthode du jour, le regroupement en blocs (en anglais « chunking ») : Nelson Cowan (Université du Missouri, 2010) rappelle que la mémoire de travail d'un jeune adulte ne tient qu'environ 3 à 5 éléments porteurs de sens ; la limite compte des « blocs », et des éléments appris ensemble deviennent un seul bloc. Donc : au lieu de retenir une dizaine d'infractions à plat, rangez-les en trois blocs selon l'intention : 1) je veux tuer (meurtre, assassinat, parricide, empoisonnement, infanticide) ; 2) je veux frapper, pas tuer (violences volontaires, quatre paliers selon le résultat) ; 3) je ne veux rien de tout cela (homicide involontaire, omission de porter secours)."
+     ],
+     "fond": [
+      "## Notion 1 : tuer volontairement, du meurtre à l'assassinat",
+      "Règle : le meurtre est « l'homicide commis volontairement » (article 378, 1°). Il est puni de dix à vingt ans d'emprisonnement (article 380, al. 1). L'assassinat est le meurtre commis avec préméditation (article 378, 2°). La préméditation est le dessein formé, avant l'action, d'attenter à une personne déterminée ; elle peut aussi consister à attendre cette personne plus ou moins longtemps, dans un ou divers lieux. Le parricide est le meurtre des père ou mère, des parents adoptifs ou de tout autre ascendant (article 378, 3°). L'empoisonnement est l'attentat à la vie d'une personne par l'effet d'une substance qui peut donner la mort (article 378, 4°). Assassinat, parricide et empoisonnement sont punis de l'emprisonnement à vie (article 379). L'infanticide, meurtre d'un enfant dans l'année de sa naissance, est aussi puni de l'emprisonnement à vie (article 420).",
+      "Pourquoi punir plus l'assassinat ? Celui qui a réfléchi avant d'agir a eu le temps de renoncer ; sa volonté criminelle est plus ferme.",
+      "> Pour retenir : « Meurtre = vouloir tuer ; Assassinat = vouloir tuer + y avoir pensé avant. » Empoisonnement : la substance suffit, c'est l'attentat qui compte.",
+      "~ Exemple résolu : à Daloa, Yao attend trois soirs de suite son voisin derrière un hangar, puis le tue. Étape 1, résultat : la mort. Étape 2, intention : tuer. Étape 3, circonstance : il a attendu la victime plusieurs jours dans un lieu, ce qui caractérise la préméditation (article 378, 2°). Étape 4 : assassinat, emprisonnement à vie (article 379). Étape 5 : crime.",
+      "! Piège : l'empoisonnement n'exige pas la mort. L'article 378, 4° vise « tout attentat à la vie » par une substance qui peut donner la mort.",
+      "? Adjoua verse dans le repas de son mari une substance mortelle ; il survit grâce à une intervention médicale rapide. Qualifiez. || C'est un empoisonnement (article 378, 4°) : l'infraction est constituée par l'attentat à la vie au moyen d'une substance qui peut donner la mort, même si la victime survit. Peine : emprisonnement à vie (article 379).",
+      "## Notion 2 : le meurtre aggravé",
+      "Règle : le meurtre est puni de l'emprisonnement à vie lorsqu'il précède, accompagne ou suit un autre crime ; lorsqu'il a pour objet de préparer, faciliter ou exécuter un délit, ou d'assurer l'impunité de son auteur ; lorsqu'il est accompagné de tortures ou d'actes de barbarie ; lorsqu'il vise un mineur ou une personne particulièrement vulnérable (âge, maladie, infirmité, état de grossesse apparent ou connu) ; lorsqu'il vise le conjoint ou le concubin, ou l'ancien conjoint ou concubin en raison de leurs relations ; lorsqu'il est commis en bande organisée (article 380, al. 2).",
+      "Pourquoi ? Ces circonstances révèlent une dangerosité plus grande ou une victime sans défense.",
+      "> Pour retenir, trois blocs : « un autre crime ou délit », « une victime fragile ou proche », « une manière odieuse ou collective ».",
+      "## Notion 3 : frapper sans vouloir tuer, les quatre paliers",
+      "Règle : l'article 381 gradue les coups, blessures et violences volontaires selon le résultat : 1° mort occasionnée, même sans intention de la donner : cinq à vingt ans d'emprisonnement ; 2° mutilation, amputation, privation de l'usage d'un membre, cécité, perte d'un œil ou autre infirmité permanente : cinq à dix ans et amende de 100 000 à 1 000 000 de francs ; 3° maladie ou incapacité totale de travail personnel de plus de dix jours : un à cinq ans et amende de 100 000 à 1 000 000 ; 4° dix jours au plus, ou aucune incapacité : un mois à un an et amende de 50 000 à 500 000. Les peines sont plus lourdes si la victime est un ascendant, le conjoint ou le concubin : par exemple l'emprisonnement à vie dans le cas du 1° (article 383). Les violences sont réprimées quelle que soit leur nature, y compris les violences morales (article 390-1).",
+      "Pourquoi graduer selon le résultat ? L'intention est la même (frapper), mais le dommage causé à la victime change tout.",
+      "> Pour retenir, « M-I-10 » : Mort, Infirmité, plus de 10 jours… et en dessous, le palier de base.",
+      "~ Exemple résolu : au marché d'Adjamé, Koné gifle et pousse un commerçant, qui se fracture le poignet ; le certificat médical fixe une incapacité totale de travail de 21 jours. Étape 1, résultat : plus de dix jours d'incapacité. Étape 2, intention : frapper, pas tuer. Étape 3 : article 381, 3°. Étape 4, peine : un à cinq ans d'emprisonnement et amende de 100 000 à 1 000 000 de francs. Étape 5 : le maximum, cinq ans, ne dépasse pas dix ans : c'est un délit (article 3).",
+      "? Lors d'une dispute, Bamba assène un coup de poing à un homme qui tombe, se heurte la tête et meurt. Bamba ne voulait pas le tuer. Qualifiez et donnez la peine. || Ce n'est pas un meurtre, faute d'intention de tuer (article 378, 1°). Ce sont des violences volontaires ayant occasionné la mort « même sans intention de la donner » (article 381, 1°) : cinq à vingt ans d'emprisonnement. Le maximum dépassant dix ans, c'est un crime (article 3).",
+      "## Notion 4 : sans le vouloir, l'homicide et les blessures involontaires",
+      "Règle : l'article 392 punit celui qui, par maladresse, imprudence, inattention, négligence ou inobservation des règlements, commet involontairement un homicide : trois mois à trois ans d'emprisonnement et amende de 100 000 à 1 000 000 de francs. S'il en résulte seulement des blessures causant une incapacité totale de travail personnel de plus de six jours : un mois à un an et amende de 50 000 à 500 000.",
+      "Pourquoi punir sans intention ? Parce que chacun doit respecter les règles de prudence qui protègent la vie des autres, en particulier sur la route.",
+      "! Piège : ne confondez pas les seuils. Plus de dix jours pour les violences volontaires (article 381, 3°) ; plus de six jours pour les blessures involontaires (article 392, al. 2).",
+      "## Notion 5 : l'omission de porter secours",
+      "Règle : est puni de trois mois à cinq ans d'emprisonnement et d'une amende de 50 000 à 500 000 francs quiconque s'abstient volontairement de porter à une personne en péril l'assistance qu'il pouvait lui prêter sans risque pour lui ni pour les tiers, par son action personnelle ou en provoquant un secours ; les peines sont doublées si l'auteur avait une obligation professionnelle ou contractuelle d'assistance (article 391).",
+      "Pourquoi ? La loi impose un minimum de solidarité, mais n'exige pas l'héroïsme : l'obligation cesse quand le secours ferait courir un risque.",
+      "> Pour retenir : « Péril + pouvoir aider sans risque + abstention volontaire = omission de porter secours. »",
+      "? Un infirmier de garde voit un blessé de la route agoniser devant l'hôpital et refuse de sortir, sans aucun danger pour lui. Qualifiez et précisez la peine. || Omission de porter secours (article 391) : personne en péril, assistance possible sans risque, abstention volontaire. L'infirmier ayant une obligation professionnelle d'assistance, les peines sont doublées : jusqu'à dix ans d'emprisonnement et 1 000 000 de francs d'amende."
+     ],
+     "retenir": [
+      "Le meurtre est l'homicide commis volontairement ; il est puni de dix à vingt ans d'emprisonnement (articles 378 et 380).",
+      "L'assassinat est le meurtre commis avec préméditation ; il est puni de l'emprisonnement à vie (articles 378 et 379).",
+      "L'empoisonnement est l'attentat à la vie par une substance qui peut donner la mort, même si la victime survit.",
+      "L'infanticide est le meurtre d'un enfant dans l'année de sa naissance ; il est puni de l'emprisonnement à vie (article 420).",
+      "Violences volontaires ayant entraîné la mort sans intention de la donner : cinq à vingt ans d'emprisonnement (article 381, 1°).",
+      "Violences volontaires : le palier aggravé commence à plus de dix jours d'incapacité totale de travail (article 381, 3°).",
+      "Homicide involontaire : trois mois à trois ans d'emprisonnement et amende de 100 000 à 1 000 000 de francs (article 392).",
+      "Omission de porter secours : trois mois à cinq ans ; peines doublées en cas d'obligation professionnelle d'assistance (article 391)."
+     ],
+     "exo": {
+      "tag": "niv-dp07",
+      "n": 10
+     },
+     "sources": [
+      {
+       "t": "Loi n° 2019-574 du 26 juin 2019 portant code pénal (Journal officiel, ministère de la Femme, de la Famille et de l'Enfant)",
+       "u": "https://famille.gouv.ci/public/documents/doc_drcc/loi_2019-574_portant_code_p%C3%A9nal.pdf"
+      },
+      {
+       "t": "Loi n° 2021-893 du 21 décembre 2021 modifiant la loi n° 2019-574 portant code pénal (Loi d'ici)",
+       "u": "https://loidici.biz/2022/02/08/loi-n-2021-893-du-21-decembre-2021-modifiant-la-loi-n2019-574-du-26-juin-2019-portant-code-penal/lois-article-par-article/codes/le-code-penal/"
+      },
+      {
+       "t": "N. Cowan, « The Magical Mystery Four: How is Working Memory Capacity Limited, and Why? », Current Directions in Psychological Science, 2010 (PMC)",
+       "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "da",
+     "src": "original",
+     "ref": "Entraînement · 1er janv. 2027",
+     "t": "« Celui qui décide ne paie pas, celui qui paie ne décide pas. » Commentez ce principe à la lumière du règlement général sur la comptabilité publique en Côte d'Ivoire.",
+     "plan": [
+      "Introduction : définir l'ordonnateur (art. 9) et le comptable (art. 16) ; situer le décret n° 2014-416 et la directive n° 07/2009/CM/UEMOA ; problématique : la séparation est-elle une garantie suffisante de la régularité de la dépense ?",
+      "I. Une séparation organisée : incompatibilité des fonctions et interdiction familiale (art. 6) ; partage des phases, E-L-O pour l'ordonnateur, paiement pour le comptable (art. 45 à 50).",
+      "II. Une séparation tempérée et sanctionnée : contrôles de régularité du comptable (art. 26), réquisition et ses limites (art. 30 et 51), responsabilité personnelle et pécuniaire et comptable de fait (art. 29 et 31).",
+      "Conclusion : un double regard efficace qui ne contrôle pas l'opportunité ; ouverture sur le contrôle de la juridiction financière."
+     ]
+    }
+   ]
+  }
+ ]
+}
