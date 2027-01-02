@@ -2055,6 +2055,1914 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "questions": [
+    {
+     "id": "n20270102-da14-01",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Selon l'article 60 du code de transparence dans la gestion des finances publiques (loi organique n° 2014-337), à quel contrôle les finances publiques sont-elles soumises ?",
+     "o": [
+      "À un contrôle unique, exercé par le ministre chargé des finances",
+      "À un double contrôle : interne et externe",
+      "À un contrôle exclusivement parlementaire",
+      "À un contrôle exercé par les seuls bailleurs de fonds"
+     ],
+     "a": 1,
+     "e": "L'article 60 pose le principe : les finances publiques sont soumises à un double contrôle, interne (par l'administration) et externe (par des institutions extérieures à l'exécutif).",
+     "ed": [
+      "Le contrôle du ministre n'est qu'une partie du contrôle interne ; l'article 60 prévoit deux familles de contrôle.",
+      null,
+      "Le Parlement n'est qu'un des acteurs du contrôle externe, à côté de la Cour des comptes (art. 63).",
+      "Le code de transparence ne confie pas le contrôle des finances publiques aux bailleurs de fonds."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-02",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Qui assure le contrôle externe des finances publiques, selon l'article 63 du code de transparence ?",
+     "o": [
+      "Les inspections générales des ministères",
+      "Le contrôleur financier placé auprès de chaque ministère",
+      "Les institutions extérieures à l'exécutif, notamment le Parlement et la Cour des comptes",
+      "Le Premier ministre et le Conseil des ministres"
+     ],
+     "a": 2,
+     "e": "L'article 63 définit le contrôle externe par son auteur : des institutions extérieures à l'exécutif, notamment le Parlement et la Cour des comptes.",
+     "ed": [
+      "Les inspections appartiennent à l'exécutif : elles exercent un contrôle interne.",
+      "Un contrôleur placé dans l'administration relève de l'exécutif : contrôle interne, non externe.",
+      null,
+      "Le Premier ministre et le Conseil des ministres sont l'exécutif lui-même ; ils ne peuvent pas être le regard extérieur."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-03",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "À quels moments les contrôles administratifs s'exercent-ils, selon l'article 62 du code de transparence ?",
+     "o": [
+      "Avant, pendant et après l'exécution du budget",
+      "Seulement avant l'engagement de la dépense",
+      "Seulement après la clôture de l'exercice",
+      "Uniquement lors du vote de la loi de finances"
+     ],
+     "a": 0,
+     "e": "L'article 62 prévoit des contrôles administratifs avant, pendant et après l'exécution du budget : a priori, concomitants et a posteriori (« Prévenir, Suivre, Vérifier »).",
+     "ed": [
+      null,
+      "Le contrôle a priori existe, mais l'article 62 ajoute des contrôles pendant et après l'exécution.",
+      "Le contrôle a posteriori n'est que le troisième moment ; l'article 62 en prévoit trois.",
+      "Le vote de la loi de finances relève du Parlement, pas des contrôles administratifs de l'exécution."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-04",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Que juge la Cour des comptes, selon l'article 66 du code de transparence ?",
+     "o": [
+      "Les recours des fonctionnaires contre leur notation",
+      "Les litiges commerciaux entre l'État et ses fournisseurs",
+      "Les ministres accusés de haute trahison",
+      "Les comptes des comptables principaux de l'État"
+     ],
+     "a": 3,
+     "e": "L'article 66 dispose que la Cour des comptes juge les comptes des comptables principaux de l'État : c'est son attribution juridictionnelle.",
+     "ed": [
+      "Le contentieux de la fonction publique relève du juge administratif, pas du juge des comptes.",
+      "Un litige contractuel ne relève pas du jugement des comptes publics.",
+      "La responsabilité pénale des gouvernants relève de la Haute Cour de justice, pas de la Cour des comptes.",
+      null
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-05",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Selon l'article 64 du code de transparence, à l'initiative de qui la Cour des comptes peut-elle effectuer un contrôle externe ?",
+     "o": [
+      "Seulement à la demande du ministre chargé des finances",
+      "De sa propre initiative, ou à la demande du Gouvernement ou du Parlement",
+      "Seulement sur plainte d'un citoyen",
+      "Seulement après autorisation du Président de la République"
+     ],
+     "a": 1,
+     "e": "L'article 64 permet à la Cour d'agir de sa propre initiative, ou à la demande du Gouvernement ou du Parlement, dans le cadre d'une mission d'audit.",
+     "ed": [
+      "Le ministre des finances n'a pas de monopole : la Cour peut s'autosaisir et le Parlement peut la solliciter.",
+      null,
+      "Le texte ne subordonne pas le contrôle à une plainte de citoyen.",
+      "Aucune autorisation présidentielle n'est exigée : la Cour agit en toute indépendance (art. 65)."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-06",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Quel document, selon l'article 97 du code de transparence, doit être publié avant la présentation du budget suivant ?",
+     "o": [
+      "Le projet de loi de finances rectificative",
+      "La liste des marchés publics en cours",
+      "Les comptes définitifs, contrôlés et accompagnés des rapports de contrôle",
+      "Le discours du ministre sur l'état de la Nation"
+     ],
+     "a": 2,
+     "e": "L'article 97 exige que les comptes définitifs, contrôlés et accompagnés des rapports de contrôle, soient publiés avant la présentation du budget suivant.",
+     "ed": [
+      "La loi de finances rectificative modifie le budget en cours ; ce n'est pas le document visé par l'article 97.",
+      "La publicité des marchés obéit à d'autres règles ; l'article 97 vise les comptes définitifs.",
+      null,
+      "L'article 97 ne vise aucun discours : il vise des comptes contrôlés."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-07",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Un inspecteur des finances vérifie, en cours d'année, les engagements de dépenses d'une direction régionale de la santé. Comment qualifier ce contrôle ?",
+     "o": [
+      "Contrôle externe a posteriori",
+      "Contrôle juridictionnel",
+      "Contrôle parlementaire concomitant",
+      "Contrôle interne concomitant"
+     ],
+     "a": 3,
+     "e": "L'inspecteur appartient à l'exécutif (contrôle interne, art. 60) et intervient pendant l'exécution (contrôle concomitant, art. 62). Méthode : QUI contrôle, puis QUAND.",
+     "ed": [
+      "Externe supposerait une institution extérieure à l'exécutif ; a posteriori supposerait un contrôle après l'exécution.",
+      "Le contrôle juridictionnel est celui de la Cour des comptes, juridiction ; un inspecteur n'est pas un juge.",
+      "Un inspecteur du ministère n'est pas un parlementaire : le contrôle n'est pas parlementaire.",
+      null
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-08",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Sur quelle base le Parlement contrôle-t-il les opérations financières de l'État, selon l'article 70 du code de transparence ?",
+     "o": [
+      "Sur le rapport spécial et le certificat de conformité de la Cour des comptes, et sur le projet de loi de règlement",
+      "Sur les seules déclarations du ministre devant la presse",
+      "Sur les rapports des agences de notation",
+      "Sur les seuls comptes rendus du Conseil des ministres"
+     ],
+     "a": 0,
+     "e": "L'article 70 fonde le contrôle parlementaire sur le rapport spécial et le certificat de conformité établis par la Cour pour chaque exercice, et sur le projet de loi de règlement.",
+     "ed": [
+      null,
+      "Une déclaration de presse n'est pas un document de contrôle prévu par l'article 70.",
+      "Les agences de notation ne sont pas mentionnées par l'article 70.",
+      "Les comptes rendus du Conseil des ministres émanent de l'exécutif contrôlé ; l'article 70 vise les documents de la Cour et la loi de règlement."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-09",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "La commission des finances de l'Assemblée nationale veut, en plein mois de mars, lancer une mission d'audit sur les dépenses d'un programme. Le ministre répond qu'il faut attendre la loi de règlement. A-t-il raison ?",
+     "o": [
+      "Oui, le Parlement ne contrôle qu'après la clôture de l'exercice",
+      "Oui, seule la Cour des comptes peut auditer un programme",
+      "Non, le Parlement peut diligenter à tout instant une mission d'audit ou d'étude",
+      "Non, mais le Parlement doit d'abord obtenir l'accord du Premier ministre"
+     ],
+     "a": 2,
+     "e": "L'article 70 du code de transparence permet au Parlement de diligenter « à tout instant » une mission d'audit ou d'étude ; il dispose en outre d'un droit d'information sans réserve (art. 32).",
+     "ed": [
+      "Le contrôle parlementaire n'est pas limité à l'après-exécution : l'article 70 dit « à tout instant ».",
+      "La Cour audite aussi, mais l'article 70 reconnaît au Parlement son propre pouvoir d'audit.",
+      null,
+      "Le texte n'exige aucun accord de l'exécutif, ce qui viderait le contrôle externe de son sens."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-10",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Un ministre refuse de transmettre à la commission des finances un tableau d'exécution de son budget, au motif qu'il est « confidentiel ». Quelle règle pouvez-vous lui opposer ?",
+     "o": [
+      "Le Parlement dispose d'un droit d'information et de communication sans réserve (art. 32)",
+      "Le secret défense couvre tous les documents budgétaires",
+      "Seule la Cour des comptes peut lire ces documents",
+      "Le Parlement n'a droit qu'aux documents publiés au Journal officiel"
+     ],
+     "a": 0,
+     "e": "L'article 32 du code de transparence reconnaît au Parlement, qui délibère sur le budget et sur son exécution, un droit d'information et de communication sans réserve.",
+     "ed": [
+      null,
+      "L'article 32 ne pose pas de réserve générale de secret pour l'exécution budgétaire.",
+      "Le Parlement a son propre droit d'information ; il ne dépend pas de la Cour.",
+      "Le droit d'information du Parlement est « sans réserve » : il ne se limite pas aux publications officielles."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-11",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Selon la loi de règlement du budget 2024, les recettes budgétaires s'élèvent à 6 200 215 964 551 FCFA et les dépenses budgétaires à 8 899 072 335 280 FCFA. Quel est le solde du budget général ?",
+     "o": [
+      "-2 698 856 370 729 FCFA",
+      "2 698 856 370 729 FCFA d'excédent",
+      "15 099 288 299 831 FCFA",
+      "-2 598 856 370 729 FCFA"
+     ],
+     "a": 0,
+     "e": "Solde = recettes − dépenses = 6 200 215 964 551 − 8 899 072 335 280 = −2 698 856 370 729 FCFA : un déficit, d'où le signe moins.",
+     "ed": [
+      null,
+      "Le signe est faux : les dépenses dépassent les recettes, le solde est négatif.",
+      "C'est la somme des recettes et des dépenses, pas leur différence.",
+      "Erreur de retenue : il manque 100 milliards sur la différence exacte."
+     ],
+     "verif": "calcul",
+     "calc": "6200215964551-8899072335280",
+     "src": {
+      "t": "Loi n° 2025-986 du 19 décembre 2025 portant règlement du budget de l'État pour l'année 2024 (DGBF)",
+      "u": "https://www.dgbf.ci/wp-content/uploads/2025/12/Loi-de-Reglement-pour-lannee-2024.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-12",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "L'article 1 de la loi de règlement 2024 ratifie 116 841 164 097 FCFA de crédits supplémentaires, qui portent le budget de 13 720 704 581 985 FCFA à combien ?",
+     "o": [
+      "13 603 863 417 888 FCFA",
+      "13 837 545 746 082 FCFA",
+      "13 827 545 746 082 FCFA",
+      "14 837 545 746 082 FCFA"
+     ],
+     "a": 1,
+     "e": "13 720 704 581 985 + 116 841 164 097 = 13 837 545 746 082 FCFA : des crédits supplémentaires s'ajoutent au budget initial.",
+     "ed": [
+      "C'est une soustraction : des crédits supplémentaires augmentent le budget, ils ne le diminuent pas.",
+      null,
+      "Erreur de 10 milliards dans l'addition.",
+      "Erreur de 1 000 milliards dans l'addition."
+     ],
+     "verif": "calcul",
+     "calc": "13720704581985+116841164097",
+     "src": {
+      "t": "Loi n° 2025-986 du 19 décembre 2025 portant règlement du budget de l'État pour l'année 2024 (DGBF)",
+      "u": "https://www.dgbf.ci/wp-content/uploads/2025/12/Loi-de-Reglement-pour-lannee-2024.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-13",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Le budget de l'année N est exécuté jusqu'au 31 décembre N. Selon l'article 65 de la LOLF tel que cité par la doctrine, quand le projet de loi de règlement doit-il être déposé au plus tard ?",
+     "o": [
+      "Fin mars de l'année N + 1",
+      "Avant le vote du budget de l'année N + 1",
+      "Fin septembre de l'année N + 1",
+      "Fin décembre de l'année N + 2"
+     ],
+     "a": 2,
+     "e": "Le projet de loi de règlement est déposé au plus tard fin septembre de l'année suivant celle de l'exécution du budget, soit neuf mois après la clôture.",
+     "ed": [
+      "Trois mois seraient trop courts pour clore les comptes ; le délai est fin septembre.",
+      "Le budget N + 1 est voté fin N, avant même la clôture des comptes de N : impossible.",
+      null,
+      "Fin N + 2 dépasse largement le délai de fin septembre N + 1."
+     ],
+     "src": {
+      "t": "Afrilex, mars 2026 : « L'assistance de la Cour des comptes au Parlement dans le contrôle des finances publiques en Côte d'Ivoire »",
+      "u": "https://afrilex.u-bordeaux.fr/wp-content/uploads/2026/03/Afrilex_Goue-Hermann_lassistance-de-la-cour-des-comptes-au-parlement-dans-le-controle-des-finances-publique-en-Cote-dIvoire-1.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-14",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Dans quel ordre interviennent les contrôles de l'exécution d'une loi de finances, selon la revue Afrilex ?",
+     "o": [
+      "Le Parlement vote la loi de règlement, puis la Cour des comptes la juge",
+      "Le contrôle juridictionnel de la Cour précède toujours le contrôle parlementaire",
+      "Les deux contrôles sont simultanés et indépendants l'un de l'autre",
+      "La Cour des comptes intervient seulement si le Parlement rejette la loi de règlement"
+     ],
+     "a": 1,
+     "e": "Le contrôle juridictionnel de l'exécution de la loi de finances précède toujours le contrôle parlementaire : la Cour vérifie, puis le Parlement vote en s'appuyant sur ses rapports (« La Cour vérifie, le Parlement vote »).",
+     "ed": [
+      "C'est l'ordre inverse : le Parlement s'appuie sur les documents de la Cour (art. 70 du code de transparence).",
+      null,
+      "Ils ne sont pas simultanés : le travail de la Cour nourrit le vote du Parlement.",
+      "La Cour intervient dans tous les cas, avant le vote, et non en recours."
+     ],
+     "src": {
+      "t": "Afrilex, mars 2026 : « L'assistance de la Cour des comptes au Parlement dans le contrôle des finances publiques en Côte d'Ivoire »",
+      "u": "https://afrilex.u-bordeaux.fr/wp-content/uploads/2026/03/Afrilex_Goue-Hermann_lassistance-de-la-cour-des-comptes-au-parlement-dans-le-controle-des-finances-publique-en-Cote-dIvoire-1.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-15",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Laquelle de ces affirmations sur la Cour des comptes est FAUSSE ?",
+     "o": [
+      "Son programme de travail est fixé par le ministre chargé des finances",
+      "Elle juge les comptes des comptables principaux de l'État",
+      "Elle contrôle les établissements publics et les collectivités décentralisées",
+      "Elle rend publics les rapports qu'elle transmet au Gouvernement et au Parlement"
+     ],
+     "a": 0,
+     "e": "L'article 65 du code de transparence dispose que le programme et les méthodes de travail de la Cour, ainsi que ses conclusions, sont établis en toute indépendance : aucun ministre ne les fixe.",
+     "ed": [
+      null,
+      "Vraie : c'est l'article 66.",
+      "Vraie : c'est l'article 67.",
+      "Vraie : c'est l'article 98."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-16",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Un maire affirme que sa commune, « collectivité autonome », échappe à tout contrôle de la Cour des comptes. Qu'en dites-vous ?",
+     "o": [
+      "Il a raison : seule la tutelle du ministre de l'Intérieur s'applique",
+      "Il a raison si la commune n'a reçu aucune subvention de l'État",
+      "Il a tort, mais seul le Parlement peut saisir la Cour",
+      "Il a tort : la Cour contrôle aussi les collectivités décentralisées"
+     ],
+     "a": 3,
+     "e": "L'article 67 du code de transparence donne à la Cour un pouvoir de contrôle sur les services de l'État, les établissements publics et les collectivités décentralisées. L'autonomie locale n'exclut pas le contrôle externe.",
+     "ed": [
+      "La tutelle est un contrôle interne ; elle n'exclut pas le contrôle externe de la Cour.",
+      "L'article 67 vise les collectivités décentralisées en tant que telles, sans condition de subvention.",
+      "La Cour peut agir de sa propre initiative (art. 64) : une saisine parlementaire n'est pas nécessaire.",
+      null
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-17",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Quel document budgétaire, selon l'article 85 du code de transparence, doit être diffusé avec le budget annuel pour informer les citoyens ?",
+     "o": [
+      "Un guide synthétique budgétaire clair et simple",
+      "Le rapport annuel de la Banque centrale",
+      "La liste nominative des fonctionnaires",
+      "Le compte rendu intégral des débats du Conseil des ministres"
+     ],
+     "a": 0,
+     "e": "L'article 85 prévoit la diffusion, avec le budget annuel, d'un guide synthétique budgétaire clair et simple, pour que chacun comprenne les grands choix budgétaires.",
+     "ed": [
+      null,
+      "Le rapport de la Banque centrale n'est pas le document visé par l'article 85.",
+      "L'article 85 ne prévoit aucune liste nominative d'agents.",
+      "Les délibérations du Conseil des ministres ne sont pas le guide budgétaire de l'article 85."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-18",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Quelle proposition confond les deux classements des contrôles ?",
+     "o": [
+      "« La Cour des comptes exerce un contrôle externe. »",
+      "« Un contrôle interne est toujours un contrôle a priori. »",
+      "« Un contrôle a posteriori intervient après l'exécution. »",
+      "« Le Parlement exerce un contrôle externe. »"
+     ],
+     "a": 1,
+     "e": "Interne ou externe dit QUI contrôle ; a priori ou a posteriori dit QUAND. Un contrôle interne peut avoir lieu avant, pendant ou après l'exécution (art. 62).",
+     "ed": [
+      "Exacte : la Cour est extérieure à l'exécutif (art. 63).",
+      null,
+      "Exacte : c'est la définition du contrôle a posteriori.",
+      "Exacte : le Parlement est cité à l'article 63 parmi les institutions du contrôle externe."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-19",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Selon l'article 98 du code de transparence, où les décisions de la Cour des comptes doivent-elles notamment être publiées ?",
+     "o": [
+      "Seulement dans un registre interne de la Cour",
+      "Seulement au siège de l'entité contrôlée",
+      "Au Journal officiel, sur le site de la Cour et dans au moins deux quotidiens nationaux",
+      "Seulement dans le rapport du ministre des finances"
+     ],
+     "a": 2,
+     "e": "L'article 98 impose une publicité large : Journal officiel, site Internet de la Cour et au moins deux quotidiens nationaux, pour que le contrôle soit connu de tous.",
+     "ed": [
+      "Un registre interne contredirait l'obligation de rendre publics les rapports et décisions.",
+      "L'affichage au siège de l'entité contrôlée ne suffit pas : l'article 98 vise une publication nationale.",
+      null,
+      "La Cour publie elle-même, en toute indépendance ; elle ne passe pas par le ministre."
+     ],
+     "src": {
+      "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+      "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+     }
+    },
+    {
+     "id": "n20270102-da14-20",
+     "m": "da",
+     "tag": "niv-da14",
+     "q": "Quand le Conseil constitutionnel a-t-il déclaré conforme à la Constitution la loi organique sur la Cour des comptes adoptée par l'Assemblée nationale le 19 décembre 2018 ?",
+     "o": [
+      "Le 5 juin 2014",
+      "Le 8 novembre 2016",
+      "Le 13 février 2019",
+      "Le 19 décembre 2025"
+     ],
+     "a": 2,
+     "e": "Par sa décision n° CI-2019-002/DCC du 13 février 2019, le Conseil constitutionnel a déclaré conforme à la Constitution la loi organique déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes.",
+     "ed": [
+      "Le 5 juin 2014 est la date de la LOLF et du code de transparence, non de cette décision.",
+      "Le 8 novembre 2016 est la date de la Constitution.",
+      null,
+      "Le 19 décembre 2025 est la date de la loi de règlement du budget 2024."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel, décision n° CI-2019-002/DCC/13-02/CC/SG du 13 février 2019 (loi organique sur la Cour des comptes)",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_002-loi_organique_cour_des_comptes_-_conseiller_assi.pdf"
+     }
+    },
+    {
+     "id": "n20270102-oj07-01",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Quelles juridictions la loi n° 2016-1110 du 8 décembre 2016 crée-t-elle ?",
+     "o": [
+      "Des chambres commerciales au sein des tribunaux de première instance",
+      "Des tribunaux de commerce et des cours d'appel de commerce",
+      "Une Cour suprême du commerce et de l'industrie",
+      "Des tribunaux arbitraux permanents"
+     ],
+     "a": 1,
+     "e": "Les articles 1 et 2 de la loi n° 2016-1110 créent des juridictions spéciales de premier degré et de second degré : les tribunaux de commerce et les cours d'appel de commerce.",
+     "ed": [
+      "La loi ne crée pas de simples chambres du TPI mais des juridictions distinctes.",
+      null,
+      "Aucune « Cour suprême du commerce » n'est créée : le pourvoi va à la juridiction suprême compétente (art. 8).",
+      "L'arbitrage est une justice privée ; la loi crée des juridictions de l'État."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016 sur les juridictions de commerce, titre I : dispositions générales (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-1-dispositions-generales/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-02",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Que doit faire une partie avant toute saisine du tribunal de commerce, selon l'article 5 de la loi n° 2016-1110 ?",
+     "o": [
+      "Payer une consignation de 10 % du montant réclamé",
+      "Obtenir l'avis de la chambre de commerce",
+      "Tenter un règlement amiable",
+      "Faire constater la créance par un notaire"
+     ],
+     "a": 2,
+     "e": "L'article 5 rend obligatoire la tentative de règlement amiable avant toute saisine du tribunal de commerce ; à défaut, l'action est irrecevable (art. 41).",
+     "ed": [
+      "La loi ne prévoit aucune consignation de ce type comme préalable.",
+      "La chambre de commerce propose les juges consulaires (art. 35) ; elle ne donne pas d'avis préalable.",
+      null,
+      "L'intervention d'un notaire n'est pas exigée."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016 sur les juridictions de commerce, titre I : dispositions générales (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-1-dispositions-generales/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-03",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Comment est composée la formation de jugement du tribunal de commerce, selon l'article 19 de la loi n° 2016-1110 ?",
+     "o": [
+      "D'au moins trois personnes : un juge, président, et deux juges consulaires, assesseurs",
+      "D'un juge unique professionnel",
+      "De cinq juges consulaires élus par les commerçants",
+      "De deux magistrats et d'un avocat"
+     ],
+     "a": 0,
+     "e": "L'article 19 prévoit une formation délibérant en nombre impair, composée de trois personnes au moins : un juge président et deux juges consulaires assesseurs.",
+     "ed": [
+      null,
+      "La loi impose la collégialité : au moins trois membres.",
+      "Les juges consulaires sont nommés par arrêté du ministre de la Justice (art. 35), et ils ne siègent pas seuls.",
+      "Un avocat, auxiliaire de justice, ne siège pas comme juge."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, titre III : organisation des tribunaux de commerce (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-iii-organisation-des-juridictions-de-commerce-chapitre-1-organisation-des-tribunaux-de-commerce/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-04",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Jusqu'à quel montant le tribunal de commerce statue-t-il en premier et dernier ressort (art. 10 de la loi n° 2016-1110) ?",
+     "o": [
+      "5 000 000 FCFA",
+      "100 000 000 FCFA",
+      "300 000 000 FCFA",
+      "25 000 000 FCFA"
+     ],
+     "a": 3,
+     "e": "L'article 10 fixe le taux de ressort à 25 000 000 FCFA : en deçà ou à égalité, premier et dernier ressort ; au-delà ou si l'intérêt est indéterminé, premier ressort (appel possible).",
+     "ed": [
+      "Ce montant n'est pas celui de l'article 10.",
+      "Ce montant n'est pas le taux de ressort de la loi de 2016.",
+      "300 000 000 FCFA est le seuil au-delà duquel le président doit présider (art. 11), non le taux de ressort.",
+      null
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, titre II : attributions des juridictions de commerce (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-ii-attributions-des-juridictions-de-commerce/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-05",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Qui nomme les juges consulaires des juridictions de commerce ?",
+     "o": [
+      "Le Président de la République par décret en Conseil des ministres",
+      "Le ministre chargé de la Justice par arrêté, sur proposition de la chambre de commerce et d'industrie",
+      "Les commerçants par élection directe",
+      "Le premier président de la Cour de cassation"
+     ],
+     "a": 1,
+     "e": "L'article 35 prévoit que les juges consulaires sont nommés par arrêté du ministre chargé de la Justice, sur proposition de la chambre de commerce et d'industrie, qui établit une liste d'aptitude.",
+     "ed": [
+      "Le décret concerne les juges professionnels (art. 34), pas les juges consulaires.",
+      null,
+      "La loi ivoirienne ne prévoit pas d'élection directe : nomination sur liste d'aptitude.",
+      "Le premier président de la Cour de cassation n'intervient pas dans cette nomination."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, titre IV : juges des juridictions de commerce (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-iv-juges-des-juridictions-de-commerce/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-06",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Quelle est la durée du mandat des juges consulaires titulaires et suppléants (art. 37 de la loi n° 2016-1110) ?",
+     "o": [
+      "Deux ans non renouvelables",
+      "Cinq ans renouvelables une fois",
+      "Trois ans renouvelables",
+      "Un mandat à vie"
+     ],
+     "a": 2,
+     "e": "L'article 37 fixe le mandat des juges et conseillers consulaires, titulaires et suppléants, à trois ans renouvelables.",
+     "ed": [
+      "Le mandat est de trois ans et il est renouvelable.",
+      "Cinq ans correspond à l'expérience exigée (art. 36), pas à la durée du mandat.",
+      null,
+      "Un juge consulaire est nommé pour un mandat limité, non à vie."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, titre IV : juges des juridictions de commerce (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-iv-juges-des-juridictions-de-commerce/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-07",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Dans quel délai le tribunal de commerce doit-il statuer (art. 45 de la loi n° 2016-1110) ?",
+     "o": [
+      "Trois mois à compter de la première audience, prorogeable d'un mois",
+      "Un an à compter de l'assignation",
+      "Quinze jours à compter du dépôt de la requête",
+      "Aucun délai n'est fixé"
+     ],
+     "a": 0,
+     "e": "L'article 45 impose un délai impératif de trois mois à compter de la première audience, que le président peut proroger d'un mois : c'est la « vitesse » propre au commerce.",
+     "ed": [
+      null,
+      "Un an dépasse largement le délai impératif de trois mois.",
+      "Quinze jours est un délai de l'article 41 pour une étape intermédiaire de la procédure, non le délai pour juger l'affaire.",
+      "La loi fixe justement un délai impératif : c'est l'un de ses apports."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, section 4 : jugement (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/section-4-jugement/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-08",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Deux associés d'une SARL commerciale de Bouaké se disputent la répartition des bénéfices. Quelle juridiction est compétente ?",
+     "o": [
+      "Le tribunal du travail",
+      "Le tribunal militaire",
+      "Le tribunal administratif",
+      "Le tribunal de commerce"
+     ],
+     "a": 3,
+     "e": "L'article 9 de la loi n° 2016-1110 donne compétence aux juridictions de commerce pour les contestations entre associés d'une société commerciale ou d'un groupement d'intérêt économique.",
+     "ed": [
+      "Le litige oppose des associés, non un employeur et un salarié.",
+      "Aucune des parties n'est militaire et il ne s'agit pas d'une infraction.",
+      "Le litige est privé ; aucune personne publique ni acte administratif n'est en cause.",
+      null
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, titre II : attributions des juridictions de commerce (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-ii-attributions-des-juridictions-de-commerce/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-09",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Un commerçant réclame 30 000 000 FCFA à un fournisseur, après une tentative amiable infructueuse. Le jugement du tribunal de commerce est-il susceptible d'appel ?",
+     "o": [
+      "Non, car tout jugement du tribunal de commerce est rendu en dernier ressort",
+      "Oui, devant la cour d'appel de commerce, car le montant dépasse 25 000 000 FCFA",
+      "Oui, devant le tribunal de première instance",
+      "Non, car seul le pourvoi en cassation est ouvert au-delà de 25 000 000 FCFA"
+     ],
+     "a": 1,
+     "e": "Au-delà de 25 000 000 FCFA, le tribunal statue en premier ressort (art. 10) : l'appel est porté devant la cour d'appel de commerce compétente (art. 8).",
+     "ed": [
+      "Seuls les litiges n'excédant pas 25 000 000 FCFA sont jugés en dernier ressort.",
+      null,
+      "Le TPI est une juridiction de premier degré : il ne juge pas en appel les décisions commerciales.",
+      "C'est l'inverse : au-delà du seuil, l'appel est ouvert ; le dernier ressort concerne les petits litiges."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, titre II : attributions des juridictions de commerce (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-ii-attributions-des-juridictions-de-commerce/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-10",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Une banque saisit le tribunal de commerce d'une demande de 400 000 000 FCFA contre une société industrielle. Quelle règle particulière s'applique à la formation de jugement ?",
+     "o": [
+      "L'affaire est renvoyée au tribunal de première instance",
+      "Le président du tribunal doit présider la formation",
+      "Cinq juges consulaires doivent siéger",
+      "Le ministère public doit obligatoirement être présent"
+     ],
+     "a": 1,
+     "e": "Selon l'article 11, lorsque l'intérêt du litige dépasse 300 000 000 FCFA, le président du tribunal de commerce doit présider lui-même la formation.",
+     "ed": [
+      "Le montant ne fait pas sortir l'affaire de la compétence commerciale.",
+      null,
+      "La loi ne prévoit pas cinq juges consulaires pour ce montant.",
+      "La présence du ministère public à l'audience est facultative (art. 14)."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1110 du 8 décembre 2016, titre III : organisation des tribunaux de commerce (Loidici)",
+      "u": "https://loidici.biz/2018/09/22/titre-iii-organisation-des-juridictions-de-commerce-chapitre-1-organisation-des-tribunaux-de-commerce/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-11",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Quelle décision du Conseil constitutionnel a rejeté la contestation des articles 5, 10 et 41 de la loi n° 2016-1110 ?",
+     "o": [
+      "La décision n° CI-2017-305/21-03/CC/SG du 21 mars 2017",
+      "La décision n° CI-2019-002 du 13 février 2019",
+      "La décision du 8 novembre 2016",
+      "La décision du 4 juillet 2014 sur la LOLF"
+     ],
+     "a": 0,
+     "e": "Par la décision n° CI-2017-305 du 21 mars 2017, le Conseil constitutionnel a jugé l'exception d'inconstitutionnalité recevable mais mal fondée, et l'a rejetée.",
+     "ed": [
+      null,
+      "La décision de 2019 porte sur la loi organique relative à la Cour des comptes.",
+      "Le 8 novembre 2016 est la date de la Constitution, non d'une décision sur la loi de décembre 2016.",
+      "Une décision de 2014 ne peut pas juger une loi de 2016."
+     ],
+     "src": {
+      "t": "Conseil constitutionnel, décision n° CI-2017-305/21-03/CC/SG du 21 mars 2017 (juridictions de commerce)",
+      "u": "https://www.conseil-constitutionnel.ci/sites/default/files/14994356741.pdf"
+     }
+    },
+    {
+     "id": "n20270102-oj07-12",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Selon l'article 794 du Code de procédure pénale, de quelles juridictions le mineur de dix-huit ans auquel est imputée une infraction est-il seul justiciable ?",
+     "o": [
+      "Du tribunal de première instance statuant en matière correctionnelle",
+      "De la cour d'assises de droit commun",
+      "Du juge des enfants, du tribunal pour enfants ou du tribunal criminel pour mineurs",
+      "Du juge de l'application des peines"
+     ],
+     "a": 2,
+     "e": "L'article 794 réserve le mineur au juge des enfants, au tribunal pour enfants ou au tribunal criminel pour mineurs : des juridictions spécialisées, orientées vers la protection.",
+     "ed": [
+      "Le tribunal correctionnel des majeurs n'est pas compétent pour le mineur.",
+      "Le mineur accusé de crime relève du tribunal criminel pour mineurs, non de la juridiction des majeurs.",
+      null,
+      "Le juge de l'application des peines intervient après condamnation, il ne juge pas l'infraction."
+     ],
+     "src": {
+      "t": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), dispositions applicables au mineur auquel est imputée une infraction (Loidici)",
+      "u": "https://loidici.biz/2019/06/07/chapitre-2-dispositions-applicables-au-mineur-auquel-est-imputee-une-infraction/lois-article-par-article/codes/le-code-de-procedure-penale-2018/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-13",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Où trouve-t-on un tribunal pour enfants, selon l'article 801 du Code de procédure pénale ?",
+     "o": [
+      "Au siège de chaque cour d'appel seulement",
+      "Au siège de chaque tribunal de première instance",
+      "Seulement à Abidjan",
+      "Dans chaque commune de plus de 50 000 habitants"
+     ],
+     "a": 1,
+     "e": "L'article 801 dispose qu'il existe, au siège de chaque tribunal de première instance, un tribunal pour enfants et un ou plusieurs juges des enfants.",
+     "ed": [
+      "L'article 801 vise le siège du tribunal de première instance, non celui de la cour d'appel.",
+      null,
+      "Le texte prévoit un tribunal pour enfants dans chaque TPI, pas un tribunal unique.",
+      "Le critère est le siège du TPI, non la population de la commune."
+     ],
+     "src": {
+      "t": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), dispositions applicables au mineur auquel est imputée une infraction (Loidici)",
+      "u": "https://loidici.biz/2019/06/07/chapitre-2-dispositions-applicables-au-mineur-auquel-est-imputee-une-infraction/lois-article-par-article/codes/le-code-de-procedure-penale-2018/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-14",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Quelle est la composition du tribunal pour enfants (art. 821 du Code de procédure pénale) ?",
+     "o": [
+      "Trois magistrats professionnels",
+      "Le juge des enfants seul",
+      "Le procureur de la République et deux juges",
+      "Le juge des enfants, président, et deux assesseurs"
+     ],
+     "a": 3,
+     "e": "L'article 821 compose le tribunal pour enfants du juge des enfants, président, et de deux assesseurs nommés pour quatre ans par arrêté du ministre de la Justice.",
+     "ed": [
+      "Les assesseurs ne sont pas des magistrats professionnels.",
+      "Le juge des enfants peut statuer seul dans certains cas, mais le tribunal pour enfants est collégial.",
+      "Le procureur exerce l'action publique ; il ne fait pas partie de la juridiction de jugement.",
+      null
+     ],
+     "src": {
+      "t": "Loidici, « Comment est composé le tribunal des enfants ? » (article 821 du Code de procédure pénale)",
+      "u": "https://loidici.biz/2023/04/24/40-comment-est-compose-le-tribunal-des-enfants/application-loidici/domaine-penal/code-de-procedure-penale/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-15",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Awa, 16 ans et demi, est accusée d'un crime. Quelle juridiction la jugera ?",
+     "o": [
+      "Le tribunal criminel pour mineurs",
+      "Le juge des enfants statuant seul en chambre du conseil",
+      "Le tribunal criminel de droit commun",
+      "Le tribunal militaire"
+     ],
+     "a": 0,
+     "e": "L'article 817 du Code de procédure pénale prévoit que le mineur âgé de seize ans au moins, accusé de crime, est jugé par le tribunal criminel pour mineurs.",
+     "ed": [
+      null,
+      "Le juge des enfants statuant seul connaît des contraventions, pas des crimes.",
+      "Un mineur n'est justiciable que des juridictions pour mineurs (art. 794).",
+      "Rien n'indique une infraction militaire ni une justiciable militaire."
+     ],
+     "src": {
+      "t": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), dispositions applicables au mineur auquel est imputée une infraction (Loidici)",
+      "u": "https://loidici.biz/2019/06/07/chapitre-2-dispositions-applicables-au-mineur-auquel-est-imputee-une-infraction/lois-article-par-article/codes/le-code-de-procedure-penale-2018/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-16",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Moussa, 15 ans, est poursuivi pour un crime. Devant quelle juridiction est-il renvoyé ?",
+     "o": [
+      "Le tribunal criminel pour mineurs, comme tout mineur accusé de crime",
+      "Le tribunal pour enfants",
+      "La chambre criminelle spéciale de la cour d'appel",
+      "Le tribunal de commerce"
+     ],
+     "a": 1,
+     "e": "L'article 815 du Code de procédure pénale précise que, dans tous les cas, les mineurs âgés de moins de seize ans sont renvoyés devant le tribunal pour enfants.",
+     "ed": [
+      "Le tribunal criminel pour mineurs ne juge que les mineurs de seize ans au moins (art. 817).",
+      null,
+      "La chambre criminelle spéciale statue en appel des décisions du tribunal criminel pour mineurs (art. 835).",
+      "Le tribunal de commerce ne juge aucune infraction pénale."
+     ],
+     "src": {
+      "t": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), dispositions applicables au mineur auquel est imputée une infraction (Loidici)",
+      "u": "https://loidici.biz/2019/06/07/chapitre-2-dispositions-applicables-au-mineur-auquel-est-imputee-une-infraction/lois-article-par-article/codes/le-code-de-procedure-penale-2018/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-17",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Laquelle de ces règles de publicité s'applique devant le tribunal pour enfants (art. 823 du Code de procédure pénale) ?",
+     "o": [
+      "Les débats sont publics et peuvent être filmés",
+      "Les débats sont à huis clos et le jugement est secret",
+      "Les débats sont restreints, mais le jugement est rendu en audience publique",
+      "La presse peut publier librement le compte rendu des débats"
+     ],
+     "a": 2,
+     "e": "L'article 823 restreint l'accès aux débats (témoins, proches parents, tuteur…), interdit la publication du compte rendu, mais impose que le jugement soit rendu en audience publique, en présence du mineur.",
+     "ed": [
+      "L'accès aux débats est au contraire limité pour protéger l'enfant.",
+      "Le jugement, lui, est rendu en audience publique : il n'est pas secret.",
+      null,
+      "La publication du compte rendu des débats est interdite."
+     ],
+     "src": {
+      "t": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), dispositions applicables au mineur auquel est imputée une infraction (Loidici)",
+      "u": "https://loidici.biz/2019/06/07/chapitre-2-dispositions-applicables-au-mineur-auquel-est-imputee-une-infraction/lois-article-par-article/codes/le-code-de-procedure-penale-2018/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-18",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Le procureur veut faire juger un mineur de 17 ans par la procédure de flagrant délit. Est-ce possible ?",
+     "o": [
+      "Oui, si l'infraction est un délit flagrant",
+      "Oui, avec l'accord des parents",
+      "Non, seule la citation directe est possible",
+      "Non, le procureur doit saisir le juge des enfants ; flagrant délit et citation directe sont exclus"
+     ],
+     "a": 3,
+     "e": "L'article 804 du Code de procédure pénale exclut pour le mineur la procédure de flagrant délit et la citation directe : le procureur saisit le juge des enfants.",
+     "ed": [
+      "La flagrance ne permet pas d'écarter la règle protectrice de l'article 804.",
+      "L'accord des parents ne peut pas écarter une règle d'ordre public de procédure.",
+      "La citation directe est également exclue par l'article 804.",
+      null
+     ],
+     "src": {
+      "t": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), dispositions applicables au mineur auquel est imputée une infraction (Loidici)",
+      "u": "https://loidici.biz/2019/06/07/chapitre-2-dispositions-applicables-au-mineur-auquel-est-imputee-une-infraction/lois-article-par-article/codes/le-code-de-procedure-penale-2018/"
+     }
+    },
+    {
+     "id": "n20270102-oj07-19",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Quel texte organise la procédure devant le tribunal militaire en Côte d'Ivoire ?",
+     "o": [
+      "La loi n° 2016-1110 du 8 décembre 2016",
+      "La loi n° 74-350 du 24 juillet 1974 portant code de procédure militaire",
+      "La loi n° 2018-975 du 27 décembre 2018",
+      "La loi n° 2010-272 du 30 septembre 2010"
+     ],
+     "a": 1,
+     "e": "Le code de procédure militaire résulte de la loi n° 74-350 du 24 juillet 1974 ; le tribunal militaire d'Abidjan, créé en 1974, juge selon ses règles.",
+     "ed": [
+      "Cette loi crée les juridictions de commerce.",
+      null,
+      "Cette loi porte Code de procédure pénale (dont les règles sur les mineurs).",
+      "Cette loi interdit la traite et les pires formes de travail des enfants."
+     ],
+     "src": {
+      "t": "Refworld, Code pénal de Côte d'Ivoire (1981), renvoi à la loi n° 74-350 du 24 juillet 1974 portant code de procédure militaire",
+      "u": "https://www.refworld.org/legal/legislation/natlegbod/1981/fr/40021"
+     }
+    },
+    {
+     "id": "n20270102-oj07-20",
+     "m": "oj",
+     "tag": "niv-oj07",
+     "q": "Comment s'appelle le magistrat qui dirige le parquet du tribunal militaire d'Abidjan ?",
+     "o": [
+      "Le procureur général militaire",
+      "Le juge d'instruction militaire",
+      "Le commissaire du gouvernement",
+      "L'avocat général des armées"
+     ],
+     "a": 2,
+     "e": "Devant le tribunal militaire, le parquet est dirigé par un commissaire du gouvernement ; en 2017, cette fonction était exercée par le colonel Ange Bernard Kessi.",
+     "ed": [
+      "Ce titre n'est pas celui utilisé devant le tribunal militaire d'Abidjan.",
+      "Le juge d'instruction instruit ; il ne dirige pas le parquet.",
+      null,
+      "Ce titre n'est pas celui du chef du parquet militaire."
+     ],
+     "src": {
+      "t": "Abidjan.net (APA), 4 juillet 2017 : « Tribunal militaire d'Abidjan : 90 % des affaires inscrites émanent de plaintes des civils »",
+      "u": "https://news.abidjan.net/articles/617962/tribunal-militaire-dabidjan-90-des-affaires-inscrites-emanent-de-plaintes-des-civils-colonel-ange-kessi"
+     }
+    },
+    {
+     "id": "n20270102-de08-01",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "À quelle date la Côte d'Ivoire a-t-elle ratifié les conventions n° 138 et n° 182 de l'OIT ?",
+     "o": [
+      "Le 20 novembre 1989",
+      "Le 7 février 2003",
+      "Le 30 septembre 2010",
+      "Le 1er avril 2016"
+     ],
+     "a": 1,
+     "e": "Selon l'Alliance 8.7, la Côte d'Ivoire a ratifié la convention n° 138 (âge minimum) et la convention n° 182 (pires formes) le même jour, le 7 février 2003 : « 138 = l'âge ; 182 = l'urgence ».",
+     "ed": [
+      "Cette date ne correspond pas à la ratification des conventions n° 138 et n° 182 par la Côte d'Ivoire.",
+      null,
+      "Le 30 septembre 2010 est la date de la loi ivoirienne n° 2010-272.",
+      "Le 1er avril 2016 est la date de ratification d'autres conventions de l'OIT (n° 155 et n° 187)."
+     ],
+     "src": {
+      "t": "Alliance 8.7, Côte d'Ivoire pays pionnier (ratifications des conventions de l'OIT)",
+      "u": "https://alliance87.org/fr/node/38"
+     }
+    },
+    {
+     "id": "n20270102-de08-02",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Comment la loi n° 2010-272 du 30 septembre 2010 définit-elle l'enfant (art. 3) ?",
+     "o": [
+      "Tout être humain âgé de moins de seize ans",
+      "Toute personne non mariée de moins de vingt et un ans",
+      "Tout être humain âgé de moins de dix-huit ans révolus",
+      "Tout élève soumis à l'obligation scolaire"
+     ],
+     "a": 2,
+     "e": "L'article 3 de la loi n° 2010-272 définit l'enfant comme tout être humain âgé de moins de dix-huit ans révolus, comme la Convention relative aux droits de l'enfant.",
+     "ed": [
+      "Seize ans est l'âge minimum d'emploi, non la limite de l'enfance.",
+      "Ni le mariage ni l'âge de vingt et un ans ne figurent dans la définition de la loi.",
+      null,
+      "L'obligation scolaire s'arrête à 16 ans ; l'enfance juridique dure jusqu'à 18 ans."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-03",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Quel est l'âge minimum d'admission à l'emploi fixé par le Code du travail ivoirien de 2015 ?",
+     "o": [
+      "16 ans",
+      "12 ans",
+      "14 ans",
+      "18 ans"
+     ],
+     "a": 0,
+     "e": "Le Code du travail (loi n° 2015-532 du 20 juillet 2015) fixe l'âge minimum d'emploi à 16 ans, relevé depuis 14 ans ; il coïncide avec la fin de l'école obligatoire.",
+     "ed": [
+      null,
+      "12 ans est en dessous même de l'âge des travaux légers (13 ans).",
+      "14 ans était l'ancien âge légal, remplacé par 16 ans en 2015.",
+      "18 ans est l'âge à partir duquel les travaux dangereux sont permis, non l'âge d'emploi."
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-04",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Entre quels âges les travaux légers sont-ils admis en Côte d'Ivoire, selon l'arrêté n° 2017-016 MEPS/CAB du 2 juin 2017 ?",
+     "o": [
+      "De 10 à 14 ans",
+      "De 16 à 18 ans",
+      "De 14 à 18 ans",
+      "De 13 à 16 ans"
+     ],
+     "a": 3,
+     "e": "L'arrêté n° 2017-016 du 2 juin 2017 fixe la liste des travaux légers autorisés aux enfants de 13 à 16 ans (règle « 13 – 16 – 18 »).",
+     "ed": [
+      "Aucun travail, même léger, n'est admis à 10 ans.",
+      "À partir de 16 ans, l'enfant peut être employé ; la notion de travaux légers concerne les 13-16 ans.",
+      "Cette tranche ne correspond pas à l'arrêté sur les travaux légers.",
+      null
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-05",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Jusqu'à quel âge l'école est-elle obligatoire en Côte d'Ivoire (loi n° 2015-635 du 17 septembre 2015) ?",
+     "o": [
+      "12 ans",
+      "16 ans",
+      "15 ans",
+      "18 ans"
+     ],
+     "a": 1,
+     "e": "La loi n° 2015-635 rend l'école gratuite et obligatoire pour les enfants de 6 à 16 ans, ce qui explique que l'âge minimum d'emploi soit aussi de 16 ans.",
+     "ed": [
+      "12 ans correspond environ à la fin du primaire, non à la fin de l'obligation.",
+      null,
+      "L'obligation s'étend jusqu'à 16 ans, pas 15.",
+      "18 ans est la fin de l'enfance juridique, non de l'obligation scolaire."
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-06",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Quels actes la loi n° 2010-272 vise-t-elle dans sa définition de la traite d'enfants (art. 11) ?",
+     "o": [
+      "Seulement le passage d'une frontière avec un enfant",
+      "Seulement la vente d'un enfant contre de l'argent",
+      "Le recrutement, le transport, le transfert, l'hébergement ou l'accueil d'enfants, dans le pays ou hors du pays",
+      "Seulement l'adoption internationale irrégulière"
+     ],
+     "a": 2,
+     "e": "L'article 11 retient cinq actes (recruter, transporter, transférer, héberger, accueillir), à l'intérieur ou à l'extérieur d'un pays : la traite peut être interne (« RT-THA »).",
+     "ed": [
+      "La loi vise expressément les actes commis à l'intérieur du pays.",
+      "La vente est une forme possible, mais la définition est bien plus large.",
+      null,
+      "L'adoption irrégulière n'est pas la définition de la traite donnée par l'article 11."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-07",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Qui préside le Comité national de surveillance des actions de lutte contre la traite, l'exploitation et le travail des enfants (CNS) ?",
+     "o": [
+      "Le Premier ministre",
+      "Le ministre chargé du Travail",
+      "Le représentant de l'UNICEF",
+      "La Première Dame de la République"
+     ],
+     "a": 3,
+     "e": "Le CNS, créé par le décret n° 2011-366 du 3 novembre 2011, est présidé par la Première Dame de la République ; il suit et évalue l'action du Gouvernement.",
+     "ed": [
+      "Le Premier ministre ne préside ni le CNS ni le CIM selon les textes cités.",
+      "Le ministre chargé du Travail préside le CIM, l'organe d'action, non le CNS.",
+      "Un organisme international ne préside pas un comité national ivoirien.",
+      null
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-08",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Quel organe conçoit et met en œuvre la politique du Gouvernement contre la traite et le travail des enfants ?",
+     "o": [
+      "Le Comité interministériel (CIM), créé par le décret n° 2011-365",
+      "Le Conseil constitutionnel",
+      "La Cour des comptes",
+      "Le Conseil économique, social, environnemental et culturel"
+     ],
+     "a": 0,
+     "e": "Le CIM, créé par le décret n° 2011-365 du 3 novembre 2011 et présidé par le ministre chargé du Travail, conçoit et met en œuvre cette politique ; le CNS la surveille.",
+     "ed": [
+      null,
+      "Le Conseil constitutionnel juge la constitutionnalité des lois, il ne pilote pas de politique.",
+      "La Cour des comptes contrôle les finances publiques, pas la lutte contre la traite.",
+      "Le CESEC est une assemblée consultative, non l'organe de mise en œuvre."
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-09",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Fanta, 14 ans, porte chaque jour de lourds sacs de ciment sur un chantier pendant les heures de classe. Comment qualifier ce travail ?",
+     "o": [
+      "Un travail léger, permis à partir de 13 ans",
+      "Un travail dangereux, interdit avant 18 ans",
+      "Un travail licite, car Fanta a plus de 14 ans",
+      "Un simple manquement scolaire, sans qualification pénale"
+     ],
+     "a": 1,
+     "e": "Porter de lourdes charges sur un chantier et manquer l'école met en danger la santé et prive de scolarité : c'est un travail dangereux (art. 5 de la loi n° 2010-272), interdit aux moins de 18 ans.",
+     "ed": [
+      "Un travail léger ne doit ni nuire à la santé ni empêcher l'école.",
+      null,
+      "L'ancien seuil de 14 ans ne rend pas licite un travail dangereux, interdit avant 18 ans.",
+      "La loi n° 2010-272 sanctionne le travail dangereux des enfants (art. 19)."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-10",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Le père de Fanta l'a sciemment laissée faire ce travail dangereux. Quelle peine encourt-il selon l'article 19 de la loi n° 2010-272 ?",
+     "o": [
+      "Une simple amende de 50 000 FCFA",
+      "L'emprisonnement à vie",
+      "Un à cinq ans d'emprisonnement et 500 000 à 1 000 000 FCFA d'amende, ou l'une de ces peines",
+      "Dix à vingt ans d'emprisonnement"
+     ],
+     "a": 2,
+     "e": "L'article 19 punit le parent ou le tuteur qui laisse sciemment un enfant effectuer un travail dangereux d'un à cinq ans d'emprisonnement et de 500 000 à 1 000 000 FCFA d'amende, ou de l'une de ces deux peines.",
+     "ed": [
+      "Cette amende ne correspond pas à l'article 19.",
+      "L'emprisonnement à vie est réservé aux cas les plus graves de l'article 33.",
+      null,
+      "Dix à vingt ans est la peine de la traite (art. 21), non du travail dangereux."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-11",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Un recruteur emmène deux enfants de 10 ans de Man vers une plantation de Soubré pour les y faire travailler. Quelle peine prévoit la loi n° 2010-272 ?",
+     "o": [
+      "Un à trois mois d'emprisonnement",
+      "Aucune, car il n'y a pas franchissement de frontière",
+      "Un à cinq ans d'emprisonnement",
+      "Vingt ans d'emprisonnement, car les victimes ont moins de 14 ans"
+     ],
+     "a": 3,
+     "e": "Le transport d'enfants en vue de leur exploitation est une traite, même interne (art. 11). Les victimes ont moins de 14 ans : circonstance aggravante, 20 ans d'emprisonnement (art. 22).",
+     "ed": [
+      "Un à trois mois est la peine du défaut de dénonciation (art. 34).",
+      "L'article 11 vise aussi les actes commis à l'intérieur du pays.",
+      "Un à cinq ans est la peine du parent qui tolère un travail dangereux (art. 19).",
+      null
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-12",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Dans quel cas l'emprisonnement à vie peut-il être prononcé selon l'article 33 de la loi n° 2010-272 ?",
+     "o": [
+      "Lorsque la traite ou la pire forme de travail a entraîné la disparition, la mort ou une incapacité permanente de plus de 30 % de la victime",
+      "Dès qu'un enfant a moins de 14 ans",
+      "Dès la première infraction de travail dangereux",
+      "Lorsque l'auteur est un parent de l'enfant"
+     ],
+     "a": 0,
+     "e": "L'article 33 permet l'emprisonnement à vie quand les actes ont entraîné la disparition ou la mort de la victime, ou une incapacité permanente de plus de 30 %.",
+     "ed": [
+      null,
+      "L'âge de moins de 14 ans aggrave la traite à 20 ans (art. 22), mais n'entraîne pas à lui seul la perpétuité.",
+      "Le travail dangereux est puni d'un à cinq ans pour le parent (art. 19).",
+      "La qualité de parent n'est pas le critère de l'article 33."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-13",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Un voisin sait depuis des mois qu'un enfant de 9 ans est exploité chez un commerçant, mais ne dit rien. Que prévoit l'article 34 de la loi n° 2010-272 ?",
+     "o": [
+      "Rien, car seul l'exploitant est punissable",
+      "Un à trois mois d'emprisonnement et 50 000 à 100 000 FCFA d'amende, ou l'une de ces peines",
+      "Dix à vingt ans d'emprisonnement",
+      "Une simple mesure d'avertissement administratif"
+     ],
+     "a": 1,
+     "e": "L'article 34 punit celui qui ne prévient pas ou ne dénonce pas les faits d'un à trois mois d'emprisonnement et de 50 000 à 100 000 FCFA d'amende, ou de l'une de ces peines.",
+     "ed": [
+      "La loi punit aussi le silence de celui qui sait : c'est l'objet de l'article 34.",
+      null,
+      "Dix à vingt ans est la peine de la traite, pas du défaut de dénonciation.",
+      "La loi prévoit une sanction pénale, non un simple avertissement."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-14",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Selon la loi n° 2016-1111 relative à la lutte contre la traite des personnes, quelle peine encourt l'auteur d'une traite commise à l'égard d'un mineur de dix-huit ans (art. 6) ?",
+     "o": [
+      "Six mois à deux ans d'emprisonnement",
+      "Une amende seulement",
+      "Dix à vingt ans d'emprisonnement et 10 000 000 à 50 000 000 FCFA d'amende",
+      "Cinq ans d'emprisonnement au plus"
+     ],
+     "a": 2,
+     "e": "L'article 6 de la loi n° 2016-1111 aggrave la peine lorsque la victime est mineure : 10 à 20 ans d'emprisonnement et 10 000 000 à 50 000 000 FCFA d'amende.",
+     "ed": [
+      "La peine est bien plus lourde quand la victime est mineure.",
+      "La loi prévoit un emprisonnement, pas seulement une amende.",
+      null,
+      "Pour une victime mineure, l'article 6 prévoit au moins dix ans : « cinq ans au plus » est donc faux."
+     ],
+     "src": {
+      "t": "Loi n° 2016-1111 du 8 décembre 2016 relative à la lutte contre la traite des personnes (FAOLEX)",
+      "u": "https://faolex.fao.org/docs/pdf/ivc207134.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-15",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Quels numéros verts gratuits permettent de signaler un enfant victime d'exploitation en Côte d'Ivoire ?",
+     "o": [
+      "Le 110 et le 111",
+      "Le 180 et le 185",
+      "Le 170 et le 117",
+      "Le 116 et le 1308"
+     ],
+     "a": 3,
+     "e": "Le CNS indique deux lignes vertes gratuites, le 116 et le 1308, pour signaler les enfants victimes ; signaler est aussi un devoir (art. 34 de la loi n° 2010-272).",
+     "ed": [
+      "Ces numéros ne sont pas les lignes vertes citées par le CNS pour les enfants.",
+      "Ces numéros ne sont pas ceux cités par le CNS pour signaler un enfant exploité.",
+      "Ces numéros ne sont pas les lignes vertes dédiées à la protection des enfants citées par le CNS.",
+      null
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-16",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Laquelle de ces situations N'EST PAS une pire forme de travail des enfants au sens de l'article 4 de la loi n° 2010-272 ?",
+     "o": [
+      "Utiliser un enfant pour transporter de la drogue",
+      "Une fille de 14 ans qui aide une heure par jour à vendre des beignets après l'école",
+      "Soumettre un enfant à l'exploitation sexuelle",
+      "Réduire un enfant en esclavage"
+     ],
+     "a": 1,
+     "e": "Une aide courte, hors temps scolaire et sans danger, à partir de 13 ans, relève des travaux légers. Les pires formes (art. 4) sont l'esclavage, la traite, l'exploitation sexuelle, les activités illicites et les travaux nuisibles à la santé ou à la moralité.",
+     "ed": [
+      "L'utilisation dans une activité illicite est une pire forme (art. 4), punie de 10 à 20 ans (art. 30).",
+      null,
+      "L'exploitation sexuelle figure parmi les pires formes de l'article 4.",
+      "L'esclavage est la première des pires formes visées par l'article 4."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-17",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "La loi n° 2010-272 mentionne des « jeunes travailleurs » ayant atteint « l'âge de quatorze ans ». Un employeur en déduit qu'il peut embaucher un adolescent de 14 ans à plein temps aujourd'hui. A-t-il raison ?",
+     "o": [
+      "Oui, la loi de 2010 l'y autorise expressément",
+      "Oui, si les parents donnent leur accord écrit",
+      "Non, l'âge minimum d'emploi est désormais de 16 ans selon le Code du travail de 2015",
+      "Non, l'âge minimum d'emploi est de 18 ans"
+     ],
+     "a": 2,
+     "e": "Quatorze ans était l'âge légal en 2010. Le Code du travail de 2015 l'a relevé à 16 ans : c'est la règle applicable (« 13 – 16 – 18 »). C'est l'exception à isoler sur votre fiche.",
+     "ed": [
+      "La loi de 2010 renvoie à l'âge légal de l'époque, remplacé depuis par 16 ans.",
+      "L'accord des parents ne peut pas abaisser un âge minimum d'ordre public.",
+      null,
+      "18 ans est l'âge des travaux dangereux, non l'âge minimum d'emploi."
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-18",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Par quel texte a été créé le Comité interministériel de lutte contre la traite, l'exploitation et le travail des enfants (CIM) ?",
+     "o": [
+      "Le décret n° 2011-365 du 3 novembre 2011",
+      "La loi n° 2010-272 du 30 septembre 2010",
+      "Le décret n° 2011-366 du 3 novembre 2011",
+      "La loi n° 2016-1111 du 8 décembre 2016"
+     ],
+     "a": 0,
+     "e": "Le CIM a été créé par le décret n° 2011-365 du 3 novembre 2011 ; le décret n° 2011-366 du même jour crée le CNS. Astuce : 365 agit avant 366 surveille.",
+     "ed": [
+      null,
+      "La loi de 2010 définit les infractions ; elle ne crée pas le CIM.",
+      "Le décret n° 2011-366 crée le CNS, non le CIM.",
+      "La loi de 2016 prévoit un comité national de lutte contre la traite des personnes, distinct du CIM."
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-19",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Quelle est la peine de base de la traite d'enfants prévue par l'article 21 de la loi n° 2010-272 ?",
+     "o": [
+      "Un à cinq ans d'emprisonnement",
+      "Dix à vingt ans d'emprisonnement et 5 000 000 à 20 000 000 FCFA d'amende",
+      "Vingt ans d'emprisonnement dans tous les cas",
+      "Une amende de 500 000 FCFA"
+     ],
+     "a": 1,
+     "e": "L'article 21 punit la traite d'enfants de 10 à 20 ans d'emprisonnement et de 5 000 000 à 20 000 000 FCFA d'amende ; l'article 22 porte la peine à 20 ans dans les cas aggravés.",
+     "ed": [
+      "Un à cinq ans est la peine du parent qui tolère un travail dangereux (art. 19).",
+      null,
+      "Vingt ans est la peine des cas aggravés (art. 22), pas de la traite simple.",
+      "Une simple amende ne correspond à aucune peine de la traite."
+     ],
+     "src": {
+      "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+      "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+     }
+    },
+    {
+     "id": "n20270102-de08-20",
+     "m": "denf",
+     "tag": "niv-de08",
+     "q": "Quelle proposition sur le travail des enfants en Côte d'Ivoire est EXACTE ?",
+     "o": [
+      "Tout travail d'un enfant de moins de 18 ans est interdit",
+      "La traite suppose toujours le passage d'une frontière",
+      "Le CNS est présidé par le ministre chargé du Travail",
+      "Un enfant de 13 ans peut effectuer des travaux légers"
+     ],
+     "a": 3,
+     "e": "Les travaux légers sont admis de 13 à 16 ans (arrêté n° 2017-016 du 2 juin 2017). Ce qui est interdit, c'est l'emploi avant 16 ans, le travail dangereux avant 18 ans et les pires formes.",
+     "ed": [
+      "Faux : les travaux légers sont permis entre 13 et 16 ans, et l'emploi dès 16 ans.",
+      "Faux : l'article 11 vise les actes commis à l'intérieur comme à l'extérieur du pays.",
+      "Faux : le ministre chargé du Travail préside le CIM ; le CNS est présidé par la Première Dame.",
+      null
+     ],
+     "src": {
+      "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+      "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+     }
+    },
+    {
+     "id": "n20270102-cg-01",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Par quelle résolution l'Assemblée générale des Nations Unies a-t-elle adopté, en novembre 2000, la Convention contre la criminalité transnationale organisée ?",
+     "o": [
+      "La résolution 217 A",
+      "La résolution 55/25",
+      "La résolution 1325",
+      "La résolution 44/25"
+     ],
+     "a": 1,
+     "e": "La Convention des Nations Unies contre la criminalité transnationale organisée a été adoptée en novembre 2000 par la résolution 55/25 de l'Assemblée générale.",
+     "ed": [
+      "Ce n'est pas la résolution d'adoption de cette convention : l'ONUDC cite la résolution 55/25.",
+      null,
+      "Ce numéro n'est pas celui de la résolution d'adoption, qui est la 55/25.",
+      "Ce numéro ne correspond pas à la résolution d'adoption citée par l'ONUDC, la 55/25."
+     ],
+     "src": {
+      "t": "ONUDC, Éducation pour la justice : adoption de la Convention contre la criminalité organisée",
+      "u": "https://www.unodc.org/e4j/fr/organized-crime/module-14/key-issues/adoption-of-organized-crime-convention.html"
+     }
+    },
+    {
+     "id": "n20270102-cg-02",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Dans quelle ville la Convention des Nations Unies contre la criminalité transnationale organisée a-t-elle été signée par les États en décembre 2000, ce qui lui vaut son surnom ?",
+     "o": [
+      "Genève",
+      "Vienne",
+      "Palerme",
+      "New York"
+     ],
+     "a": 2,
+     "e": "En décembre 2000, la Convention a été signée par les États membres à Palerme, en Italie : on parle de « Convention de Palerme » et de « protocoles de Palerme ».",
+     "ed": [
+      "Genève n'est pas la ville de signature de cette convention.",
+      "Vienne abrite l'ONUDC, mais la convention a été signée à Palerme.",
+      null,
+      "L'adoption a eu lieu à l'Assemblée générale, mais la signature s'est faite à Palerme."
+     ],
+     "src": {
+      "t": "ONUDC, Éducation pour la justice : adoption de la Convention contre la criminalité organisée",
+      "u": "https://www.unodc.org/e4j/fr/organized-crime/module-14/key-issues/adoption-of-organized-crime-convention.html"
+     }
+    },
+    {
+     "id": "n20270102-cg-03",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Quand la Convention des Nations Unies contre la criminalité transnationale organisée est-elle entrée en vigueur ?",
+     "o": [
+      "Le 29 septembre 2003",
+      "Le 15 novembre 2000",
+      "Le 1er juillet 2002",
+      "Le 12 juin 2002"
+     ],
+     "a": 0,
+     "e": "Selon l'ONUDC, la Convention contre la criminalité transnationale organisée est entrée en vigueur le 29 septembre 2003, près de trois ans après sa signature à Palerme.",
+     "ed": [
+      null,
+      "En novembre 2000, la convention venait seulement d'être adoptée ; elle n'était pas en vigueur.",
+      "Cette date n'est pas celle de l'entrée en vigueur, fixée au 29 septembre 2003 selon l'ONUDC.",
+      "Le 12 juin 2002 est la première Journée mondiale contre le travail des enfants, célébrée par l'OIT."
+     ],
+     "src": {
+      "t": "ONUDC, Éducation pour la justice : adoption de la Convention contre la criminalité organisée",
+      "u": "https://www.unodc.org/e4j/fr/organized-crime/module-14/key-issues/adoption-of-organized-crime-convention.html"
+     }
+    },
+    {
+     "id": "n20270102-cg-04",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "En quelle année l'Organisation internationale du Travail a-t-elle célébré pour la première fois la Journée mondiale contre le travail des enfants, le 12 juin ?",
+     "o": [
+      "1999",
+      "2015",
+      "1919",
+      "2002"
+     ],
+     "a": 3,
+     "e": "L'OIT a célébré la première Journée mondiale contre le travail des enfants le 12 juin 2002 ; elle est depuis observée chaque 12 juin.",
+     "ed": [
+      "En 1999, la Journée mondiale n'existait pas encore : la première date du 12 juin 2002.",
+      "En 2015, la Journée existait déjà depuis treize ans.",
+      "La Journée est récente : l'OIT l'a célébrée pour la première fois en 2002.",
+      null
+     ],
+     "src": {
+      "t": "OIT, 12 juin 2002 : « World Day Against Child Labour will be observed for the first time »",
+      "u": "https://www.ilo.org/resource/news/world-day-against-child-labour-will-be-observed-first-time"
+     }
+    },
+    {
+     "id": "n20270102-cg-05",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Selon le directeur général de l'OIT, cité par ONU Info en juin 2026, combien d'enfants sont encore astreints au travail des enfants dans le monde ?",
+     "o": [
+      "Environ 38 millions",
+      "Près de 138 millions",
+      "Environ 1,38 milliard",
+      "Près de 13,8 millions"
+     ],
+     "a": 1,
+     "e": "À l'occasion de la Journée mondiale du 12 juin 2026, Gilbert F. Houngbo, directeur général de l'OIT, a indiqué que près de 138 millions d'enfants sont encore astreints au travail des enfants.",
+     "ed": [
+      "Le chiffre cité est près de 138 millions, pas 38 millions.",
+      null,
+      "1,38 milliard serait dix fois trop : le chiffre cité est 138 millions.",
+      "13,8 millions serait dix fois trop peu : le chiffre cité est 138 millions."
+     ],
+     "src": {
+      "t": "ONU Info, 10 juin 2026 : « Travail des enfants : l'ONU brandit le carton rouge »",
+      "u": "https://news.un.org/fr/story/2026/06/1158968"
+     }
+    },
+    {
+     "id": "n20270102-cg-06",
+     "m": "cg",
+     "tag": "cg-libre",
+     "q": "Parmi les près de 138 millions d'enfants astreints au travail selon l'OIT (juin 2026), combien effectuent des travaux dangereux ?",
+     "o": [
+      "Environ 5 millions",
+      "Environ 100 millions",
+      "54 millions",
+      "138 millions, c'est-à-dire tous"
+     ],
+     "a": 2,
+     "e": "Selon le directeur général de l'OIT cité par ONU Info le 10 juin 2026, 54 millions de ces enfants effectuent des travaux dangereux, soit environ deux sur cinq.",
+     "ed": [
+      "Le chiffre cité est 54 millions, pas 5 millions.",
+      "100 millions dépasse nettement le chiffre cité de 54 millions.",
+      null,
+      "Tous les enfants au travail ne font pas des travaux dangereux : 54 millions sur près de 138 millions."
+     ],
+     "src": {
+      "t": "ONU Info, 10 juin 2026 : « Travail des enfants : l'ONU brandit le carton rouge »",
+      "u": "https://news.un.org/fr/story/2026/06/1158968"
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "id": "L20270102da14",
+     "niv": "da14",
+     "m": "da",
+     "titre": "Le contrôle des finances publiques : contrôle interne, Cour des comptes et contrôle parlementaire",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez classer tout contrôle des finances publiques en deux familles (interne ou externe) et en trois moments (avant, pendant, après l'exécution).",
+      "= Vous saurez aussi dire ce que fait la Cour des comptes, comment le Parlement contrôle l'exécution du budget, et à quoi sert la loi de règlement.",
+      "## Ce que demande l'épreuve",
+      "En droit administratif, ce thème tombe sous forme de question de cours (« les contrôles de l'exécution du budget de l'État »), de dissertation (« le Parlement contrôle-t-il vraiment les finances publiques ? ») ou de petit cas : un député réclame un document, la Cour des comptes publie un rapport gênant, un ministre tarde à déposer la loi de règlement. Le correcteur attend un classement net, le bon texte et le « pourquoi » de chaque contrôle.",
+      "Le texte de base est la loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (titre V). Il se combine avec la loi organique n° 2014-336 du 5 juin 2014 relative aux lois de finances (LOLF) et avec la loi organique sur la Cour des comptes adoptée en décembre 2018. Sauf mention contraire, les articles cités ici sont ceux du code de transparence.",
+      "! Piège habituel : confondre contrôle « interne » et contrôle « a priori ». Interne désigne QUI contrôle (l'administration elle-même) ; a priori désigne QUAND (avant l'exécution). Un contrôle interne peut avoir lieu avant, pendant ou après.",
+      "## La méthode, pas à pas",
+      "- 1. Qui contrôle ? Un organe de l'exécutif (contrôle interne) ou un organe extérieur à l'exécutif (contrôle externe : Parlement, Cour des comptes) ?",
+      "- 2. Quand ? Avant, pendant ou après l'exécution du budget ?",
+      "- 3. Sur quoi ? La régularité (le droit a-t-il été respecté ?) ou la performance (les résultats sont-ils atteints ?) ?",
+      "- 4. Avec quel effet ? Un jugement (Cour des comptes), un vote (Parlement), une publication (citoyens) ?",
+      "- 5. Citer l'article et conclure sur la logique d'ensemble : plusieurs regards successifs sur le même argent.",
+      "> Méthode du jour, l'effet d'isolement (effet von Restorff) : dans une liste d'éléments semblables, celui qui se distingue est mieux retenu. Hedwig von Restorff l'a décrit en 1933 ; Geraci, McDaniel et leurs collègues (Memory & Cognition, 2009) le retrouvent chez les adultes jeunes et plus âgés. Usage : dans chaque liste de cette leçon, une seule exception est isolée par « ! ». Sur votre fiche, marquez-la d'une seule couleur, et d'elle seule : si tout est surligné, plus rien ne ressort."
+     ],
+     "fond": [
+      "## Notion 1 : un double contrôle, interne et externe",
+      "Règle : « les finances publiques sont soumises à un double contrôle : interne et externe » (art. 60). Le contrôle interne est exercé par l'administration sur elle-même. Le contrôle externe « est assuré par les institutions extérieures à l'exécutif, notamment le Parlement et la Cour des Comptes » (art. 63).",
+      "Pourquoi deux familles ? L'administration connaît mieux que quiconque ses propres dépenses : elle peut corriger vite. Mais un contrôleur qui dépend de celui qu'il contrôle n'est pas libre. Il faut donc aussi un regard venu de l'extérieur.",
+      "> Pour retenir : « Interne = l'exécutif se regarde ; externe = on regarde l'exécutif. »",
+      "~ Exemple résolu, classer trois contrôles. Étape 1 : un inspecteur du ministère de l'Économie vérifie les dépenses d'une direction régionale. Il appartient à l'exécutif : contrôle interne. Étape 2 : la commission des finances de l'Assemblée nationale examine l'exécution du budget : le Parlement est extérieur à l'exécutif, contrôle externe. Étape 3 : la Cour des comptes juge les comptes d'un comptable public : juridiction extérieure à l'exécutif, contrôle externe.",
+      "? Le ministre chargé du Budget charge ses propres services de vérifier les dépenses d'un hôpital public. Contrôle interne ou externe ? || Interne. Les services du ministre font partie de l'exécutif : l'administration se contrôle elle-même (art. 60). Seules les institutions extérieures à l'exécutif, comme le Parlement et la Cour des comptes, exercent le contrôle externe (art. 63).",
+      "## Notion 2 : le contrôle interne, avant, pendant et après",
+      "Règle : « les contrôles administratifs sont exercés avant, pendant et après l'exécution du budget » (art. 62). On parle de contrôle a priori (avant la dépense), concomitant (pendant) et a posteriori (après).",
+      "Pourquoi trois moments ? Avant, on empêche l'erreur ; pendant, on la corrige ; après, on la constate et on en tire les leçons. Un seul moment laisserait passer des fautes.",
+      "> Pour retenir, la ligne du temps : « Prévenir, Suivre, Vérifier ».",
+      "! Exception à isoler : le contrôle a posteriori ne peut plus empêcher la dépense. Il ne fait que constater, sanctionner et recommander.",
+      "## Notion 3 : la Cour des comptes, juge indépendant des comptes",
+      "Règle : le contrôle juridictionnel est exercé par la Cour des comptes, « dont l'existence et l'indépendance doivent être garanties par la loi » ; son programme, ses méthodes de travail et ses conclusions sont établis « en toute indépendance » (art. 65). Elle « juge les comptes des comptables principaux de l'Etat » (art. 66) et contrôle les services de l'État, les établissements publics et les collectivités décentralisées (art. 67). Elle peut agir de sa propre initiative ou à la demande du Gouvernement ou du Parlement, dans le cadre d'une mission d'audit (art. 64).",
+      "La loi organique qui fixe ses attributions et son organisation a été adoptée par l'Assemblée nationale le 19 décembre 2018 ; le Conseil constitutionnel l'a déclarée conforme à la Constitution le 13 février 2019.",
+      "Pourquoi une juridiction ? Un juge tranche en droit et ne reçoit d'ordre de personne. Son avis sur les comptes a donc une autorité qu'aucun service ministériel ne peut avoir.",
+      "! Exception à isoler : la Cour ne se contente pas de juger. Ses résultats sont publiés et rendus accessibles au public (art. 69), et elle rend publics tous les rapports qu'elle transmet au Président de la République, au Gouvernement et au Parlement (art. 98).",
+      "? Un directeur d'établissement public refuse un contrôle de la Cour des comptes au motif que « seul le ministre de tutelle peut me contrôler ». A-t-il raison ? || Non. L'article 67 donne à la Cour un pouvoir de contrôle sur les services de l'État, les établissements publics et les collectivités décentralisées. La tutelle du ministre est un contrôle interne ; elle n'écarte pas le contrôle externe de la Cour (art. 63).",
+      "## Notion 4 : le contrôle parlementaire et la loi de règlement",
+      "Règle : le Parlement délibère chaque année sur le projet de budget de l'État et sur son exécution ; il dispose d'un droit d'information et de communication sans réserve (art. 32). Il contrôle les opérations financières de l'État sur la base du rapport spécial et du certificat de conformité établis par la Cour des comptes pour chaque exercice, et à partir du projet de loi de règlement ; il peut aussi diligenter à tout instant une mission d'audit ou d'étude (art. 70).",
+      "La loi de règlement arrête les chiffres définitifs d'une année écoulée. Selon la LOLF, son projet est déposé au plus tard fin septembre de l'année qui suit l'exécution du budget (art. 65 de la LOLF, cité par la revue Afrilex). Le contrôle de la Cour précède le contrôle parlementaire : le juge vérifie d'abord, les élus votent ensuite.",
+      "> Pour retenir : « La Cour vérifie, le Parlement vote, le citoyen lit. »",
+      "~ Exemple résolu chiffré, la loi de règlement du budget 2024 (loi n° 2025-986 du 19 décembre 2025). Étape 1 : recettes budgétaires constatées, 6 200 215 964 551 FCFA. Étape 2 : dépenses budgétaires, 8 899 072 335 280 FCFA. Étape 3 : solde = 6 200 215 964 551 − 8 899 072 335 280 = − 2 698 856 370 729 FCFA, soit un déficit d'environ 2 699 milliards. Étape 4 : le Parlement constate ce résultat et ratifie les crédits ouverts en cours d'année (article 1 : 116 841 164 097 FCFA de crédits supplémentaires).",
+      "? Le budget 2025 est exécuté jusqu'au 31 décembre 2025. Jusqu'à quand, au plus tard, le projet de loi de règlement doit-il être déposé, et combien de mois cela laisse-t-il ? || Au plus tard fin septembre 2026, soit neuf mois après la clôture de l'exercice (janvier à septembre = 9 mois). Ce délai permet de clore les comptes et à la Cour des comptes de préparer son rapport et son certificat de conformité.",
+      "## Notion 5 : le contrôle citoyen par la transparence",
+      "Règle : les informations et documents budgétaires sont publiés sur les sites Internet des institutions dès qu'ils sont disponibles (art. 84) ; un guide synthétique budgétaire « clair et simple » est diffusé avec le budget annuel (art. 85) ; les comptes définitifs, contrôlés et accompagnés des rapports de contrôle, sont publiés avant la présentation du budget suivant (art. 97).",
+      "Pourquoi ? Un contrôle que personne ne peut lire reste sans effet. La publication permet aux journalistes, aux organisations de la société civile et aux électeurs de demander des comptes.",
+      "? Un ministère publie les comptes définitifs de 2024 après la présentation du budget 2026. Quelle règle est méconnue ? || L'article 97 du code de transparence : les comptes définitifs contrôlés doivent être publiés avant la présentation du budget suivant, ici avant la présentation du budget 2025 au plus tard. Une publication tardive prive le Parlement et les citoyens d'éléments pour juger le budget suivant."
+     ],
+     "retenir": [
+      "Les finances publiques sont soumises à un double contrôle, interne et externe (art. 60 du code de transparence, loi organique n° 2014-337).",
+      "Le contrôle externe est assuré par des institutions extérieures à l'exécutif, notamment le Parlement et la Cour des comptes (art. 63).",
+      "Les contrôles administratifs s'exercent avant, pendant et après l'exécution du budget (art. 62) : a priori, concomitant, a posteriori.",
+      "La Cour des comptes juge les comptes des comptables principaux de l'État (art. 66) et agit en toute indépendance (art. 65).",
+      "Le Parlement contrôle l'exécution sur la base du rapport spécial et du certificat de conformité de la Cour, et du projet de loi de règlement (art. 70).",
+      "Le projet de loi de règlement est déposé au plus tard fin septembre de l'année qui suit l'exécution du budget (art. 65 de la LOLF).",
+      "Les comptes définitifs contrôlés sont publiés avant la présentation du budget suivant (art. 97 du code de transparence).",
+      "Interne ou externe dit QUI contrôle ; a priori ou a posteriori dit QUAND : ne confondez pas les deux classements."
+     ],
+     "exo": {
+      "tag": "niv-da14",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Loi organique n° 2014-337 du 5 juin 2014 portant code de transparence dans la gestion des finances publiques (Direction générale du Trésor)",
+       "u": "https://tresor.gouv.ci/tres/wp-content/uploads/2018/02/code-transparence-2014-337.pdf"
+      },
+      {
+       "t": "Afrilex, mars 2026 : « L'assistance de la Cour des comptes au Parlement dans le contrôle des finances publiques en Côte d'Ivoire »",
+       "u": "https://afrilex.u-bordeaux.fr/wp-content/uploads/2026/03/Afrilex_Goue-Hermann_lassistance-de-la-cour-des-comptes-au-parlement-dans-le-controle-des-finances-publique-en-Cote-dIvoire-1.pdf"
+      },
+      {
+       "t": "Loi n° 2025-986 du 19 décembre 2025 portant règlement du budget de l'État pour l'année 2024 (DGBF)",
+       "u": "https://www.dgbf.ci/wp-content/uploads/2025/12/Loi-de-Reglement-pour-lannee-2024.pdf"
+      },
+      {
+       "t": "Conseil constitutionnel, décision n° CI-2019-002/DCC/13-02/CC/SG du 13 février 2019 (loi organique sur la Cour des comptes)",
+       "u": "https://www.conseil-constitutionnel.ci/sites/default/files/decision_002-loi_organique_cour_des_comptes_-_conseiller_assi.pdf"
+      },
+      {
+       "t": "Wikipedia, « Von Restorff effect » (effet d'isolement)",
+       "u": "https://en.wikipedia.org/wiki/Von_Restorff_effect"
+      },
+      {
+       "t": "Geraci, McDaniel, Manzano et al., « The influence of age on memory for distinctive events », Memory & Cognition, 2009",
+       "u": "https://link.springer.com/article/10.3758/MC.37.2.175"
+      }
+     ]
+    },
+    {
+     "id": "L20270102oj07",
+     "niv": "oj07",
+     "m": "oj",
+     "titre": "Les juridictions spécialisées : juridictions de commerce, juridictions pour mineurs et tribunal militaire",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez expliquer pourquoi certaines affaires échappent au tribunal de première instance, et citer pour chaque juridiction spécialisée son texte, sa composition et sa compétence.",
+      "= Vous saurez aussi orienter un justiciable dans un petit cas : un commerçant impayé, un mineur poursuivi, un militaire mis en cause.",
+      "## Ce que demande l'épreuve",
+      "À l'INFJ, l'organisation judiciaire est interrogée par des questions de cours (« les juridictions de commerce en Côte d'Ivoire »), des dissertations (« la spécialisation des juridictions est-elle une garantie pour le justiciable ? ») et des cas d'orientation. Le correcteur attend trois réflexes : le bon texte, la bonne composition (qui siège ?), la bonne compétence (pour quelles affaires, à partir de quel montant ou de quel âge ?).",
+      "Trois textes portent cette leçon : la loi n° 2016-1110 du 8 décembre 2016 portant création, organisation et fonctionnement des juridictions de commerce ; le Code de procédure pénale issu de la loi n° 2018-975 du 27 décembre 2018 (articles 787 et suivants, pour les mineurs) ; la loi n° 74-350 du 24 juillet 1974 portant code de procédure militaire.",
+      "! Piège habituel : croire qu'une juridiction spécialisée est une juridiction « d'exception » hors du système. Elle reste soumise au double degré de juridiction et au contrôle de la juridiction suprême.",
+      "## La méthode, pas à pas",
+      "- 1. Qualifier la personne ou le litige : commerçant ou acte de commerce ? mineur de dix-huit ans ? militaire ?",
+      "- 2. Désigner la juridiction spécialisée et son texte.",
+      "- 3. Vérifier la condition de seuil : montant du litige, âge du mineur, nature de l'infraction (contravention, délit, crime).",
+      "- 4. Dire qui siège (composition) et comment on juge (préalable obligatoire, publicité, délai).",
+      "- 5. Indiquer la voie de recours.",
+      "> Méthode du jour, l'effet d'isolement (effet von Restorff) : dans une liste d'éléments semblables, celui qui se distingue est mieux retenu. Hedwig von Restorff l'a décrit en 1933 ; Geraci, McDaniel et leurs collègues (Memory & Cognition, 2009) le retrouvent chez les adultes jeunes et plus âgés. Usage : dans chaque liste de cette leçon, une seule exception est isolée par « ! ». Sur votre fiche, marquez-la d'une seule couleur, et d'elle seule : si tout est surligné, plus rien ne ressort."
+     ],
+     "fond": [
+      "## Notion 1 : pourquoi des juridictions spécialisées ?",
+      "Règle : le juge de droit commun du premier degré est le tribunal de première instance. Le législateur retire de sa compétence certaines affaires pour les confier à des juges formés à une matière ou à un public particulier.",
+      "Pourquoi ? Trois raisons reviennent. La technicité : le droit des affaires demande une connaissance de la vie des entreprises. La vitesse : un commerçant qui attend trois ans son argent peut faire faillite. La protection : un enfant ne se juge pas comme un adulte.",
+      "> Pour retenir, trois mots pour trois juridictions : « Commerce = vitesse ; Mineurs = protection ; Militaire = discipline ».",
+      "## Notion 2 : les juridictions de commerce",
+      "Règle : la loi n° 2016-1110 crée des « juridictions spéciales de premier degré et de second degré », les tribunaux de commerce et les cours d'appel de commerce (art. 1 et 2). Leur siège et leur ressort sont fixés par décret (art. 4). Elles connaissent notamment des contestations entre commerçants, entre associés d'une société commerciale ou d'un groupement d'intérêt économique, des contestations relatives aux actes de commerce et des procédures collectives d'apurement du passif (art. 9).",
+      "Composition : le tribunal juge en formation impaire d'au moins trois personnes, un juge président et deux juges consulaires assesseurs (art. 19). Les juges consulaires sont des professionnels du commerce nommés par arrêté du ministre de la Justice, sur proposition de la chambre de commerce et d'industrie (art. 35) ; ils doivent être Ivoiriens, âgés de trente ans au moins et justifier de cinq ans d'exercice du commerce ou d'une activité de gestion équivalente (art. 36) ; leur mandat est de trois ans renouvelables (art. 37).",
+      "Seuil : le tribunal statue en premier ressort si l'intérêt du litige excède 25 000 000 FCFA ou est indéterminé, et en premier et dernier ressort s'il n'excède pas ce montant (art. 10). Au-delà de 300 000 000 FCFA, le président doit présider lui-même la formation (art. 11). L'appel est porté devant la cour d'appel de commerce (art. 8).",
+      "! Exception à isoler : la tentative de règlement amiable est obligatoire avant toute saisine du tribunal de commerce (art. 5). Sans elle, l'action est déclarée irrecevable (art. 41). Le Conseil constitutionnel a jugé ce préalable conforme à la Constitution (décision du 21 mars 2017).",
+      "Délai : le tribunal statue dans un délai impératif de trois mois à compter de la première audience, prorogeable d'un mois par ordonnance du président (art. 45).",
+      "~ Exemple résolu : une société de transport d'Abidjan réclame 18 000 000 FCFA de factures impayées à un grossiste. Étape 1, qualification : deux commerçants, contestation commerciale (art. 9). Étape 2, préalable : elle tente d'abord un règlement amiable (art. 5). Étape 3, échec : elle saisit le tribunal de commerce. Étape 4, seuil : 18 000 000 ≤ 25 000 000, le jugement est rendu en premier et dernier ressort (art. 10) : pas d'appel possible, seul un pourvoi reste ouvert devant la juridiction suprême compétente.",
+      "? Une coopérative commerciale réclame 40 000 000 FCFA à un client commerçant et saisit directement le tribunal de commerce, sans aucune démarche préalable. Que risque-t-elle, et si l'affaire avait été recevable, aurait-on pu faire appel ? || Elle risque l'irrecevabilité : la tentative de règlement amiable est obligatoire avant toute saisine (art. 5 et 41). Si elle l'avait faite, l'affaire aurait été jugée en premier ressort seulement, car 40 000 000 FCFA dépasse 25 000 000 FCFA (art. 10) : appel possible devant la cour d'appel de commerce (art. 8).",
+      "## Notion 3 : les juridictions pour mineurs",
+      "Règle : le mineur de dix-huit ans auquel est imputée une infraction « n'est justiciable que » du juge des enfants, du tribunal pour enfants ou du tribunal criminel pour mineurs (art. 794 du Code de procédure pénale). Il existe au siège de chaque tribunal de première instance un tribunal pour enfants et un ou plusieurs juges des enfants (art. 801). La procédure de flagrant délit et la citation directe sont exclues : le procureur saisit le juge des enfants (art. 804).",
+      "Composition et compétence : le tribunal pour enfants comprend le juge des enfants, président, et deux assesseurs, nommés pour quatre ans par arrêté du ministre de la Justice, âgés de plus de trente ans et de nationalité ivoirienne (art. 821). Le mineur de seize ans au moins accusé de crime est jugé par le tribunal criminel pour mineurs (art. 817), composé d'un président, de deux magistrats et de deux assesseurs ; les mineurs de moins de seize ans sont toujours renvoyés devant le tribunal pour enfants (art. 815).",
+      "Pourquoi ? Le but premier n'est pas de punir mais de rééduquer. D'où des juges formés, des assesseurs choisis pour leur intérêt pour l'enfance et une publicité restreinte.",
+      "! Exception à isoler : les débats ne sont pas publics (seuls sont admis témoins, proches parents, tuteur…), la publication du compte rendu est interdite, mais le jugement est rendu en audience publique (art. 823).",
+      "~ Exemple résolu : Brou, 14 ans, est interpellé pour un vol simple (délit) au marché d'Adjamé. Étape 1 : il a moins de dix-huit ans, il ne relève que des juridictions pour mineurs (art. 794). Étape 2 : le procureur ne peut ni recourir au flagrant délit ni citer directement ; il saisit le juge des enfants (art. 804). Étape 3 : s'agissant d'un délit, le juge des enfants le juge lui-même ou le renvoie devant le tribunal pour enfants (art. 812). Étape 4 : l'appel éventuel va à la cour d'appel, en audience spéciale (art. 837).",
+      "? Kouamé, 17 ans, est poursuivi pour un vol aggravé qualifié de crime. Devant quelle juridiction sera-t-il jugé, et devant laquelle s'il avait 15 ans ? || À 17 ans, il a au moins seize ans et est accusé de crime : tribunal criminel pour mineurs (art. 817), avec appel devant la chambre criminelle spéciale de la cour d'appel (art. 835). À 15 ans, il serait renvoyé devant le tribunal pour enfants, car les mineurs de moins de seize ans y sont toujours renvoyés (art. 815).",
+      "## Notion 4 : le tribunal militaire",
+      "Règle : la justice militaire est organisée par la loi n° 74-350 du 24 juillet 1974 portant code de procédure militaire. Le tribunal militaire d'Abidjan, créé en 1974, comprend un parquet dirigé par un commissaire du gouvernement, un siège et un greffe ; il juge selon les règles du code de procédure militaire. Selon son commissaire du gouvernement en 2017, ses justiciables sont les militaires des armées, de la gendarmerie et les fonctionnaires de la Police nationale.",
+      "Pourquoi ? La justice militaire protège à la fois les civils contre l'impunité des porteurs d'armes et les militaires contre des poursuites abusives, grâce à une procédure dérogatoire au droit commun.",
+      "> Pour retenir : « Le titre du procureur change de nom : commissaire du gouvernement. »",
+      "? Vrai ou faux : « Le tribunal militaire ne reçoit que des plaintes de militaires contre d'autres militaires. » || Faux. Ses justiciables sont des militaires, des gendarmes et des policiers, mais les plaignants peuvent être des civils : en 2017, son commissaire du gouvernement indiquait que 90 % des affaires inscrites émanaient des populations civiles."
+     ],
+     "retenir": [
+      "La loi n° 2016-1110 du 8 décembre 2016 crée les tribunaux de commerce (premier degré) et les cours d'appel de commerce (second degré).",
+      "La tentative de règlement amiable est obligatoire avant toute saisine du tribunal de commerce, à peine d'irrecevabilité (art. 5 et 41).",
+      "Le tribunal de commerce statue en premier et dernier ressort jusqu'à 25 000 000 FCFA, en premier ressort au-delà (art. 10).",
+      "Formation du tribunal de commerce : un juge président et deux juges consulaires, nommés pour trois ans renouvelables (art. 19 et 37).",
+      "Le mineur de 18 ans ne relève que du juge des enfants, du tribunal pour enfants ou du tribunal criminel pour mineurs (art. 794 CPP).",
+      "Tribunal pour enfants : juge des enfants président et deux assesseurs nommés pour quatre ans (art. 821 CPP).",
+      "Mineur de seize ans au moins accusé de crime : tribunal criminel pour mineurs ; moins de seize ans : toujours le tribunal pour enfants.",
+      "Justice militaire : code de procédure militaire, loi n° 74-350 du 24 juillet 1974 ; le parquet est dirigé par un commissaire du gouvernement."
+     ],
+     "exo": {
+      "tag": "niv-oj07",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "Loi n° 2016-1110 du 8 décembre 2016 sur les juridictions de commerce, titre I : dispositions générales (Loidici)",
+       "u": "https://loidici.biz/2018/09/22/titre-1-dispositions-generales/"
+      },
+      {
+       "t": "Loi n° 2016-1110 du 8 décembre 2016, titre II : attributions des juridictions de commerce (Loidici)",
+       "u": "https://loidici.biz/2018/09/22/titre-ii-attributions-des-juridictions-de-commerce/"
+      },
+      {
+       "t": "Loi n° 2016-1110 du 8 décembre 2016, titre III : organisation des tribunaux de commerce (Loidici)",
+       "u": "https://loidici.biz/2018/09/22/titre-iii-organisation-des-juridictions-de-commerce-chapitre-1-organisation-des-tribunaux-de-commerce/"
+      },
+      {
+       "t": "Loi n° 2016-1110 du 8 décembre 2016, titre IV : juges des juridictions de commerce (Loidici)",
+       "u": "https://loidici.biz/2018/09/22/titre-iv-juges-des-juridictions-de-commerce/"
+      },
+      {
+       "t": "Loi n° 2016-1110 du 8 décembre 2016, section 4 : jugement (Loidici)",
+       "u": "https://loidici.biz/2018/09/22/section-4-jugement/"
+      },
+      {
+       "t": "Conseil constitutionnel, décision n° CI-2017-305/21-03/CC/SG du 21 mars 2017 (juridictions de commerce)",
+       "u": "https://www.conseil-constitutionnel.ci/sites/default/files/14994356741.pdf"
+      },
+      {
+       "t": "Code de procédure pénale (loi n° 2018-975 du 27 décembre 2018), dispositions applicables au mineur auquel est imputée une infraction (Loidici)",
+       "u": "https://loidici.biz/2019/06/07/chapitre-2-dispositions-applicables-au-mineur-auquel-est-imputee-une-infraction/lois-article-par-article/codes/le-code-de-procedure-penale-2018/"
+      },
+      {
+       "t": "Loidici, « Comment est composé le tribunal des enfants ? » (article 821 du Code de procédure pénale)",
+       "u": "https://loidici.biz/2023/04/24/40-comment-est-compose-le-tribunal-des-enfants/application-loidici/domaine-penal/code-de-procedure-penale/"
+      },
+      {
+       "t": "Abidjan.net (APA), 4 juillet 2017 : « Tribunal militaire d'Abidjan : 90 % des affaires inscrites émanent de plaintes des civils »",
+       "u": "https://news.abidjan.net/articles/617962/tribunal-militaire-dabidjan-90-des-affaires-inscrites-emanent-de-plaintes-des-civils-colonel-ange-kessi"
+      },
+      {
+       "t": "Refworld, Code pénal de Côte d'Ivoire (1981), renvoi à la loi n° 74-350 du 24 juillet 1974 portant code de procédure militaire",
+       "u": "https://www.refworld.org/legal/legislation/natlegbod/1981/fr/40021"
+      },
+      {
+       "t": "Wikipedia, « Von Restorff effect » (effet d'isolement)",
+       "u": "https://en.wikipedia.org/wiki/Von_Restorff_effect"
+      },
+      {
+       "t": "Geraci, McDaniel, Manzano et al., « The influence of age on memory for distinctive events », Memory & Cognition, 2009",
+       "u": "https://link.springer.com/article/10.3758/MC.37.2.175"
+      }
+     ]
+    },
+    {
+     "id": "L20270102de08",
+     "niv": "de08",
+     "m": "denf",
+     "titre": "Le travail des enfants et la traite : conventions de l'OIT, loi n° 2010-272 et dispositif ivoirien",
+     "min": 50,
+     "tech": [
+      "= À la fin de cette leçon, vous saurez distinguer le travail permis d'un enfant, le travail dangereux, les pires formes de travail et la traite, et citer pour chacun la règle et la sanction.",
+      "= Vous saurez aussi dire quels âges retenir (13, 16, 18 ans), quelles institutions pilotent la lutte et comment qualifier un cas concret.",
+      "## Ce que demande l'épreuve",
+      "À l'épreuve de droits de l'enfant, ce thème est un classique ivoirien, parce que le pays est au cœur de la production mondiale de cacao. On vous demande une question de cours (« la répression de la traite des enfants en Côte d'Ivoire »), une dissertation (« l'interdiction du travail des enfants est-elle réaliste ? ») ou un cas pratique : un enfant de 12 ans porte des charges au marché, un transporteur convoie des enfants vers une plantation.",
+      "Les textes clés : les conventions n° 138 (âge minimum) et n° 182 (pires formes) de l'OIT, ratifiées par la Côte d'Ivoire le 7 février 2003 ; la loi n° 2010-272 du 30 septembre 2010 portant interdiction de la traite et des pires formes de travail des enfants ; le Code du travail (loi n° 2015-532 du 20 juillet 2015) ; la loi n° 2015-635 du 17 septembre 2015 sur l'école obligatoire ; la loi n° 2016-1111 du 8 décembre 2016 relative à la lutte contre la traite des personnes.",
+      "! Piège habituel : croire que tout travail d'enfant est interdit. Les travaux légers sont permis entre 13 et 16 ans ; ce qui est interdit, c'est le travail avant l'âge légal, le travail dangereux avant 18 ans, et toujours les pires formes.",
+      "## La méthode, pas à pas",
+      "- 1. Âge : la victime a-t-elle moins de 18 ans (enfant, art. 3 de la loi de 2010) ? moins de 16 ? moins de 13 ?",
+      "- 2. Nature du travail : léger, dangereux, pire forme ?",
+      "- 3. Y a-t-il un déplacement ou un accueil en vue d'exploiter l'enfant ? Si oui, c'est une traite (art. 11).",
+      "- 4. Sanction et circonstances aggravantes (art. 19 à 33).",
+      "- 5. Acteurs à mobiliser : CNS, CIM, lignes vertes 116 et 1308.",
+      "> Méthode du jour, l'effet d'isolement (effet von Restorff) : dans une liste d'éléments semblables, celui qui se distingue est mieux retenu. Hedwig von Restorff l'a décrit en 1933 ; Geraci, McDaniel et leurs collègues (Memory & Cognition, 2009) le retrouvent chez les adultes jeunes et plus âgés. Usage : dans chaque liste de cette leçon, une seule exception est isolée par « ! ». Sur votre fiche, marquez-la d'une seule couleur, et d'elle seule : si tout est surligné, plus rien ne ressort."
+     ],
+     "fond": [
+      "## Notion 1 : les normes internationales",
+      "Règle : la convention n° 138 de l'OIT fixe un âge minimum d'admission à l'emploi ; elle admet les travaux légers à partir de 13 ans (12 ans dans les pays en développement qui le déclarent). La convention n° 182 impose d'éliminer en priorité les pires formes de travail des enfants. La Côte d'Ivoire a ratifié les deux le 7 février 2003.",
+      "Pourquoi ? Le travail précoce prive l'enfant d'école et abîme sa santé. La communauté internationale fixe donc un plancher d'âge et désigne les formes intolérables à abolir sans délai.",
+      "> Pour retenir : « 138 = l'âge ; 182 = l'urgence ». Les deux datent, pour la Côte d'Ivoire, du même jour : 7 février 2003.",
+      "## Notion 2 : les trois âges du droit ivoirien",
+      "Règle : l'enfant est tout être humain âgé de moins de dix-huit ans révolus (art. 3 de la loi n° 2010-272). L'âge minimum d'admission à l'emploi est de 16 ans (Code du travail de 2015), relevé depuis 14 ans. Les travaux légers sont permis de 13 à 16 ans (arrêté n° 2017-016 MEPS/CAB du 2 juin 2017) ; les travaux dangereux sont interdits avant 18 ans (arrêté n° 2017-017 MEPS/CAB du 2 juin 2017). L'école est gratuite et obligatoire de 6 à 16 ans (loi n° 2015-635).",
+      "Pourquoi 16 ans ? Pour faire coïncider la fin de l'école obligatoire et l'entrée au travail : un enfant ne devrait pas avoir à choisir entre les deux.",
+      "> Pour retenir, la règle « 13 – 16 – 18 » : 13, travaux légers ; 16, emploi ; 18, travaux dangereux.",
+      "! Exception à isoler : la loi de 2010 parle encore de « jeunes travailleurs » ayant atteint « l'âge de quatorze ans » (art. 10), l'âge légal de l'époque. Pour l'âge d'emploi, appliquez le Code du travail de 2015 : 16 ans.",
+      "~ Exemple résolu : Adjoua, 14 ans, aide deux heures par jour, hors temps scolaire, à trier des légumes dans l'échoppe familiale. Étape 1 : elle a moins de 18 ans, c'est une enfant. Étape 2 : elle a plus de 13 ans et le travail est léger, sans danger et compatible avec l'école. Étape 3 : conclusion, c'est un travail léger admis entre 13 et 16 ans. Si on lui faisait porter de lourdes charges, il faudrait vérifier la liste des travaux dangereux, interdits avant 18 ans.",
+      "? Yao, 15 ans, a quitté l'école pour être embauché à plein temps dans une menuiserie. Quelles règles sont méconnues ? || Deux règles. L'âge minimum d'emploi est de 16 ans (Code du travail de 2015) : à 15 ans, il ne peut être embauché à plein temps. De plus, l'école est obligatoire jusqu'à 16 ans (loi n° 2015-635). Si la menuiserie l'expose à des machines dangereuses, l'interdiction des travaux dangereux avant 18 ans s'ajoute.",
+      "## Notion 3 : travail dangereux et pires formes",
+      "Règle : le travail dangereux est celui qui, par ses conditions, est de nature à mettre en danger la vie, la santé ou la moralité de l'enfant, ou à le priver de son enfance et de sa scolarité (art. 5 de la loi n° 2010-272) ; la liste est fixée par arrêté du ministre chargé du travail (art. 6). Les pires formes, interdites à tous les enfants, comprennent notamment l'esclavage et la traite, l'exploitation sexuelle, l'utilisation dans des activités illicites et les travaux nuisibles à la santé, à la sécurité ou à la moralité (art. 4).",
+      "Sanctions : le parent ou tuteur qui laisse sciemment un enfant faire un travail dangereux encourt un à cinq ans d'emprisonnement et 500 000 à 1 000 000 FCFA d'amende (art. 19) ; utiliser un enfant dans une activité illicite, comme le trafic de drogue, est puni de 10 à 20 ans (art. 30).",
+      "? Un oncle fait transporter de la drogue par son neveu de 13 ans. Quelle qualification et quelle peine ? || L'utilisation d'un enfant dans une activité illicite est une pire forme de travail (art. 4). L'article 30 de la loi n° 2010-272 la punit de 10 à 20 ans d'emprisonnement et de 5 000 000 à 50 000 000 FCFA d'amende.",
+      "## Notion 4 : la traite des enfants",
+      "Règle : la traite d'enfants est tout acte de recrutement, de transport, de transfert, d'hébergement ou d'accueil d'enfants, à l'intérieur ou à l'extérieur d'un pays, en vue de leur exploitation (art. 11). Peine : 10 à 20 ans d'emprisonnement et 5 000 000 à 20 000 000 FCFA d'amende (art. 21) ; 20 ans si l'enfant a moins de 14 ans, si les auteurs forment un groupe organisé ou si l'enfant est soumis à une pire forme (art. 22). L'emprisonnement à vie peut être prononcé si les faits ont entraîné la disparition ou la mort de la victime, ou une incapacité permanente de plus de 30 % (art. 33). Ne pas prévenir ou dénoncer est puni d'un à trois mois et de 50 000 à 100 000 FCFA (art. 34).",
+      "La loi n° 2016-1111 protège toute personne contre la traite ; quand la victime a moins de 18 ans, la peine est de 10 à 20 ans et de 10 000 000 à 50 000 000 FCFA (art. 6).",
+      "> Pour retenir, les cinq verbes de la traite : « Recruter, Transporter, Transférer, Héberger, Accueillir » (RT-THA). Aucun besoin de frontière : la traite peut être interne.",
+      "~ Exemple résolu : un convoyeur fait venir d'un autre département six enfants de 12 ans pour les faire travailler dans une plantation. Étape 1 : transport et accueil d'enfants en vue de leur exploitation, c'est une traite (art. 11). Étape 2 : les victimes ont moins de 14 ans, circonstance aggravante (art. 22) : 20 ans d'emprisonnement. Étape 3 : le planteur qui les accueille est lui aussi auteur, car l'accueil fait partie de la définition.",
+      "## Notion 5 : les institutions de la lutte",
+      "Règle : le Comité interministériel de lutte contre la traite, l'exploitation et le travail des enfants (CIM), créé par le décret n° 2011-365 du 3 novembre 2011 et présidé par le ministre chargé du Travail, conçoit et met en œuvre la politique du Gouvernement. Le Comité national de surveillance (CNS), créé par le décret n° 2011-366 du même jour et présidé par la Première Dame, suit et évalue cette action. Le SOSTECI, système d'observation et de suivi du travail des enfants, repère les cas sur le terrain ; deux lignes vertes gratuites, le 116 et le 1308, reçoivent les signalements.",
+      "Pourquoi deux comités ? L'un agit (CIM), l'autre surveille (CNS) : on retrouve la séparation entre l'action et le contrôle.",
+      "? Une enseignante constate qu'un élève de 11 ans manque l'école pour travailler dans un champ. Que peut-elle faire et pourquoi doit-elle agir ? || Elle peut signaler le cas gratuitement au 116 ou au 1308. Elle doit agir, car l'article 34 de la loi n° 2010-272 punit celui qui, ayant connaissance des faits, ne les prévient pas ou ne les dénonce pas."
+     ],
+     "retenir": [
+      "La Côte d'Ivoire a ratifié les conventions n° 138 (âge minimum) et n° 182 (pires formes) de l'OIT le 7 février 2003.",
+      "Enfant : tout être humain âgé de moins de dix-huit ans révolus (art. 3 de la loi n° 2010-272 du 30 septembre 2010).",
+      "Règle « 13 – 16 – 18 » : travaux légers dès 13 ans, emploi à 16 ans, travaux dangereux interdits avant 18 ans.",
+      "Traite d'enfants : recruter, transporter, transférer, héberger ou accueillir un enfant en vue de l'exploiter, dans le pays ou hors du pays (art. 11).",
+      "Traite d'enfants : 10 à 20 ans d'emprisonnement (art. 21) ; 20 ans notamment si la victime a moins de 14 ans (art. 22).",
+      "Emprisonnement à vie possible si la traite entraîne la disparition, la mort ou une incapacité permanente de plus de 30 % (art. 33).",
+      "CIM (décret n° 2011-365) présidé par le ministre chargé du Travail ; CNS (décret n° 2011-366) présidé par la Première Dame.",
+      "Lignes vertes gratuites pour signaler un enfant exploité : le 116 et le 1308."
+     ],
+     "exo": {
+      "tag": "niv-de08",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "OIT, Textes pertinents applicables en République de Côte d'Ivoire (dont la loi n° 2010-272 du 30 septembre 2010)",
+       "u": "https://www.ilo.org/sites/default/files/2025-05/01_TEXTES_Pertinents_applicables_en_RCI.pdf"
+      },
+      {
+       "t": "CNS, « Actions menées par la Côte d'Ivoire en matière de lutte contre le travail des enfants 2012-2022 » (février 2022)",
+       "u": "https://dominiqueouattara.ci/wp-content/uploads/2023/08/CNS-A4-08-FEVRIER-2022-FR.pdf"
+      },
+      {
+       "t": "Département du Travail des États-Unis, Conclusions 2023 sur les pires formes de travail des enfants : Côte d'Ivoire",
+       "u": "https://dol.gov/sites/dolgov/files/ILAB/child_labor_reports/tda2023/CoteDIvoire_French.pdf"
+      },
+      {
+       "t": "Alliance 8.7, Côte d'Ivoire pays pionnier (ratifications des conventions de l'OIT)",
+       "u": "https://alliance87.org/fr/node/38"
+      },
+      {
+       "t": "Plan d'action national 2015-2017 de lutte contre la traite, l'exploitation et le travail des enfants",
+       "u": "https://www.cocoainitiative.org/sites/default/files/resources/Plan-dAction-National-2015-2017.pdf"
+      },
+      {
+       "t": "Loi n° 2016-1111 du 8 décembre 2016 relative à la lutte contre la traite des personnes (FAOLEX)",
+       "u": "https://faolex.fao.org/docs/pdf/ivc207134.pdf"
+      },
+      {
+       "t": "Wikipedia, « Von Restorff effect » (effet d'isolement)",
+       "u": "https://en.wikipedia.org/wiki/Von_Restorff_effect"
+      },
+      {
+       "t": "Geraci, McDaniel, Manzano et al., « The influence of age on memory for distinctive events », Memory & Cognition, 2009",
+       "u": "https://link.springer.com/article/10.3758/MC.37.2.175"
+      }
+     ]
+    }
+   ],
+   "sujets": [
+    {
+     "e": "oj",
+     "src": "original",
+     "ref": "Entraînement · 2 janv. 2027",
+     "t": "« Spécialiser le juge, c'est mieux protéger le justiciable. » Discutez cette affirmation à la lumière des juridictions de commerce et des juridictions pour mineurs en Côte d'Ivoire.",
+     "plan": [
+      "Introduction : définir la juridiction spécialisée par rapport au tribunal de première instance ; textes : loi n° 2016-1110 du 8 décembre 2016, articles 787 et suivants du Code de procédure pénale ; problématique : la spécialisation sert-elle toujours le justiciable ?",
+      "I. Une spécialisation protectrice : des juges adaptés (juges consulaires, art. 19 et 36 ; juge des enfants et assesseurs, art. 821 CPP) et des procédures adaptées (délai de trois mois, art. 45 ; publicité restreinte, art. 823 CPP).",
+      "II. Une protection qui a un prix : préalable amiable obligatoire à peine d'irrecevabilité (art. 5 et 41), dernier ressort jusqu'à 25 000 000 FCFA (art. 10), juridictions concentrées au siège des TPI ; mais le double degré et le contrôle de la juridiction suprême demeurent.",
+      "Conclusion : la spécialisation protège si elle reste accessible ; ouverture sur la justice militaire, spécialisation fondée sur la qualité de la personne."
+     ]
+    }
+   ]
   }
  ]
 }
