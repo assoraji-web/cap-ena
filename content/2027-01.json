@@ -3947,6 +3947,111 @@
        "u": "https://link.springer.com/article/10.3758/MC.37.2.175"
       }
      ]
+    },
+    {
+     "id": "L20261204fr19",
+     "niv": "fr19",
+     "m": "fr",
+     "titre": "Analogies et séries de mots",
+     "min": 55,
+     "verif": "regle",
+     "tech": [
+      "= À la fin de cette leçon, vous saurez résoudre une analogie verbale du type « A est à B ce que C est à ? » en nommant la relation par une phrase-pont, puis en l'appliquant dans le bon sens.",
+      "= Vous saurez aussi trouver l'intrus d'une série, compléter une série ordonnée, reconnaître sept familles de relations (genre, partie, fonction, animaux, opposition, degré, matière et cause) et décider en quelques secondes s'il vaut mieux répondre ou s'abstenir.",
+      "## Ce que demande l'épreuve",
+      "Le QCM d'aptitude verbale propose trois formats. L'analogie : « Pinceau est à peintre ce que truelle est à ? ». L'intrus : « Quel mot ne va pas avec les autres ? ». La série : « Complétez : murmurer, parler, ? ». Chaque question se résout en quelques secondes si l'on connaît la relation, mais elle coûte un point si l'on répond sur une impression. Trois pièges reviennent : la relation trop vague (« c'est lié à ») qui laisse deux réponses possibles ; le sens inversé (le tout pris pour la partie) ; le paronyme, un mot presque identique mais de sens différent (coasser et croasser).",
+      "## La méthode, pas à pas",
+      "- 1. Écrivez mentalement une phrase-pont qui relie A et B : « Le pinceau est l'outil du peintre ».",
+      "- 2. Remplacez A et B par C et chaque proposition : « La truelle est l'outil du … maçon ». Gardez seulement celles qui rendent la phrase vraie.",
+      "- 3. S'il en reste plusieurs, précisez la phrase-pont : « l'outil principal du métier », « la partie du tout », « le petit de l'animal ».",
+      "- 4. Vérifiez le sens : si A est la partie et B le tout, la réponse doit être le tout de C, jamais une autre partie ou un ensemble plus large.",
+      "- 5. Barème : si, après ces étapes, deux propositions restent également plausibles, répondre rapporte en moyenne 0 point, comme l'abstention ; s'il en reste trois, abstenez-vous.",
+      "- 6. Temps : si aucune phrase-pont ne vient en une quinzaine de secondes, passez la question et revenez-y à la fin ; une analogie bloquante ne doit pas vous voler le temps de trois questions faciles.",
+      "~ Exemple résolu : « Mouton est à troupeau ce que poisson est à : écaille, banc, rivière, pêcheur ? » Étape 1 : phrase-pont : « Le troupeau est un groupe de moutons ». Étape 2 : « Le … est un groupe de poissons » : seul « banc » convient ; l'écaille est une partie du poisson, la rivière un lieu, le pêcheur un agent. Réponse : banc.",
+      "> Méthode du jour, l'organisation hiérarchique : rangez le vocabulaire en arbre (une relation en haut, des familles en dessous, les exemples tout en bas) et récitez-le de mémoire, branche par branche. Bower, Clark, Lesgold et Winzenz (1969) ont fait apprendre 112 mots : rangés en quatre arbres de catégories, ils ont été retrouvés en moyenne à 73 dès le premier essai, contre 20,6 lorsque les mêmes mots étaient présentés en désordre, soit 3,5 fois plus. Ici, votre arbre a sept branches : hiérarchie (genre, partie), fonction (outil, lieu, action), animaux (cri, petit, groupe), opposition, degré, matière et produit, cause et effet."
+     ],
+     "fond": [
+      "## Notion 1 : la phrase-pont, clé de toute analogie",
+      "Une analogie verbale compare deux paires de mots unies par la même relation. Résoudre l'analogie, c'est trouver cette relation et la recopier. La phrase-pont est une courte phrase qui contient A et B et qui exprime leur lien de façon précise.",
+      "Pourquoi une phrase complète ? Parce qu'un lien vague comme « va avec » s'applique à presque tout. Une phrase précise élimine les mauvaises propositions une à une.",
+      "~ Exemple résolu : « Planteur est à plantation ce que pêcheur est à : filet, lagune, poisson, pirogue ? » Phrase-pont vague : « le planteur va avec la plantation » ; les quatre mots « vont avec » le pêcheur. Phrase-pont précise : « La plantation est le lieu où travaille le planteur ». Application : « La … est le lieu où travaille le pêcheur » : la lagune. Le filet et la pirogue sont des outils, le poisson est ce qu'il prend.",
+      "~ Exemple résolu, quand la première phrase-pont ne suffit pas : « Greffier est à tribunal ce que infirmier est à : malade, hôpital, seringue, médecin ? » Phrase-pont 1 : « le greffier travaille au tribunal ». Application : l'infirmier travaille à l'hôpital, mais aussi « avec » le médecin : on hésite. Phrase-pont 2, plus précise : « le tribunal est le lieu où le greffier exerce ». Seul « hôpital » est un lieu. Le médecin est un collègue, la seringue un outil, le malade un bénéficiaire.",
+      "> Pour retenir : « Vague = piège ; phrase précise = réponse unique ».",
+      "? Peintre est à pinceau ce que tailleur est à : tissu, aiguille, atelier, client ? || Phrase-pont : « Le pinceau est l'outil avec lequel le peintre travaille ». Pour le tailleur, l'outil est l'aiguille. Le tissu est la matière, l'atelier le lieu, le client le destinataire : ce sont d'autres relations.",
+      "## Notion 2 : les relations hiérarchiques, genre et espèce, partie et tout",
+      "Deux relations reviennent sans cesse. La première relie un mot général et un mot plus précis. Le linguiste parle d'hyponyme pour le mot plus spécifique, dont le sens est inclus dans celui d'un mot plus générique, l'hyperonyme : « manguier » est un hyponyme d'« arbre », « arbre » est l'hyperonyme de « manguier ». La seconde relie une partie et le tout qu'elle constitue : c'est la relation partie-tout, ou méronymie. « Pétale » est une partie de « fleur ».",
+      "Pourquoi les distinguer ? Parce que la phrase-pont change : « un manguier est une sorte d'arbre » (espèce et genre), mais « un pétale est une partie d'une fleur » (partie et tout). Un pétale n'est pas une sorte de fleur.",
+      "> Pour retenir : « SORTE DE = genre et espèce ; PARTIE DE = partie et tout ». Faites le test : « Un X est une sorte de Y ? » puis « Un X est une partie de Y ? ».",
+      "~ Exemple résolu : « Roue est à vélo ce que touche est à : piano, musicien, note, concert ? » Test 1 : « une roue est une sorte de vélo » est faux. Test 2 : « une roue est une partie d'un vélo » est vrai. Application : « une touche est une partie d'un … piano ». Réponse : piano.",
+      "! Piège du sens inversé : « Ville est à quartier » va du tout vers la partie. La réponse pour « pays » sera donc une partie du pays (une région), jamais un ensemble plus grand (un continent).",
+      "? Kapokier est à arbre ce que attiéké est à : manioc, plat, cuisinière, Abidjan ? || Test : « un kapokier est une sorte d'arbre » est vrai, c'est la relation espèce-genre. « L'attiéké est une sorte de plat » est vrai. Le manioc est la matière première de l'attiéké (relation matière-produit), la cuisinière l'agent, Abidjan un lieu.",
+      "? Chapitre est à livre ce que article est à : journaliste, loi, alinéa, lecteur ? || Test « partie de » : un chapitre est une partie d'un livre. Un article est une partie d'une loi. L'alinéa est au contraire une partie de l'article : le prendre serait inverser le sens (aller vers plus petit au lieu d'aller vers le tout). Journaliste et lecteur sont des personnes, pas des touts.",
+      "## Notion 3 : les relations de fonction et le vocabulaire des animaux",
+      "Une deuxième grande famille relie des mots par leur rôle. L'outil et le métier : la truelle et le maçon, le bistouri et le chirurgien. L'agent et le lieu : le juge et le tribunal, l'élève et l'école. L'agent et l'action : le législateur légifère. L'animal et son cri : le cheval hennit, l'éléphant barrit, le mouton bêle, l'âne brait, le hibou hulule, le cerf brame. L'animal et son petit : le poulain et le cheval, le chevreau et la chèvre, l'ânon et l'âne, le louveteau et le loup, le faon et le cerf, l'éléphanteau et l'éléphant. L'individu et le groupe : l'abeille et l'essaim, le loup et la meute, l'île et l'archipel.",
+      "Pourquoi ces séries sont-elles si fréquentes ? Parce qu'elles testent à la fois le raisonnement et le vocabulaire : on peut connaître la relation et échouer faute de connaître le mot.",
+      "! Piège des paronymes : la grenouille coasse, le corbeau croasse. Un seul « r » sépare les deux verbes. Astuce : le coRbeau a un « r », il cRoasse ; la grenouille n'en a pas dans sa première syllabe, elle coasse.",
+      "~ Exemple résolu : « Âne est à ânon ce que loup est à : meute, louveteau, hurler, louve ? » Phrase-pont : « l'ânon est le petit de l'âne ». Application : le petit du loup est le louveteau. La meute est le groupe, « hurler » le cri, la louve la femelle : trois relations voisines, toutes fausses ici. C'est le piège type : les quatre propositions appartiennent à la même famille d'animaux.",
+      "> Pour retenir, rangez ces mots dans un arbre (méthode du jour) : en haut « Les animaux » ; trois branches « cri », « petit », « groupe » ; sous chaque branche, quatre exemples. Récitez l'arbre branche par branche.",
+      "? Complétez : « Le lion rugit, le serpent … , la vache … ». || Le serpent siffle, la vache meugle (on dit aussi mugit). Méthode : la phrase-pont est « X est le cri de l'animal » ; elle exclut les verbes de mouvement comme « rampe » ou « broute », qui décrivent une action et non un cri.",
+      "? Quel couple est correct : a) le corbeau coasse ; b) la grenouille croasse ; c) le hibou hulule ; d) l'âne barrit ? || c) Le hibou hulule. Le corbeau croasse et la grenouille coasse (a et b inversent les paronymes) ; l'âne brait, c'est l'éléphant qui barrit (d mélange deux animaux).",
+      "## Notion 4 : opposition et degré",
+      "Certaines analogies reposent sur le sens contraire (prodigue et avare) ou sur le même sens (probité et honnêteté). D'autres reposent sur le degré : tiède, chaud, brûlant ; murmurer, parler, crier ; bruine, pluie, déluge. Les mots expriment la même idée avec une intensité croissante.",
+      "Pourquoi est-ce piégeux ? Parce qu'un mot de la même famille peut être un synonyme approché au lieu du contraire : le contraire de « téméraire » n'est pas « audacieux », qui en est proche, mais « craintif ».",
+      "~ Exemple résolu : « Bruine est à déluge ce que brise est à : vent, ouragan, nuage, souffle ? » Phrase-pont : « la bruine est une pluie très faible, le déluge une pluie extrême ». Application : la brise est un vent faible ; le vent extrême est l'ouragan. « Vent » est le genre, pas le degré extrême ; « souffle » reste faible.",
+      "? Rangez par intensité croissante : colère, agacement, fureur. || Agacement, colère, fureur. Phrase-pont : chaque mot exprime le mécontentement, de plus en plus fort. L'agacement est une irritation légère, la fureur une colère extrême.",
+      "? Complétez la série : sourire, rire, … (esclaffer, pleurer, grimacer, soupirer) ? || « S'esclaffer » : éclater de rire, c'est le degré supérieur du rire. Pleurer est l'opposé, grimacer et soupirer sont d'autres expressions sans lien d'intensité avec le rire.",
+      "## Notion 5 : matière et produit, cause et effet",
+      "Deux relations moins connues complètent l'arbre. Matière et produit : la chose dont on tire un objet. Le cacao donne le chocolat, le coton donne le fil, l'argile donne la poterie. Cause et effet : un phénomène et ce qu'il provoque. La sécheresse provoque la famine, l'étincelle l'incendie, le surmenage la fatigue.",
+      "Pourquoi les isoler ? Parce qu'on les confond avec la relation de lieu ou d'outil. Le test est simple : « on fabrique B avec A » pour la matière ; « A provoque B » pour la cause. Vérifiez aussi le sens : si A est la cause, la réponse doit être l'effet de C, pas une autre cause.",
+      "~ Exemple résolu : « Argile est à poterie ce que hévéa est à : forêt, caoutchouc, saigneur, latex ? » Phrase-pont : « on fabrique la poterie avec l'argile ». Application : avec l'hévéa on obtient le latex, puis avec le latex le caoutchouc. Attention au niveau : l'argile est la matière brute ; le produit fini de l'hévéa, par le latex, est le caoutchouc. La forêt est un lieu, le saigneur un agent. Si « caoutchouc » manquait, « latex » serait la réponse : choisissez le produit le plus proche du modèle.",
+      "? Pluie est à inondation ce que vent violent est à : nuage, tempête, arbres déracinés, parapluie ? || Phrase-pont : « une pluie excessive provoque l'inondation » (cause et effet). Le vent violent provoque des arbres déracinés. La tempête est le phénomène lui-même (presque un synonyme), le nuage et le parapluie n'en sont pas des effets.",
+      "## Notion 6 : séries et intrus",
+      "Pour trouver l'intrus, cherchez la catégorie commune au plus grand nombre de mots, puis le mot qui n'y entre pas. Le critère de sens l'emporte sur le critère de forme (nombre de lettres, première lettre) : si un critère de sens existe, c'est lui que le concepteur vise.",
+      "! Piège du double critère : dans « pirogue, cargo, avion, chaloupe », l'intrus est « avion » (seul engin qui vole), même si « cargo » est le seul navire de commerce. Choisissez le critère qui isole un seul mot de façon nette.",
+      "? Trouvez l'intrus et justifiez : tam-tam, balafon, kora, pagne. || Le pagne : c'est un vêtement, alors que le tam-tam, le balafon et la kora sont des instruments de musique. Le critère de forme (le nombre de lettres, par exemple) ne compte pas : le critère de sens isole nettement un seul mot.",
+      "? Trouvez l'intrus : lionceau, ourson, caneton, taureau. || Le taureau : c'est un mâle adulte, alors que le lionceau, l'ourson et le caneton sont des petits. Astuce : les suffixes -eau, -on, -et marquent souvent un petit, mais le critère est le sens ; « taureau » finit aussi en -eau et n'en est pas un."
+     ],
+     "retenir": [
+      "Pour une analogie, formulez une phrase-pont précise entre A et B, puis appliquez-la à C et à chaque proposition.",
+      "Une relation vague (« va avec ») laisse plusieurs réponses : précisez-la jusqu'à n'en garder qu'une.",
+      "Test : « sorte de » signale genre et espèce ; « partie de » signale la relation partie-tout (méronymie).",
+      "Vérifiez le sens de la relation : si l'on va du tout à la partie, la réponse est une partie, jamais un ensemble plus grand.",
+      "La grenouille coasse, le corbeau croasse ; l'âne brait, l'éléphant barrit, le hibou hulule, le cerf brame.",
+      "Petits : ânon (âne), louveteau (loup), faon (cerf), éléphanteau (éléphant), lionceau (lion), chevreau (chèvre).",
+      "Matière-produit : « on fabrique B avec A » ; cause-effet : « A provoque B ».",
+      "Pour l'intrus, le critère de sens l'emporte sur le critère de forme."
+     ],
+     "exo": {
+      "tag": "niv-fr19",
+      "n": 20
+     },
+     "sources": [
+      {
+       "t": "OQLF, Grand dictionnaire terminologique – hyponyme",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17066141/hyponyme"
+      },
+      {
+       "t": "OQLF, Grand dictionnaire terminologique – méronymie",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8363006/meronymie"
+      },
+      {
+       "t": "Bower, Clark, Lesgold et Winzenz (1969), « Hierarchical retrieval schemes in recall of categorized word lists », Journal of Verbal Learning and Verbal Behavior",
+       "u": "https://peda.net/p/Markus%20Lajunen/pmp3/internal-assessment/fofia/hrsirocwl2:file/download/00109652ad8078fc66e2ed29f4a97803f8cf5242/Bower1969.pdf"
+      },
+      {
+       "t": "OQLF, Banque de dépannage linguistique – Sens et emploi de coasser et de croasser",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22025/le-vocabulaire/paronymes/sens-et-emploi-de-coasser-et-de-croasser"
+      },
+      {
+       "t": "OQLF, Banque de dépannage linguistique – Noms de cris ou de bruits d'animaux",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24667/le-vocabulaire/tours-dhorizon-et-autres-explications/tours-dhorizon/noms-de-cris-ou-de-bruits-danimaux"
+      },
+      {
+       "t": "OQLF, Banque de dépannage linguistique – Listes de noms d'animaux",
+       "u": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24425/banque-de-depannage-linguistique/le-vocabulaire/listes-thematiques/listes-de-noms-danimaux"
+      }
+     ],
+     "rev": 2
     }
    ],
    "sujets": [
